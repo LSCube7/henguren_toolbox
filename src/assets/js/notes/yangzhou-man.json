@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "id": "yangzhou-man",
+  "version": 3,
+  "bookId": "selective-lower",
+  "book": "选必下",
+  "title": "扬州慢（淮左名都）",
+  "questions": [
+    {
+      "id": "yangzhou-man-q001",
+      "revision": 1,
+      "annotationId": "yangzhou-man-a001",
+      "noteId": "yangzhou-man-p18-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "yangzhou-man",
+      "title": "扬州慢（淮左名都）",
+      "sentence": "夜雪初霁，荠麦弥望。",
+      "target": {
+        "text": "初霁",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "yangzhou-man-a001-o2",
+          "text": "雨雪交加",
+          "explanation": "“雨雪交加”不符合此处语境。序文先写“夜雪”，初霁是雪止放晴。"
+        },
+        {
+          "id": "yangzhou-man-a001-o3",
+          "text": "晨雾刚刚升起",
+          "explanation": "“晨雾刚刚升起”不符合此处语境。序文先写“夜雪”，初霁是雪止放晴。"
+        },
+        {
+          "id": "yangzhou-man-a001-o4",
+          "text": "夜色渐深",
+          "explanation": "“夜色渐深”不符合此处语境。序文先写“夜雪”，初霁是雪止放晴。"
+        },
+        {
+          "id": "yangzhou-man-a001-o1",
+          "text": "雪方止，天刚晴",
+          "explanation": "序文先写“夜雪”，初霁是雪止放晴。"
+        }
+      ],
+      "correctOptionId": "yangzhou-man-a001-o1",
+      "explanation": "序文先写“夜雪”，初霁是雪止放晴。",
+      "definition": "指雪方止，天刚晴。",
+      "sourceNoteTerm": "初霁",
+      "sourceNoteDefinition": "指雪方止，天刚晴。",
+      "textbookPage": 18,
+      "sourceNoteLabel": "d",
+      "sourceHash": "fa0b2a45a23ce71d178c1235e83358853f38673ba042969c84738bb920a87b73",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第18页（PDF第23页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "yangzhou-man-q002",
+      "revision": 1,
+      "annotationId": "yangzhou-man-a002",
+      "noteId": "yangzhou-man-p18-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "yangzhou-man",
+      "title": "扬州慢（淮左名都）",
+      "sentence": "夜雪初霁，荠麦弥望。",
+      "target": {
+        "text": "荠麦",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "yangzhou-man-a002-o3",
+          "text": "田间的豆苗",
+          "explanation": "“田间的豆苗”与本句语境不符。野生麦子。一说，荠菜与麦子。"
+        },
+        {
+          "id": "yangzhou-man-a002-o4",
+          "text": "野生的高粱",
+          "explanation": "“野生的高粱”与本句语境不符。野生麦子。一说，荠菜与麦子。"
+        },
+        {
+          "id": "yangzhou-man-a002-o1",
+          "text": "野生麦子",
+          "explanation": "野生麦子。一说，荠菜与麦子。"
+        },
+        {
+          "id": "yangzhou-man-a002-o2",
+          "text": "栽培的稻谷",
+          "explanation": "“栽培的稻谷”与本句语境不符。野生麦子。一说，荠菜与麦子。"
+        }
+      ],
+      "correctOptionId": "yangzhou-man-a002-o1",
+      "explanation": "野生麦子。一说，荠菜与麦子。",
+      "definition": "野生麦子。一说，荠菜与麦子。",
+      "sourceNoteTerm": "荠麦",
+      "sourceNoteDefinition": "野生麦子。一说，荠菜与麦子。",
+      "textbookPage": 18,
+      "sourceNoteLabel": "e",
+      "sourceHash": "b02a93ac5902eb0df33d454df6742595e3d66792eee161890ee5f7f584f6899b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第18页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yangzhou-man-q003",
+      "revision": 1,
+      "annotationId": "yangzhou-man-a003",
+      "noteId": "yangzhou-man-p18-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "yangzhou-man",
+      "title": "扬州慢（淮左名都）",
+      "sentence": "暮色渐起，戍角悲吟。",
+      "target": {
+        "text": "戍角",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "yangzhou-man-a003-o4",
+          "text": "寺庙报时的钟声",
+          "explanation": "“寺庙报时的钟声”不符合此处语境。暮色中传来的声音由戍守军人吹出。"
+        },
+        {
+          "id": "yangzhou-man-a003-o1",
+          "text": "驻防部队的号角",
+          "explanation": "暮色中传来的声音由戍守军人吹出。"
+        },
+        {
+          "id": "yangzhou-man-a003-o2",
+          "text": "商贩招徕的铃铛",
+          "explanation": "“商贩招徕的铃铛”不符合此处语境。暮色中传来的声音由戍守军人吹出。"
+        },
+        {
+          "id": "yangzhou-man-a003-o3",
+          "text": "船只离岸的锣鼓",
+          "explanation": "“船只离岸的锣鼓”不符合此处语境。暮色中传来的声音由戍守军人吹出。"
+        }
+      ],
+      "correctOptionId": "yangzhou-man-a003-o1",
+      "explanation": "暮色中传来的声音由戍守军人吹出。",
+      "definition": "指驻防部队的号角。",
+      "sourceNoteTerm": "戍角",
+      "sourceNoteDefinition": "指驻防部队的号角。",
+      "textbookPage": 18,
+      "sourceNoteLabel": "f",
+      "sourceHash": "059b6f571372aaca8324236d8a7f41c6195691288ca400f5825ffa2deacab760",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第18页（PDF第23页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "yangzhou-man-q004",
+      "revision": 1,
+      "annotationId": "yangzhou-man-a004",
+      "noteId": "yangzhou-man-p18-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "yangzhou-man",
+      "title": "扬州慢（淮左名都）",
+      "sentence": "予怀怆然，感慨今昔，因自度此曲。",
+      "target": {
+        "text": "度",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "yangzhou-man-a004-o1",
+          "text": "谱写、作曲",
+          "explanation": "“度”的宾语是“此曲”。"
+        },
+        {
+          "id": "yangzhou-man-a004-o2",
+          "text": "度过一段时间",
+          "explanation": "“度过一段时间”不符合此处语境。“度”的宾语是“此曲”。"
+        },
+        {
+          "id": "yangzhou-man-a004-o3",
+          "text": "衡量轻重",
+          "explanation": "“衡量轻重”不符合此处语境。“度”的宾语是“此曲”。"
+        },
+        {
+          "id": "yangzhou-man-a004-o4",
+          "text": "渡过江河",
+          "explanation": "“渡过江河”不符合此处语境。“度”的宾语是“此曲”。"
+        }
+      ],
+      "correctOptionId": "yangzhou-man-a004-o1",
+      "explanation": "“度”的宾语是“此曲”。",
+      "definition": "谱写，作曲。",
+      "sourceNoteTerm": "度",
+      "sourceNoteDefinition": "谱写，作曲。",
+      "textbookPage": 18,
+      "sourceNoteLabel": "g",
+      "sourceHash": "e9a0cd9706c281ba37ee2b3d7982bcb229f813c50cfc7c19bb27c67c7dcc52ba",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第18页（PDF第23页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "yangzhou-man-q005",
+      "revision": 1,
+      "annotationId": "yangzhou-man-a005",
+      "noteId": "yangzhou-man-p18-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "yangzhou-man",
+      "title": "扬州慢（淮左名都）",
+      "sentence": "千岩老人以为有黍离之悲也。",
+      "target": {
+        "text": "黍离之悲",
+        "start": 7,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "yangzhou-man-a005-o2",
+          "text": "秋收不佳的忧虑",
+          "explanation": "“秋收不佳的忧虑”与本句语境不符。指故国残破的悲思。《黍离》，《诗经·王风》中的一首诗。《毛诗序》称，周大夫见故都的宗庙宫室倾覆，遗址上长满了茂盛的黍子，于是写了《黍离》一诗表达自己的忧伤。"
+        },
+        {
+          "id": "yangzhou-man-a005-o3",
+          "text": "友人离别的惆怅",
+          "explanation": "“友人离别的惆怅”与本句语境不符。指故国残破的悲思。《黍离》，《诗经·王风》中的一首诗。《毛诗序》称，周大夫见故都的宗庙宫室倾覆，遗址上长满了茂盛的黍子，于是写了《黍离》一诗表达自己的忧伤。"
+        },
+        {
+          "id": "yangzhou-man-a005-o4",
+          "text": "仕途失意的感伤",
+          "explanation": "“仕途失意的感伤”与本句语境不符。指故国残破的悲思。《黍离》，《诗经·王风》中的一首诗。《毛诗序》称，周大夫见故都的宗庙宫室倾覆，遗址上长满了茂盛的黍子，于是写了《黍离》一诗表达自己的忧伤。"
+        },
+        {
+          "id": "yangzhou-man-a005-o1",
+          "text": "故国残破的悲思",
+          "explanation": "指故国残破的悲思。《黍离》，《诗经·王风》中的一首诗。《毛诗序》称，周大夫见故都的宗庙宫室倾覆，遗址上长满了茂盛的黍子，于是写了《黍离》一诗表达自己的忧伤。"
+        }
+      ],
+      "correctOptionId": "yangzhou-man-a005-o1",
+      "explanation": "指故国残破的悲思。《黍离》，《诗经·王风》中的一首诗。《毛诗序》称，周大夫见故都的宗庙宫室倾覆，遗址上长满了茂盛的黍子，于是写了《黍离》一诗表达自己的忧伤。",
+      "definition": "指故国残破的悲思。《黍离》，《诗经·王风》中的一首诗。《毛诗序》称，周大夫见故都的宗庙宫室倾覆，遗址上长满了茂盛的黍子，于是写了《黍离》一诗表达自己的忧伤。",
+      "sourceNoteTerm": "黍离之悲",
+      "sourceNoteDefinition": "指故国残破的悲思。《黍离》，《诗经·王风》中的一首诗。《毛诗序》称，周大夫见故都的宗庙宫室倾覆，遗址上长满了茂盛的黍子，于是写了《黍离》一诗表达自己的忧伤。",
+      "textbookPage": 18,
+      "sourceNoteLabel": "i",
+      "sourceHash": "01a5393d85294622f34b120c1e8ed116ffac16bc1945e5dde6d36e77b045a6ce",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第18页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yangzhou-man-q006",
+      "revision": 1,
+      "annotationId": "yangzhou-man-a006",
+      "noteId": "yangzhou-man-p19-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "yangzhou-man",
+      "title": "扬州慢（淮左名都）",
+      "sentence": "淮左名都，竹西佳处，解鞍少驻初程。",
+      "target": {
+        "text": "解鞍少驻",
+        "start": 10,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "yangzhou-man-a006-o3",
+          "text": "骑马缓缓前行",
+          "explanation": "“骑马缓缓前行”与本句语境不符。解下马鞍短暂停留。"
+        },
+        {
+          "id": "yangzhou-man-a006-o4",
+          "text": "停下整顿军队",
+          "explanation": "“停下整顿军队”与本句语境不符。解下马鞍短暂停留。"
+        },
+        {
+          "id": "yangzhou-man-a006-o1",
+          "text": "解下马鞍短暂停留",
+          "explanation": "解下马鞍短暂停留。"
+        },
+        {
+          "id": "yangzhou-man-a006-o2",
+          "text": "卸下马鞍长住",
+          "explanation": "“卸下马鞍长住”与本句语境不符。解下马鞍短暂停留。"
+        }
+      ],
+      "correctOptionId": "yangzhou-man-a006-o1",
+      "explanation": "解下马鞍短暂停留。",
+      "definition": "解下马鞍短暂停留。",
+      "sourceNoteTerm": "解鞍少驻",
+      "sourceNoteDefinition": "解下马鞍短暂停留。",
+      "textbookPage": 19,
+      "sourceNoteLabel": "c",
+      "sourceHash": "f434d94bc3fcddcc777d1dd94f1ecc4d01de7212746ba2efcd8de07814ba8d6f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第19页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yangzhou-man-q007",
+      "revision": 1,
+      "annotationId": "yangzhou-man-a007",
+      "noteId": "yangzhou-man-p19-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "yangzhou-man",
+      "title": "扬州慢（淮左名都）",
+      "sentence": "渐黄昏，清角吹寒，都在空城。",
+      "target": {
+        "text": "清角",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "yangzhou-man-a007-o4",
+          "text": "幽静的角落",
+          "explanation": "“幽静的角落”与本句语境不符。清越的号角。"
+        },
+        {
+          "id": "yangzhou-man-a007-o1",
+          "text": "清越的号角",
+          "explanation": "清越的号角。"
+        },
+        {
+          "id": "yangzhou-man-a007-o2",
+          "text": "清晨的钟声",
+          "explanation": "“清晨的钟声”与本句语境不符。清越的号角。"
+        },
+        {
+          "id": "yangzhou-man-a007-o3",
+          "text": "清冷的月光",
+          "explanation": "“清冷的月光”与本句语境不符。清越的号角。"
+        }
+      ],
+      "correctOptionId": "yangzhou-man-a007-o1",
+      "explanation": "清越的号角。",
+      "definition": "清越的号角。",
+      "sourceNoteTerm": "清角",
+      "sourceNoteDefinition": "清越的号角。",
+      "textbookPage": 19,
+      "sourceNoteLabel": "f",
+      "sourceHash": "aaef3ca609c1b79d56dc60c90a7d3e650db53337ac02a77c856e2ce05f215e4e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第19页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yangzhou-man-q008",
+      "revision": 1,
+      "annotationId": "yangzhou-man-a008",
+      "noteId": "yangzhou-man-p19-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "yangzhou-man",
+      "title": "扬州慢（淮左名都）",
+      "sentence": "念桥边红药，年年知为谁生？",
+      "target": {
+        "text": "红药",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "yangzhou-man-a008-o1",
+          "text": "芍药花",
+          "explanation": "芍药花。"
+        },
+        {
+          "id": "yangzhou-man-a008-o2",
+          "text": "红梅",
+          "explanation": "“红梅”与本句语境不符。芍药花。"
+        },
+        {
+          "id": "yangzhou-man-a008-o3",
+          "text": "红莲",
+          "explanation": "“红莲”与本句语境不符。芍药花。"
+        },
+        {
+          "id": "yangzhou-man-a008-o4",
+          "text": "牡丹",
+          "explanation": "“牡丹”与本句语境不符。芍药花。"
+        }
+      ],
+      "correctOptionId": "yangzhou-man-a008-o1",
+      "explanation": "芍药花。",
+      "definition": "芍药花。",
+      "sourceNoteTerm": "红药",
+      "sourceNoteDefinition": "芍药花。",
+      "textbookPage": 19,
+      "sourceNoteLabel": "j",
+      "sourceHash": "ffac3e24df782355710bd33e2763cf95196de2fafb32d969991b8d18a6104375",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第19页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

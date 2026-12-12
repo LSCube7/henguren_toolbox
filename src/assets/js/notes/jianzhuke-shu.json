@@ -1,0 +1,2874 @@
+{
+  "schemaVersion": 1,
+  "id": "jianzhuke-shu",
+  "version": 3,
+  "bookId": "required-lower",
+  "book": "必修下",
+  "title": "谏逐客书",
+  "questions": [
+    {
+      "id": "jianzhuke-shu-q001",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a001",
+      "noteId": "jianzhuke-shu-p85-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "昔缪公求士，西取由余于戎",
+      "target": {
+        "text": "缪公",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a001-o2",
+          "text": "秦孝公",
+          "explanation": "“秦孝公”与本句语境不符。即秦穆公。"
+        },
+        {
+          "id": "jianzhuke-shu-a001-o3",
+          "text": "秦惠王",
+          "explanation": "“秦惠王”与本句语境不符。即秦穆公。"
+        },
+        {
+          "id": "jianzhuke-shu-a001-o4",
+          "text": "秦昭王",
+          "explanation": "“秦昭王”与本句语境不符。即秦穆公。"
+        },
+        {
+          "id": "jianzhuke-shu-a001-o1",
+          "text": "秦穆公",
+          "explanation": "即秦穆公。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a001-o1",
+      "explanation": "即秦穆公。",
+      "definition": "即秦穆公。",
+      "sourceNoteTerm": "缪公",
+      "sourceNoteDefinition": "即秦穆公。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "b",
+      "sourceHash": "cd7ce772e1d7885c65ffe7633898f99fe4301fd91fed48668dab3ec05cc61dab",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q002",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a002",
+      "noteId": "jianzhuke-shu-p85-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "昔缪公求士，西取由余于戎",
+      "target": {
+        "text": "由余",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a002-o3",
+          "text": "原为晋国大夫之子，后投秦",
+          "explanation": "“原为晋国大夫之子，后投秦”与本句语境不符。原为戎王的臣子，后入秦，为秦穆公重用，帮助秦国攻灭西戎众多小国，称霸西戎。"
+        },
+        {
+          "id": "jianzhuke-shu-a002-o4",
+          "text": "原为楚国将领，后辅佐魏王",
+          "explanation": "“原为楚国将领，后辅佐魏王”与本句语境不符。原为戎王的臣子，后入秦，为秦穆公重用，帮助秦国攻灭西戎众多小国，称霸西戎。"
+        },
+        {
+          "id": "jianzhuke-shu-a002-o1",
+          "text": "原为戎王之臣，后助秦称霸西戎",
+          "explanation": "原为戎王的臣子，后入秦，为秦穆公重用，帮助秦国攻灭西戎众多小国，称霸西戎。"
+        },
+        {
+          "id": "jianzhuke-shu-a002-o2",
+          "text": "原为虞国大夫，后随嫁入秦",
+          "explanation": "“原为虞国大夫，后随嫁入秦”与本句语境不符。原为戎王的臣子，后入秦，为秦穆公重用，帮助秦国攻灭西戎众多小国，称霸西戎。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a002-o1",
+      "explanation": "原为戎王的臣子，后入秦，为秦穆公重用，帮助秦国攻灭西戎众多小国，称霸西戎。",
+      "definition": "原为戎王的臣子，后入秦，为秦穆公重用，帮助秦国攻灭西戎众多小国，称霸西戎。",
+      "sourceNoteTerm": "西取由余于戎",
+      "sourceNoteDefinition": "由余，原为戎王的臣子，后入秦，为秦穆公重用，帮助秦国攻灭西戎众多小国，称霸西戎。戎，古代对西部各少数民族的称呼。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "c",
+      "sourceHash": "41510c22c2be70bd233dc053ca10ed1c1ade72e02f9c813ca2701a84e564926e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q003",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a003",
+      "noteId": "jianzhuke-shu-p85-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "东得百里奚于宛，迎蹇叔于宋",
+      "target": {
+        "text": "百里奚",
+        "start": 2,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a003-o4",
+          "text": "楚国相国，奉命出使秦国",
+          "explanation": "“楚国相国，奉命出使秦国”与本句语境不符。原为虞大夫，虞亡时为晋所俘，作为晋献公女陪嫁之奴入秦。"
+        },
+        {
+          "id": "jianzhuke-shu-a003-o1",
+          "text": "原为虞大夫，随嫁入秦",
+          "explanation": "原为虞大夫，虞亡时为晋所俘，作为晋献公女陪嫁之奴入秦。"
+        },
+        {
+          "id": "jianzhuke-shu-a003-o2",
+          "text": "原为戎王之臣，受秦重用",
+          "explanation": "“原为戎王之臣，受秦重用”与本句语境不符。原为虞大夫，虞亡时为晋所俘，作为晋献公女陪嫁之奴入秦。"
+        },
+        {
+          "id": "jianzhuke-shu-a003-o3",
+          "text": "晋国大夫之子，逃亡入秦",
+          "explanation": "“晋国大夫之子，逃亡入秦”与本句语境不符。原为虞大夫，虞亡时为晋所俘，作为晋献公女陪嫁之奴入秦。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a003-o1",
+      "explanation": "原为虞大夫，虞亡时为晋所俘，作为晋献公女陪嫁之奴入秦。",
+      "definition": "原为虞大夫，虞亡时为晋所俘，作为晋献公女陪嫁之奴入秦。",
+      "sourceNoteTerm": "东得百里奚于宛",
+      "sourceNoteDefinition": "百里奚，原为虞大夫，虞亡时为晋所俘，作为晋献公女陪嫁之奴入秦。后逃亡到楚国宛（今河南南阳）地，为楚人所俘，秦穆公知道他有才能，以五张公羊皮将他赎回，授以国政，号“五羖（gǔ）大夫”。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "d",
+      "sourceHash": "48786314d91d05e574350b1bd7f25976ea9f688d796b0e9e3297b6fa65fdf104",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q004",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a004",
+      "noteId": "jianzhuke-shu-p85-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "东得百里奚于宛，迎蹇叔于宋",
+      "target": {
+        "text": "蹇叔",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a004-o1",
+          "text": "百里奚的朋友",
+          "explanation": "百里奚的朋友，有才能。"
+        },
+        {
+          "id": "jianzhuke-shu-a004-o2",
+          "text": "秦穆公之子",
+          "explanation": "“秦穆公之子”与本句语境不符。百里奚的朋友，有才能。"
+        },
+        {
+          "id": "jianzhuke-shu-a004-o3",
+          "text": "晋献公的女婿",
+          "explanation": "“晋献公的女婿”与本句语境不符。百里奚的朋友，有才能。"
+        },
+        {
+          "id": "jianzhuke-shu-a004-o4",
+          "text": "由余的父亲",
+          "explanation": "“由余的父亲”与本句语境不符。百里奚的朋友，有才能。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a004-o1",
+      "explanation": "百里奚的朋友，有才能。",
+      "definition": "百里奚的朋友，有才能。",
+      "sourceNoteTerm": "迎蹇叔于宋",
+      "sourceNoteDefinition": "蹇叔，百里奚的朋友，有才能。因百里奚荐举，秦穆公请他入秦，委任为上大夫。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "e",
+      "sourceHash": "cd007dbe072da63a51b91fc32238ab2c01861b4300e5774f1e97e5cdc16207f7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q005",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a005",
+      "noteId": "jianzhuke-shu-p85-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "迎蹇叔于宋，来丕豹、公孙支于晋。",
+      "target": {
+        "text": "来",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a005-o2",
+          "text": "归来",
+          "explanation": "“归来”与本句语境不符。招致、招揽。"
+        },
+        {
+          "id": "jianzhuke-shu-a005-o3",
+          "text": "未来",
+          "explanation": "“未来”与本句语境不符。招致、招揽。"
+        },
+        {
+          "id": "jianzhuke-shu-a005-o4",
+          "text": "来访",
+          "explanation": "“来访”与本句语境不符。招致、招揽。"
+        },
+        {
+          "id": "jianzhuke-shu-a005-o1",
+          "text": "招致、招揽",
+          "explanation": "招致、招揽。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a005-o1",
+      "explanation": "招致、招揽。",
+      "definition": "招致、招揽。",
+      "sourceNoteTerm": "来丕豹、公孙支于晋",
+      "sourceNoteDefinition": "来，招致、招揽。丕豹，晋国大夫丕郑之子，丕郑被晋惠公杀死后，丕豹投奔秦国，被秦穆公委任为大夫。公孙支，秦大夫。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "f",
+      "sourceHash": "2b7ed0567a4b3f753f4c01789bcca64fd33882f73972e00431f87d5e51ac6fc7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q006",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a006",
+      "noteId": "jianzhuke-shu-p85-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "迎蹇叔于宋，来丕豹、公孙支于晋。",
+      "target": {
+        "text": "丕豹",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a006-o3",
+          "text": "晋惠公之弟，后入楚为官",
+          "explanation": "“晋惠公之弟，后入楚为官”与本句语境不符。晋国大夫丕郑之子，丕郑被晋惠公杀死后，丕豹投奔秦国，被秦穆公委任为大夫。"
+        },
+        {
+          "id": "jianzhuke-shu-a006-o4",
+          "text": "戎王的臣子，后被俘入秦",
+          "explanation": "“戎王的臣子，后被俘入秦”与本句语境不符。晋国大夫丕郑之子，丕郑被晋惠公杀死后，丕豹投奔秦国，被秦穆公委任为大夫。"
+        },
+        {
+          "id": "jianzhuke-shu-a006-o1",
+          "text": "晋大夫丕郑之子，后投奔秦国",
+          "explanation": "晋国大夫丕郑之子，丕郑被晋惠公杀死后，丕豹投奔秦国，被秦穆公委任为大夫。"
+        },
+        {
+          "id": "jianzhuke-shu-a006-o2",
+          "text": "秦穆公之子，后流亡晋国",
+          "explanation": "“秦穆公之子，后流亡晋国”与本句语境不符。晋国大夫丕郑之子，丕郑被晋惠公杀死后，丕豹投奔秦国，被秦穆公委任为大夫。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a006-o1",
+      "explanation": "晋国大夫丕郑之子，丕郑被晋惠公杀死后，丕豹投奔秦国，被秦穆公委任为大夫。",
+      "definition": "晋国大夫丕郑之子，丕郑被晋惠公杀死后，丕豹投奔秦国，被秦穆公委任为大夫。",
+      "sourceNoteTerm": "来丕豹、公孙支于晋",
+      "sourceNoteDefinition": "来，招致、招揽。丕豹，晋国大夫丕郑之子，丕郑被晋惠公杀死后，丕豹投奔秦国，被秦穆公委任为大夫。公孙支，秦大夫。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "f",
+      "sourceHash": "6f01fcb5c012f170e28dd0f109a0f0563781e38e7be5d16518defa95d3027bbf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q007",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a007",
+      "noteId": "jianzhuke-shu-p85-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "迎蹇叔于宋，来丕豹、公孙支于晋。",
+      "target": {
+        "text": "公孙支",
+        "start": 10,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a007-o4",
+          "text": "魏国将领",
+          "explanation": "“魏国将领”与本句语境不符。秦大夫。"
+        },
+        {
+          "id": "jianzhuke-shu-a007-o1",
+          "text": "秦大夫",
+          "explanation": "秦大夫。"
+        },
+        {
+          "id": "jianzhuke-shu-a007-o2",
+          "text": "晋国国君",
+          "explanation": "“晋国国君”与本句语境不符。秦大夫。"
+        },
+        {
+          "id": "jianzhuke-shu-a007-o3",
+          "text": "楚国使者",
+          "explanation": "“楚国使者”与本句语境不符。秦大夫。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a007-o1",
+      "explanation": "秦大夫。",
+      "definition": "秦大夫。",
+      "sourceNoteTerm": "来丕豹、公孙支于晋",
+      "sourceNoteDefinition": "来，招致、招揽。丕豹，晋国大夫丕郑之子，丕郑被晋惠公杀死后，丕豹投奔秦国，被秦穆公委任为大夫。公孙支，秦大夫。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "f",
+      "sourceHash": "4895158bad8067c435819156cc21f27257c9031d7e1029077b878af562016a79",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q008",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a008",
+      "noteId": "jianzhuke-shu-p85-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "而缪公用之，并国二十",
+      "target": {
+        "text": "并",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a008-o1",
+          "text": "兼并、吞并",
+          "explanation": "“并国二十”说明秦穆公接纳人才后兼并诸国。"
+        },
+        {
+          "id": "jianzhuke-shu-a008-o2",
+          "text": "合力支援",
+          "explanation": "“合力支援”不符合此处语境。“并国二十”说明秦穆公接纳人才后兼并诸国。"
+        },
+        {
+          "id": "jianzhuke-shu-a008-o3",
+          "text": "一起受封",
+          "explanation": "“一起受封”不符合此处语境。“并国二十”说明秦穆公接纳人才后兼并诸国。"
+        },
+        {
+          "id": "jianzhuke-shu-a008-o4",
+          "text": "势均力敌",
+          "explanation": "“势均力敌”不符合此处语境。“并国二十”说明秦穆公接纳人才后兼并诸国。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a008-o1",
+      "explanation": "“并国二十”说明秦穆公接纳人才后兼并诸国。",
+      "definition": "兼并，吞并。",
+      "sourceNoteTerm": "并",
+      "sourceNoteDefinition": "兼并，吞并。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "g",
+      "sourceHash": "1dba511429c97711e5440d0eb3a8eff865157602efde9226c1067c9c7eac03b4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第85页（PDF第92页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q009",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a009",
+      "noteId": "jianzhuke-shu-p85-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "民以殷盛，国以富强，百姓乐用",
+      "target": {
+        "text": "殷盛",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a009-o2",
+          "text": "勤劳、俭朴",
+          "explanation": "“勤劳、俭朴”不符合此处语境。“民”与“国以富强”并举，说百姓富足。"
+        },
+        {
+          "id": "jianzhuke-shu-a009-o3",
+          "text": "庄重、严肃",
+          "explanation": "“庄重、严肃”不符合此处语境。“民”与“国以富强”并举，说百姓富足。"
+        },
+        {
+          "id": "jianzhuke-shu-a009-o4",
+          "text": "兴奋、喜悦",
+          "explanation": "“兴奋、喜悦”不符合此处语境。“民”与“国以富强”并举，说百姓富足。"
+        },
+        {
+          "id": "jianzhuke-shu-a009-o1",
+          "text": "殷实、富裕",
+          "explanation": "“民”与“国以富强”并举，说百姓富足。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a009-o1",
+      "explanation": "“民”与“国以富强”并举，说百姓富足。",
+      "definition": "殷实，富裕。",
+      "sourceNoteTerm": "殷盛",
+      "sourceNoteDefinition": "殷实，富裕。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "i",
+      "sourceHash": "83838c6dc6eede71388bad209d1cd9c289bac0e1d3aef0905f9ea1ae88eaf093",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第85页（PDF第92页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q010",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a010",
+      "noteId": "jianzhuke-shu-p85-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "国以富强，百姓乐用，诸侯亲服",
+      "target": {
+        "text": "乐用",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a010-o3",
+          "text": "任用乐师",
+          "explanation": "“任用乐师”与本句语境不符。乐于为用。"
+        },
+        {
+          "id": "jianzhuke-shu-a010-o4",
+          "text": "善于用兵",
+          "explanation": "“善于用兵”与本句语境不符。乐于为用。"
+        },
+        {
+          "id": "jianzhuke-shu-a010-o1",
+          "text": "乐于为用",
+          "explanation": "乐于为用。"
+        },
+        {
+          "id": "jianzhuke-shu-a010-o2",
+          "text": "喜爱用人",
+          "explanation": "“喜爱用人”与本句语境不符。乐于为用。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a010-o1",
+      "explanation": "乐于为用。",
+      "definition": "乐于为用。",
+      "sourceNoteTerm": "乐用",
+      "sourceNoteDefinition": "乐于为用。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "j",
+      "sourceHash": "b6c36d28482ab57ff6fa3e442d018f0847351e168b9869981d70a54eb6b192d7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q011",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a011",
+      "noteId": "jianzhuke-shu-p85-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "获楚、魏之师，举地千里",
+      "target": {
+        "text": "获楚、魏之师",
+        "start": 0,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a011-o4",
+          "text": "俘获楚魏国君",
+          "explanation": "“俘获楚魏国君”与本句语境不符。指战胜楚国、魏国的军队。前340年，商鞅率军大败魏军，俘获魏公子卬（áng），逼迫魏割河西之地与秦。同年又南侵楚，战况不详，据此，当也是秦军获胜。"
+        },
+        {
+          "id": "jianzhuke-shu-a011-o1",
+          "text": "战胜楚魏军队",
+          "explanation": "指战胜楚国、魏国的军队。前340年，商鞅率军大败魏军，俘获魏公子卬（áng），逼迫魏割河西之地与秦。同年又南侵楚，战况不详，据此，当也是秦军获胜。"
+        },
+        {
+          "id": "jianzhuke-shu-a011-o2",
+          "text": "得到楚魏援军",
+          "explanation": "“得到楚魏援军”与本句语境不符。指战胜楚国、魏国的军队。前340年，商鞅率军大败魏军，俘获魏公子卬（áng），逼迫魏割河西之地与秦。同年又南侵楚，战况不详，据此，当也是秦军获胜。"
+        },
+        {
+          "id": "jianzhuke-shu-a011-o3",
+          "text": "招募楚魏士兵",
+          "explanation": "“招募楚魏士兵”与本句语境不符。指战胜楚国、魏国的军队。前340年，商鞅率军大败魏军，俘获魏公子卬（áng），逼迫魏割河西之地与秦。同年又南侵楚，战况不详，据此，当也是秦军获胜。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a011-o1",
+      "explanation": "指战胜楚国、魏国的军队。前340年，商鞅率军大败魏军，俘获魏公子卬（áng），逼迫魏割河西之地与秦。同年又南侵楚，战况不详，据此，当也是秦军获胜。",
+      "definition": "指战胜楚国、魏国的军队。前340年，商鞅率军大败魏军，俘获魏公子卬（áng），逼迫魏割河西之地与秦。同年又南侵楚，战况不详，据此，当也是秦军获胜。",
+      "sourceNoteTerm": "获楚、魏之师",
+      "sourceNoteDefinition": "指战胜楚国、魏国的军队。前340年，商鞅率军大败魏军，俘获魏公子卬（áng），逼迫魏割河西之地与秦。同年又南侵楚，战况不详，据此，当也是秦军获胜。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "k",
+      "sourceHash": "d2fa45a46573dac61e12665e552fb742aee18300e7241983c0158dd733246618",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q012",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a012",
+      "noteId": "jianzhuke-shu-p85-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "获楚、魏之师，举地千里",
+      "target": {
+        "text": "举",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a012-o1",
+          "text": "攻克、占领",
+          "explanation": "“举地千里”说攻占了大片土地。"
+        },
+        {
+          "id": "jianzhuke-shu-a012-o2",
+          "text": "推举、任命",
+          "explanation": "“推举、任命”不符合此处语境。“举地千里”说攻占了大片土地。"
+        },
+        {
+          "id": "jianzhuke-shu-a012-o3",
+          "text": "举起、搬运",
+          "explanation": "“举起、搬运”不符合此处语境。“举地千里”说攻占了大片土地。"
+        },
+        {
+          "id": "jianzhuke-shu-a012-o4",
+          "text": "检举、举报",
+          "explanation": "“检举、举报”不符合此处语境。“举地千里”说攻占了大片土地。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a012-o1",
+      "explanation": "“举地千里”说攻占了大片土地。",
+      "definition": "攻克，占领。",
+      "sourceNoteTerm": "举",
+      "sourceNoteDefinition": "攻克，占领。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "l",
+      "sourceHash": "ce8d453c28dddda0e0a00520b693b4454e99f631bfe50c3725d2db14b7c01b9c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第85页（PDF第92页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q013",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a013",
+      "noteId": "jianzhuke-shu-p85-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "获楚、魏之师，举地千里，至今治强。",
+      "target": {
+        "text": "治",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a013-o2",
+          "text": "治疗疾病",
+          "explanation": "“治疗疾病”与本句语境不符。社会安定。"
+        },
+        {
+          "id": "jianzhuke-shu-a013-o3",
+          "text": "治理国家的办法",
+          "explanation": "“治理国家的办法”与本句语境不符。社会安定。"
+        },
+        {
+          "id": "jianzhuke-shu-a013-o4",
+          "text": "整顿军队",
+          "explanation": "“整顿军队”与本句语境不符。社会安定。"
+        },
+        {
+          "id": "jianzhuke-shu-a013-o1",
+          "text": "社会安定",
+          "explanation": "社会安定。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a013-o1",
+      "explanation": "社会安定。",
+      "definition": "社会安定。",
+      "sourceNoteTerm": "治强",
+      "sourceNoteDefinition": "安定强盛。治，社会安定。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "m",
+      "sourceHash": "b2f9743907c3f95724e2a0227233df149fa1378b255d9e7269883535baa00519",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q014",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a014",
+      "noteId": "jianzhuke-shu-p85-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "拔三川之地，西并巴、蜀",
+      "target": {
+        "text": "拔",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a014-o3",
+          "text": "选拔",
+          "explanation": "“选拔”与本句语境不符。攻取。"
+        },
+        {
+          "id": "jianzhuke-shu-a014-o4",
+          "text": "超出",
+          "explanation": "“超出”与本句语境不符。攻取。"
+        },
+        {
+          "id": "jianzhuke-shu-a014-o1",
+          "text": "攻取",
+          "explanation": "攻取。"
+        },
+        {
+          "id": "jianzhuke-shu-a014-o2",
+          "text": "拔出",
+          "explanation": "“拔出”与本句语境不符。攻取。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a014-o1",
+      "explanation": "攻取。",
+      "definition": "攻取。",
+      "sourceNoteTerm": "拔三川之地",
+      "sourceNoteDefinition": "攻取三川之地。拔，攻取。三川之地，指黄河、洛水、伊水相交之地。秦惠王时，张仪请出兵三川，未能实现。至秦武王时攻取。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "o",
+      "sourceHash": "f2ab52167cf2937bd58de06e8e57db2675950ff9ab4af72fafff1aa21de6945e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q015",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a015",
+      "noteId": "jianzhuke-shu-p85-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "拔三川之地，西并巴、蜀",
+      "target": {
+        "text": "三川之地",
+        "start": 1,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a015-o4",
+          "text": "洛水、汉水、渭水交汇处",
+          "explanation": "“洛水、汉水、渭水交汇处”与本句语境不符。指黄河、洛水、伊水相交之地。"
+        },
+        {
+          "id": "jianzhuke-shu-a015-o1",
+          "text": "黄河、洛水、伊水交汇处",
+          "explanation": "指黄河、洛水、伊水相交之地。"
+        },
+        {
+          "id": "jianzhuke-shu-a015-o2",
+          "text": "长江、汉水、淮水交汇处",
+          "explanation": "“长江、汉水、淮水交汇处”与本句语境不符。指黄河、洛水、伊水相交之地。"
+        },
+        {
+          "id": "jianzhuke-shu-a015-o3",
+          "text": "黄河、渭水、泾水交汇处",
+          "explanation": "“黄河、渭水、泾水交汇处”与本句语境不符。指黄河、洛水、伊水相交之地。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a015-o1",
+      "explanation": "指黄河、洛水、伊水相交之地。",
+      "definition": "指黄河、洛水、伊水相交之地。",
+      "sourceNoteTerm": "拔三川之地",
+      "sourceNoteDefinition": "攻取三川之地。拔，攻取。三川之地，指黄河、洛水、伊水相交之地。秦惠王时，张仪请出兵三川，未能实现。至秦武王时攻取。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "o",
+      "sourceHash": "cc83f2ba0f1b165a866ed98f7f7ffdb65240f4cfba14132b1ae8eed26fa3a01f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q016",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a016",
+      "noteId": "jianzhuke-shu-p85-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "北收上郡，南取汉中，包九夷",
+      "target": {
+        "text": "汉中",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a016-o1",
+          "text": "原属楚国的汉水中游一带",
+          "explanation": "原为楚地，在汉水中游一带，前312年被秦攻取。"
+        },
+        {
+          "id": "jianzhuke-shu-a016-o2",
+          "text": "汉朝的都城一带",
+          "explanation": "“汉朝的都城一带”与本句语境不符。原为楚地，在汉水中游一带，前312年被秦攻取。"
+        },
+        {
+          "id": "jianzhuke-shu-a016-o3",
+          "text": "原属晋国的黄河下游",
+          "explanation": "“原属晋国的黄河下游”与本句语境不符。原为楚地，在汉水中游一带，前312年被秦攻取。"
+        },
+        {
+          "id": "jianzhuke-shu-a016-o4",
+          "text": "原属魏国的洛水流域",
+          "explanation": "“原属魏国的洛水流域”与本句语境不符。原为楚地，在汉水中游一带，前312年被秦攻取。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a016-o1",
+      "explanation": "原为楚地，在汉水中游一带，前312年被秦攻取。",
+      "definition": "原为楚地，在汉水中游一带，前312年被秦攻取。",
+      "sourceNoteTerm": "汉中",
+      "sourceNoteDefinition": "原为楚地，在汉水中游一带，前312年被秦攻取。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "r",
+      "sourceHash": "1181da0824a772469da9337fd9c6eae619642082f9905e6930b2a9364f71852a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q017",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a017",
+      "noteId": "jianzhuke-shu-p85-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "北收上郡，南取汉中，包九夷，制鄢、郢，东据成皋之险",
+      "target": {
+        "text": "包",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a017-o2",
+          "text": "包裹",
+          "explanation": "“包裹”与本句语境不符。吞并、囊括。"
+        },
+        {
+          "id": "jianzhuke-shu-a017-o3",
+          "text": "包围不攻",
+          "explanation": "“包围不攻”与本句语境不符。吞并、囊括。"
+        },
+        {
+          "id": "jianzhuke-shu-a017-o4",
+          "text": "保证",
+          "explanation": "“保证”与本句语境不符。吞并、囊括。"
+        },
+        {
+          "id": "jianzhuke-shu-a017-o1",
+          "text": "吞并、囊括",
+          "explanation": "吞并、囊括。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a017-o1",
+      "explanation": "吞并、囊括。",
+      "definition": "吞并、囊括。",
+      "sourceNoteTerm": "包九夷",
+      "sourceNoteDefinition": "吞并九夷之地。包，吞并、囊括。九夷，这里指当时楚国境内各少数民族所居之地。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "s",
+      "sourceHash": "958f92fb71e0659616322d1ed5cfabf86df5f0e7f62c77dbb048b452bffaa58a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第85页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q018",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a018",
+      "noteId": "jianzhuke-shu-p85-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "北收上郡，南取汉中，包九夷，制鄢、郢，东据成皋之险",
+      "target": {
+        "text": "九夷",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a018-o3",
+          "text": "中原九州的统称",
+          "explanation": "“中原九州的统称”与本句语境不符。这里指当时楚国境内各少数民族所居之地。"
+        },
+        {
+          "id": "jianzhuke-shu-a018-o4",
+          "text": "海外的九个诸侯国",
+          "explanation": "“海外的九个诸侯国”与本句语境不符。这里指当时楚国境内各少数民族所居之地。"
+        },
+        {
+          "id": "jianzhuke-shu-a018-o1",
+          "text": "楚境内少数民族居住之地",
+          "explanation": "这里指当时楚国境内各少数民族所居之地。"
+        },
+        {
+          "id": "jianzhuke-shu-a018-o2",
+          "text": "秦国西部的九座城",
+          "explanation": "“秦国西部的九座城”与本句语境不符。这里指当时楚国境内各少数民族所居之地。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a018-o1",
+      "explanation": "这里指当时楚国境内各少数民族所居之地。",
+      "definition": "这里指当时楚国境内各少数民族所居之地。",
+      "sourceNoteTerm": "包九夷",
+      "sourceNoteDefinition": "吞并九夷之地。包，吞并、囊括。九夷，这里指当时楚国境内各少数民族所居之地。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "s",
+      "sourceHash": "ce61fdaa8fc9251ce451f63c8faa6b6da69439b2f517ac3f85050258a95dd87d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第85页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q019",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a019",
+      "noteId": "jianzhuke-shu-p86-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "割膏腴之壤，遂散六国之从",
+      "target": {
+        "text": "从",
+        "start": 11,
+        "end": 12
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "jianzhuke-shu-a019-o4",
+          "text": "踪",
+          "explanation": "“踪”与本句语境不符。同“纵”。"
+        },
+        {
+          "id": "jianzhuke-shu-a019-o1",
+          "text": "纵",
+          "explanation": "同“纵”。"
+        },
+        {
+          "id": "jianzhuke-shu-a019-o2",
+          "text": "众",
+          "explanation": "“众”与本句语境不符。同“纵”。"
+        },
+        {
+          "id": "jianzhuke-shu-a019-o3",
+          "text": "宗",
+          "explanation": "“宗”与本句语境不符。同“纵”。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a019-o1",
+      "explanation": "同“纵”。",
+      "definition": "同“纵”。",
+      "sourceNoteTerm": "散六国之从",
+      "sourceNoteDefinition": "拆散六国结成的合纵。当时韩、魏、燕、赵、齐、楚六国联盟抗秦，称为合纵。从，同“纵”。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "c",
+      "sourceHash": "7fd2f3eac215033ab45aab98622fd9e3906584ae82f304250d77db807a2c4e50",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q020",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a020",
+      "noteId": "jianzhuke-shu-p86-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "使之西面事秦，功施到今。",
+      "target": {
+        "text": "施",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a020-o1",
+          "text": "延续",
+          "explanation": "延续。"
+        },
+        {
+          "id": "jianzhuke-shu-a020-o2",
+          "text": "施行",
+          "explanation": "“施行”与本句语境不符。延续。"
+        },
+        {
+          "id": "jianzhuke-shu-a020-o3",
+          "text": "施舍",
+          "explanation": "“施舍”与本句语境不符。延续。"
+        },
+        {
+          "id": "jianzhuke-shu-a020-o4",
+          "text": "陈设",
+          "explanation": "“陈设”与本句语境不符。延续。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a020-o1",
+      "explanation": "延续。",
+      "definition": "延续。",
+      "sourceNoteTerm": "施",
+      "sourceNoteDefinition": "延续。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "d",
+      "sourceHash": "54dfa59dda6f9f7b6c15d7686c3696fd0007b4dd4088a3dcad7f6b76fa2dfb31",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q021",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a021",
+      "noteId": "jianzhuke-shu-p86-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "逐华阳，强公室，杜私门",
+      "target": {
+        "text": "公室",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a021-o2",
+          "text": "官府",
+          "explanation": "“官府”与本句语境不符。王室。"
+        },
+        {
+          "id": "jianzhuke-shu-a021-o3",
+          "text": "贵族私宅",
+          "explanation": "“贵族私宅”与本句语境不符。王室。"
+        },
+        {
+          "id": "jianzhuke-shu-a021-o4",
+          "text": "众人",
+          "explanation": "“众人”与本句语境不符。王室。"
+        },
+        {
+          "id": "jianzhuke-shu-a021-o1",
+          "text": "王室",
+          "explanation": "王室。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a021-o1",
+      "explanation": "王室。",
+      "definition": "王室。",
+      "sourceNoteTerm": "公室",
+      "sourceNoteDefinition": "王室。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "f",
+      "sourceHash": "878eafac53bf1c83448aa51a35c73417ed175168735dbe7b848e85fe898d8d8e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q022",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a022",
+      "noteId": "jianzhuke-shu-p86-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "强公室，杜私门，蚕食诸侯",
+      "target": {
+        "text": "杜",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a022-o3",
+          "text": "修筑",
+          "explanation": "“修筑”与本句语境不符。堵塞、封闭。"
+        },
+        {
+          "id": "jianzhuke-shu-a022-o4",
+          "text": "打开",
+          "explanation": "“打开”与本句语境不符。堵塞、封闭。"
+        },
+        {
+          "id": "jianzhuke-shu-a022-o1",
+          "text": "堵塞、封闭",
+          "explanation": "堵塞、封闭。"
+        },
+        {
+          "id": "jianzhuke-shu-a022-o2",
+          "text": "举行祭祀",
+          "explanation": "“举行祭祀”与本句语境不符。堵塞、封闭。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a022-o1",
+      "explanation": "堵塞、封闭。",
+      "definition": "堵塞、封闭。",
+      "sourceNoteTerm": "杜私门",
+      "sourceNoteDefinition": "抑制豪门贵族的势力。杜，堵塞、封闭。私门，对公室而言，指权贵大臣之家。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "g",
+      "sourceHash": "8c1696753bd015e37dbf0729df195f94a62457e1efa702ee8ba28bb4c5b1cef5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q023",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a023",
+      "noteId": "jianzhuke-shu-p86-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "强公室，杜私门，蚕食诸侯",
+      "target": {
+        "text": "私门",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a023-o4",
+          "text": "私人的学校",
+          "explanation": "“私人的学校”与本句语境不符。对公室而言，指权贵大臣之家。"
+        },
+        {
+          "id": "jianzhuke-shu-a023-o1",
+          "text": "权贵大臣之家",
+          "explanation": "对公室而言，指权贵大臣之家。"
+        },
+        {
+          "id": "jianzhuke-shu-a023-o2",
+          "text": "国君的宫室",
+          "explanation": "“国君的宫室”与本句语境不符。对公室而言，指权贵大臣之家。"
+        },
+        {
+          "id": "jianzhuke-shu-a023-o3",
+          "text": "普通百姓之家",
+          "explanation": "“普通百姓之家”与本句语境不符。对公室而言，指权贵大臣之家。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a023-o1",
+      "explanation": "对公室而言，指权贵大臣之家。",
+      "definition": "对公室而言，指权贵大臣之家。",
+      "sourceNoteTerm": "杜私门",
+      "sourceNoteDefinition": "抑制豪门贵族的势力。杜，堵塞、封闭。私门，对公室而言，指权贵大臣之家。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "g",
+      "sourceHash": "cf9c2f5eed2b60aea83fb7f5c1687164edb1b61a3eed0e50e99d579875e2724c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q024",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a024",
+      "noteId": "jianzhuke-shu-p86-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "向使四君却客而不内",
+      "target": {
+        "text": "向使",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a024-o1",
+          "text": "假使",
+          "explanation": "假使。"
+        },
+        {
+          "id": "jianzhuke-shu-a024-o2",
+          "text": "过去派遣",
+          "explanation": "“过去派遣”与本句语境不符。假使。"
+        },
+        {
+          "id": "jianzhuke-shu-a024-o3",
+          "text": "一向使用",
+          "explanation": "“一向使用”与本句语境不符。假使。"
+        },
+        {
+          "id": "jianzhuke-shu-a024-o4",
+          "text": "从前的使者",
+          "explanation": "“从前的使者”与本句语境不符。假使。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a024-o1",
+      "explanation": "假使。",
+      "definition": "假使。",
+      "sourceNoteTerm": "向使",
+      "sourceNoteDefinition": "假使。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "h",
+      "sourceHash": "117c4921087abbf6f34271df5fa784e52a49779eb545b60b79d5444b7c297e26",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q025",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a025",
+      "noteId": "jianzhuke-shu-p86-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "向使四君却客而不内",
+      "target": {
+        "text": "却",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a025-o2",
+          "text": "后退",
+          "explanation": "“后退”与本句语境不符。推辞，拒绝。"
+        },
+        {
+          "id": "jianzhuke-shu-a025-o3",
+          "text": "然而",
+          "explanation": "“然而”与本句语境不符。推辞，拒绝。"
+        },
+        {
+          "id": "jianzhuke-shu-a025-o4",
+          "text": "使退却",
+          "explanation": "“使退却”与本句语境不符。推辞，拒绝。"
+        },
+        {
+          "id": "jianzhuke-shu-a025-o1",
+          "text": "推辞，拒绝",
+          "explanation": "推辞，拒绝。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a025-o1",
+      "explanation": "推辞，拒绝。",
+      "definition": "推辞，拒绝。",
+      "sourceNoteTerm": "却",
+      "sourceNoteDefinition": "推辞，拒绝。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "i",
+      "sourceHash": "3efd1c149fa97b0bd8dc96f56666c81866f65aa7aa47197015adbf92a7e91586",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q026",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a026",
+      "noteId": "jianzhuke-shu-p86-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "垂明月之珠，服太阿之剑",
+      "target": {
+        "text": "明月",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a026-o3",
+          "text": "宝剑名",
+          "explanation": "“宝剑名”与本句语境不符。宝珠名。"
+        },
+        {
+          "id": "jianzhuke-shu-a026-o4",
+          "text": "骏马名",
+          "explanation": "“骏马名”与本句语境不符。宝珠名。"
+        },
+        {
+          "id": "jianzhuke-shu-a026-o1",
+          "text": "宝珠名",
+          "explanation": "宝珠名。"
+        },
+        {
+          "id": "jianzhuke-shu-a026-o2",
+          "text": "月亮",
+          "explanation": "“月亮”与本句语境不符。宝珠名。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a026-o1",
+      "explanation": "宝珠名。",
+      "definition": "宝珠名。",
+      "sourceNoteTerm": "明月",
+      "sourceNoteDefinition": "宝珠名。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "l",
+      "sourceHash": "1a4e574416894a19f948bac813ad227eb9a334016d800d934a767c3f84db522f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q027",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a027",
+      "noteId": "jianzhuke-shu-p86-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "服太阿之剑，乘纤离之马",
+      "target": {
+        "text": "服",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a027-o4",
+          "text": "使用药物",
+          "explanation": "“使用药物”与本句语境不符。佩带。"
+        },
+        {
+          "id": "jianzhuke-shu-a027-o1",
+          "text": "佩带",
+          "explanation": "佩带。"
+        },
+        {
+          "id": "jianzhuke-shu-a027-o2",
+          "text": "服从",
+          "explanation": "“服从”与本句语境不符。佩带。"
+        },
+        {
+          "id": "jianzhuke-shu-a027-o3",
+          "text": "衣服",
+          "explanation": "“衣服”与本句语境不符。佩带。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a027-o1",
+      "explanation": "佩带。",
+      "definition": "佩带。",
+      "sourceNoteTerm": "服太阿之剑",
+      "sourceNoteDefinition": "佩带太阿剑。服，佩带。太阿，古代名剑，相传为春秋时著名工匠欧冶子、干将所铸。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "m",
+      "sourceHash": "5339011979f724e8007520731af874a39f56e0a7f8cf55afa4a609cf9c7e3bad",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q028",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a028",
+      "noteId": "jianzhuke-shu-p86-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "乘纤离之马，建翠凤之旗",
+      "target": {
+        "text": "纤离",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a028-o1",
+          "text": "骏马名",
+          "explanation": "骏马名。"
+        },
+        {
+          "id": "jianzhuke-shu-a028-o2",
+          "text": "宝剑名",
+          "explanation": "“宝剑名”与本句语境不符。骏马名。"
+        },
+        {
+          "id": "jianzhuke-shu-a028-o3",
+          "text": "舞曲名",
+          "explanation": "“舞曲名”与本句语境不符。骏马名。"
+        },
+        {
+          "id": "jianzhuke-shu-a028-o4",
+          "text": "宝珠名",
+          "explanation": "“宝珠名”与本句语境不符。骏马名。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a028-o1",
+      "explanation": "骏马名。",
+      "definition": "骏马名。",
+      "sourceNoteTerm": "纤离",
+      "sourceNoteDefinition": "骏马名。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "n",
+      "sourceHash": "37cffa8fa2756545a6b63cf3714024c32095b796d1d9c0ff225c8d356a2984fc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q029",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a029",
+      "noteId": "jianzhuke-shu-p86-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "建翠凤之旗，树灵鼍之鼓。",
+      "target": {
+        "text": "建",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a029-o2",
+          "text": "建造宫殿",
+          "explanation": "“建造宫殿”与本句语境不符。树立。"
+        },
+        {
+          "id": "jianzhuke-shu-a029-o3",
+          "text": "提出建议",
+          "explanation": "“提出建议”与本句语境不符。树立。"
+        },
+        {
+          "id": "jianzhuke-shu-a029-o4",
+          "text": "设立官职",
+          "explanation": "“设立官职”与本句语境不符。树立。"
+        },
+        {
+          "id": "jianzhuke-shu-a029-o1",
+          "text": "树立",
+          "explanation": "树立。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a029-o1",
+      "explanation": "树立。",
+      "definition": "树立。",
+      "sourceNoteTerm": "建翠凤之旗",
+      "sourceNoteDefinition": "树起以翠羽装饰的凤形旗帜。建，树立。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "o",
+      "sourceHash": "1ed8504dd1d15808c207d50edbda56e11c4d739c656a9e68864379805a767163",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q030",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a030",
+      "noteId": "jianzhuke-shu-p86-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "犀象之器不为玩好，郑、卫之女不充后宫",
+      "target": {
+        "text": "犀象之器",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a030-o3",
+          "text": "饲养犀象的器具",
+          "explanation": "“饲养犀象的器具”与本句语境不符。用犀牛角和象牙制成的器具。"
+        },
+        {
+          "id": "jianzhuke-shu-a030-o4",
+          "text": "捕捉犀象的工具",
+          "explanation": "“捕捉犀象的工具”与本句语境不符。用犀牛角和象牙制成的器具。"
+        },
+        {
+          "id": "jianzhuke-shu-a030-o1",
+          "text": "犀角象牙制品",
+          "explanation": "用犀牛角和象牙制成的器具。"
+        },
+        {
+          "id": "jianzhuke-shu-a030-o2",
+          "text": "绘有犀象的陶器",
+          "explanation": "“绘有犀象的陶器”与本句语境不符。用犀牛角和象牙制成的器具。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a030-o1",
+      "explanation": "用犀牛角和象牙制成的器具。",
+      "definition": "用犀牛角和象牙制成的器具。",
+      "sourceNoteTerm": "犀象之器",
+      "sourceNoteDefinition": "用犀牛角和象牙制成的器具。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "q",
+      "sourceHash": "21565b1c4350e3343de322e455fa9e769cc9c6cd57ef8877511b3ea4974ea540",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q031",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a031",
+      "noteId": "jianzhuke-shu-p86-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "犀象之器不为玩好，郑、卫之女不充后宫",
+      "target": {
+        "text": "玩好",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a031-o4",
+          "text": "玩赏的动作",
+          "explanation": "“玩赏的动作”与本句语境不符。供玩赏的宝物。"
+        },
+        {
+          "id": "jianzhuke-shu-a031-o1",
+          "text": "供玩赏的宝物",
+          "explanation": "供玩赏的宝物。"
+        },
+        {
+          "id": "jianzhuke-shu-a031-o2",
+          "text": "喜爱的游戏",
+          "explanation": "“喜爱的游戏”与本句语境不符。供玩赏的宝物。"
+        },
+        {
+          "id": "jianzhuke-shu-a031-o3",
+          "text": "美好的爱好",
+          "explanation": "“美好的爱好”与本句语境不符。供玩赏的宝物。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a031-o1",
+      "explanation": "供玩赏的宝物。",
+      "definition": "供玩赏的宝物。",
+      "sourceNoteTerm": "玩好",
+      "sourceNoteDefinition": "供玩赏的宝物。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "r",
+      "sourceHash": "08c355a2eb5ca8ccfc45a4125c869d4d4b0319bfab8d3f22bf4d7e3b2a015e7e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q032",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a032",
+      "noteId": "jianzhuke-shu-p86-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "郑、卫之女不充后宫，而骏良駃騠不实外厩",
+      "target": {
+        "text": "駃騠",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a032-o1",
+          "text": "骏马名",
+          "explanation": "骏马名。"
+        },
+        {
+          "id": "jianzhuke-shu-a032-o2",
+          "text": "乐器名",
+          "explanation": "“乐器名”与本句语境不符。骏马名。"
+        },
+        {
+          "id": "jianzhuke-shu-a032-o3",
+          "text": "宝剑名",
+          "explanation": "“宝剑名”与本句语境不符。骏马名。"
+        },
+        {
+          "id": "jianzhuke-shu-a032-o4",
+          "text": "香草名",
+          "explanation": "“香草名”与本句语境不符。骏马名。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a032-o1",
+      "explanation": "骏马名。",
+      "definition": "骏马名。",
+      "sourceNoteTerm": "駃騠",
+      "sourceNoteDefinition": "骏马名。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "s",
+      "sourceHash": "102ca0dae5931ec790d4f9bdb1ff9bdc00c8ad96f2e697427ac8dae7519fd6c2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q033",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a033",
+      "noteId": "jianzhuke-shu-p86-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "江南金锡不为用，西蜀丹青不为采。",
+      "target": {
+        "text": "丹",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a033-o2",
+          "text": "可制青黑颜料的矿物",
+          "explanation": "“可制青黑颜料的矿物”与本句语境不符。丹砂，可以制成红色颜料。"
+        },
+        {
+          "id": "jianzhuke-shu-a033-o3",
+          "text": "炼成的丹药",
+          "explanation": "“炼成的丹药”与本句语境不符。丹砂，可以制成红色颜料。"
+        },
+        {
+          "id": "jianzhuke-shu-a033-o4",
+          "text": "赤色的丝绸",
+          "explanation": "“赤色的丝绸”与本句语境不符。丹砂，可以制成红色颜料。"
+        },
+        {
+          "id": "jianzhuke-shu-a033-o1",
+          "text": "可制红色颜料的丹砂",
+          "explanation": "丹砂，可以制成红色颜料。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a033-o1",
+      "explanation": "丹砂，可以制成红色颜料。",
+      "definition": "丹砂，可以制成红色颜料。",
+      "sourceNoteTerm": "西蜀丹青",
+      "sourceNoteDefinition": "蜀地出产的丹青颜料。丹，丹砂，可以制成红色颜料。青，青雘（huò），可以制成青黑色颜料。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "t",
+      "sourceHash": "def2670e8705e619a9dbea7201c0259c6ca45c89b86dc238ab279132ff913684",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q034",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a034",
+      "noteId": "jianzhuke-shu-p86-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "江南金锡不为用，西蜀丹青不为采。",
+      "target": {
+        "text": "青",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a034-o3",
+          "text": "可制红色颜料的丹砂",
+          "explanation": "“可制红色颜料的丹砂”与本句语境不符。青雘（huò），可以制成青黑色颜料。"
+        },
+        {
+          "id": "jianzhuke-shu-a034-o4",
+          "text": "青色的玉石",
+          "explanation": "“青色的玉石”与本句语境不符。青雘（huò），可以制成青黑色颜料。"
+        },
+        {
+          "id": "jianzhuke-shu-a034-o1",
+          "text": "可制青黑颜料的青雘",
+          "explanation": "青雘（huò），可以制成青黑色颜料。"
+        },
+        {
+          "id": "jianzhuke-shu-a034-o2",
+          "text": "制成的青色绸缎",
+          "explanation": "“制成的青色绸缎”与本句语境不符。青雘（huò），可以制成青黑色颜料。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a034-o1",
+      "explanation": "青雘（huò），可以制成青黑色颜料。",
+      "definition": "青雘（huò），可以制成青黑色颜料。",
+      "sourceNoteTerm": "西蜀丹青",
+      "sourceNoteDefinition": "蜀地出产的丹青颜料。丹，丹砂，可以制成红色颜料。青，青雘（huò），可以制成青黑色颜料。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "t",
+      "sourceHash": "a4eb3f784c586a2619899863b03773d87e1b79adf45793de8829ce2b3bc80261",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q035",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a035",
+      "noteId": "jianzhuke-shu-p86-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "则是宛珠之簪、傅玑之珥、阿缟之衣、锦绣之饰不进于前",
+      "target": {
+        "text": "宛珠",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a035-o4",
+          "text": "宛地产的丝绸",
+          "explanation": "“宛地产的丝绸”与本句语境不符。宛地出产的宝珠。"
+        },
+        {
+          "id": "jianzhuke-shu-a035-o1",
+          "text": "宛地产的宝珠",
+          "explanation": "宛地出产的宝珠。"
+        },
+        {
+          "id": "jianzhuke-shu-a035-o2",
+          "text": "弯曲的簪子",
+          "explanation": "“弯曲的簪子”与本句语境不符。宛地出产的宝珠。"
+        },
+        {
+          "id": "jianzhuke-shu-a035-o3",
+          "text": "圆润的玉石",
+          "explanation": "“圆润的玉石”与本句语境不符。宛地出产的宝珠。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a035-o1",
+      "explanation": "宛地出产的宝珠。",
+      "definition": "宛地出产的宝珠。",
+      "sourceNoteTerm": "宛珠",
+      "sourceNoteDefinition": "宛地出产的宝珠。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "v",
+      "sourceHash": "73a03f7f5a1553c080f380b0c8037796af7d906de591244b9bbe53dba4af8ba0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q036",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a036",
+      "noteId": "jianzhuke-shu-p86-w",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "则是宛珠之簪、傅玑之珥、阿缟之衣、锦绣之饰不进于前",
+      "target": {
+        "text": "傅",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a036-o1",
+          "text": "附着、加上",
+          "explanation": "附着、加上。"
+        },
+        {
+          "id": "jianzhuke-shu-a036-o2",
+          "text": "师傅",
+          "explanation": "“师傅”与本句语境不符。附着、加上。"
+        },
+        {
+          "id": "jianzhuke-shu-a036-o3",
+          "text": "传递",
+          "explanation": "“传递”与本句语境不符。附着、加上。"
+        },
+        {
+          "id": "jianzhuke-shu-a036-o4",
+          "text": "教导",
+          "explanation": "“教导”与本句语境不符。附着、加上。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a036-o1",
+      "explanation": "附着、加上。",
+      "definition": "附着、加上。",
+      "sourceNoteTerm": "傅玑之珥",
+      "sourceNoteDefinition": "镶嵌着珠子的耳饰。傅，附着、加上。玑，不圆的珠子，这里泛指珠子。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "w",
+      "sourceHash": "643c8819d680d53ed5724c9e95ce3fe5cbb6dc96ae3fe8c5d5e92c19e3e16ca3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q037",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a037",
+      "noteId": "jianzhuke-shu-p86-w",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "则是宛珠之簪、傅玑之珥、阿缟之衣、锦绣之饰不进于前",
+      "target": {
+        "text": "玑",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a037-o2",
+          "text": "玉石",
+          "explanation": "“玉石”与本句语境不符。不圆的珠子，这里泛指珠子。"
+        },
+        {
+          "id": "jianzhuke-shu-a037-o3",
+          "text": "耳垂",
+          "explanation": "“耳垂”与本句语境不符。不圆的珠子，这里泛指珠子。"
+        },
+        {
+          "id": "jianzhuke-shu-a037-o4",
+          "text": "丝线",
+          "explanation": "“丝线”与本句语境不符。不圆的珠子，这里泛指珠子。"
+        },
+        {
+          "id": "jianzhuke-shu-a037-o1",
+          "text": "珠子",
+          "explanation": "不圆的珠子，这里泛指珠子。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a037-o1",
+      "explanation": "不圆的珠子，这里泛指珠子。",
+      "definition": "不圆的珠子，这里泛指珠子。",
+      "sourceNoteTerm": "傅玑之珥",
+      "sourceNoteDefinition": "镶嵌着珠子的耳饰。傅，附着、加上。玑，不圆的珠子，这里泛指珠子。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "w",
+      "sourceHash": "d6410e121920e9c4445cbb8ab78ee5d047305ecdeaf4c306c68ff8d064e9be35",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q038",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a038",
+      "noteId": "jianzhuke-shu-p86-y",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "而随俗雅化佳冶窈窕赵女不立于侧也。",
+      "target": {
+        "text": "随俗雅化",
+        "start": 1,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a038-o3",
+          "text": "移风易俗教化民众",
+          "explanation": "“移风易俗教化民众”与本句语境不符。娴雅变化而能随俗。"
+        },
+        {
+          "id": "jianzhuke-shu-a038-o4",
+          "text": "随意改变礼仪",
+          "explanation": "“随意改变礼仪”与本句语境不符。娴雅变化而能随俗。"
+        },
+        {
+          "id": "jianzhuke-shu-a038-o1",
+          "text": "娴雅变化而能随俗",
+          "explanation": "娴雅变化而能随俗。"
+        },
+        {
+          "id": "jianzhuke-shu-a038-o2",
+          "text": "坚持古礼不随时俗",
+          "explanation": "“坚持古礼不随时俗”与本句语境不符。娴雅变化而能随俗。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a038-o1",
+      "explanation": "娴雅变化而能随俗。",
+      "definition": "娴雅变化而能随俗。",
+      "sourceNoteTerm": "随俗雅化",
+      "sourceNoteDefinition": "娴雅变化而能随俗。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "y",
+      "sourceHash": "0d5584ca0d09239900d1a023ef42eca307b53fcd56a93c9073165c9b911af1a7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q039",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a039",
+      "noteId": "jianzhuke-shu-p86-z",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "而随俗雅化佳冶窈窕赵女不立于侧也。",
+      "target": {
+        "text": "佳冶",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a039-o4",
+          "text": "端庄朴素",
+          "explanation": "“端庄朴素”与本句语境不符。娇美妖冶。"
+        },
+        {
+          "id": "jianzhuke-shu-a039-o1",
+          "text": "娇美妖冶",
+          "explanation": "娇美妖冶。"
+        },
+        {
+          "id": "jianzhuke-shu-a039-o2",
+          "text": "善于冶炼",
+          "explanation": "“善于冶炼”与本句语境不符。娇美妖冶。"
+        },
+        {
+          "id": "jianzhuke-shu-a039-o3",
+          "text": "擅长歌唱",
+          "explanation": "“擅长歌唱”与本句语境不符。娇美妖冶。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a039-o1",
+      "explanation": "娇美妖冶。",
+      "definition": "娇美妖冶。",
+      "sourceNoteTerm": "佳冶",
+      "sourceNoteDefinition": "娇美妖冶。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "z",
+      "sourceHash": "12c6c8c151a089d6c00e4798c5f3d991d07ab1b96a5e97391a39d13f6192d7ae",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q040",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a040",
+      "noteId": "jianzhuke-shu-p86-@7",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "夫击瓮叩缶，弹筝搏髀",
+      "target": {
+        "text": "瓮",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a040-o1",
+          "text": "口小腹大的汲水陶器",
+          "explanation": "用来汲水的陶器，口小而腹大。"
+        },
+        {
+          "id": "jianzhuke-shu-a040-o2",
+          "text": "长颈盛酒的铜器",
+          "explanation": "“长颈盛酒的铜器”与本句语境不符。用来汲水的陶器，口小而腹大。"
+        },
+        {
+          "id": "jianzhuke-shu-a040-o3",
+          "text": "口大腹小的食器",
+          "explanation": "“口大腹小的食器”与本句语境不符。用来汲水的陶器，口小而腹大。"
+        },
+        {
+          "id": "jianzhuke-shu-a040-o4",
+          "text": "木制的弦乐器",
+          "explanation": "“木制的弦乐器”与本句语境不符。用来汲水的陶器，口小而腹大。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a040-o1",
+      "explanation": "用来汲水的陶器，口小而腹大。",
+      "definition": "用来汲水的陶器，口小而腹大。",
+      "sourceNoteTerm": "击瓮叩缶",
+      "sourceNoteDefinition": "敲击瓮、缶来奏乐。这是秦国的风俗。瓮，用来汲水的陶器，口小而腹大。缶，一种瓦制的打击乐器。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "e7b82b6e61f7b6e576f8593aad1aad268be81e2e98c2aed2fc2c9b23838b6272",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q041",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a041",
+      "noteId": "jianzhuke-shu-p86-@7",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "夫击瓮叩缶，弹筝搏髀",
+      "target": {
+        "text": "缶",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a041-o2",
+          "text": "竹制吹奏乐器",
+          "explanation": "“竹制吹奏乐器”与本句语境不符。一种瓦制的打击乐器。"
+        },
+        {
+          "id": "jianzhuke-shu-a041-o3",
+          "text": "木制弦乐器",
+          "explanation": "“木制弦乐器”与本句语境不符。一种瓦制的打击乐器。"
+        },
+        {
+          "id": "jianzhuke-shu-a041-o4",
+          "text": "金属打击乐器",
+          "explanation": "“金属打击乐器”与本句语境不符。一种瓦制的打击乐器。"
+        },
+        {
+          "id": "jianzhuke-shu-a041-o1",
+          "text": "瓦制打击乐器",
+          "explanation": "一种瓦制的打击乐器。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a041-o1",
+      "explanation": "一种瓦制的打击乐器。",
+      "definition": "一种瓦制的打击乐器。",
+      "sourceNoteTerm": "击瓮叩缶",
+      "sourceNoteDefinition": "敲击瓮、缶来奏乐。这是秦国的风俗。瓮，用来汲水的陶器，口小而腹大。缶，一种瓦制的打击乐器。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "88b5647d0217842c3080c8e190fb26dc8aa83c380ea82f32ce0cf530a71b5851",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q042",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a042",
+      "noteId": "jianzhuke-shu-p86-@8",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "夫击瓮叩缶，弹筝搏髀",
+      "target": {
+        "text": "搏",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a042-o3",
+          "text": "抓取",
+          "explanation": "“抓取”与本句语境不符。击打、拍打。"
+        },
+        {
+          "id": "jianzhuke-shu-a042-o4",
+          "text": "拼合",
+          "explanation": "“拼合”与本句语境不符。击打、拍打。"
+        },
+        {
+          "id": "jianzhuke-shu-a042-o1",
+          "text": "击打、拍打",
+          "explanation": "击打、拍打。"
+        },
+        {
+          "id": "jianzhuke-shu-a042-o2",
+          "text": "搏斗",
+          "explanation": "“搏斗”与本句语境不符。击打、拍打。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a042-o1",
+      "explanation": "击打、拍打。",
+      "definition": "击打、拍打。",
+      "sourceNoteTerm": "搏髀",
+      "sourceNoteDefinition": "唱歌时拍打大腿以应和节拍。搏，击打、拍打。髀，大腿。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "@8",
+      "sourceHash": "054eff3443620e33bf82aea3603e351b6ea103cd37a245a8e3ff6f6f157527ad",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q043",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a043",
+      "noteId": "jianzhuke-shu-p86-@8",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "夫击瓮叩缶，弹筝搏髀",
+      "target": {
+        "text": "髀",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a043-o4",
+          "text": "肩膀",
+          "explanation": "“肩膀”与本句语境不符。大腿。"
+        },
+        {
+          "id": "jianzhuke-shu-a043-o1",
+          "text": "大腿",
+          "explanation": "大腿。"
+        },
+        {
+          "id": "jianzhuke-shu-a043-o2",
+          "text": "手臂",
+          "explanation": "“手臂”与本句语境不符。大腿。"
+        },
+        {
+          "id": "jianzhuke-shu-a043-o3",
+          "text": "小腿",
+          "explanation": "“小腿”与本句语境不符。大腿。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a043-o1",
+      "explanation": "大腿。",
+      "definition": "大腿。",
+      "sourceNoteTerm": "搏髀",
+      "sourceNoteDefinition": "唱歌时拍打大腿以应和节拍。搏，击打、拍打。髀，大腿。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "@8",
+      "sourceHash": "1b255ab595d4ad5366ee411d7674adf5ec6328cc6f2a252a8d518276ae615672",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q044",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a044",
+      "noteId": "jianzhuke-shu-p87-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "快意当前，适观而已矣。",
+      "target": {
+        "text": "适观",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a044-o1",
+          "text": "适合观赏聆听",
+          "explanation": "适于观听。"
+        },
+        {
+          "id": "jianzhuke-shu-a044-o2",
+          "text": "恰巧看见",
+          "explanation": "“恰巧看见”与本句语境不符。适于观听。"
+        },
+        {
+          "id": "jianzhuke-shu-a044-o3",
+          "text": "前往观看",
+          "explanation": "“前往观看”与本句语境不符。适于观听。"
+        },
+        {
+          "id": "jianzhuke-shu-a044-o4",
+          "text": "满足愿望",
+          "explanation": "“满足愿望”与本句语境不符。适于观听。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a044-o1",
+      "explanation": "适于观听。",
+      "definition": "适于观听。",
+      "sourceNoteTerm": "适观",
+      "sourceNoteDefinition": "适于观听。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "c",
+      "sourceHash": "7f236d7fdf9c9aa6e424a3b1d50f62b36d4b35fb413305c1c9cd3abf4f150d3c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q045",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a045",
+      "noteId": "jianzhuke-shu-p87-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "而所轻者在乎人民也。",
+      "target": {
+        "text": "人民",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a045-o2",
+          "text": "地方官员",
+          "explanation": "“地方官员”与本句语境不符。和下文的“众庶”，都是百姓的意思。"
+        },
+        {
+          "id": "jianzhuke-shu-a045-o3",
+          "text": "权贵之家",
+          "explanation": "“权贵之家”与本句语境不符。和下文的“众庶”，都是百姓的意思。"
+        },
+        {
+          "id": "jianzhuke-shu-a045-o4",
+          "text": "各国君主",
+          "explanation": "“各国君主”与本句语境不符。和下文的“众庶”，都是百姓的意思。"
+        },
+        {
+          "id": "jianzhuke-shu-a045-o1",
+          "text": "百姓",
+          "explanation": "和下文的“众庶”，都是百姓的意思。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a045-o1",
+      "explanation": "和下文的“众庶”，都是百姓的意思。",
+      "definition": "和下文的“众庶”，都是百姓的意思。",
+      "sourceNoteTerm": "人民",
+      "sourceNoteDefinition": "和下文的“众庶”，都是百姓的意思。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "d",
+      "sourceHash": "027d56f1ff110b592fbf26ad83afb8bc266fd8b109a6a0abc293ee5253f92155",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q046",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a046",
+      "noteId": "jianzhuke-shu-p87-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "河海不择细流，故能就其深",
+      "target": {
+        "text": "择",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a046-o3",
+          "text": "选择时机",
+          "explanation": "“选择时机”与本句语境不符。同“释”，舍弃。"
+        },
+        {
+          "id": "jianzhuke-shu-a046-o4",
+          "text": "区别",
+          "explanation": "“区别”与本句语境不符。同“释”，舍弃。"
+        },
+        {
+          "id": "jianzhuke-shu-a046-o1",
+          "text": "舍弃",
+          "explanation": "同“释”，舍弃。"
+        },
+        {
+          "id": "jianzhuke-shu-a046-o2",
+          "text": "挑选",
+          "explanation": "“挑选”与本句语境不符。同“释”，舍弃。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a046-o1",
+      "explanation": "同“释”，舍弃。",
+      "definition": "同“释”，舍弃。",
+      "sourceNoteTerm": "择",
+      "sourceNoteDefinition": "同“释”，舍弃。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "e",
+      "sourceHash": "1757e5028069a5c16d147ee394fbacdfdbff926905eb8278b722846f4bbe70da",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q047",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a047",
+      "noteId": "jianzhuke-shu-p87-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "河海不择细流，故能就其深",
+      "target": {
+        "text": "就",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a047-o4",
+          "text": "立即",
+          "explanation": "“立即”与本句语境不符。成就。"
+        },
+        {
+          "id": "jianzhuke-shu-a047-o1",
+          "text": "成就",
+          "explanation": "成就。"
+        },
+        {
+          "id": "jianzhuke-shu-a047-o2",
+          "text": "到达",
+          "explanation": "“到达”与本句语境不符。成就。"
+        },
+        {
+          "id": "jianzhuke-shu-a047-o3",
+          "text": "靠近",
+          "explanation": "“靠近”与本句语境不符。成就。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a047-o1",
+      "explanation": "成就。",
+      "definition": "成就。",
+      "sourceNoteTerm": "就",
+      "sourceNoteDefinition": "成就。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "f",
+      "sourceHash": "73d63c4cede8dbbea57a9295e762e98fb8e424eb1c3ffdc056c465a0f8c51f67",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q048",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a048",
+      "noteId": "jianzhuke-shu-p87-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "是以地无四方，民无异国，四时充美，鬼神降福，此五帝三王之所以无敌也。",
+      "target": {
+        "text": "充",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a048-o1",
+          "text": "丰裕，繁盛",
+          "explanation": "丰裕，繁盛。"
+        },
+        {
+          "id": "jianzhuke-shu-a048-o2",
+          "text": "填塞",
+          "explanation": "“填塞”与本句语境不符。丰裕，繁盛。"
+        },
+        {
+          "id": "jianzhuke-shu-a048-o3",
+          "text": "充当",
+          "explanation": "“充当”与本句语境不符。丰裕，繁盛。"
+        },
+        {
+          "id": "jianzhuke-shu-a048-o4",
+          "text": "扩张",
+          "explanation": "“扩张”与本句语境不符。丰裕，繁盛。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a048-o1",
+      "explanation": "丰裕，繁盛。",
+      "definition": "丰裕，繁盛。",
+      "sourceNoteTerm": "充",
+      "sourceNoteDefinition": "丰裕，繁盛。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "g",
+      "sourceHash": "de7fee3bf196d4ce6d9a7d1f49f3bef26964cdce2f27bf34ff24a7cdf879364e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q049",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a049",
+      "noteId": "jianzhuke-shu-p87-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "此五帝三王之所以无敌也。",
+      "target": {
+        "text": "五帝",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a049-o2",
+          "text": "黄帝、颛顼、帝喾、尧、禹",
+          "explanation": "“黄帝、颛顼、帝喾、尧、禹”与本句语境不符。《史记·五帝本纪》指黄帝、颛顼（zhuānxū）、帝喾（kù）、唐尧、虞舜。"
+        },
+        {
+          "id": "jianzhuke-shu-a049-o3",
+          "text": "伏羲、神农、黄帝、尧、舜",
+          "explanation": "“伏羲、神农、黄帝、尧、舜”与本句语境不符。《史记·五帝本纪》指黄帝、颛顼（zhuānxū）、帝喾（kù）、唐尧、虞舜。"
+        },
+        {
+          "id": "jianzhuke-shu-a049-o4",
+          "text": "颛顼、帝喾、尧、舜、禹",
+          "explanation": "“颛顼、帝喾、尧、舜、禹”与本句语境不符。《史记·五帝本纪》指黄帝、颛顼（zhuānxū）、帝喾（kù）、唐尧、虞舜。"
+        },
+        {
+          "id": "jianzhuke-shu-a049-o1",
+          "text": "黄帝、颛顼、帝喾、尧、舜",
+          "explanation": "《史记·五帝本纪》指黄帝、颛顼（zhuānxū）、帝喾（kù）、唐尧、虞舜。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a049-o1",
+      "explanation": "《史记·五帝本纪》指黄帝、颛顼（zhuānxū）、帝喾（kù）、唐尧、虞舜。",
+      "definition": "《史记·五帝本纪》指黄帝、颛顼（zhuānxū）、帝喾（kù）、唐尧、虞舜。",
+      "sourceNoteTerm": "五帝三王",
+      "sourceNoteDefinition": "五帝，《史记·五帝本纪》指黄帝、颛顼（zhuānxū）、帝喾（kù）、唐尧、虞舜。三王，指夏、商、周三代开国君主，即夏禹、商汤和周武王。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "h",
+      "sourceHash": "7c9ab4f4c26f55fe1d6c29fb69f46630bbd0062a5cabac742dfa305aaad91693",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q050",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a050",
+      "noteId": "jianzhuke-shu-p87-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "今乃弃黔首以资敌国",
+      "target": {
+        "text": "黔",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a050-o3",
+          "text": "红",
+          "explanation": "“红”与本句语境不符。黑。"
+        },
+        {
+          "id": "jianzhuke-shu-a050-o4",
+          "text": "黄",
+          "explanation": "“黄”与本句语境不符。黑。"
+        },
+        {
+          "id": "jianzhuke-shu-a050-o1",
+          "text": "黑",
+          "explanation": "黑。"
+        },
+        {
+          "id": "jianzhuke-shu-a050-o2",
+          "text": "白",
+          "explanation": "“白”与本句语境不符。黑。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a050-o1",
+      "explanation": "黑。",
+      "definition": "黑。",
+      "sourceNoteTerm": "黔首",
+      "sourceNoteDefinition": "指平民、老百姓。黔，黑。平民百姓以黑巾覆头，故称“黔首”。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "i",
+      "sourceHash": "e331548b0ac081deecba98caa1293b4e291a2ca5d2bd61810e9ed0b8cb75ba0d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q051",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a051",
+      "noteId": "jianzhuke-shu-p87-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "今乃弃黔首以资敌国",
+      "target": {
+        "text": "资",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a051-o4",
+          "text": "依靠",
+          "explanation": "“依靠”与本句语境不符。资助，供给。"
+        },
+        {
+          "id": "jianzhuke-shu-a051-o1",
+          "text": "资助，供给",
+          "explanation": "资助，供给。"
+        },
+        {
+          "id": "jianzhuke-shu-a051-o2",
+          "text": "资质",
+          "explanation": "“资质”与本句语境不符。资助，供给。"
+        },
+        {
+          "id": "jianzhuke-shu-a051-o3",
+          "text": "财富",
+          "explanation": "“财富”与本句语境不符。资助，供给。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a051-o1",
+      "explanation": "资助，供给。",
+      "definition": "资助，供给。",
+      "sourceNoteTerm": "资",
+      "sourceNoteDefinition": "资助，供给。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "j",
+      "sourceHash": "b42c59e473579c74d403b158363aa609ee8dacfeede54d82f3a6c78295cb2fd9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q052",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a052",
+      "noteId": "jianzhuke-shu-p87-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "今乃弃黔首以资敌国，却宾客以业诸侯",
+      "target": {
+        "text": "业",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a052-o1",
+          "text": "使成就霸业",
+          "explanation": "使成就霸业。"
+        },
+        {
+          "id": "jianzhuke-shu-a052-o2",
+          "text": "从事农业",
+          "explanation": "“从事农业”与本句语境不符。使成就霸业。"
+        },
+        {
+          "id": "jianzhuke-shu-a052-o3",
+          "text": "经营产业",
+          "explanation": "“经营产业”与本句语境不符。使成就霸业。"
+        },
+        {
+          "id": "jianzhuke-shu-a052-o4",
+          "text": "继承家业",
+          "explanation": "“继承家业”与本句语境不符。使成就霸业。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a052-o1",
+      "explanation": "使成就霸业。",
+      "definition": "使成就霸业。",
+      "sourceNoteTerm": "业",
+      "sourceNoteDefinition": "使成就霸业。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "k",
+      "sourceHash": "10912b58b8b811b258bb440a330380e3fbac7e6894245e5f864c77e89c4c43fe",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q053",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a053",
+      "noteId": "jianzhuke-shu-p87-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "此所谓“藉寇兵而赍盗粮”者也。",
+      "target": {
+        "text": "藉",
+        "start": 4,
+        "end": 5
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "jianzhuke-shu-a053-o2",
+          "text": "籍",
+          "explanation": "“籍”与本句语境不符。同“借”。"
+        },
+        {
+          "id": "jianzhuke-shu-a053-o3",
+          "text": "集",
+          "explanation": "“集”与本句语境不符。同“借”。"
+        },
+        {
+          "id": "jianzhuke-shu-a053-o4",
+          "text": "寄",
+          "explanation": "“寄”与本句语境不符。同“借”。"
+        },
+        {
+          "id": "jianzhuke-shu-a053-o1",
+          "text": "借",
+          "explanation": "同“借”。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a053-o1",
+      "explanation": "同“借”。",
+      "definition": "同“借”。",
+      "sourceNoteTerm": "藉寇兵而赍盗粮",
+      "sourceNoteDefinition": "给敌人提供武器和粮食。藉，同“借”。赍，送给、付与。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "l",
+      "sourceHash": "a6e60c1e6d653f6be5f80ac8c9e625a380823db113f04173a527f71c33130068",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianzhuke-shu-q054",
+      "revision": 1,
+      "annotationId": "jianzhuke-shu-a054",
+      "noteId": "jianzhuke-shu-p87-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "jianzhuke-shu",
+      "title": "谏逐客书",
+      "sentence": "此所谓“藉寇兵而赍盗粮”者也。",
+      "target": {
+        "text": "赍",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "jianzhuke-shu-a054-o3",
+          "text": "夺取",
+          "explanation": "“夺取”与本句语境不符。送给、付与。"
+        },
+        {
+          "id": "jianzhuke-shu-a054-o4",
+          "text": "保管",
+          "explanation": "“保管”与本句语境不符。送给、付与。"
+        },
+        {
+          "id": "jianzhuke-shu-a054-o1",
+          "text": "送给、付与",
+          "explanation": "送给、付与。"
+        },
+        {
+          "id": "jianzhuke-shu-a054-o2",
+          "text": "购买",
+          "explanation": "“购买”与本句语境不符。送给、付与。"
+        }
+      ],
+      "correctOptionId": "jianzhuke-shu-a054-o1",
+      "explanation": "送给、付与。",
+      "definition": "送给、付与。",
+      "sourceNoteTerm": "藉寇兵而赍盗粮",
+      "sourceNoteDefinition": "给敌人提供武器和粮食。藉，同“借”。赍，送给、付与。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "l",
+      "sourceHash": "6e486f06debffd06af2263f91b13fcafdf9c07d87697cb29ca5406c53a10bf7b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

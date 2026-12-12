@@ -1,0 +1,912 @@
+{
+  "schemaVersion": 1,
+  "id": "jiangjinjiu",
+  "version": 3,
+  "bookId": "selective-upper",
+  "book": "选必上",
+  "title": "将进酒",
+  "questions": [
+    {
+      "id": "jiangjinjiu-q001",
+      "revision": 1,
+      "annotationId": "jiangjinjiu-a001",
+      "noteId": "jiangjinjiu-p105-a",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangjinjiu",
+      "title": "将进酒",
+      "sentence": "将进酒",
+      "target": {
+        "text": "将",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "jiangjinjiu-a001-o2",
+          "text": "将要",
+          "explanation": "“将要”与本句语境不符。请。"
+        },
+        {
+          "id": "jiangjinjiu-a001-o3",
+          "text": "率领",
+          "explanation": "“率领”与本句语境不符。请。"
+        },
+        {
+          "id": "jiangjinjiu-a001-o4",
+          "text": "拿着",
+          "explanation": "“拿着”与本句语境不符。请。"
+        },
+        {
+          "id": "jiangjinjiu-a001-o1",
+          "text": "请",
+          "explanation": "请。"
+        }
+      ],
+      "correctOptionId": "jiangjinjiu-a001-o1",
+      "explanation": "请。",
+      "definition": "请。",
+      "sourceNoteTerm": "将进酒",
+      "sourceNoteDefinition": "选自《李白集校注》卷三（上海古籍出版社1980年版）。将（qiānɡ）进酒，汉乐府旧题。将，请。进酒，饮酒。此诗大约作于天宝十一载（752）。李白和友人岑勋在嵩山另一好友元丹丘的颍阳山居做客，三人登高欢饮。诗中的“岑夫子”即岑勋，“丹丘生”即元丹丘。",
+      "textbookPage": 105,
+      "sourceNoteLabel": "a",
+      "sourceHash": "5b0f63d8b86cbf3df64f0e18f9f8a7f7e7790a983748297c97aa65bdd6d17c50",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第105页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jiangjinjiu-q002",
+      "revision": 1,
+      "annotationId": "jiangjinjiu-a002",
+      "noteId": "jiangjinjiu-p105-a",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangjinjiu",
+      "title": "将进酒",
+      "sentence": "将进酒",
+      "target": {
+        "text": "进酒",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "jiangjinjiu-a002-o3",
+          "text": "酿酒",
+          "explanation": "“酿酒”与本句语境不符。饮酒。"
+        },
+        {
+          "id": "jiangjinjiu-a002-o4",
+          "text": "买酒",
+          "explanation": "“买酒”与本句语境不符。饮酒。"
+        },
+        {
+          "id": "jiangjinjiu-a002-o1",
+          "text": "饮酒",
+          "explanation": "饮酒。"
+        },
+        {
+          "id": "jiangjinjiu-a002-o2",
+          "text": "进献酒器",
+          "explanation": "“进献酒器”与本句语境不符。饮酒。"
+        }
+      ],
+      "correctOptionId": "jiangjinjiu-a002-o1",
+      "explanation": "饮酒。",
+      "definition": "饮酒。",
+      "sourceNoteTerm": "将进酒",
+      "sourceNoteDefinition": "选自《李白集校注》卷三（上海古籍出版社1980年版）。将（qiānɡ）进酒，汉乐府旧题。将，请。进酒，饮酒。此诗大约作于天宝十一载（752）。李白和友人岑勋在嵩山另一好友元丹丘的颍阳山居做客，三人登高欢饮。诗中的“岑夫子”即岑勋，“丹丘生”即元丹丘。",
+      "textbookPage": 105,
+      "sourceNoteLabel": "a",
+      "sourceHash": "c61dc42eba4d5f67e6972bf76e32cd265e4960346e8c9ee50bc14bc81462fe1d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第105页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jiangjinjiu-q003",
+      "revision": 1,
+      "annotationId": "jiangjinjiu-a003",
+      "noteId": "jiangjinjiu-p105-b",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangjinjiu",
+      "title": "将进酒",
+      "sentence": "君不见高堂明镜悲白发，朝如青丝暮成雪。",
+      "target": {
+        "text": "高堂",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "jiangjinjiu-a003-o4",
+          "text": "宫廷官署",
+          "explanation": "“宫廷官署”不符合此处语境。“高堂明镜”说在厅堂中照镜见白发。"
+        },
+        {
+          "id": "jiangjinjiu-a003-o1",
+          "text": "高大的厅堂",
+          "explanation": "“高堂明镜”说在厅堂中照镜见白发。"
+        },
+        {
+          "id": "jiangjinjiu-a003-o2",
+          "text": "父母双亲",
+          "explanation": "“父母双亲”不符合此处语境。“高堂明镜”说在厅堂中照镜见白发。"
+        },
+        {
+          "id": "jiangjinjiu-a003-o3",
+          "text": "山上的高台",
+          "explanation": "“山上的高台”不符合此处语境。“高堂明镜”说在厅堂中照镜见白发。"
+        }
+      ],
+      "correctOptionId": "jiangjinjiu-a003-o1",
+      "explanation": "“高堂明镜”说在厅堂中照镜见白发。",
+      "definition": "高大的厅堂。",
+      "sourceNoteTerm": "高堂",
+      "sourceNoteDefinition": "高大的厅堂。",
+      "textbookPage": 105,
+      "sourceNoteLabel": "b",
+      "sourceHash": "4c02ac9fafa9084f9697c3b35b33ebcf98d492b8183d0e940268be4d9bae4c54",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第105页（PDF第110页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "jiangjinjiu-q004",
+      "revision": 1,
+      "annotationId": "jiangjinjiu-a004",
+      "noteId": "jiangjinjiu-p105-c",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangjinjiu",
+      "title": "将进酒",
+      "sentence": "人生得意须尽欢，莫使金樽空对月。",
+      "target": {
+        "text": "得意",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "jiangjinjiu-a004-o1",
+          "text": "有兴致",
+          "explanation": "“得意须尽欢”说趁有兴致纵饮。"
+        },
+        {
+          "id": "jiangjinjiu-a004-o2",
+          "text": "考中功名",
+          "explanation": "“考中功名”不符合此处语境。“得意须尽欢”说趁有兴致纵饮。"
+        },
+        {
+          "id": "jiangjinjiu-a004-o3",
+          "text": "骄傲自满",
+          "explanation": "“骄傲自满”不符合此处语境。“得意须尽欢”说趁有兴致纵饮。"
+        },
+        {
+          "id": "jiangjinjiu-a004-o4",
+          "text": "心满意足于官位",
+          "explanation": "“心满意足于官位”不符合此处语境。“得意须尽欢”说趁有兴致纵饮。"
+        }
+      ],
+      "correctOptionId": "jiangjinjiu-a004-o1",
+      "explanation": "“得意须尽欢”说趁有兴致纵饮。",
+      "definition": "指有兴致。",
+      "sourceNoteTerm": "得意",
+      "sourceNoteDefinition": "指有兴致。",
+      "textbookPage": 105,
+      "sourceNoteLabel": "c",
+      "sourceHash": "7eb7fd8fbf3cb716cc75813208ae779884392a9497ae36a68ba7d38f39b136b2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第105页（PDF第110页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "jiangjinjiu-q005",
+      "revision": 1,
+      "annotationId": "jiangjinjiu-a005",
+      "noteId": "jiangjinjiu-p105-d",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangjinjiu",
+      "title": "将进酒",
+      "sentence": "烹羊宰牛且为乐，会须一饮三百杯。",
+      "target": {
+        "text": "会须",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "jiangjinjiu-a005-o2",
+          "text": "偶尔",
+          "explanation": "“偶尔”与本句语境不符。应当。"
+        },
+        {
+          "id": "jiangjinjiu-a005-o3",
+          "text": "已经",
+          "explanation": "“已经”与本句语境不符。应当。"
+        },
+        {
+          "id": "jiangjinjiu-a005-o4",
+          "text": "也许",
+          "explanation": "“也许”与本句语境不符。应当。"
+        },
+        {
+          "id": "jiangjinjiu-a005-o1",
+          "text": "应当",
+          "explanation": "应当。"
+        }
+      ],
+      "correctOptionId": "jiangjinjiu-a005-o1",
+      "explanation": "应当。",
+      "definition": "应当。",
+      "sourceNoteTerm": "会须",
+      "sourceNoteDefinition": "应当。",
+      "textbookPage": 105,
+      "sourceNoteLabel": "d",
+      "sourceHash": "a0aabd09c5e0cbbbe5756f96921aac81962fd4b2dbc77cb265afff24f63fb6e5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第105页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jiangjinjiu-q006",
+      "revision": 1,
+      "annotationId": "jiangjinjiu-a006",
+      "noteId": "jiangjinjiu-p105-e",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangjinjiu",
+      "title": "将进酒",
+      "sentence": "钟鼓馔玉不足贵，但愿长醉不愿醒。",
+      "target": {
+        "text": "馔玉",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "jiangjinjiu-a006-o3",
+          "text": "宴席上的玉佩",
+          "explanation": "“宴席上的玉佩”与本句语境不符。像玉一样珍美的食品。"
+        },
+        {
+          "id": "jiangjinjiu-a006-o4",
+          "text": "用玉装饰的酒杯",
+          "explanation": "“用玉装饰的酒杯”与本句语境不符。像玉一样珍美的食品。"
+        },
+        {
+          "id": "jiangjinjiu-a006-o1",
+          "text": "如玉般珍美的食品",
+          "explanation": "像玉一样珍美的食品。"
+        },
+        {
+          "id": "jiangjinjiu-a006-o2",
+          "text": "用玉制成的餐具",
+          "explanation": "“用玉制成的餐具”与本句语境不符。像玉一样珍美的食品。"
+        }
+      ],
+      "correctOptionId": "jiangjinjiu-a006-o1",
+      "explanation": "像玉一样珍美的食品。",
+      "definition": "像玉一样珍美的食品。",
+      "sourceNoteTerm": "钟鼓馔玉",
+      "sourceNoteDefinition": "指击钟敲鼓，食用珍美的菜肴，代指富贵生活。馔玉，像玉一样珍美的食品。",
+      "textbookPage": 105,
+      "sourceNoteLabel": "e",
+      "sourceHash": "e5c04281005aab046aaab6be603bf87b638ff7762dc67e778e5a9de342d35a3f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第105页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jiangjinjiu-q007",
+      "revision": 1,
+      "annotationId": "jiangjinjiu-a007",
+      "noteId": "jiangjinjiu-p105-f",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangjinjiu",
+      "title": "将进酒",
+      "sentence": "钟鼓馔玉不足贵，但愿长醉不愿醒。",
+      "target": {
+        "text": "愿",
+        "start": 13,
+        "end": 14
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "jiangjinjiu-a007-o4",
+          "text": "肯",
+          "explanation": "“肯”与本句语境不符。一作“复”。"
+        },
+        {
+          "id": "jiangjinjiu-a007-o1",
+          "text": "复",
+          "explanation": "一作“复”。"
+        },
+        {
+          "id": "jiangjinjiu-a007-o2",
+          "text": "欲",
+          "explanation": "“欲”与本句语境不符。一作“复”。"
+        },
+        {
+          "id": "jiangjinjiu-a007-o3",
+          "text": "忍",
+          "explanation": "“忍”与本句语境不符。一作“复”。"
+        }
+      ],
+      "correctOptionId": "jiangjinjiu-a007-o1",
+      "explanation": "一作“复”。",
+      "definition": "一作“复”。",
+      "sourceNoteTerm": "愿",
+      "sourceNoteDefinition": "一作“复”。",
+      "textbookPage": 105,
+      "sourceNoteLabel": "f",
+      "sourceHash": "9bf775839238c7ca719c6b4f5dd6dfabcd874c07890b1285f980f45423890f74",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第105页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jiangjinjiu-q008",
+      "revision": 1,
+      "annotationId": "jiangjinjiu-a008",
+      "noteId": "jiangjinjiu-p105-g",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangjinjiu",
+      "title": "将进酒",
+      "sentence": "古来圣贤皆寂寞，惟有饮者留其名。",
+      "target": {
+        "text": "寂寞",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "jiangjinjiu-a008-o1",
+          "text": "不为世所用，默默无闻",
+          "explanation": "“惟有饮者留其名”与圣贤不留声名形成对照。"
+        },
+        {
+          "id": "jiangjinjiu-a008-o2",
+          "text": "独居时心中寂寞",
+          "explanation": "“独居时心中寂寞”不符合此处语境。“惟有饮者留其名”与圣贤不留声名形成对照。"
+        },
+        {
+          "id": "jiangjinjiu-a008-o3",
+          "text": "钟爱清静生活",
+          "explanation": "“钟爱清静生活”不符合此处语境。“惟有饮者留其名”与圣贤不留声名形成对照。"
+        },
+        {
+          "id": "jiangjinjiu-a008-o4",
+          "text": "遭到朋辈抛弃",
+          "explanation": "“遭到朋辈抛弃”不符合此处语境。“惟有饮者留其名”与圣贤不留声名形成对照。"
+        }
+      ],
+      "correctOptionId": "jiangjinjiu-a008-o1",
+      "explanation": "“惟有饮者留其名”与圣贤不留声名形成对照。",
+      "definition": "指不为世所用，默默无闻。",
+      "sourceNoteTerm": "寂寞",
+      "sourceNoteDefinition": "指不为世所用，默默无闻。",
+      "textbookPage": 105,
+      "sourceNoteLabel": "g",
+      "sourceHash": "1fa3f1a726a2cc73b082cd1825688e53a6d4491891a3005ef78f73dc62c8b728",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第105页（PDF第110页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "jiangjinjiu-q009",
+      "revision": 1,
+      "annotationId": "jiangjinjiu-a009",
+      "noteId": "jiangjinjiu-p105-h",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangjinjiu",
+      "title": "将进酒",
+      "sentence": "陈王昔时宴平乐，斗酒十千恣欢谑。",
+      "target": {
+        "text": "陈王",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "jiangjinjiu-a009-o2",
+          "text": "曹操",
+          "explanation": "“曹操”与本句语境不符。指曹植，曾被封为陈王。"
+        },
+        {
+          "id": "jiangjinjiu-a009-o3",
+          "text": "曹丕",
+          "explanation": "“曹丕”与本句语境不符。指曹植，曾被封为陈王。"
+        },
+        {
+          "id": "jiangjinjiu-a009-o4",
+          "text": "曹冲",
+          "explanation": "“曹冲”与本句语境不符。指曹植，曾被封为陈王。"
+        },
+        {
+          "id": "jiangjinjiu-a009-o1",
+          "text": "曹植",
+          "explanation": "指曹植，曾被封为陈王。"
+        }
+      ],
+      "correctOptionId": "jiangjinjiu-a009-o1",
+      "explanation": "指曹植，曾被封为陈王。",
+      "definition": "指曹植，曾被封为陈王。",
+      "sourceNoteTerm": "陈王",
+      "sourceNoteDefinition": "指曹植，曾被封为陈王。",
+      "textbookPage": 105,
+      "sourceNoteLabel": "h",
+      "sourceHash": "94376b9b2d95099ba157f9213bce476921330b5c091731712ac22bd8a55cd4e2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第105页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jiangjinjiu-q010",
+      "revision": 1,
+      "annotationId": "jiangjinjiu-a010",
+      "noteId": "jiangjinjiu-p105-j",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangjinjiu",
+      "title": "将进酒",
+      "sentence": "陈王昔时宴平乐，斗酒十千恣欢谑。",
+      "target": {
+        "text": "斗酒十千",
+        "start": 8,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "jiangjinjiu-a010-o3",
+          "text": "千人争饮一斗酒",
+          "explanation": "“千人争饮一斗酒”与本句语境不符。一斗酒值十千钱，指酒美而贵。"
+        },
+        {
+          "id": "jiangjinjiu-a010-o4",
+          "text": "一次喝下一万斗酒",
+          "explanation": "“一次喝下一万斗酒”与本句语境不符。一斗酒值十千钱，指酒美而贵。"
+        },
+        {
+          "id": "jiangjinjiu-a010-o1",
+          "text": "一斗酒值万钱，极言酒贵",
+          "explanation": "一斗酒值十千钱，指酒美而贵。"
+        },
+        {
+          "id": "jiangjinjiu-a010-o2",
+          "text": "用一斗酒招待万人",
+          "explanation": "“用一斗酒招待万人”与本句语境不符。一斗酒值十千钱，指酒美而贵。"
+        }
+      ],
+      "correctOptionId": "jiangjinjiu-a010-o1",
+      "explanation": "一斗酒值十千钱，指酒美而贵。",
+      "definition": "一斗酒值十千钱，指酒美而贵。",
+      "sourceNoteTerm": "斗酒十千",
+      "sourceNoteDefinition": "一斗酒值十千钱，指酒美而贵。",
+      "textbookPage": 105,
+      "sourceNoteLabel": "j",
+      "sourceHash": "d47d2fb9cf5c7e6c3201d944d736d975bcf0088592145d569820a0aed373b472",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第105页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jiangjinjiu-q011",
+      "revision": 1,
+      "annotationId": "jiangjinjiu-a011",
+      "noteId": "jiangjinjiu-p105-k",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangjinjiu",
+      "title": "将进酒",
+      "sentence": "陈王昔时宴平乐，斗酒十千恣欢谑。",
+      "target": {
+        "text": "恣欢谑",
+        "start": 12,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "jiangjinjiu-a011-o4",
+          "text": "任意争吵",
+          "explanation": "“任意争吵”与本句语境不符。尽情地欢乐戏谑。"
+        },
+        {
+          "id": "jiangjinjiu-a011-o1",
+          "text": "尽情地欢乐戏谑",
+          "explanation": "尽情地欢乐戏谑。"
+        },
+        {
+          "id": "jiangjinjiu-a011-o2",
+          "text": "勉强作乐",
+          "explanation": "“勉强作乐”与本句语境不符。尽情地欢乐戏谑。"
+        },
+        {
+          "id": "jiangjinjiu-a011-o3",
+          "text": "严肃交谈",
+          "explanation": "“严肃交谈”与本句语境不符。尽情地欢乐戏谑。"
+        }
+      ],
+      "correctOptionId": "jiangjinjiu-a011-o1",
+      "explanation": "尽情地欢乐戏谑。",
+      "definition": "尽情地欢乐戏谑。",
+      "sourceNoteTerm": "恣欢谑",
+      "sourceNoteDefinition": "尽情地欢乐戏谑。",
+      "textbookPage": 105,
+      "sourceNoteLabel": "k",
+      "sourceHash": "b4b7ebec070a7a26b0326464c70efb7adf859d16402b62f0d4987169886a5c64",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第105页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jiangjinjiu-q012",
+      "revision": 1,
+      "annotationId": "jiangjinjiu-a012",
+      "noteId": "jiangjinjiu-p105-m",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangjinjiu",
+      "title": "将进酒",
+      "sentence": "主人何为言少钱，径须沽取对君酌。",
+      "target": {
+        "text": "径须",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "jiangjinjiu-a012-o1",
+          "text": "直须、应当",
+          "explanation": "直须、应当。"
+        },
+        {
+          "id": "jiangjinjiu-a012-o2",
+          "text": "不必",
+          "explanation": "“不必”与本句语境不符。直须、应当。"
+        },
+        {
+          "id": "jiangjinjiu-a012-o3",
+          "text": "间或",
+          "explanation": "“间或”与本句语境不符。直须、应当。"
+        },
+        {
+          "id": "jiangjinjiu-a012-o4",
+          "text": "正在",
+          "explanation": "“正在”与本句语境不符。直须、应当。"
+        }
+      ],
+      "correctOptionId": "jiangjinjiu-a012-o1",
+      "explanation": "直须、应当。",
+      "definition": "直须、应当。",
+      "sourceNoteTerm": "径须沽取",
+      "sourceNoteDefinition": "毫不犹豫地买酒。径须，直须、应当。",
+      "textbookPage": 105,
+      "sourceNoteLabel": "m",
+      "sourceHash": "449f857674d17d7021e524de47296759ba786e4decfa6b64c082d524c367993f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第105页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jiangjinjiu-q013",
+      "revision": 1,
+      "annotationId": "jiangjinjiu-a013",
+      "noteId": "jiangjinjiu-p105-n",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangjinjiu",
+      "title": "将进酒",
+      "sentence": "五花马、千金裘，呼儿将出换美酒，与尔同销万古愁。",
+      "target": {
+        "text": "五花马",
+        "start": 0,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "jiangjinjiu-a013-o2",
+          "text": "五匹战马",
+          "explanation": "“五匹战马”与本句语境不符。一种名贵的马，毛色作五花（一说把马鬃修剪成五个花瓣）。"
+        },
+        {
+          "id": "jiangjinjiu-a013-o3",
+          "text": "装饰着鲜花的车",
+          "explanation": "“装饰着鲜花的车”与本句语境不符。一种名贵的马，毛色作五花（一说把马鬃修剪成五个花瓣）。"
+        },
+        {
+          "id": "jiangjinjiu-a013-o4",
+          "text": "普通的驿马",
+          "explanation": "“普通的驿马”与本句语境不符。一种名贵的马，毛色作五花（一说把马鬃修剪成五个花瓣）。"
+        },
+        {
+          "id": "jiangjinjiu-a013-o1",
+          "text": "名贵的马",
+          "explanation": "一种名贵的马，毛色作五花（一说把马鬃修剪成五个花瓣）。"
+        }
+      ],
+      "correctOptionId": "jiangjinjiu-a013-o1",
+      "explanation": "一种名贵的马，毛色作五花（一说把马鬃修剪成五个花瓣）。",
+      "definition": "一种名贵的马，毛色作五花（一说把马鬃修剪成五个花瓣）。",
+      "sourceNoteTerm": "五花马",
+      "sourceNoteDefinition": "一种名贵的马，毛色作五花（一说把马鬃修剪成五个花瓣）。",
+      "textbookPage": 105,
+      "sourceNoteLabel": "n",
+      "sourceHash": "ccf1ca183e6d8cb31d7dab9d79caebb498104ec4f33e815d3f92d17d5a47c4e6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第105页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jiangjinjiu-q014",
+      "revision": 1,
+      "annotationId": "jiangjinjiu-a014",
+      "noteId": "jiangjinjiu-p105-o",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangjinjiu",
+      "title": "将进酒",
+      "sentence": "五花马、千金裘，呼儿将出换美酒，与尔同销万古愁。",
+      "target": {
+        "text": "千金裘",
+        "start": 4,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "jiangjinjiu-a014-o3",
+          "text": "用金线制成的被子",
+          "explanation": "“用金线制成的被子”与本句语境不符。珍贵的皮衣。"
+        },
+        {
+          "id": "jiangjinjiu-a014-o4",
+          "text": "女儿穿的嫁衣",
+          "explanation": "“女儿穿的嫁衣”与本句语境不符。珍贵的皮衣。"
+        },
+        {
+          "id": "jiangjinjiu-a014-o1",
+          "text": "珍贵的皮衣",
+          "explanation": "珍贵的皮衣。"
+        },
+        {
+          "id": "jiangjinjiu-a014-o2",
+          "text": "千斤重的铠甲",
+          "explanation": "“千斤重的铠甲”与本句语境不符。珍贵的皮衣。"
+        }
+      ],
+      "correctOptionId": "jiangjinjiu-a014-o1",
+      "explanation": "珍贵的皮衣。",
+      "definition": "珍贵的皮衣。",
+      "sourceNoteTerm": "千金裘",
+      "sourceNoteDefinition": "珍贵的皮衣。",
+      "textbookPage": 105,
+      "sourceNoteLabel": "o",
+      "sourceHash": "39207ff21ca640441c8b0b75331b482df1f5c95bbfde981d8b1192ae3bbee082",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第105页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jiangjinjiu-q015",
+      "revision": 1,
+      "annotationId": "jiangjinjiu-a015",
+      "noteId": "jiangjinjiu-p105-p",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangjinjiu",
+      "title": "将进酒",
+      "sentence": "五花马、千金裘，呼儿将出换美酒，与尔同销万古愁。",
+      "target": {
+        "text": "儿",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "jiangjinjiu-a015-o4",
+          "text": "作者自称",
+          "explanation": "“作者自称”与本句语境不符。指侍僮。"
+        },
+        {
+          "id": "jiangjinjiu-a015-o1",
+          "text": "侍僮",
+          "explanation": "指侍僮。"
+        },
+        {
+          "id": "jiangjinjiu-a015-o2",
+          "text": "儿子",
+          "explanation": "“儿子”与本句语境不符。指侍僮。"
+        },
+        {
+          "id": "jiangjinjiu-a015-o3",
+          "text": "少年朋友",
+          "explanation": "“少年朋友”与本句语境不符。指侍僮。"
+        }
+      ],
+      "correctOptionId": "jiangjinjiu-a015-o1",
+      "explanation": "指侍僮。",
+      "definition": "指侍僮。",
+      "sourceNoteTerm": "儿",
+      "sourceNoteDefinition": "指侍僮。",
+      "textbookPage": 105,
+      "sourceNoteLabel": "p",
+      "sourceHash": "99e8e24449e26973bcfb1ce943bc576619c4a2854bf24df0b84a46de1ae72641",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第105页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jiangjinjiu-q016",
+      "revision": 1,
+      "annotationId": "jiangjinjiu-a016",
+      "noteId": "jiangjinjiu-p105-q",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangjinjiu",
+      "title": "将进酒",
+      "sentence": "五花马、千金裘，呼儿将出换美酒，与尔同销万古愁。",
+      "target": {
+        "text": "将出",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "jiangjinjiu-a016-o1",
+          "text": "牵出，拿出",
+          "explanation": "牵出，拿出。"
+        },
+        {
+          "id": "jiangjinjiu-a016-o2",
+          "text": "即将出发",
+          "explanation": "“即将出发”与本句语境不符。牵出，拿出。"
+        },
+        {
+          "id": "jiangjinjiu-a016-o3",
+          "text": "带兵出征",
+          "explanation": "“带兵出征”与本句语境不符。牵出，拿出。"
+        },
+        {
+          "id": "jiangjinjiu-a016-o4",
+          "text": "推辞离去",
+          "explanation": "“推辞离去”与本句语境不符。牵出，拿出。"
+        }
+      ],
+      "correctOptionId": "jiangjinjiu-a016-o1",
+      "explanation": "牵出，拿出。",
+      "definition": "牵出，拿出。",
+      "sourceNoteTerm": "将出",
+      "sourceNoteDefinition": "牵出，拿出。",
+      "textbookPage": 105,
+      "sourceNoteLabel": "q",
+      "sourceHash": "a7896e558ac337b1fa7dbfdf3ef205dd8df083c53dbca003a610142c47f638c7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第105页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jiangjinjiu-q017",
+      "revision": 1,
+      "annotationId": "jiangjinjiu-a017",
+      "noteId": "jiangjinjiu-p105-r",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangjinjiu",
+      "title": "将进酒",
+      "sentence": "五花马、千金裘，呼儿将出换美酒，与尔同销万古愁。",
+      "target": {
+        "text": "销",
+        "start": 19,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "jiangjinjiu-a017-o2",
+          "text": "销售",
+          "explanation": "“销售”与本句语境不符。排遣。"
+        },
+        {
+          "id": "jiangjinjiu-a017-o3",
+          "text": "熔化",
+          "explanation": "“熔化”与本句语境不符。排遣。"
+        },
+        {
+          "id": "jiangjinjiu-a017-o4",
+          "text": "耗费",
+          "explanation": "“耗费”与本句语境不符。排遣。"
+        },
+        {
+          "id": "jiangjinjiu-a017-o1",
+          "text": "排遣",
+          "explanation": "排遣。"
+        }
+      ],
+      "correctOptionId": "jiangjinjiu-a017-o1",
+      "explanation": "排遣。",
+      "definition": "排遣。",
+      "sourceNoteTerm": "销",
+      "sourceNoteDefinition": "排遣。",
+      "textbookPage": 105,
+      "sourceNoteLabel": "r",
+      "sourceHash": "456f7b29763f4b258dbc10fe8717f316f15530e419055b6ea778da8a0304e363",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第105页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

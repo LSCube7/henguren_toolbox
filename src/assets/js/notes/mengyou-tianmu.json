@@ -1,0 +1,1655 @@
+{
+  "schemaVersion": 1,
+  "id": "mengyou-tianmu",
+  "version": 3,
+  "bookId": "required-upper",
+  "book": "必修上",
+  "title": "梦游天姥吟留别",
+  "questions": [
+    {
+      "id": "mengyou-tianmu-q001",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a001",
+      "noteId": "mengyou-tianmu-p60-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "海客谈瀛洲，烟涛微茫信难求；越人语天姥，云霞明灭或可睹。",
+      "target": {
+        "text": "烟涛",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a001-o2",
+          "text": "浓烟翻滚如浪",
+          "explanation": "“浓烟翻滚如浪”与本句语境不符。波涛渺茫，远看像烟雾笼罩的样子。"
+        },
+        {
+          "id": "mengyou-tianmu-a001-o3",
+          "text": "云雾遮蔽山峰",
+          "explanation": "“云雾遮蔽山峰”与本句语境不符。波涛渺茫，远看像烟雾笼罩的样子。"
+        },
+        {
+          "id": "mengyou-tianmu-a001-o4",
+          "text": "炊烟笼罩村落",
+          "explanation": "“炊烟笼罩村落”与本句语境不符。波涛渺茫，远看像烟雾笼罩的样子。"
+        },
+        {
+          "id": "mengyou-tianmu-a001-o1",
+          "text": "波涛渺茫如烟",
+          "explanation": "波涛渺茫，远看像烟雾笼罩的样子。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a001-o1",
+      "explanation": "波涛渺茫，远看像烟雾笼罩的样子。",
+      "definition": "波涛渺茫，远看像烟雾笼罩的样子。",
+      "sourceNoteTerm": "海客谈瀛洲，烟涛微茫信难求",
+      "sourceNoteDefinition": "航海的人谈起瀛洲，（大海）烟波渺茫，（瀛洲）实在难以找到。瀛洲，古代传说中的东海三座仙山之一，另两座叫蓬莱、方丈。烟涛，波涛渺茫，远看像烟雾笼罩的样子。微茫，景象模糊不清。信，确实、实在。",
+      "textbookPage": 60,
+      "sourceNoteLabel": "b",
+      "sourceHash": "9ffa9d89c75f655690d0e2fdfed67ec5cc07d72839ab7fa8030ac210cf51a1c2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第60页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q002",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a002",
+      "noteId": "mengyou-tianmu-p60-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "海客谈瀛洲，烟涛微茫信难求；越人语天姥，云霞明灭或可睹。",
+      "target": {
+        "text": "微茫",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a002-o3",
+          "text": "细雨迷蒙",
+          "explanation": "“细雨迷蒙”与本句语境不符。景象模糊不清。"
+        },
+        {
+          "id": "mengyou-tianmu-a002-o4",
+          "text": "水流细小",
+          "explanation": "“水流细小”与本句语境不符。景象模糊不清。"
+        },
+        {
+          "id": "mengyou-tianmu-a002-o1",
+          "text": "景象模糊不清",
+          "explanation": "景象模糊不清。"
+        },
+        {
+          "id": "mengyou-tianmu-a002-o2",
+          "text": "光亮微弱",
+          "explanation": "“光亮微弱”与本句语境不符。景象模糊不清。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a002-o1",
+      "explanation": "景象模糊不清。",
+      "definition": "景象模糊不清。",
+      "sourceNoteTerm": "海客谈瀛洲，烟涛微茫信难求",
+      "sourceNoteDefinition": "航海的人谈起瀛洲，（大海）烟波渺茫，（瀛洲）实在难以找到。瀛洲，古代传说中的东海三座仙山之一，另两座叫蓬莱、方丈。烟涛，波涛渺茫，远看像烟雾笼罩的样子。微茫，景象模糊不清。信，确实、实在。",
+      "textbookPage": 60,
+      "sourceNoteLabel": "b",
+      "sourceHash": "9e48055a56b24ea9b32fbb728668281675fbd03dc79403f7b3d62478ade7532c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第60页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q003",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a003",
+      "noteId": "mengyou-tianmu-p60-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "海客谈瀛洲，烟涛微茫信难求；越人语天姥，云霞明灭或可睹。",
+      "target": {
+        "text": "信",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a003-o4",
+          "text": "任凭",
+          "explanation": "“任凭”与本句语境不符。确实、实在。"
+        },
+        {
+          "id": "mengyou-tianmu-a003-o1",
+          "text": "确实、实在",
+          "explanation": "确实、实在。"
+        },
+        {
+          "id": "mengyou-tianmu-a003-o2",
+          "text": "相信",
+          "explanation": "“相信”与本句语境不符。确实、实在。"
+        },
+        {
+          "id": "mengyou-tianmu-a003-o3",
+          "text": "书信",
+          "explanation": "“书信”与本句语境不符。确实、实在。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a003-o1",
+      "explanation": "确实、实在。",
+      "definition": "确实、实在。",
+      "sourceNoteTerm": "海客谈瀛洲，烟涛微茫信难求",
+      "sourceNoteDefinition": "航海的人谈起瀛洲，（大海）烟波渺茫，（瀛洲）实在难以找到。瀛洲，古代传说中的东海三座仙山之一，另两座叫蓬莱、方丈。烟涛，波涛渺茫，远看像烟雾笼罩的样子。微茫，景象模糊不清。信，确实、实在。",
+      "textbookPage": 60,
+      "sourceNoteLabel": "b",
+      "sourceHash": "e0d7446e2d560260c14840ee857a5344c404de0f05eeeb0fefd6402c39b7311c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第60页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q004",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a004",
+      "noteId": "mengyou-tianmu-p60-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "天姥连天向天横，势拔五岳掩赤城。",
+      "target": {
+        "text": "横",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a004-o1",
+          "text": "遮蔽",
+          "explanation": "山势高耸，仿佛遮住天空。"
+        },
+        {
+          "id": "mengyou-tianmu-a004-o2",
+          "text": "横渡",
+          "explanation": "“横渡”不符合此处语境。山势高耸，仿佛遮住天空。"
+        },
+        {
+          "id": "mengyou-tianmu-a004-o3",
+          "text": "横卧",
+          "explanation": "“横卧”不符合此处语境。山势高耸，仿佛遮住天空。"
+        },
+        {
+          "id": "mengyou-tianmu-a004-o4",
+          "text": "阻截行人",
+          "explanation": "“阻截行人”不符合此处语境。山势高耸，仿佛遮住天空。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a004-o1",
+      "explanation": "山势高耸，仿佛遮住天空。",
+      "definition": "遮蔽。",
+      "sourceNoteTerm": "向天横",
+      "sourceNoteDefinition": "遮住天空。横，遮蔽。",
+      "textbookPage": 60,
+      "sourceNoteLabel": "d",
+      "sourceHash": "df2aa9ace2f474aa9d20b4b309b56a1147a65a1f8c97a6c1160ff37cdc4cd79f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第60页（PDF第67页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q005",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a005",
+      "noteId": "mengyou-tianmu-p60-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "天姥连天向天横，势拔五岳掩赤城。",
+      "target": {
+        "text": "拔",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a005-o2",
+          "text": "拔起",
+          "explanation": "“拔起”与本句语境不符。超出。"
+        },
+        {
+          "id": "mengyou-tianmu-a005-o3",
+          "text": "选取",
+          "explanation": "“选取”与本句语境不符。超出。"
+        },
+        {
+          "id": "mengyou-tianmu-a005-o4",
+          "text": "离开",
+          "explanation": "“离开”与本句语境不符。超出。"
+        },
+        {
+          "id": "mengyou-tianmu-a005-o1",
+          "text": "超出",
+          "explanation": "超出。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a005-o1",
+      "explanation": "超出。",
+      "definition": "超出。",
+      "sourceNoteTerm": "势拔五岳掩赤城",
+      "sourceNoteDefinition": "山势高过五岳，遮掩了赤城。拔，超出。五岳，东岳泰山、西岳华山、中岳嵩山、北岳恒山、南岳衡山的总称。赤城，和下文的“天台（tāi）”都是山名，在今浙江天台北。",
+      "textbookPage": 60,
+      "sourceNoteLabel": "e",
+      "sourceHash": "1eef589d6a38cb8b432723a41562f992db2de8797794055c2a2341ebe9866872",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第60页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q006",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a006",
+      "noteId": "mengyou-tianmu-p60-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "天姥连天向天横，势拔五岳掩赤城。",
+      "target": {
+        "text": "五岳",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a006-o3",
+          "text": "泰山、庐山、嵩山、恒山、衡山",
+          "explanation": "“泰山、庐山、嵩山、恒山、衡山”与本句语境不符。东岳泰山、西岳华山、中岳嵩山、北岳恒山、南岳衡山的总称。"
+        },
+        {
+          "id": "mengyou-tianmu-a006-o4",
+          "text": "泰山、华山、嵩山、天台山、衡山",
+          "explanation": "“泰山、华山、嵩山、天台山、衡山”与本句语境不符。东岳泰山、西岳华山、中岳嵩山、北岳恒山、南岳衡山的总称。"
+        },
+        {
+          "id": "mengyou-tianmu-a006-o1",
+          "text": "泰山、华山、嵩山、恒山、衡山",
+          "explanation": "东岳泰山、西岳华山、中岳嵩山、北岳恒山、南岳衡山的总称。"
+        },
+        {
+          "id": "mengyou-tianmu-a006-o2",
+          "text": "泰山、华山、黄山、恒山、衡山",
+          "explanation": "“泰山、华山、黄山、恒山、衡山”与本句语境不符。东岳泰山、西岳华山、中岳嵩山、北岳恒山、南岳衡山的总称。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a006-o1",
+      "explanation": "东岳泰山、西岳华山、中岳嵩山、北岳恒山、南岳衡山的总称。",
+      "definition": "东岳泰山、西岳华山、中岳嵩山、北岳恒山、南岳衡山的总称。",
+      "sourceNoteTerm": "势拔五岳掩赤城",
+      "sourceNoteDefinition": "山势高过五岳，遮掩了赤城。拔，超出。五岳，东岳泰山、西岳华山、中岳嵩山、北岳恒山、南岳衡山的总称。赤城，和下文的“天台（tāi）”都是山名，在今浙江天台北。",
+      "textbookPage": 60,
+      "sourceNoteLabel": "e",
+      "sourceHash": "514d7c543263097170f133af69c1d05e5ab69c8cb76559bfa64472d83f3cdb67",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第60页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q007",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a007",
+      "noteId": "mengyou-tianmu-p60-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "天台四万八千丈，对此欲倒东南倾。",
+      "target": {
+        "text": "倾",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a007-o4",
+          "text": "压倒",
+          "explanation": "“压倒”与本句语境不符。偏斜、倒下。"
+        },
+        {
+          "id": "mengyou-tianmu-a007-o1",
+          "text": "偏斜、倒下",
+          "explanation": "偏斜、倒下。"
+        },
+        {
+          "id": "mengyou-tianmu-a007-o2",
+          "text": "倾注",
+          "explanation": "“倾注”与本句语境不符。偏斜、倒下。"
+        },
+        {
+          "id": "mengyou-tianmu-a007-o3",
+          "text": "倾慕",
+          "explanation": "“倾慕”与本句语境不符。偏斜、倒下。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a007-o1",
+      "explanation": "偏斜、倒下。",
+      "definition": "偏斜、倒下。",
+      "sourceNoteTerm": "对此欲倒东南倾",
+      "sourceNoteDefinition": "对着（天姥）这座山，（天台山）就好像要拜倒在它的东南面一样。意思是天台山和天姥山相比，就显得低了。倾，偏斜、倒下。",
+      "textbookPage": 60,
+      "sourceNoteLabel": "f",
+      "sourceHash": "c2ae0f0a32ec7454e6fea190849fd12ffe9463e24b9bddcd5416f85584f2e5f2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第60页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q008",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a008",
+      "noteId": "mengyou-tianmu-p60-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "我欲因之梦吴越，一夜飞度镜湖月。",
+      "target": {
+        "text": "因",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a008-o1",
+          "text": "依据",
+          "explanation": "“之”指前面所闻天姥传说，梦游由此而来。"
+        },
+        {
+          "id": "mengyou-tianmu-a008-o2",
+          "text": "趁着",
+          "explanation": "“趁着”不符合此处语境。“之”指前面所闻天姥传说，梦游由此而来。"
+        },
+        {
+          "id": "mengyou-tianmu-a008-o3",
+          "text": "沿着",
+          "explanation": "“沿着”不符合此处语境。“之”指前面所闻天姥传说，梦游由此而来。"
+        },
+        {
+          "id": "mengyou-tianmu-a008-o4",
+          "text": "于是",
+          "explanation": "“于是”不符合此处语境。“之”指前面所闻天姥传说，梦游由此而来。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a008-o1",
+      "explanation": "“之”指前面所闻天姥传说，梦游由此而来。",
+      "definition": "依据。",
+      "sourceNoteTerm": "因之",
+      "sourceNoteDefinition": "意思是为前面越人的话所吸引。因，依据。",
+      "textbookPage": 60,
+      "sourceNoteLabel": "g",
+      "sourceHash": "709d85b4371866480d05da41c107c1a2570fe86b6c07c571168440c2c02bff49",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第60页（PDF第67页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q009",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a009",
+      "noteId": "mengyou-tianmu-p60-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "谢公宿处今尚在，渌水荡漾清猿啼。",
+      "target": {
+        "text": "渌",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a009-o2",
+          "text": "碧绿",
+          "explanation": "“碧绿”与本句语境不符。清澈。"
+        },
+        {
+          "id": "mengyou-tianmu-a009-o3",
+          "text": "深广",
+          "explanation": "“深广”与本句语境不符。清澈。"
+        },
+        {
+          "id": "mengyou-tianmu-a009-o4",
+          "text": "湍急",
+          "explanation": "“湍急”与本句语境不符。清澈。"
+        },
+        {
+          "id": "mengyou-tianmu-a009-o1",
+          "text": "清澈",
+          "explanation": "清澈。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a009-o1",
+      "explanation": "清澈。",
+      "definition": "清澈。",
+      "sourceNoteTerm": "渌",
+      "sourceNoteDefinition": "清澈。",
+      "textbookPage": 60,
+      "sourceNoteLabel": "k",
+      "sourceHash": "7a01d226e4aa7a6b38cef2ccfe7d53ea906441864c59c7b70e3d94fdee64d3e7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第60页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q010",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a010",
+      "noteId": "mengyou-tianmu-p60-l",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "谢公宿处今尚在，渌水荡漾清猿啼。",
+      "target": {
+        "text": "清",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a010-o3",
+          "text": "响亮",
+          "explanation": "“响亮”与本句语境不符。凄清。"
+        },
+        {
+          "id": "mengyou-tianmu-a010-o4",
+          "text": "清新",
+          "explanation": "“清新”与本句语境不符。凄清。"
+        },
+        {
+          "id": "mengyou-tianmu-a010-o1",
+          "text": "凄清",
+          "explanation": "凄清。"
+        },
+        {
+          "id": "mengyou-tianmu-a010-o2",
+          "text": "清澈",
+          "explanation": "“清澈”与本句语境不符。凄清。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a010-o1",
+      "explanation": "凄清。",
+      "definition": "凄清。",
+      "sourceNoteTerm": "清",
+      "sourceNoteDefinition": "凄清。",
+      "textbookPage": 60,
+      "sourceNoteLabel": "l",
+      "sourceHash": "03278db849f365b32f8b80bcd4537723dec9e2176a1ea3729336c1bcc3cc27ce",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第60页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q011",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a011",
+      "noteId": "mengyou-tianmu-p60-m",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "脚著谢公屐，身登青云梯。",
+      "target": {
+        "text": "屐",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a011-o4",
+          "text": "草编斗笠",
+          "explanation": "“草编斗笠”与本句语境不符。以木板作底，上面有带子，形状像拖鞋。"
+        },
+        {
+          "id": "mengyou-tianmu-a011-o1",
+          "text": "木底鞋",
+          "explanation": "以木板作底，上面有带子，形状像拖鞋。"
+        },
+        {
+          "id": "mengyou-tianmu-a011-o2",
+          "text": "登山杖",
+          "explanation": "“登山杖”与本句语境不符。以木板作底，上面有带子，形状像拖鞋。"
+        },
+        {
+          "id": "mengyou-tianmu-a011-o3",
+          "text": "竹制轿子",
+          "explanation": "“竹制轿子”与本句语境不符。以木板作底，上面有带子，形状像拖鞋。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a011-o1",
+      "explanation": "以木板作底，上面有带子，形状像拖鞋。",
+      "definition": "以木板作底，上面有带子，形状像拖鞋。",
+      "sourceNoteTerm": "谢公屐",
+      "sourceNoteDefinition": "据《宋书·谢灵运传》，谢灵运游山，必到幽深高峻的地方，他备有一种特制的木屐，前后齿可装卸，上山时去掉前齿，下山时去掉后齿，以保持身体平衡。屐，以木板作底，上面有带子，形状像拖鞋。",
+      "textbookPage": 60,
+      "sourceNoteLabel": "m",
+      "sourceHash": "194a2fb41425d98daa885dee2c0912b84f507855e900c162f50aa35effa93045",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第60页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q012",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a012",
+      "noteId": "mengyou-tianmu-p60-n",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "脚著谢公屐，身登青云梯。",
+      "target": {
+        "text": "青云梯",
+        "start": 8,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a012-o1",
+          "text": "直上云霄的山路",
+          "explanation": "指直上云霄的山路。语出谢灵运《登石门最高顶》诗：“惜无同怀客，共登青云梯。”"
+        },
+        {
+          "id": "mengyou-tianmu-a012-o2",
+          "text": "云中垂下的木梯",
+          "explanation": "“云中垂下的木梯”与本句语境不符。指直上云霄的山路。语出谢灵运《登石门最高顶》诗：“惜无同怀客，共登青云梯。”"
+        },
+        {
+          "id": "mengyou-tianmu-a012-o3",
+          "text": "仕途升迁的门路",
+          "explanation": "“仕途升迁的门路”与本句语境不符。指直上云霄的山路。语出谢灵运《登石门最高顶》诗：“惜无同怀客，共登青云梯。”"
+        },
+        {
+          "id": "mengyou-tianmu-a012-o4",
+          "text": "山间层叠的云彩",
+          "explanation": "“山间层叠的云彩”与本句语境不符。指直上云霄的山路。语出谢灵运《登石门最高顶》诗：“惜无同怀客，共登青云梯。”"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a012-o1",
+      "explanation": "指直上云霄的山路。语出谢灵运《登石门最高顶》诗：“惜无同怀客，共登青云梯。”",
+      "definition": "指直上云霄的山路。语出谢灵运《登石门最高顶》诗：“惜无同怀客，共登青云梯。”",
+      "sourceNoteTerm": "青云梯",
+      "sourceNoteDefinition": "指直上云霄的山路。语出谢灵运《登石门最高顶》诗：“惜无同怀客，共登青云梯。”",
+      "textbookPage": 60,
+      "sourceNoteLabel": "n",
+      "sourceHash": "cebf86d7aeeefb8109b603ae3d508730f8e3d3adc575f8b050c27e79eea14af5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第60页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q013",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a013",
+      "noteId": "mengyou-tianmu-p60-o",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "半壁见海日，空中闻天鸡。",
+      "target": {
+        "text": "半壁见海日",
+        "start": 0,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a013-o2",
+          "text": "站在海边望半壁山崖",
+          "explanation": "“站在海边望半壁山崖”与本句语境不符。在半山腰看到从海上升起的太阳。"
+        },
+        {
+          "id": "mengyou-tianmu-a013-o3",
+          "text": "在山顶看到海上日落",
+          "explanation": "“在山顶看到海上日落”与本句语境不符。在半山腰看到从海上升起的太阳。"
+        },
+        {
+          "id": "mengyou-tianmu-a013-o4",
+          "text": "在半山看到月出海面",
+          "explanation": "“在半山看到月出海面”与本句语境不符。在半山腰看到从海上升起的太阳。"
+        },
+        {
+          "id": "mengyou-tianmu-a013-o1",
+          "text": "在半山腰看到从海上升起的太阳",
+          "explanation": "在半山腰看到从海上升起的太阳。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a013-o1",
+      "explanation": "在半山腰看到从海上升起的太阳。",
+      "definition": "在半山腰看到从海上升起的太阳。",
+      "sourceNoteTerm": "半壁见海日",
+      "sourceNoteDefinition": "在半山腰看到从海上升起的太阳。",
+      "textbookPage": 60,
+      "sourceNoteLabel": "o",
+      "sourceHash": "8c2031cc99e2c17cd4c919a30af999a236ed82fe48108a99248b544f9bd758ca",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第60页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q014",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a014",
+      "noteId": "mengyou-tianmu-p60-q",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "千岩万转路不定，迷花倚石忽已暝。",
+      "target": {
+        "text": "暝",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a014-o3",
+          "text": "闭眼",
+          "explanation": "“闭眼”与本句语境不符。昏暗。"
+        },
+        {
+          "id": "mengyou-tianmu-a014-o4",
+          "text": "消失",
+          "explanation": "“消失”与本句语境不符。昏暗。"
+        },
+        {
+          "id": "mengyou-tianmu-a014-o1",
+          "text": "昏暗",
+          "explanation": "昏暗。"
+        },
+        {
+          "id": "mengyou-tianmu-a014-o2",
+          "text": "安静",
+          "explanation": "“安静”与本句语境不符。昏暗。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a014-o1",
+      "explanation": "昏暗。",
+      "definition": "昏暗。",
+      "sourceNoteTerm": "迷花倚石忽已暝",
+      "sourceNoteDefinition": "迷恋着花，依倚着石，不觉天色很快就暗了下来。暝，昏暗。",
+      "textbookPage": 60,
+      "sourceNoteLabel": "q",
+      "sourceHash": "d536a7e004ef01759ed9664a059787ee8e3f13840df0fa45f1853b25555b2fb7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第60页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q015",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a015",
+      "noteId": "mengyou-tianmu-p60-r",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "熊咆龙吟殷岩泉，栗深林兮惊层巅。",
+      "target": {
+        "text": "殷",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a015-o4",
+          "text": "殷切",
+          "explanation": "“殷切”与本句语境不符。震动。"
+        },
+        {
+          "id": "mengyou-tianmu-a015-o1",
+          "text": "震动",
+          "explanation": "震动。"
+        },
+        {
+          "id": "mengyou-tianmu-a015-o2",
+          "text": "富足",
+          "explanation": "“富足”与本句语境不符。震动。"
+        },
+        {
+          "id": "mengyou-tianmu-a015-o3",
+          "text": "深红",
+          "explanation": "“深红”与本句语境不符。震动。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a015-o1",
+      "explanation": "震动。",
+      "definition": "震动。",
+      "sourceNoteTerm": "熊咆龙吟殷岩泉",
+      "sourceNoteDefinition": "熊在咆哮，龙在长吟，声音震荡着岩石和泉水。殷，震动。",
+      "textbookPage": 60,
+      "sourceNoteLabel": "r",
+      "sourceHash": "acd5a432324060e9db534acd95c58d33d77835e0ee4546f6ed26be07c696ad37",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第60页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q016",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a016",
+      "noteId": "mengyou-tianmu-p60-s",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "熊咆龙吟殷岩泉，栗深林兮惊层巅。",
+      "target": {
+        "text": "层巅",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a016-o1",
+          "text": "层层山峰",
+          "explanation": "层层山峰。"
+        },
+        {
+          "id": "mengyou-tianmu-a016-o2",
+          "text": "重重云层",
+          "explanation": "“重重云层”与本句语境不符。层层山峰。"
+        },
+        {
+          "id": "mengyou-tianmu-a016-o3",
+          "text": "层层石阶",
+          "explanation": "“层层石阶”与本句语境不符。层层山峰。"
+        },
+        {
+          "id": "mengyou-tianmu-a016-o4",
+          "text": "重叠宫殿",
+          "explanation": "“重叠宫殿”与本句语境不符。层层山峰。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a016-o1",
+      "explanation": "层层山峰。",
+      "definition": "层层山峰。",
+      "sourceNoteTerm": "栗深林兮惊层巅",
+      "sourceNoteDefinition": "使深林战栗，使层巅震惊。栗、惊，均为使动用法。层巅，层层山峰。",
+      "textbookPage": 60,
+      "sourceNoteLabel": "s",
+      "sourceHash": "610948e87068e9accbc2e09ba6a3c61cac00699c8ff5247789650e7b68ec204d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第60页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q017",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a017",
+      "noteId": "mengyou-tianmu-p60-t",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "云青青兮欲雨，水澹澹兮生烟。",
+      "target": {
+        "text": "青青",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a017-o2",
+          "text": "碧绿清亮的",
+          "explanation": "“碧绿清亮的”不符合此处语境。“欲雨”写云层阴沉。"
+        },
+        {
+          "id": "mengyou-tianmu-a017-o3",
+          "text": "淡蓝透明的",
+          "explanation": "“淡蓝透明的”不符合此处语境。“欲雨”写云层阴沉。"
+        },
+        {
+          "id": "mengyou-tianmu-a017-o4",
+          "text": "嫩绿鲜润的",
+          "explanation": "“嫩绿鲜润的”不符合此处语境。“欲雨”写云层阴沉。"
+        },
+        {
+          "id": "mengyou-tianmu-a017-o1",
+          "text": "黑沉沉的",
+          "explanation": "“欲雨”写云层阴沉。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a017-o1",
+      "explanation": "“欲雨”写云层阴沉。",
+      "definition": "黑沉沉的。",
+      "sourceNoteTerm": "青青",
+      "sourceNoteDefinition": "黑沉沉的。",
+      "textbookPage": 60,
+      "sourceNoteLabel": "t",
+      "sourceHash": "a6acfa0604a3f4acc402083cac3ca7a87d6d690b0c9da1079e9d5110ec3d2fcf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第60页（PDF第67页）。印刷第60—61页跨页，已看版面核对原句；脚注在第60页。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q018",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a018",
+      "noteId": "mengyou-tianmu-p61-a",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "列缺霹雳，丘峦崩摧。",
+      "target": {
+        "text": "列",
+        "start": 0,
+        "end": 1
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "mengyou-tianmu-a018-o3",
+          "text": "冽",
+          "explanation": "“冽”与本句语境不符。同“裂”。"
+        },
+        {
+          "id": "mengyou-tianmu-a018-o4",
+          "text": "洌",
+          "explanation": "“洌”与本句语境不符。同“裂”。"
+        },
+        {
+          "id": "mengyou-tianmu-a018-o1",
+          "text": "裂",
+          "explanation": "同“裂”。"
+        },
+        {
+          "id": "mengyou-tianmu-a018-o2",
+          "text": "烈",
+          "explanation": "“烈”与本句语境不符。同“裂”。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a018-o1",
+      "explanation": "同“裂”。",
+      "definition": "同“裂”。",
+      "sourceNoteTerm": "列缺",
+      "sourceNoteDefinition": "闪电。列，同“裂”。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "a",
+      "sourceHash": "0d6a50876c83e2a5ec7e488401bc17c99d1646af9ce897a5761a19cdf8cf8ac7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q019",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a019",
+      "noteId": "mengyou-tianmu-p61-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "洞天石扉，訇然中开。",
+      "target": {
+        "text": "洞天",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a019-o4",
+          "text": "空旷的天空",
+          "explanation": "“空旷的天空”与本句语境不符。仙人居住的洞府。"
+        },
+        {
+          "id": "mengyou-tianmu-a019-o1",
+          "text": "仙人居住的洞府",
+          "explanation": "仙人居住的洞府。"
+        },
+        {
+          "id": "mengyou-tianmu-a019-o2",
+          "text": "山洞的顶部",
+          "explanation": "“山洞的顶部”与本句语境不符。仙人居住的洞府。"
+        },
+        {
+          "id": "mengyou-tianmu-a019-o3",
+          "text": "通天的山口",
+          "explanation": "“通天的山口”与本句语境不符。仙人居住的洞府。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a019-o1",
+      "explanation": "仙人居住的洞府。",
+      "definition": "仙人居住的洞府。",
+      "sourceNoteTerm": "洞天石扉，訇然中开",
+      "sourceNoteDefinition": "仙府的石门，訇的一声从中间打开。洞天，仙人居住的洞府。訇然，形容声音很大。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "b",
+      "sourceHash": "9c0a402b2b4d0744a6d88a4324d4ff2512644ec48a9639121d144ddbe7a4e67d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q020",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a020",
+      "noteId": "mengyou-tianmu-p61-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "洞天石扉，訇然中开。",
+      "target": {
+        "text": "訇然",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a020-o1",
+          "text": "声音很大",
+          "explanation": "形容声音很大。"
+        },
+        {
+          "id": "mengyou-tianmu-a020-o2",
+          "text": "声音细碎",
+          "explanation": "“声音细碎”与本句语境不符。形容声音很大。"
+        },
+        {
+          "id": "mengyou-tianmu-a020-o3",
+          "text": "声音悠长",
+          "explanation": "“声音悠长”与本句语境不符。形容声音很大。"
+        },
+        {
+          "id": "mengyou-tianmu-a020-o4",
+          "text": "声音悲切",
+          "explanation": "“声音悲切”与本句语境不符。形容声音很大。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a020-o1",
+      "explanation": "形容声音很大。",
+      "definition": "形容声音很大。",
+      "sourceNoteTerm": "洞天石扉，訇然中开",
+      "sourceNoteDefinition": "仙府的石门，訇的一声从中间打开。洞天，仙人居住的洞府。訇然，形容声音很大。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "b",
+      "sourceHash": "4e9ec090e8ab3ad993b9aae1271a2167ff64b88ea155c63d3cfd6cac2133642b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q021",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a021",
+      "noteId": "mengyou-tianmu-p61-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "青冥浩荡不见底，日月照耀金银台。",
+      "target": {
+        "text": "青冥",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a021-o2",
+          "text": "青山",
+          "explanation": "“青山”与本句语境不符。天空。"
+        },
+        {
+          "id": "mengyou-tianmu-a021-o3",
+          "text": "深海",
+          "explanation": "“深海”与本句语境不符。天空。"
+        },
+        {
+          "id": "mengyou-tianmu-a021-o4",
+          "text": "夜色",
+          "explanation": "“夜色”与本句语境不符。天空。"
+        },
+        {
+          "id": "mengyou-tianmu-a021-o1",
+          "text": "天空",
+          "explanation": "天空。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a021-o1",
+      "explanation": "天空。",
+      "definition": "天空。",
+      "sourceNoteTerm": "青冥",
+      "sourceNoteDefinition": "天空。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "c",
+      "sourceHash": "32db016ed406b8947f7e404c3fd746f44284cf23e97366fe0b87d540c4378851",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q022",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a022",
+      "noteId": "mengyou-tianmu-p61-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "青冥浩荡不见底，日月照耀金银台。",
+      "target": {
+        "text": "金银台",
+        "start": 12,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a022-o3",
+          "text": "日光照耀的山峰",
+          "explanation": "“日光照耀的山峰”与本句语境不符。金银筑成的楼台，指神仙居住的地方。"
+        },
+        {
+          "id": "mengyou-tianmu-a022-o4",
+          "text": "祭祀天地的石台",
+          "explanation": "“祭祀天地的石台”与本句语境不符。金银筑成的楼台，指神仙居住的地方。"
+        },
+        {
+          "id": "mengyou-tianmu-a022-o1",
+          "text": "神仙居住的楼台",
+          "explanation": "金银筑成的楼台，指神仙居住的地方。"
+        },
+        {
+          "id": "mengyou-tianmu-a022-o2",
+          "text": "贮藏财宝的高台",
+          "explanation": "“贮藏财宝的高台”与本句语境不符。金银筑成的楼台，指神仙居住的地方。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a022-o1",
+      "explanation": "金银筑成的楼台，指神仙居住的地方。",
+      "definition": "金银筑成的楼台，指神仙居住的地方。",
+      "sourceNoteTerm": "金银台",
+      "sourceNoteDefinition": "金银筑成的楼台，指神仙居住的地方。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "d",
+      "sourceHash": "415b7659766a98995ef6b82df06a06747ea00ad5b7f2095efc15885bf4c62fec",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q023",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a023",
+      "noteId": "mengyou-tianmu-p61-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "霓为衣兮风为马，云之君兮纷纷而来下。",
+      "target": {
+        "text": "云之君",
+        "start": 8,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a023-o4",
+          "text": "受封的君王",
+          "explanation": "“受封的君王”与本句语境不符。泛指驾乘云彩的神仙。"
+        },
+        {
+          "id": "mengyou-tianmu-a023-o1",
+          "text": "驾云的神仙",
+          "explanation": "泛指驾乘云彩的神仙。"
+        },
+        {
+          "id": "mengyou-tianmu-a023-o2",
+          "text": "天上的云彩",
+          "explanation": "“天上的云彩”与本句语境不符。泛指驾乘云彩的神仙。"
+        },
+        {
+          "id": "mengyou-tianmu-a023-o3",
+          "text": "山中的隐士",
+          "explanation": "“山中的隐士”与本句语境不符。泛指驾乘云彩的神仙。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a023-o1",
+      "explanation": "泛指驾乘云彩的神仙。",
+      "definition": "泛指驾乘云彩的神仙。",
+      "sourceNoteTerm": "云之君",
+      "sourceNoteDefinition": "泛指驾乘云彩的神仙。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "e",
+      "sourceHash": "2172c73908a27427bcaa8336600c1fb1571d4b20c8c08490ca31a15d660137a6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q024",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a024",
+      "noteId": "mengyou-tianmu-p61-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "虎鼓瑟兮鸾回车，仙之人兮列如麻。",
+      "target": {
+        "text": "鸾",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a024-o1",
+          "text": "传说中的神鸟",
+          "explanation": "传说中的神鸟。"
+        },
+        {
+          "id": "mengyou-tianmu-a024-o2",
+          "text": "神兽",
+          "explanation": "“神兽”与本句语境不符。传说中的神鸟。"
+        },
+        {
+          "id": "mengyou-tianmu-a024-o3",
+          "text": "仙人",
+          "explanation": "“仙人”与本句语境不符。传说中的神鸟。"
+        },
+        {
+          "id": "mengyou-tianmu-a024-o4",
+          "text": "神马",
+          "explanation": "“神马”与本句语境不符。传说中的神鸟。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a024-o1",
+      "explanation": "传说中的神鸟。",
+      "definition": "传说中的神鸟。",
+      "sourceNoteTerm": "鸾回车",
+      "sourceNoteDefinition": "鸾鸟拉车回转。鸾，传说中的神鸟。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "f",
+      "sourceHash": "a5d8486eef30765df4944ee2d36f4f4a8d44d863b161863d2d5891e90ee2644f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q025",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a025",
+      "noteId": "mengyou-tianmu-p61-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "忽魂悸以魄动，恍惊起而长嗟。",
+      "target": {
+        "text": "悸",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a025-o2",
+          "text": "因兴奋而欢呼",
+          "explanation": "“因兴奋而欢呼”与本句语境不符。因惊惧而心跳。"
+        },
+        {
+          "id": "mengyou-tianmu-a025-o3",
+          "text": "因疲惫而昏睡",
+          "explanation": "“因疲惫而昏睡”与本句语境不符。因惊惧而心跳。"
+        },
+        {
+          "id": "mengyou-tianmu-a025-o4",
+          "text": "因寒冷而发抖",
+          "explanation": "“因寒冷而发抖”与本句语境不符。因惊惧而心跳。"
+        },
+        {
+          "id": "mengyou-tianmu-a025-o1",
+          "text": "因惊惧而心跳",
+          "explanation": "因惊惧而心跳。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a025-o1",
+      "explanation": "因惊惧而心跳。",
+      "definition": "因惊惧而心跳。",
+      "sourceNoteTerm": "悸",
+      "sourceNoteDefinition": "因惊惧而心跳。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "g",
+      "sourceHash": "074d095171ac67676a6001817953c4afc4a7494eeef01d8418efd206570c5e20",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q026",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a026",
+      "noteId": "mengyou-tianmu-p61-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "忽魂悸以魄动，恍惊起而长嗟。",
+      "target": {
+        "text": "恍",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a026-o3",
+          "text": "景色模糊",
+          "explanation": "“景色模糊”与本句语境不符。猛然惊醒的样子。"
+        },
+        {
+          "id": "mengyou-tianmu-a026-o4",
+          "text": "若有所悟",
+          "explanation": "“若有所悟”与本句语境不符。猛然惊醒的样子。"
+        },
+        {
+          "id": "mengyou-tianmu-a026-o1",
+          "text": "猛然惊醒的样子",
+          "explanation": "猛然惊醒的样子。"
+        },
+        {
+          "id": "mengyou-tianmu-a026-o2",
+          "text": "神情恍惚",
+          "explanation": "“神情恍惚”与本句语境不符。猛然惊醒的样子。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a026-o1",
+      "explanation": "猛然惊醒的样子。",
+      "definition": "猛然惊醒的样子。",
+      "sourceNoteTerm": "恍",
+      "sourceNoteDefinition": "猛然惊醒的样子。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "h",
+      "sourceHash": "7218d585455275ec8fbe628b3e9593f3def60898dce5ff263470af82cf7a2d28",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q027",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a027",
+      "noteId": "mengyou-tianmu-p61-i",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "惟觉时之枕席，失向来之烟霞。",
+      "target": {
+        "text": "觉",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a027-o4",
+          "text": "领悟",
+          "explanation": "“领悟”与本句语境不符。醒。"
+        },
+        {
+          "id": "mengyou-tianmu-a027-o1",
+          "text": "醒",
+          "explanation": "醒。"
+        },
+        {
+          "id": "mengyou-tianmu-a027-o2",
+          "text": "睡觉",
+          "explanation": "“睡觉”与本句语境不符。醒。"
+        },
+        {
+          "id": "mengyou-tianmu-a027-o3",
+          "text": "察觉",
+          "explanation": "“察觉”与本句语境不符。醒。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a027-o1",
+      "explanation": "醒。",
+      "definition": "醒。",
+      "sourceNoteTerm": "觉",
+      "sourceNoteDefinition": "醒。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "i",
+      "sourceHash": "3fa845d98540ab0a89d5d1f040563330e0fda45c6279b6ad8f4b366d0e8c7ae5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q028",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a028",
+      "noteId": "mengyou-tianmu-p61-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "惟觉时之枕席，失向来之烟霞。",
+      "target": {
+        "text": "向来",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a028-o1",
+          "text": "原来",
+          "explanation": "原来。"
+        },
+        {
+          "id": "mengyou-tianmu-a028-o2",
+          "text": "一向",
+          "explanation": "“一向”与本句语境不符。原来。"
+        },
+        {
+          "id": "mengyou-tianmu-a028-o3",
+          "text": "将来",
+          "explanation": "“将来”与本句语境不符。原来。"
+        },
+        {
+          "id": "mengyou-tianmu-a028-o4",
+          "text": "刚才",
+          "explanation": "“刚才”与本句语境不符。原来。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a028-o1",
+      "explanation": "原来。",
+      "definition": "原来。",
+      "sourceNoteTerm": "失向来之烟霞",
+      "sourceNoteDefinition": "刚才（梦中）所见的烟雾云霞消失了。向来，原来。烟霞，指前面所写的仙境。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "j",
+      "sourceHash": "52c7a4e1e129a5c6b1539785c85f4a7ce4516c67873fa88b406576758b32cb4e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q029",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a029",
+      "noteId": "mengyou-tianmu-p61-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "惟觉时之枕席，失向来之烟霞。",
+      "target": {
+        "text": "烟霞",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a029-o2",
+          "text": "山头炊烟",
+          "explanation": "“山头炊烟”与本句语境不符。指前面所写的仙境。"
+        },
+        {
+          "id": "mengyou-tianmu-a029-o3",
+          "text": "傍晚云霞",
+          "explanation": "“傍晚云霞”与本句语境不符。指前面所写的仙境。"
+        },
+        {
+          "id": "mengyou-tianmu-a029-o4",
+          "text": "人间美景",
+          "explanation": "“人间美景”与本句语境不符。指前面所写的仙境。"
+        },
+        {
+          "id": "mengyou-tianmu-a029-o1",
+          "text": "梦中仙境",
+          "explanation": "指前面所写的仙境。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a029-o1",
+      "explanation": "指前面所写的仙境。",
+      "definition": "指前面所写的仙境。",
+      "sourceNoteTerm": "失向来之烟霞",
+      "sourceNoteDefinition": "刚才（梦中）所见的烟雾云霞消失了。向来，原来。烟霞，指前面所写的仙境。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "j",
+      "sourceHash": "4a4a4b745ab4cfccd53e22de788ae81e2757195849fce988ef9535de5ac315c1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q030",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a030",
+      "noteId": "mengyou-tianmu-p61-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "且放白鹿青崖间，须行即骑访名山。",
+      "target": {
+        "text": "且放白鹿青崖间，须行即骑访名山",
+        "start": 0,
+        "end": 15
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "mengyou-tianmu-a030-o3",
+          "text": "让白鹿先去探路，自己留在青崖",
+          "explanation": "“让白鹿先去探路，自己留在青崖”与本句语境不符。暂且把白鹿放在青青的山崖间，等到要走的时候就骑上它去探访名山。传说中神仙、隐士多骑白鹿。"
+        },
+        {
+          "id": "mengyou-tianmu-a030-o4",
+          "text": "放走山间白鹿，等它独自回到名山",
+          "explanation": "“放走山间白鹿，等它独自回到名山”与本句语境不符。暂且把白鹿放在青青的山崖间，等到要走的时候就骑上它去探访名山。传说中神仙、隐士多骑白鹿。"
+        },
+        {
+          "id": "mengyou-tianmu-a030-o1",
+          "text": "暂放白鹿于青崖，出行再骑它访山",
+          "explanation": "暂且把白鹿放在青青的山崖间，等到要走的时候就骑上它去探访名山。传说中神仙、隐士多骑白鹿。"
+        },
+        {
+          "id": "mengyou-tianmu-a030-o2",
+          "text": "骑白鹿去青崖，随后独自步行访山",
+          "explanation": "“骑白鹿去青崖，随后独自步行访山”与本句语境不符。暂且把白鹿放在青青的山崖间，等到要走的时候就骑上它去探访名山。传说中神仙、隐士多骑白鹿。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a030-o1",
+      "explanation": "暂且把白鹿放在青青的山崖间，等到要走的时候就骑上它去探访名山。传说中神仙、隐士多骑白鹿。",
+      "definition": "暂且把白鹿放在青青的山崖间，等到要走的时候就骑上它去探访名山。传说中神仙、隐士多骑白鹿。",
+      "sourceNoteTerm": "且放白鹿青崖间，须行即骑访名山",
+      "sourceNoteDefinition": "暂且把白鹿放在青青的山崖间，等到要走的时候就骑上它去探访名山。传说中神仙、隐士多骑白鹿。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "k",
+      "sourceHash": "db2780cce5076b4e474ab0a6ea2fc6d268b0d575ee7dd37ede12049c01df559b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mengyou-tianmu-q031",
+      "revision": 1,
+      "annotationId": "mengyou-tianmu-a031",
+      "noteId": "mengyou-tianmu-p61-l",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "mengyou-tianmu",
+      "title": "梦游天姥吟留别",
+      "sentence": "安能摧眉折腰事权贵，使我不得开心颜？",
+      "target": {
+        "text": "摧眉",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "mengyou-tianmu-a031-o4",
+          "text": "闭目",
+          "explanation": "“闭目”与本句语境不符。即低眉，低头。"
+        },
+        {
+          "id": "mengyou-tianmu-a031-o1",
+          "text": "即低眉，低头",
+          "explanation": "即低眉，低头。"
+        },
+        {
+          "id": "mengyou-tianmu-a031-o2",
+          "text": "皱眉",
+          "explanation": "“皱眉”与本句语境不符。即低眉，低头。"
+        },
+        {
+          "id": "mengyou-tianmu-a031-o3",
+          "text": "扬眉",
+          "explanation": "“扬眉”与本句语境不符。即低眉，低头。"
+        }
+      ],
+      "correctOptionId": "mengyou-tianmu-a031-o1",
+      "explanation": "即低眉，低头。",
+      "definition": "即低眉，低头。",
+      "sourceNoteTerm": "摧眉折腰",
+      "sourceNoteDefinition": "低头弯腰，即卑躬屈膝。摧眉，即低眉，低头。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "l",
+      "sourceHash": "12765202c6ab9981e10e2be8ae9f2473fd946982b2180bc36ef1d1f928239c2a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

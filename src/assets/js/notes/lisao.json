@@ -1,0 +1,5314 @@
+{
+  "schemaVersion": 1,
+  "id": "lisao",
+  "version": 3,
+  "bookId": "selective-lower",
+  "book": "选必下",
+  "title": "离骚（节选）",
+  "questions": [
+    {
+      "id": "lisao-q001",
+      "revision": 1,
+      "annotationId": "lisao-a001",
+      "noteId": "lisao-p3-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "帝高阳之苗裔兮，朕皇考曰伯庸。",
+      "target": {
+        "text": "苗裔",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "lisao-a001-o2",
+          "text": "幼苗",
+          "explanation": "“幼苗”与本句语境不符。远代子孙。"
+        },
+        {
+          "id": "lisao-a001-o3",
+          "text": "近亲",
+          "explanation": "“近亲”与本句语境不符。远代子孙。"
+        },
+        {
+          "id": "lisao-a001-o4",
+          "text": "祖先",
+          "explanation": "“祖先”与本句语境不符。远代子孙。"
+        },
+        {
+          "id": "lisao-a001-o1",
+          "text": "远代子孙",
+          "explanation": "远代子孙。"
+        }
+      ],
+      "correctOptionId": "lisao-a001-o1",
+      "explanation": "远代子孙。",
+      "definition": "远代子孙。",
+      "sourceNoteTerm": "帝高阳之苗裔兮，朕皇考曰伯庸",
+      "sourceNoteDefinition": "我是颛顼（zhuānxū）帝的远代子孙（即楚王的同宗），父亲名为伯庸。高阳，传说中的古代帝王颛顼。苗裔，远代子孙。朕，我。皇考，对已故父亲的美称。皇，大。考，称已故的父亲。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "q",
+      "sourceHash": "f7615d6b785d47effba628a43bb8cfb6f9b4f734d8f55466efdc900d348a1296",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q002",
+      "revision": 1,
+      "annotationId": "lisao-a002",
+      "noteId": "lisao-p3-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "帝高阳之苗裔兮，朕皇考曰伯庸。",
+      "target": {
+        "text": "朕",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "lisao-a002-o3",
+          "text": "你",
+          "explanation": "“你”与本句语境不符。我。"
+        },
+        {
+          "id": "lisao-a002-o4",
+          "text": "他",
+          "explanation": "“他”与本句语境不符。我。"
+        },
+        {
+          "id": "lisao-a002-o1",
+          "text": "我",
+          "explanation": "我。"
+        },
+        {
+          "id": "lisao-a002-o2",
+          "text": "君王",
+          "explanation": "“君王”与本句语境不符。我。"
+        }
+      ],
+      "correctOptionId": "lisao-a002-o1",
+      "explanation": "我。",
+      "definition": "我。",
+      "sourceNoteTerm": "帝高阳之苗裔兮，朕皇考曰伯庸",
+      "sourceNoteDefinition": "我是颛顼（zhuānxū）帝的远代子孙（即楚王的同宗），父亲名为伯庸。高阳，传说中的古代帝王颛顼。苗裔，远代子孙。朕，我。皇考，对已故父亲的美称。皇，大。考，称已故的父亲。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "q",
+      "sourceHash": "09a6e0df2fa4fa07f11febc9fed2385222a3bc3f20f094eb47f62658692ce292",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q003",
+      "revision": 1,
+      "annotationId": "lisao-a003",
+      "noteId": "lisao-p3-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "帝高阳之苗裔兮，朕皇考曰伯庸。",
+      "target": {
+        "text": "皇",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "lisao-a003-o4",
+          "text": "祖先",
+          "explanation": "“祖先”与本句语境不符。大。"
+        },
+        {
+          "id": "lisao-a003-o1",
+          "text": "大",
+          "explanation": "大。"
+        },
+        {
+          "id": "lisao-a003-o2",
+          "text": "皇帝",
+          "explanation": "“皇帝”与本句语境不符。大。"
+        },
+        {
+          "id": "lisao-a003-o3",
+          "text": "父亲",
+          "explanation": "“父亲”与本句语境不符。大。"
+        }
+      ],
+      "correctOptionId": "lisao-a003-o1",
+      "explanation": "大。",
+      "definition": "大。",
+      "sourceNoteTerm": "帝高阳之苗裔兮，朕皇考曰伯庸",
+      "sourceNoteDefinition": "我是颛顼（zhuānxū）帝的远代子孙（即楚王的同宗），父亲名为伯庸。高阳，传说中的古代帝王颛顼。苗裔，远代子孙。朕，我。皇考，对已故父亲的美称。皇，大。考，称已故的父亲。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "q",
+      "sourceHash": "73555fac6cd843e02f00b6b27e17fb882b01a52d995ef948a0457450faa29d24",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q004",
+      "revision": 1,
+      "annotationId": "lisao-a004",
+      "noteId": "lisao-p3-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "帝高阳之苗裔兮，朕皇考曰伯庸。",
+      "target": {
+        "text": "考",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "lisao-a004-o1",
+          "text": "已故的父亲",
+          "explanation": "称已故的父亲。"
+        },
+        {
+          "id": "lisao-a004-o2",
+          "text": "在世的父亲",
+          "explanation": "“在世的父亲”与本句语境不符。称已故的父亲。"
+        },
+        {
+          "id": "lisao-a004-o3",
+          "text": "已故的母亲",
+          "explanation": "“已故的母亲”与本句语境不符。称已故的父亲。"
+        },
+        {
+          "id": "lisao-a004-o4",
+          "text": "远古的帝王",
+          "explanation": "“远古的帝王”与本句语境不符。称已故的父亲。"
+        }
+      ],
+      "correctOptionId": "lisao-a004-o1",
+      "explanation": "称已故的父亲。",
+      "definition": "称已故的父亲。",
+      "sourceNoteTerm": "帝高阳之苗裔兮，朕皇考曰伯庸",
+      "sourceNoteDefinition": "我是颛顼（zhuānxū）帝的远代子孙（即楚王的同宗），父亲名为伯庸。高阳，传说中的古代帝王颛顼。苗裔，远代子孙。朕，我。皇考，对已故父亲的美称。皇，大。考，称已故的父亲。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "q",
+      "sourceHash": "a16297f36a09e98f42e9ba7590df98fa47956931f092e24443782f7a1e04142b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q005",
+      "revision": 1,
+      "annotationId": "lisao-a005",
+      "noteId": "lisao-p3-r",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "摄提贞于孟陬兮，惟庚寅吾以降。",
+      "target": {
+        "text": "贞",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "lisao-a005-o2",
+          "text": "坚贞",
+          "explanation": "“坚贞”与本句语境不符。当、正当。"
+        },
+        {
+          "id": "lisao-a005-o3",
+          "text": "占卜",
+          "explanation": "“占卜”与本句语境不符。当、正当。"
+        },
+        {
+          "id": "lisao-a005-o4",
+          "text": "端正",
+          "explanation": "“端正”与本句语境不符。当、正当。"
+        },
+        {
+          "id": "lisao-a005-o1",
+          "text": "当、正当",
+          "explanation": "当、正当。"
+        }
+      ],
+      "correctOptionId": "lisao-a005-o1",
+      "explanation": "当、正当。",
+      "definition": "当、正当。",
+      "sourceNoteTerm": "摄提贞于孟陬兮，惟庚寅吾以降",
+      "sourceNoteDefinition": "正当寅年的寅月寅日，我降生了。摄提，即“摄提格”，寅年的别称。贞，当、正当。孟陬，孟春正月，是寅月，正月为陬。庚寅，庚寅日。降，降生。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "r",
+      "sourceHash": "6be4e507752977e0d98cacd4e7939d62b1d84bea712f0964154c76d2cc095752",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q006",
+      "revision": 1,
+      "annotationId": "lisao-a006",
+      "noteId": "lisao-p3-r",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "摄提贞于孟陬兮，惟庚寅吾以降。",
+      "target": {
+        "text": "降",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "lisao-a006-o3",
+          "text": "降服",
+          "explanation": "“降服”与本句语境不符。降生。"
+        },
+        {
+          "id": "lisao-a006-o4",
+          "text": "赐予",
+          "explanation": "“赐予”与本句语境不符。降生。"
+        },
+        {
+          "id": "lisao-a006-o1",
+          "text": "降生",
+          "explanation": "降生。"
+        },
+        {
+          "id": "lisao-a006-o2",
+          "text": "下降",
+          "explanation": "“下降”与本句语境不符。降生。"
+        }
+      ],
+      "correctOptionId": "lisao-a006-o1",
+      "explanation": "降生。",
+      "definition": "降生。",
+      "sourceNoteTerm": "摄提贞于孟陬兮，惟庚寅吾以降",
+      "sourceNoteDefinition": "正当寅年的寅月寅日，我降生了。摄提，即“摄提格”，寅年的别称。贞，当、正当。孟陬，孟春正月，是寅月，正月为陬。庚寅，庚寅日。降，降生。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "r",
+      "sourceHash": "46d8a05e43b5aaa7b0bff6048ae92e976a445b357f04cc1f70408c5f2e03242f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q007",
+      "revision": 1,
+      "annotationId": "lisao-a007",
+      "noteId": "lisao-p3-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "皇览揆余初度兮，肇锡余以嘉名。",
+      "target": {
+        "text": "皇",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "lisao-a007-o4",
+          "text": "先祖帝王",
+          "explanation": "“先祖帝王”与本句语境不符。“皇考”的简称。"
+        },
+        {
+          "id": "lisao-a007-o1",
+          "text": "已故的父亲",
+          "explanation": "“皇考”的简称。"
+        },
+        {
+          "id": "lisao-a007-o2",
+          "text": "当朝君主",
+          "explanation": "“当朝君主”与本句语境不符。“皇考”的简称。"
+        },
+        {
+          "id": "lisao-a007-o3",
+          "text": "上天",
+          "explanation": "“上天”与本句语境不符。“皇考”的简称。"
+        }
+      ],
+      "correctOptionId": "lisao-a007-o1",
+      "explanation": "“皇考”的简称。",
+      "definition": "“皇考”的简称。",
+      "sourceNoteTerm": "皇览揆余初度兮，肇锡余以嘉名",
+      "sourceNoteDefinition": "先父观察衡量我降生时的情况，一出生就赐给我美名。皇，“皇考”的简称。览揆，观察衡量。览，观察。揆，测度、衡量。初度，出生时的情况。肇，开始。锡，赐给。嘉名，美名。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "s",
+      "sourceHash": "ccbd82438b1bf97160f970db438699f80a6e39af58cfd40096f936cb71c00c47",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q008",
+      "revision": 1,
+      "annotationId": "lisao-a008",
+      "noteId": "lisao-p3-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "皇览揆余初度兮，肇锡余以嘉名。",
+      "target": {
+        "text": "览",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "lisao-a008-o1",
+          "text": "观察",
+          "explanation": "观察。"
+        },
+        {
+          "id": "lisao-a008-o2",
+          "text": "阅读",
+          "explanation": "“阅读”与本句语境不符。观察。"
+        },
+        {
+          "id": "lisao-a008-o3",
+          "text": "登临",
+          "explanation": "“登临”与本句语境不符。观察。"
+        },
+        {
+          "id": "lisao-a008-o4",
+          "text": "接受",
+          "explanation": "“接受”与本句语境不符。观察。"
+        }
+      ],
+      "correctOptionId": "lisao-a008-o1",
+      "explanation": "观察。",
+      "definition": "观察。",
+      "sourceNoteTerm": "皇览揆余初度兮，肇锡余以嘉名",
+      "sourceNoteDefinition": "先父观察衡量我降生时的情况，一出生就赐给我美名。皇，“皇考”的简称。览揆，观察衡量。览，观察。揆，测度、衡量。初度，出生时的情况。肇，开始。锡，赐给。嘉名，美名。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "s",
+      "sourceHash": "c32b2ba7b7caff28f4df263ff23994053fb3d8cc6cc530d4a3f73c5a20032731",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q009",
+      "revision": 1,
+      "annotationId": "lisao-a009",
+      "noteId": "lisao-p3-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "皇览揆余初度兮，肇锡余以嘉名。",
+      "target": {
+        "text": "揆",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "lisao-a009-o2",
+          "text": "制定",
+          "explanation": "“制定”与本句语境不符。测度、衡量。"
+        },
+        {
+          "id": "lisao-a009-o3",
+          "text": "准备",
+          "explanation": "“准备”与本句语境不符。测度、衡量。"
+        },
+        {
+          "id": "lisao-a009-o4",
+          "text": "安排",
+          "explanation": "“安排”与本句语境不符。测度、衡量。"
+        },
+        {
+          "id": "lisao-a009-o1",
+          "text": "测度、衡量",
+          "explanation": "测度、衡量。"
+        }
+      ],
+      "correctOptionId": "lisao-a009-o1",
+      "explanation": "测度、衡量。",
+      "definition": "测度、衡量。",
+      "sourceNoteTerm": "皇览揆余初度兮，肇锡余以嘉名",
+      "sourceNoteDefinition": "先父观察衡量我降生时的情况，一出生就赐给我美名。皇，“皇考”的简称。览揆，观察衡量。览，观察。揆，测度、衡量。初度，出生时的情况。肇，开始。锡，赐给。嘉名，美名。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "s",
+      "sourceHash": "c5e1e252b9ffd6ebebbfe6c99f21a4ef58e28f2cbd2cbc77de9a973373ed5b3b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q010",
+      "revision": 1,
+      "annotationId": "lisao-a010",
+      "noteId": "lisao-p3-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "皇览揆余初度兮，肇锡余以嘉名。",
+      "target": {
+        "text": "初度",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "lisao-a010-o3",
+          "text": "最初的法度",
+          "explanation": "“最初的法度”与本句语境不符。出生时的情况。"
+        },
+        {
+          "id": "lisao-a010-o4",
+          "text": "第一次测量",
+          "explanation": "“第一次测量”与本句语境不符。出生时的情况。"
+        },
+        {
+          "id": "lisao-a010-o1",
+          "text": "出生时的情况",
+          "explanation": "出生时的情况。"
+        },
+        {
+          "id": "lisao-a010-o2",
+          "text": "第一次渡河",
+          "explanation": "“第一次渡河”与本句语境不符。出生时的情况。"
+        }
+      ],
+      "correctOptionId": "lisao-a010-o1",
+      "explanation": "出生时的情况。",
+      "definition": "出生时的情况。",
+      "sourceNoteTerm": "皇览揆余初度兮，肇锡余以嘉名",
+      "sourceNoteDefinition": "先父观察衡量我降生时的情况，一出生就赐给我美名。皇，“皇考”的简称。览揆，观察衡量。览，观察。揆，测度、衡量。初度，出生时的情况。肇，开始。锡，赐给。嘉名，美名。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "s",
+      "sourceHash": "33eb59dfc3328e2852bd677c9cb53f463e71e1009ae50d3621c13d46170fd734",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q011",
+      "revision": 1,
+      "annotationId": "lisao-a011",
+      "noteId": "lisao-p3-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "皇览揆余初度兮，肇锡余以嘉名。",
+      "target": {
+        "text": "肇",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "lisao-a011-o4",
+          "text": "发端的原因",
+          "explanation": "“发端的原因”与本句语境不符。开始。"
+        },
+        {
+          "id": "lisao-a011-o1",
+          "text": "开始",
+          "explanation": "开始。"
+        },
+        {
+          "id": "lisao-a011-o2",
+          "text": "招致",
+          "explanation": "“招致”与本句语境不符。开始。"
+        },
+        {
+          "id": "lisao-a011-o3",
+          "text": "启发别人",
+          "explanation": "“启发别人”与本句语境不符。开始。"
+        }
+      ],
+      "correctOptionId": "lisao-a011-o1",
+      "explanation": "开始。",
+      "definition": "开始。",
+      "sourceNoteTerm": "皇览揆余初度兮，肇锡余以嘉名",
+      "sourceNoteDefinition": "先父观察衡量我降生时的情况，一出生就赐给我美名。皇，“皇考”的简称。览揆，观察衡量。览，观察。揆，测度、衡量。初度，出生时的情况。肇，开始。锡，赐给。嘉名，美名。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "s",
+      "sourceHash": "008f52747268e6b3b32c3a1dad63860534e98f5571b4bdf3f960c251ea282f24",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q012",
+      "revision": 1,
+      "annotationId": "lisao-a012",
+      "noteId": "lisao-p3-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "皇览揆余初度兮，肇锡余以嘉名。",
+      "target": {
+        "text": "锡",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "lisao-a012-o1",
+          "text": "赐给",
+          "explanation": "赐给。"
+        },
+        {
+          "id": "lisao-a012-o2",
+          "text": "金属锡",
+          "explanation": "“金属锡”与本句语境不符。赐给。"
+        },
+        {
+          "id": "lisao-a012-o3",
+          "text": "接受",
+          "explanation": "“接受”与本句语境不符。赐给。"
+        },
+        {
+          "id": "lisao-a012-o4",
+          "text": "称呼",
+          "explanation": "“称呼”与本句语境不符。赐给。"
+        }
+      ],
+      "correctOptionId": "lisao-a012-o1",
+      "explanation": "赐给。",
+      "definition": "赐给。",
+      "sourceNoteTerm": "皇览揆余初度兮，肇锡余以嘉名",
+      "sourceNoteDefinition": "先父观察衡量我降生时的情况，一出生就赐给我美名。皇，“皇考”的简称。览揆，观察衡量。览，观察。揆，测度、衡量。初度，出生时的情况。肇，开始。锡，赐给。嘉名，美名。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "s",
+      "sourceHash": "84ee69eb5a2179f5225e21278d2298bfa7e25aca4fcd4bdafd4398c4529d6f9e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q013",
+      "revision": 1,
+      "annotationId": "lisao-a013",
+      "noteId": "lisao-p3-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "皇览揆余初度兮，肇锡余以嘉名。",
+      "target": {
+        "text": "嘉名",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "lisao-a013-o2",
+          "text": "美好的品德",
+          "explanation": "“美好的品德”与本句语境不符。美名。"
+        },
+        {
+          "id": "lisao-a013-o3",
+          "text": "盛大的声誉",
+          "explanation": "“盛大的声誉”与本句语境不符。美名。"
+        },
+        {
+          "id": "lisao-a013-o4",
+          "text": "尊贵的官位",
+          "explanation": "“尊贵的官位”与本句语境不符。美名。"
+        },
+        {
+          "id": "lisao-a013-o1",
+          "text": "美名",
+          "explanation": "美名。"
+        }
+      ],
+      "correctOptionId": "lisao-a013-o1",
+      "explanation": "美名。",
+      "definition": "美名。",
+      "sourceNoteTerm": "皇览揆余初度兮，肇锡余以嘉名",
+      "sourceNoteDefinition": "先父观察衡量我降生时的情况，一出生就赐给我美名。皇，“皇考”的简称。览揆，观察衡量。览，观察。揆，测度、衡量。初度，出生时的情况。肇，开始。锡，赐给。嘉名，美名。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "s",
+      "sourceHash": "121aaef90bd5423432829f0ea87ab077e6a64ab35fd46743873f400761b9ad7a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q014",
+      "revision": 1,
+      "annotationId": "lisao-a014",
+      "noteId": "lisao-p4-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "纷吾既有此内美兮，又重之以修能。",
+      "target": {
+        "text": "纷",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "lisao-a014-o3",
+          "text": "纷争",
+          "explanation": "“纷争”与本句语境不符。盛多。"
+        },
+        {
+          "id": "lisao-a014-o4",
+          "text": "飘落",
+          "explanation": "“飘落”与本句语境不符。盛多。"
+        },
+        {
+          "id": "lisao-a014-o1",
+          "text": "盛多",
+          "explanation": "盛多。"
+        },
+        {
+          "id": "lisao-a014-o2",
+          "text": "混乱",
+          "explanation": "“混乱”与本句语境不符。盛多。"
+        }
+      ],
+      "correctOptionId": "lisao-a014-o1",
+      "explanation": "盛多。",
+      "definition": "盛多。",
+      "sourceNoteTerm": "纷吾既有此内美兮，又重之以修能",
+      "sourceNoteDefinition": "我既有这么多美好的内在品质，又加之以美好的容态。纷，盛多。重，加。修能，美好的容态。一说指优秀的才能。能，一说作“态”。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "a",
+      "sourceHash": "f8a8f896240ea892ddedee13edfd6008676cdbdf0d413b4a570b09e2f89e1318",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q015",
+      "revision": 1,
+      "annotationId": "lisao-a015",
+      "noteId": "lisao-p4-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "纷吾既有此内美兮，又重之以修能。",
+      "target": {
+        "text": "重",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "lisao-a015-o4",
+          "text": "重新",
+          "explanation": "“重新”与本句语境不符。加。"
+        },
+        {
+          "id": "lisao-a015-o1",
+          "text": "加",
+          "explanation": "加。"
+        },
+        {
+          "id": "lisao-a015-o2",
+          "text": "重视",
+          "explanation": "“重视”与本句语境不符。加。"
+        },
+        {
+          "id": "lisao-a015-o3",
+          "text": "重量",
+          "explanation": "“重量”与本句语境不符。加。"
+        }
+      ],
+      "correctOptionId": "lisao-a015-o1",
+      "explanation": "加。",
+      "definition": "加。",
+      "sourceNoteTerm": "纷吾既有此内美兮，又重之以修能",
+      "sourceNoteDefinition": "我既有这么多美好的内在品质，又加之以美好的容态。纷，盛多。重，加。修能，美好的容态。一说指优秀的才能。能，一说作“态”。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "a",
+      "sourceHash": "32480a672294a632c3f2487d04899d809558ee46957deaead95023bcc1547044",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q016",
+      "revision": 1,
+      "annotationId": "lisao-a016",
+      "noteId": "lisao-p4-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "纷吾既有此内美兮，又重之以修能。",
+      "target": {
+        "text": "能",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "lisao-a016-o1",
+          "text": "态",
+          "explanation": "一说作“态”。"
+        },
+        {
+          "id": "lisao-a016-o2",
+          "text": "耐",
+          "explanation": "“耐”与本句语境不符。一说作“态”。"
+        },
+        {
+          "id": "lisao-a016-o3",
+          "text": "乃",
+          "explanation": "“乃”与本句语境不符。一说作“态”。"
+        },
+        {
+          "id": "lisao-a016-o4",
+          "text": "才",
+          "explanation": "“才”与本句语境不符。一说作“态”。"
+        }
+      ],
+      "correctOptionId": "lisao-a016-o1",
+      "explanation": "一说作“态”。",
+      "definition": "一说作“态”。",
+      "sourceNoteTerm": "纷吾既有此内美兮，又重之以修能",
+      "sourceNoteDefinition": "我既有这么多美好的内在品质，又加之以美好的容态。纷，盛多。重，加。修能，美好的容态。一说指优秀的才能。能，一说作“态”。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "a",
+      "sourceHash": "0a67207bb876f38db7a8f75b6a74474c1d5253422d1c865437b8caf09c14e485",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q017",
+      "revision": 1,
+      "annotationId": "lisao-a017",
+      "noteId": "lisao-p4-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "扈江离与辟芷兮，纫秋兰以为佩。",
+      "target": {
+        "text": "扈",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "lisao-a017-o2",
+          "text": "随从",
+          "explanation": "“随从”与本句语境不符。楚地方言，披。"
+        },
+        {
+          "id": "lisao-a017-o3",
+          "text": "保护",
+          "explanation": "“保护”与本句语境不符。楚地方言，披。"
+        },
+        {
+          "id": "lisao-a017-o4",
+          "text": "佩在腰间",
+          "explanation": "“佩在腰间”与本句语境不符。楚地方言，披。"
+        },
+        {
+          "id": "lisao-a017-o1",
+          "text": "披",
+          "explanation": "楚地方言，披。"
+        }
+      ],
+      "correctOptionId": "lisao-a017-o1",
+      "explanation": "楚地方言，披。",
+      "definition": "楚地方言，披。",
+      "sourceNoteTerm": "扈江离与辟芷兮，纫秋兰以为佩",
+      "sourceNoteDefinition": "肩披江离与长在幽僻处的白芷，将秋天的兰花连缀起来做成佩饰。扈，楚地方言，披。江离，一种香草。辟芷，生于幽僻之处的白芷。辟，同“僻”，僻静、幽静。纫，连缀、连接。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "b",
+      "sourceHash": "a8bac806d8b58074b0ae97bd177b2bf6472f4f2c3a6af3f336e6aca409161b5d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q018",
+      "revision": 1,
+      "annotationId": "lisao-a018",
+      "noteId": "lisao-p4-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "扈江离与辟芷兮，纫秋兰以为佩。",
+      "target": {
+        "text": "江离",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "lisao-a018-o3",
+          "text": "离别",
+          "explanation": "“离别”与本句语境不符。一种香草。"
+        },
+        {
+          "id": "lisao-a018-o4",
+          "text": "地名",
+          "explanation": "“地名”与本句语境不符。一种香草。"
+        },
+        {
+          "id": "lisao-a018-o1",
+          "text": "一种香草",
+          "explanation": "一种香草。"
+        },
+        {
+          "id": "lisao-a018-o2",
+          "text": "江河",
+          "explanation": "“江河”与本句语境不符。一种香草。"
+        }
+      ],
+      "correctOptionId": "lisao-a018-o1",
+      "explanation": "一种香草。",
+      "definition": "一种香草。",
+      "sourceNoteTerm": "扈江离与辟芷兮，纫秋兰以为佩",
+      "sourceNoteDefinition": "肩披江离与长在幽僻处的白芷，将秋天的兰花连缀起来做成佩饰。扈，楚地方言，披。江离，一种香草。辟芷，生于幽僻之处的白芷。辟，同“僻”，僻静、幽静。纫，连缀、连接。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "b",
+      "sourceHash": "857e8a434923176cb36ef66b3dc69c36f4a2adbfd0f2c270de254df3c1200e95",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q019",
+      "revision": 1,
+      "annotationId": "lisao-a019",
+      "noteId": "lisao-p4-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "扈江离与辟芷兮，纫秋兰以为佩。",
+      "target": {
+        "text": "辟",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "lisao-a019-o4",
+          "text": "偏邪",
+          "explanation": "“偏邪”与本句语境不符。同“僻”，僻静、幽静。"
+        },
+        {
+          "id": "lisao-a019-o1",
+          "text": "幽静",
+          "explanation": "同“僻”，僻静、幽静。"
+        },
+        {
+          "id": "lisao-a019-o2",
+          "text": "躲避",
+          "explanation": "“躲避”与本句语境不符。同“僻”，僻静、幽静。"
+        },
+        {
+          "id": "lisao-a019-o3",
+          "text": "开辟",
+          "explanation": "“开辟”与本句语境不符。同“僻”，僻静、幽静。"
+        }
+      ],
+      "correctOptionId": "lisao-a019-o1",
+      "explanation": "同“僻”，僻静、幽静。",
+      "definition": "同“僻”，僻静、幽静。",
+      "sourceNoteTerm": "扈江离与辟芷兮，纫秋兰以为佩",
+      "sourceNoteDefinition": "肩披江离与长在幽僻处的白芷，将秋天的兰花连缀起来做成佩饰。扈，楚地方言，披。江离，一种香草。辟芷，生于幽僻之处的白芷。辟，同“僻”，僻静、幽静。纫，连缀、连接。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "b",
+      "sourceHash": "a1e1c81d912fbefad2ff6719d1aa83b4f4ec680028f3e03de335f839bb2a8e2d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q020",
+      "revision": 1,
+      "annotationId": "lisao-a020",
+      "noteId": "lisao-p4-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "扈江离与辟芷兮，纫秋兰以为佩。",
+      "target": {
+        "text": "纫",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "lisao-a020-o1",
+          "text": "连缀、连接",
+          "explanation": "连缀、连接。"
+        },
+        {
+          "id": "lisao-a020-o2",
+          "text": "坚韧",
+          "explanation": "“坚韧”与本句语境不符。连缀、连接。"
+        },
+        {
+          "id": "lisao-a020-o3",
+          "text": "采摘",
+          "explanation": "“采摘”与本句语境不符。连缀、连接。"
+        },
+        {
+          "id": "lisao-a020-o4",
+          "text": "穿衣",
+          "explanation": "“穿衣”与本句语境不符。连缀、连接。"
+        }
+      ],
+      "correctOptionId": "lisao-a020-o1",
+      "explanation": "连缀、连接。",
+      "definition": "连缀、连接。",
+      "sourceNoteTerm": "扈江离与辟芷兮，纫秋兰以为佩",
+      "sourceNoteDefinition": "肩披江离与长在幽僻处的白芷，将秋天的兰花连缀起来做成佩饰。扈，楚地方言，披。江离，一种香草。辟芷，生于幽僻之处的白芷。辟，同“僻”，僻静、幽静。纫，连缀、连接。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "b",
+      "sourceHash": "4e8b1a102b1cd13ccc7a95cec2a23eabb8f9b5c2a28883985fb670faf9c5b361",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q021",
+      "revision": 1,
+      "annotationId": "lisao-a021",
+      "noteId": "lisao-p4-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "汩余若将不及兮，恐年岁之不吾与。",
+      "target": {
+        "text": "汩",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "lisao-a021-o2",
+          "text": "比喻心绪紊乱",
+          "explanation": "“比喻心绪紊乱”与本句语境不符。水流很快的样子。这里用以比喻时间过得飞快。"
+        },
+        {
+          "id": "lisao-a021-o3",
+          "text": "形容水势缓慢",
+          "explanation": "“形容水势缓慢”与本句语境不符。水流很快的样子。这里用以比喻时间过得飞快。"
+        },
+        {
+          "id": "lisao-a021-o4",
+          "text": "比喻眼泪不止",
+          "explanation": "“比喻眼泪不止”与本句语境不符。水流很快的样子。这里用以比喻时间过得飞快。"
+        },
+        {
+          "id": "lisao-a021-o1",
+          "text": "比喻时间飞逝",
+          "explanation": "水流很快的样子。这里用以比喻时间过得飞快。"
+        }
+      ],
+      "correctOptionId": "lisao-a021-o1",
+      "explanation": "水流很快的样子。这里用以比喻时间过得飞快。",
+      "definition": "水流很快的样子。这里用以比喻时间过得飞快。",
+      "sourceNoteTerm": "汩",
+      "sourceNoteDefinition": "水流很快的样子。这里用以比喻时间过得飞快。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "c",
+      "sourceHash": "d5d06b427ef428395701d501f3055cad9f046c963a231852f23a9c459ae91148",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q022",
+      "revision": 1,
+      "annotationId": "lisao-a022",
+      "noteId": "lisao-p4-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "汩余若将不及兮，恐年岁之不吾与。",
+      "target": {
+        "text": "不吾与",
+        "start": 12,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "lisao-a022-o3",
+          "text": "不赞同我",
+          "explanation": "“不赞同我”不符合此处语境。“不吾与”是“不与吾”，忧的是岁月不待人。"
+        },
+        {
+          "id": "lisao-a022-o4",
+          "text": "不馈赠我",
+          "explanation": "“不馈赠我”不符合此处语境。“不吾与”是“不与吾”，忧的是岁月不待人。"
+        },
+        {
+          "id": "lisao-a022-o1",
+          "text": "不等待我",
+          "explanation": "“不吾与”是“不与吾”，忧的是岁月不待人。"
+        },
+        {
+          "id": "lisao-a022-o2",
+          "text": "不跟随我",
+          "explanation": "“不跟随我”不符合此处语境。“不吾与”是“不与吾”，忧的是岁月不待人。"
+        }
+      ],
+      "correctOptionId": "lisao-a022-o1",
+      "explanation": "“不吾与”是“不与吾”，忧的是岁月不待人。",
+      "definition": "即“不与吾”，不等待我。",
+      "sourceNoteTerm": "不吾与",
+      "sourceNoteDefinition": "即“不与吾”，不等待我。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "d",
+      "sourceHash": "08bb90471854010eee86ef420339ef7e345d05915b8541ed0f5e7e00883bd21c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页（PDF第9页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q023",
+      "revision": 1,
+      "annotationId": "lisao-a023",
+      "noteId": "lisao-p4-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "朝搴阰之木兰兮，夕揽洲之宿莽。",
+      "target": {
+        "text": "搴",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "lisao-a023-o4",
+          "text": "提衣渡水",
+          "explanation": "“提衣渡水”与本句语境不符。拔取。"
+        },
+        {
+          "id": "lisao-a023-o1",
+          "text": "拔取",
+          "explanation": "拔取。"
+        },
+        {
+          "id": "lisao-a023-o2",
+          "text": "举起",
+          "explanation": "“举起”与本句语境不符。拔取。"
+        },
+        {
+          "id": "lisao-a023-o3",
+          "text": "舍弃",
+          "explanation": "“舍弃”与本句语境不符。拔取。"
+        }
+      ],
+      "correctOptionId": "lisao-a023-o1",
+      "explanation": "拔取。",
+      "definition": "拔取。",
+      "sourceNoteTerm": "朝搴阰之木兰兮，夕揽洲之宿莽",
+      "sourceNoteDefinition": "早晨我采撷坡上的木兰，晚上摘取洲中的宿莽。木兰去皮不死，宿莽经冬不枯，比喻坚贞的品德。朝搴、夕揽，比喻早晚勤勉修德。搴，拔取。阰，土坡。木兰，一种香木。揽，采摘。宿莽，一种香草。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "e",
+      "sourceHash": "e34e13e9e0ec4a061a3f467348d55c5ca5c588d52b4df860ea6445f54f5aedbb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q024",
+      "revision": 1,
+      "annotationId": "lisao-a024",
+      "noteId": "lisao-p4-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "朝搴阰之木兰兮，夕揽洲之宿莽。",
+      "target": {
+        "text": "阰",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "lisao-a024-o1",
+          "text": "土坡",
+          "explanation": "土坡。"
+        },
+        {
+          "id": "lisao-a024-o2",
+          "text": "水边",
+          "explanation": "“水边”与本句语境不符。土坡。"
+        },
+        {
+          "id": "lisao-a024-o3",
+          "text": "山顶",
+          "explanation": "“山顶”与本句语境不符。土坡。"
+        },
+        {
+          "id": "lisao-a024-o4",
+          "text": "平原",
+          "explanation": "“平原”与本句语境不符。土坡。"
+        }
+      ],
+      "correctOptionId": "lisao-a024-o1",
+      "explanation": "土坡。",
+      "definition": "土坡。",
+      "sourceNoteTerm": "朝搴阰之木兰兮，夕揽洲之宿莽",
+      "sourceNoteDefinition": "早晨我采撷坡上的木兰，晚上摘取洲中的宿莽。木兰去皮不死，宿莽经冬不枯，比喻坚贞的品德。朝搴、夕揽，比喻早晚勤勉修德。搴，拔取。阰，土坡。木兰，一种香木。揽，采摘。宿莽，一种香草。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "e",
+      "sourceHash": "6dba649e78f78edbc9d2337a2fa6aef09b45fd0be9b5be3ded870bfa8bae2702",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q025",
+      "revision": 1,
+      "annotationId": "lisao-a025",
+      "noteId": "lisao-p4-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "朝搴阰之木兰兮，夕揽洲之宿莽。",
+      "target": {
+        "text": "木兰",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "lisao-a025-o2",
+          "text": "一种水草",
+          "explanation": "“一种水草”与本句语境不符。一种香木。"
+        },
+        {
+          "id": "lisao-a025-o3",
+          "text": "一条河流",
+          "explanation": "“一条河流”与本句语境不符。一种香木。"
+        },
+        {
+          "id": "lisao-a025-o4",
+          "text": "一种玉器",
+          "explanation": "“一种玉器”与本句语境不符。一种香木。"
+        },
+        {
+          "id": "lisao-a025-o1",
+          "text": "一种香木",
+          "explanation": "一种香木。"
+        }
+      ],
+      "correctOptionId": "lisao-a025-o1",
+      "explanation": "一种香木。",
+      "definition": "一种香木。",
+      "sourceNoteTerm": "朝搴阰之木兰兮，夕揽洲之宿莽",
+      "sourceNoteDefinition": "早晨我采撷坡上的木兰，晚上摘取洲中的宿莽。木兰去皮不死，宿莽经冬不枯，比喻坚贞的品德。朝搴、夕揽，比喻早晚勤勉修德。搴，拔取。阰，土坡。木兰，一种香木。揽，采摘。宿莽，一种香草。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "e",
+      "sourceHash": "e4dc37b7e9bcc23f5e529712e57edaf0add53f4ba9e840778c79e47661bbbee3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q026",
+      "revision": 1,
+      "annotationId": "lisao-a026",
+      "noteId": "lisao-p4-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "朝搴阰之木兰兮，夕揽洲之宿莽。",
+      "target": {
+        "text": "揽",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "lisao-a026-o3",
+          "text": "包揽",
+          "explanation": "“包揽”与本句语境不符。采摘。"
+        },
+        {
+          "id": "lisao-a026-o4",
+          "text": "观看",
+          "explanation": "“观看”与本句语境不符。采摘。"
+        },
+        {
+          "id": "lisao-a026-o1",
+          "text": "采摘",
+          "explanation": "采摘。"
+        },
+        {
+          "id": "lisao-a026-o2",
+          "text": "拥抱",
+          "explanation": "“拥抱”与本句语境不符。采摘。"
+        }
+      ],
+      "correctOptionId": "lisao-a026-o1",
+      "explanation": "采摘。",
+      "definition": "采摘。",
+      "sourceNoteTerm": "朝搴阰之木兰兮，夕揽洲之宿莽",
+      "sourceNoteDefinition": "早晨我采撷坡上的木兰，晚上摘取洲中的宿莽。木兰去皮不死，宿莽经冬不枯，比喻坚贞的品德。朝搴、夕揽，比喻早晚勤勉修德。搴，拔取。阰，土坡。木兰，一种香木。揽，采摘。宿莽，一种香草。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "e",
+      "sourceHash": "9b65d5b58d4db68163a762bfc7387fdb6b37103289a129c20e91246d6fac5815",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q027",
+      "revision": 1,
+      "annotationId": "lisao-a027",
+      "noteId": "lisao-p4-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "朝搴阰之木兰兮，夕揽洲之宿莽。",
+      "target": {
+        "text": "宿莽",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "lisao-a027-o4",
+          "text": "杂乱的草丛",
+          "explanation": "“杂乱的草丛”与本句语境不符。一种香草。"
+        },
+        {
+          "id": "lisao-a027-o1",
+          "text": "一种香草",
+          "explanation": "一种香草。"
+        },
+        {
+          "id": "lisao-a027-o2",
+          "text": "陈年的枯草",
+          "explanation": "“陈年的枯草”与本句语境不符。一种香草。"
+        },
+        {
+          "id": "lisao-a027-o3",
+          "text": "夜间住宿处",
+          "explanation": "“夜间住宿处”与本句语境不符。一种香草。"
+        }
+      ],
+      "correctOptionId": "lisao-a027-o1",
+      "explanation": "一种香草。",
+      "definition": "一种香草。",
+      "sourceNoteTerm": "朝搴阰之木兰兮，夕揽洲之宿莽",
+      "sourceNoteDefinition": "早晨我采撷坡上的木兰，晚上摘取洲中的宿莽。木兰去皮不死，宿莽经冬不枯，比喻坚贞的品德。朝搴、夕揽，比喻早晚勤勉修德。搴，拔取。阰，土坡。木兰，一种香木。揽，采摘。宿莽，一种香草。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "e",
+      "sourceHash": "390446682576ca8fbe7b32c41c89bd3f05a595c6367c7ddabf961a0b8d1a195f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q028",
+      "revision": 1,
+      "annotationId": "lisao-a028",
+      "noteId": "lisao-p4-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "日月忽其不淹兮，春与秋其代序。",
+      "target": {
+        "text": "忽",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "lisao-a028-o1",
+          "text": "迅速",
+          "explanation": "迅速。"
+        },
+        {
+          "id": "lisao-a028-o2",
+          "text": "忽略",
+          "explanation": "“忽略”与本句语境不符。迅速。"
+        },
+        {
+          "id": "lisao-a028-o3",
+          "text": "偶然",
+          "explanation": "“偶然”与本句语境不符。迅速。"
+        },
+        {
+          "id": "lisao-a028-o4",
+          "text": "模糊",
+          "explanation": "“模糊”与本句语境不符。迅速。"
+        }
+      ],
+      "correctOptionId": "lisao-a028-o1",
+      "explanation": "迅速。",
+      "definition": "迅速。",
+      "sourceNoteTerm": "忽",
+      "sourceNoteDefinition": "迅速。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "f",
+      "sourceHash": "889dc8112ca0d453e69e7f355e45ce0c7199176fdfdf9ed0b8bb1358c469c696",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q029",
+      "revision": 1,
+      "annotationId": "lisao-a029",
+      "noteId": "lisao-p4-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "日月忽其不淹兮，春与秋其代序。",
+      "target": {
+        "text": "淹",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "lisao-a029-o2",
+          "text": "淹没",
+          "explanation": "“淹没”与本句语境不符。久留。"
+        },
+        {
+          "id": "lisao-a029-o3",
+          "text": "漫过",
+          "explanation": "“漫过”与本句语境不符。久留。"
+        },
+        {
+          "id": "lisao-a029-o4",
+          "text": "迟缓的水流",
+          "explanation": "“迟缓的水流”与本句语境不符。久留。"
+        },
+        {
+          "id": "lisao-a029-o1",
+          "text": "久留",
+          "explanation": "久留。"
+        }
+      ],
+      "correctOptionId": "lisao-a029-o1",
+      "explanation": "久留。",
+      "definition": "久留。",
+      "sourceNoteTerm": "淹",
+      "sourceNoteDefinition": "久留。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "g",
+      "sourceHash": "7931b25e0d02d323a5f01fd9ebcab2455a148796d0e9aca006344578a3e40e73",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q030",
+      "revision": 1,
+      "annotationId": "lisao-a030",
+      "noteId": "lisao-p4-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "日月忽其不淹兮，春与秋其代序。",
+      "target": {
+        "text": "代序",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "lisao-a030-o3",
+          "text": "先王继位",
+          "explanation": "“先王继位”不符合此处语境。“春与秋”在此交换轮替。"
+        },
+        {
+          "id": "lisao-a030-o4",
+          "text": "逐年停滞",
+          "explanation": "“逐年停滞”不符合此处语境。“春与秋”在此交换轮替。"
+        },
+        {
+          "id": "lisao-a030-o1",
+          "text": "时序更替",
+          "explanation": "“春与秋”在此交换轮替。"
+        },
+        {
+          "id": "lisao-a030-o2",
+          "text": "书写次序",
+          "explanation": "“书写次序”不符合此处语境。“春与秋”在此交换轮替。"
+        }
+      ],
+      "correctOptionId": "lisao-a030-o1",
+      "explanation": "“春与秋”在此交换轮替。",
+      "definition": "时序更替。",
+      "sourceNoteTerm": "代序",
+      "sourceNoteDefinition": "时序更替。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "h",
+      "sourceHash": "3462a75b3091d60fa76b5e3883cac553667c76a7bb1b695b6d8c5a29a62bc548",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页（PDF第9页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q031",
+      "revision": 1,
+      "annotationId": "lisao-a031",
+      "noteId": "lisao-p4-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "惟草木之零落兮，恐美人之迟暮。",
+      "target": {
+        "text": "美人",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "lisao-a031-o4",
+          "text": "游历远方的朋友",
+          "explanation": "“游历远方的朋友”与本句语境不符。代指有才德、有作为的人。一说是屈原自指，一说指楚怀王。"
+        },
+        {
+          "id": "lisao-a031-o1",
+          "text": "有才德、有作为的人",
+          "explanation": "代指有才德、有作为的人。一说是屈原自指，一说指楚怀王。"
+        },
+        {
+          "id": "lisao-a031-o2",
+          "text": "外貌美丽的女子",
+          "explanation": "“外貌美丽的女子”与本句语境不符。代指有才德、有作为的人。一说是屈原自指，一说指楚怀王。"
+        },
+        {
+          "id": "lisao-a031-o3",
+          "text": "擅长歌舞的伶人",
+          "explanation": "“擅长歌舞的伶人”与本句语境不符。代指有才德、有作为的人。一说是屈原自指，一说指楚怀王。"
+        }
+      ],
+      "correctOptionId": "lisao-a031-o1",
+      "explanation": "代指有才德、有作为的人。一说是屈原自指，一说指楚怀王。",
+      "definition": "代指有才德、有作为的人。一说是屈原自指，一说指楚怀王。",
+      "sourceNoteTerm": "美人",
+      "sourceNoteDefinition": "代指有才德、有作为的人。一说是屈原自指，一说指楚怀王。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "i",
+      "sourceHash": "11cd2722e186503e323485f3a174193453c6aaf543a16c89ea221b6a2a39d19f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q032",
+      "revision": 1,
+      "annotationId": "lisao-a032",
+      "noteId": "lisao-p4-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "不抚壮而弃秽兮，何不改此度？",
+      "target": {
+        "text": "抚壮",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "lisao-a032-o1",
+          "text": "把握壮年",
+          "explanation": "把握壮年。"
+        },
+        {
+          "id": "lisao-a032-o2",
+          "text": "安抚壮士",
+          "explanation": "“安抚壮士”与本句语境不符。把握壮年。"
+        },
+        {
+          "id": "lisao-a032-o3",
+          "text": "抚摸身体",
+          "explanation": "“抚摸身体”与本句语境不符。把握壮年。"
+        },
+        {
+          "id": "lisao-a032-o4",
+          "text": "培养勇气",
+          "explanation": "“培养勇气”与本句语境不符。把握壮年。"
+        }
+      ],
+      "correctOptionId": "lisao-a032-o1",
+      "explanation": "把握壮年。",
+      "definition": "把握壮年。",
+      "sourceNoteTerm": "不抚壮而弃秽兮，何不改此度",
+      "sourceNoteDefinition": "何不趁着年富力强去除邪恶污秽，何不改变现行的法度。抚壮，把握壮年。弃秽，抛弃污秽的东西。度，法度、准则。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "j",
+      "sourceHash": "9a0e3021f6200b99d664690bec8ca321cf706c62cc7fbbac692b29a9a773c6a7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q033",
+      "revision": 1,
+      "annotationId": "lisao-a033",
+      "noteId": "lisao-p4-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "不抚壮而弃秽兮，何不改此度？",
+      "target": {
+        "text": "弃秽",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "lisao-a033-o2",
+          "text": "丢掉衣物",
+          "explanation": "“丢掉衣物”与本句语境不符。抛弃污秽的东西。"
+        },
+        {
+          "id": "lisao-a033-o3",
+          "text": "离开故乡",
+          "explanation": "“离开故乡”与本句语境不符。抛弃污秽的东西。"
+        },
+        {
+          "id": "lisao-a033-o4",
+          "text": "废弃法度",
+          "explanation": "“废弃法度”与本句语境不符。抛弃污秽的东西。"
+        },
+        {
+          "id": "lisao-a033-o1",
+          "text": "抛弃污秽的东西",
+          "explanation": "抛弃污秽的东西。"
+        }
+      ],
+      "correctOptionId": "lisao-a033-o1",
+      "explanation": "抛弃污秽的东西。",
+      "definition": "抛弃污秽的东西。",
+      "sourceNoteTerm": "不抚壮而弃秽兮，何不改此度",
+      "sourceNoteDefinition": "何不趁着年富力强去除邪恶污秽，何不改变现行的法度。抚壮，把握壮年。弃秽，抛弃污秽的东西。度，法度、准则。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "j",
+      "sourceHash": "859cd49d86aba687a8a4915e83cb9068001446e023b3fda38689a4825a26ff8c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q034",
+      "revision": 1,
+      "annotationId": "lisao-a034",
+      "noteId": "lisao-p4-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "不抚壮而弃秽兮，何不改此度？",
+      "target": {
+        "text": "度",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "lisao-a034-o3",
+          "text": "度过",
+          "explanation": "“度过”与本句语境不符。法度、准则。"
+        },
+        {
+          "id": "lisao-a034-o4",
+          "text": "气度",
+          "explanation": "“气度”与本句语境不符。法度、准则。"
+        },
+        {
+          "id": "lisao-a034-o1",
+          "text": "法度、准则",
+          "explanation": "法度、准则。"
+        },
+        {
+          "id": "lisao-a034-o2",
+          "text": "长度",
+          "explanation": "“长度”与本句语境不符。法度、准则。"
+        }
+      ],
+      "correctOptionId": "lisao-a034-o1",
+      "explanation": "法度、准则。",
+      "definition": "法度、准则。",
+      "sourceNoteTerm": "不抚壮而弃秽兮，何不改此度",
+      "sourceNoteDefinition": "何不趁着年富力强去除邪恶污秽，何不改变现行的法度。抚壮，把握壮年。弃秽，抛弃污秽的东西。度，法度、准则。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "j",
+      "sourceHash": "c3775a6cb0749d257b24b23f77c821d2ec2415a9dbfa134f301b155cde3347d8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q035",
+      "revision": 1,
+      "annotationId": "lisao-a035",
+      "noteId": "lisao-p4-k",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "乘骐骥以驰骋兮，来吾道夫先路！",
+      "target": {
+        "text": "道",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "lisao-a035-o4",
+          "text": "道理",
+          "explanation": "“道理”与本句语境不符。同“导”，引导。"
+        },
+        {
+          "id": "lisao-a035-o1",
+          "text": "引导",
+          "explanation": "同“导”，引导。"
+        },
+        {
+          "id": "lisao-a035-o2",
+          "text": "道路",
+          "explanation": "“道路”与本句语境不符。同“导”，引导。"
+        },
+        {
+          "id": "lisao-a035-o3",
+          "text": "说话",
+          "explanation": "“说话”与本句语境不符。同“导”，引导。"
+        }
+      ],
+      "correctOptionId": "lisao-a035-o1",
+      "explanation": "同“导”，引导。",
+      "definition": "同“导”，引导。",
+      "sourceNoteTerm": "来吾道夫先路",
+      "sourceNoteDefinition": "我愿为前驱。道，同“导”，引导。先路，前驱。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "k",
+      "sourceHash": "3ad827a959c92c94f8b9874ebc77e53894436626ebd70d9150e81db29a67de04",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q036",
+      "revision": 1,
+      "annotationId": "lisao-a036",
+      "noteId": "lisao-p4-k",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "乘骐骥以驰骋兮，来吾道夫先路！",
+      "target": {
+        "text": "先路",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "lisao-a036-o1",
+          "text": "前驱",
+          "explanation": "前驱。"
+        },
+        {
+          "id": "lisao-a036-o2",
+          "text": "先前的道路",
+          "explanation": "“先前的道路”与本句语境不符。前驱。"
+        },
+        {
+          "id": "lisao-a036-o3",
+          "text": "前方的岔路",
+          "explanation": "“前方的岔路”与本句语境不符。前驱。"
+        },
+        {
+          "id": "lisao-a036-o4",
+          "text": "回程",
+          "explanation": "“回程”与本句语境不符。前驱。"
+        }
+      ],
+      "correctOptionId": "lisao-a036-o1",
+      "explanation": "前驱。",
+      "definition": "前驱。",
+      "sourceNoteTerm": "来吾道夫先路",
+      "sourceNoteDefinition": "我愿为前驱。道，同“导”，引导。先路，前驱。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "k",
+      "sourceHash": "c12bbecbea8917c87762e16628f2d0ef58a5e2945308f94d179997a4cd33f34f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q037",
+      "revision": 1,
+      "annotationId": "lisao-a037",
+      "noteId": "lisao-p4-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "…………长太息以掩涕兮，哀民生之多艰。",
+      "target": {
+        "text": "太息",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "lisao-a037-o2",
+          "text": "深呼吸",
+          "explanation": "“深呼吸”与本句语境不符。叹息。"
+        },
+        {
+          "id": "lisao-a037-o3",
+          "text": "停止",
+          "explanation": "“停止”与本句语境不符。叹息。"
+        },
+        {
+          "id": "lisao-a037-o4",
+          "text": "休息",
+          "explanation": "“休息”与本句语境不符。叹息。"
+        },
+        {
+          "id": "lisao-a037-o1",
+          "text": "叹息",
+          "explanation": "叹息。"
+        }
+      ],
+      "correctOptionId": "lisao-a037-o1",
+      "explanation": "叹息。",
+      "definition": "叹息。",
+      "sourceNoteTerm": "太息",
+      "sourceNoteDefinition": "叹息。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "l",
+      "sourceHash": "c25e4f82883328e651731f31b5821c1bd9764d2547f1782860e46a2caceeaa5b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q038",
+      "revision": 1,
+      "annotationId": "lisao-a038",
+      "noteId": "lisao-p4-m",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "…………长太息以掩涕兮，哀民生之多艰。",
+      "target": {
+        "text": "掩涕",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "lisao-a038-o3",
+          "text": "遮住眼睛远望",
+          "explanation": "“遮住眼睛远望”与本句语境不符。掩面而泣。"
+        },
+        {
+          "id": "lisao-a038-o4",
+          "text": "忍住泪水",
+          "explanation": "“忍住泪水”与本句语境不符。掩面而泣。"
+        },
+        {
+          "id": "lisao-a038-o1",
+          "text": "掩面而泣",
+          "explanation": "掩面而泣。"
+        },
+        {
+          "id": "lisao-a038-o2",
+          "text": "擦去汗水",
+          "explanation": "“擦去汗水”与本句语境不符。掩面而泣。"
+        }
+      ],
+      "correctOptionId": "lisao-a038-o1",
+      "explanation": "掩面而泣。",
+      "definition": "掩面而泣。",
+      "sourceNoteTerm": "掩涕",
+      "sourceNoteDefinition": "掩面而泣。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "m",
+      "sourceHash": "78256f26bd67b03b4bd55c8bb80d5b6c8e82da09bce9e8ea18dc33742e35ee6f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q039",
+      "revision": 1,
+      "annotationId": "lisao-a039",
+      "noteId": "lisao-p4-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "…………长太息以掩涕兮，哀民生之多艰。",
+      "target": {
+        "text": "民生",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "lisao-a039-o4",
+          "text": "民众的习俗",
+          "explanation": "“民众的习俗”与本句语境不符。人生。"
+        },
+        {
+          "id": "lisao-a039-o1",
+          "text": "人生",
+          "explanation": "人生。"
+        },
+        {
+          "id": "lisao-a039-o2",
+          "text": "百姓的生计",
+          "explanation": "“百姓的生计”与本句语境不符。人生。"
+        },
+        {
+          "id": "lisao-a039-o3",
+          "text": "人的出生",
+          "explanation": "“人的出生”与本句语境不符。人生。"
+        }
+      ],
+      "correctOptionId": "lisao-a039-o1",
+      "explanation": "人生。",
+      "definition": "人生。",
+      "sourceNoteTerm": "民生",
+      "sourceNoteDefinition": "人生。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "n",
+      "sourceHash": "f5d336103adb77db2525f82471baffc98fc27ccf9f676e45276f7826eaa1acc9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q040",
+      "revision": 1,
+      "annotationId": "lisao-a040",
+      "noteId": "lisao-p4-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "余虽好修姱以鞿羁兮，謇朝谇而夕替。",
+      "target": {
+        "text": "好",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "lisao-a040-o1",
+          "text": "爱慕、崇尚",
+          "explanation": "爱慕、崇尚。"
+        },
+        {
+          "id": "lisao-a040-o2",
+          "text": "友好",
+          "explanation": "“友好”与本句语境不符。爱慕、崇尚。"
+        },
+        {
+          "id": "lisao-a040-o3",
+          "text": "相貌好",
+          "explanation": "“相貌好”与本句语境不符。爱慕、崇尚。"
+        },
+        {
+          "id": "lisao-a040-o4",
+          "text": "容易",
+          "explanation": "“容易”与本句语境不符。爱慕、崇尚。"
+        }
+      ],
+      "correctOptionId": "lisao-a040-o1",
+      "explanation": "爱慕、崇尚。",
+      "definition": "爱慕、崇尚。",
+      "sourceNoteTerm": "余虽好修姱以鞿羁兮，謇朝谇而夕替",
+      "sourceNoteDefinition": "我虽然崇尚美德而约束自己，（可）早上进谏晚上即遭贬黜。好，爱慕、崇尚。修姱，美好。鞿羁，喻指束缚、约束。鞿，马缰绳。羁，马络头。謇，楚地方言，助词，无实义。谇，谏诤。替，废弃。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "o",
+      "sourceHash": "3d4baa6170de22a0a6df8f5fb82737f6dd0d39513a1a07c5a95ef4e23d360871",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q041",
+      "revision": 1,
+      "annotationId": "lisao-a041",
+      "noteId": "lisao-p4-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "余虽好修姱以鞿羁兮，謇朝谇而夕替。",
+      "target": {
+        "text": "修姱",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "lisao-a041-o2",
+          "text": "修长",
+          "explanation": "“修长”与本句语境不符。美好。"
+        },
+        {
+          "id": "lisao-a041-o3",
+          "text": "修饰",
+          "explanation": "“修饰”与本句语境不符。美好。"
+        },
+        {
+          "id": "lisao-a041-o4",
+          "text": "整治",
+          "explanation": "“整治”与本句语境不符。美好。"
+        },
+        {
+          "id": "lisao-a041-o1",
+          "text": "美好",
+          "explanation": "美好。"
+        }
+      ],
+      "correctOptionId": "lisao-a041-o1",
+      "explanation": "美好。",
+      "definition": "美好。",
+      "sourceNoteTerm": "余虽好修姱以鞿羁兮，謇朝谇而夕替",
+      "sourceNoteDefinition": "我虽然崇尚美德而约束自己，（可）早上进谏晚上即遭贬黜。好，爱慕、崇尚。修姱，美好。鞿羁，喻指束缚、约束。鞿，马缰绳。羁，马络头。謇，楚地方言，助词，无实义。谇，谏诤。替，废弃。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "o",
+      "sourceHash": "4294e107b59181083a7683a20bfd696829dbedb433070fd33cac55c5ddbc8451",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q042",
+      "revision": 1,
+      "annotationId": "lisao-a042",
+      "noteId": "lisao-p4-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "余虽好修姱以鞿羁兮，謇朝谇而夕替。",
+      "target": {
+        "text": "鞿",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "lisao-a042-o3",
+          "text": "马鬃毛",
+          "explanation": "“马鬃毛”与本句语境不符。此处的“鞿”是缰绳，与马络头“羁”合起来比喻约束。"
+        },
+        {
+          "id": "lisao-a042-o4",
+          "text": "马鞍垫",
+          "explanation": "“马鞍垫”与本句语境不符。此处的“鞿”是缰绳，与马络头“羁”合起来比喻约束。"
+        },
+        {
+          "id": "lisao-a042-o1",
+          "text": "马缰绳",
+          "explanation": "此处的“鞿”是缰绳，与马络头“羁”合起来比喻约束。"
+        },
+        {
+          "id": "lisao-a042-o2",
+          "text": "马蹄铁",
+          "explanation": "“马蹄铁”与本句语境不符。此处的“鞿”是缰绳，与马络头“羁”合起来比喻约束。"
+        }
+      ],
+      "correctOptionId": "lisao-a042-o1",
+      "explanation": "此处的“鞿”是缰绳，与马络头“羁”合起来比喻约束。",
+      "definition": "马缰绳。",
+      "sourceNoteTerm": "余虽好修姱以鞿羁兮，謇朝谇而夕替",
+      "sourceNoteDefinition": "我虽然崇尚美德而约束自己，（可）早上进谏晚上即遭贬黜。好，爱慕、崇尚。修姱，美好。鞿羁，喻指束缚、约束。鞿，马缰绳。羁，马络头。謇，楚地方言，助词，无实义。谇，谏诤。替，废弃。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "o",
+      "sourceHash": "7d07b7f212232065082c4121fe8effd278c24c2c45b46100935370c89d57c415",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q043",
+      "revision": 1,
+      "annotationId": "lisao-a043",
+      "noteId": "lisao-p4-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "余虽好修姱以鞿羁兮，謇朝谇而夕替。",
+      "target": {
+        "text": "羁",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "lisao-a043-o4",
+          "text": "马蹄",
+          "explanation": "“马蹄”与本句语境不符。马络头。"
+        },
+        {
+          "id": "lisao-a043-o1",
+          "text": "马络头",
+          "explanation": "马络头。"
+        },
+        {
+          "id": "lisao-a043-o2",
+          "text": "马缰绳",
+          "explanation": "“马缰绳”与本句语境不符。马络头。"
+        },
+        {
+          "id": "lisao-a043-o3",
+          "text": "马鞍",
+          "explanation": "“马鞍”与本句语境不符。马络头。"
+        }
+      ],
+      "correctOptionId": "lisao-a043-o1",
+      "explanation": "马络头。",
+      "definition": "马络头。",
+      "sourceNoteTerm": "余虽好修姱以鞿羁兮，謇朝谇而夕替",
+      "sourceNoteDefinition": "我虽然崇尚美德而约束自己，（可）早上进谏晚上即遭贬黜。好，爱慕、崇尚。修姱，美好。鞿羁，喻指束缚、约束。鞿，马缰绳。羁，马络头。謇，楚地方言，助词，无实义。谇，谏诤。替，废弃。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "o",
+      "sourceHash": "12ba4b3b6fbf74fdc1a93fea120bd0b2baf664507db6e6625e778d1c48a85d3c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q044",
+      "revision": 1,
+      "annotationId": "lisao-a044",
+      "noteId": "lisao-p4-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "余虽好修姱以鞿羁兮，謇朝谇而夕替。",
+      "target": {
+        "text": "謇",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "lisao-a044-o1",
+          "text": "楚语助词，无实义",
+          "explanation": "楚地方言，助词，无实义。"
+        },
+        {
+          "id": "lisao-a044-o2",
+          "text": "直言进谏",
+          "explanation": "“直言进谏”与本句语境不符。楚地方言，助词，无实义。"
+        },
+        {
+          "id": "lisao-a044-o3",
+          "text": "口吃",
+          "explanation": "“口吃”与本句语境不符。楚地方言，助词，无实义。"
+        },
+        {
+          "id": "lisao-a044-o4",
+          "text": "忠直",
+          "explanation": "“忠直”与本句语境不符。楚地方言，助词，无实义。"
+        }
+      ],
+      "correctOptionId": "lisao-a044-o1",
+      "explanation": "楚地方言，助词，无实义。",
+      "definition": "楚地方言，助词，无实义。",
+      "sourceNoteTerm": "余虽好修姱以鞿羁兮，謇朝谇而夕替",
+      "sourceNoteDefinition": "我虽然崇尚美德而约束自己，（可）早上进谏晚上即遭贬黜。好，爱慕、崇尚。修姱，美好。鞿羁，喻指束缚、约束。鞿，马缰绳。羁，马络头。謇，楚地方言，助词，无实义。谇，谏诤。替，废弃。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "o",
+      "sourceHash": "d39d3b9cc52f29ff6eab4d072d5a8f05244bfb5aae0a97a1017ba50b2472a86c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q045",
+      "revision": 1,
+      "annotationId": "lisao-a045",
+      "noteId": "lisao-p4-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "余虽好修姱以鞿羁兮，謇朝谇而夕替。",
+      "target": {
+        "text": "谇",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "lisao-a045-o2",
+          "text": "诬告",
+          "explanation": "“诬告”与本句语境不符。“朝谇而夕替”说因为早上进谏，晚上就遭贬黜。"
+        },
+        {
+          "id": "lisao-a045-o3",
+          "text": "辞官",
+          "explanation": "“辞官”与本句语境不符。“朝谇而夕替”说因为早上进谏，晚上就遭贬黜。"
+        },
+        {
+          "id": "lisao-a045-o4",
+          "text": "祝祷",
+          "explanation": "“祝祷”与本句语境不符。“朝谇而夕替”说因为早上进谏，晚上就遭贬黜。"
+        },
+        {
+          "id": "lisao-a045-o1",
+          "text": "谏诤",
+          "explanation": "“朝谇而夕替”说因为早上进谏，晚上就遭贬黜。"
+        }
+      ],
+      "correctOptionId": "lisao-a045-o1",
+      "explanation": "“朝谇而夕替”说因为早上进谏，晚上就遭贬黜。",
+      "definition": "谏诤。",
+      "sourceNoteTerm": "余虽好修姱以鞿羁兮，謇朝谇而夕替",
+      "sourceNoteDefinition": "我虽然崇尚美德而约束自己，（可）早上进谏晚上即遭贬黜。好，爱慕、崇尚。修姱，美好。鞿羁，喻指束缚、约束。鞿，马缰绳。羁，马络头。謇，楚地方言，助词，无实义。谇，谏诤。替，废弃。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "o",
+      "sourceHash": "d03166aba75fc925871a4402238ac791e2f5c30d498ecd3533bc7b4ca25ccc1a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q046",
+      "revision": 1,
+      "annotationId": "lisao-a046",
+      "noteId": "lisao-p4-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "余虽好修姱以鞿羁兮，謇朝谇而夕替。",
+      "target": {
+        "text": "替",
+        "start": 15,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "lisao-a046-o3",
+          "text": "衰退",
+          "explanation": "“衰退”与本句语境不符。废弃。"
+        },
+        {
+          "id": "lisao-a046-o4",
+          "text": "休息",
+          "explanation": "“休息”与本句语境不符。废弃。"
+        },
+        {
+          "id": "lisao-a046-o1",
+          "text": "废弃",
+          "explanation": "废弃。"
+        },
+        {
+          "id": "lisao-a046-o2",
+          "text": "代替",
+          "explanation": "“代替”与本句语境不符。废弃。"
+        }
+      ],
+      "correctOptionId": "lisao-a046-o1",
+      "explanation": "废弃。",
+      "definition": "废弃。",
+      "sourceNoteTerm": "余虽好修姱以鞿羁兮，謇朝谇而夕替",
+      "sourceNoteDefinition": "我虽然崇尚美德而约束自己，（可）早上进谏晚上即遭贬黜。好，爱慕、崇尚。修姱，美好。鞿羁，喻指束缚、约束。鞿，马缰绳。羁，马络头。謇，楚地方言，助词，无实义。谇，谏诤。替，废弃。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "o",
+      "sourceHash": "9f48d2f2042218571b934712f32a343e5373556926163f998a757cd7b9ce1d82",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q047",
+      "revision": 1,
+      "annotationId": "lisao-a047",
+      "noteId": "lisao-p4-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "既替余以蕙纕兮，又申之以揽茝。",
+      "target": {
+        "text": "蕙",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "lisao-a047-o4",
+          "text": "菱角",
+          "explanation": "“菱角”与本句语境不符。一种香草，俗名佩兰。"
+        },
+        {
+          "id": "lisao-a047-o1",
+          "text": "佩兰",
+          "explanation": "一种香草，俗名佩兰。"
+        },
+        {
+          "id": "lisao-a047-o2",
+          "text": "白芷",
+          "explanation": "“白芷”与本句语境不符。一种香草，俗名佩兰。"
+        },
+        {
+          "id": "lisao-a047-o3",
+          "text": "木兰",
+          "explanation": "“木兰”与本句语境不符。一种香草，俗名佩兰。"
+        }
+      ],
+      "correctOptionId": "lisao-a047-o1",
+      "explanation": "一种香草，俗名佩兰。",
+      "definition": "一种香草，俗名佩兰。",
+      "sourceNoteTerm": "既替余以蕙纕兮，又申之以揽茝",
+      "sourceNoteDefinition": "既因为我用香蕙作佩带而贬黜我，又因为我采摘白芷为饰而给我加上罪名。蕙，一种香草，俗名佩兰。纕，佩带。申，重复、加上。茝，一种香草，即白芷。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "p",
+      "sourceHash": "b01cef6d3d310ee6eb751efd19edaafd1332eb40a86f2ce59e65750367910ee1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q048",
+      "revision": 1,
+      "annotationId": "lisao-a048",
+      "noteId": "lisao-p4-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "既替余以蕙纕兮，又申之以揽茝。",
+      "target": {
+        "text": "纕",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "lisao-a048-o1",
+          "text": "佩戴的带子",
+          "explanation": "佩带。"
+        },
+        {
+          "id": "lisao-a048-o2",
+          "text": "马缰绳",
+          "explanation": "“马缰绳”与本句语境不符。佩带。"
+        },
+        {
+          "id": "lisao-a048-o3",
+          "text": "草编的鞋",
+          "explanation": "“草编的鞋”与本句语境不符。佩带。"
+        },
+        {
+          "id": "lisao-a048-o4",
+          "text": "衣服的袖口",
+          "explanation": "“衣服的袖口”与本句语境不符。佩带。"
+        }
+      ],
+      "correctOptionId": "lisao-a048-o1",
+      "explanation": "佩带。",
+      "definition": "佩带。",
+      "sourceNoteTerm": "既替余以蕙纕兮，又申之以揽茝",
+      "sourceNoteDefinition": "既因为我用香蕙作佩带而贬黜我，又因为我采摘白芷为饰而给我加上罪名。蕙，一种香草，俗名佩兰。纕，佩带。申，重复、加上。茝，一种香草，即白芷。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "p",
+      "sourceHash": "69a1c38c36dbed3548a5e82cdcaca9a4d9909eec3d4a52b674b8c1a1d13d0fea",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q049",
+      "revision": 1,
+      "annotationId": "lisao-a049",
+      "noteId": "lisao-p4-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "既替余以蕙纕兮，又申之以揽茝。",
+      "target": {
+        "text": "申",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "lisao-a049-o2",
+          "text": "陈述",
+          "explanation": "“陈述”与本句语境不符。重复、加上。"
+        },
+        {
+          "id": "lisao-a049-o3",
+          "text": "请求",
+          "explanation": "“请求”与本句语境不符。重复、加上。"
+        },
+        {
+          "id": "lisao-a049-o4",
+          "text": "伸展",
+          "explanation": "“伸展”与本句语境不符。重复、加上。"
+        },
+        {
+          "id": "lisao-a049-o1",
+          "text": "重复、加上",
+          "explanation": "重复、加上。"
+        }
+      ],
+      "correctOptionId": "lisao-a049-o1",
+      "explanation": "重复、加上。",
+      "definition": "重复、加上。",
+      "sourceNoteTerm": "既替余以蕙纕兮，又申之以揽茝",
+      "sourceNoteDefinition": "既因为我用香蕙作佩带而贬黜我，又因为我采摘白芷为饰而给我加上罪名。蕙，一种香草，俗名佩兰。纕，佩带。申，重复、加上。茝，一种香草，即白芷。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "p",
+      "sourceHash": "bbd2dd16dba820102c14449b695550de42869d0c6f118e85364ff62a4313b3bb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q050",
+      "revision": 1,
+      "annotationId": "lisao-a050",
+      "noteId": "lisao-p4-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "既替余以蕙纕兮，又申之以揽茝。",
+      "target": {
+        "text": "茝",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "lisao-a050-o3",
+          "text": "芙蓉",
+          "explanation": "“芙蓉”与本句语境不符。一种香草，即白芷。"
+        },
+        {
+          "id": "lisao-a050-o4",
+          "text": "菱叶",
+          "explanation": "“菱叶”与本句语境不符。一种香草，即白芷。"
+        },
+        {
+          "id": "lisao-a050-o1",
+          "text": "白芷",
+          "explanation": "一种香草，即白芷。"
+        },
+        {
+          "id": "lisao-a050-o2",
+          "text": "佩兰",
+          "explanation": "“佩兰”与本句语境不符。一种香草，即白芷。"
+        }
+      ],
+      "correctOptionId": "lisao-a050-o1",
+      "explanation": "一种香草，即白芷。",
+      "definition": "一种香草，即白芷。",
+      "sourceNoteTerm": "既替余以蕙纕兮，又申之以揽茝",
+      "sourceNoteDefinition": "既因为我用香蕙作佩带而贬黜我，又因为我采摘白芷为饰而给我加上罪名。蕙，一种香草，俗名佩兰。纕，佩带。申，重复、加上。茝，一种香草，即白芷。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "p",
+      "sourceHash": "6d35c62d7ca8b7a5996d26cf4e6102b1c3b4236ca2af57f88ad83327a39e7da0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q051",
+      "revision": 1,
+      "annotationId": "lisao-a051",
+      "noteId": "lisao-p4-r",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "怨灵修之浩荡兮，终不察夫民心。",
+      "target": {
+        "text": "浩荡",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "lisao-a051-o4",
+          "text": "队伍浩大",
+          "explanation": "“队伍浩大”与本句语境不符。荒唐。"
+        },
+        {
+          "id": "lisao-a051-o1",
+          "text": "荒唐",
+          "explanation": "荒唐。"
+        },
+        {
+          "id": "lisao-a051-o2",
+          "text": "水势广大",
+          "explanation": "“水势广大”与本句语境不符。荒唐。"
+        },
+        {
+          "id": "lisao-a051-o3",
+          "text": "胸襟宽阔",
+          "explanation": "“胸襟宽阔”与本句语境不符。荒唐。"
+        }
+      ],
+      "correctOptionId": "lisao-a051-o1",
+      "explanation": "荒唐。",
+      "definition": "荒唐。",
+      "sourceNoteTerm": "浩荡",
+      "sourceNoteDefinition": "荒唐。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "r",
+      "sourceHash": "bf291d4ee23a4a4438ff4bd8d7071bf94b5a8d2e432f8f68855f7a5d44fb0f2e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q052",
+      "revision": 1,
+      "annotationId": "lisao-a052",
+      "noteId": "lisao-p4-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "怨灵修之浩荡兮，终不察夫民心。",
+      "target": {
+        "text": "民心",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "lisao-a052-o1",
+          "text": "屈原自己的心",
+          "explanation": "指屈原自己的心。一说指人心。"
+        },
+        {
+          "id": "lisao-a052-o2",
+          "text": "国君的旨意",
+          "explanation": "“国君的旨意”与本句语境不符。指屈原自己的心。一说指人心。"
+        },
+        {
+          "id": "lisao-a052-o3",
+          "text": "百姓的生计",
+          "explanation": "“百姓的生计”与本句语境不符。指屈原自己的心。一说指人心。"
+        },
+        {
+          "id": "lisao-a052-o4",
+          "text": "众女的想法",
+          "explanation": "“众女的想法”与本句语境不符。指屈原自己的心。一说指人心。"
+        }
+      ],
+      "correctOptionId": "lisao-a052-o1",
+      "explanation": "指屈原自己的心。一说指人心。",
+      "definition": "指屈原自己的心。一说指人心。",
+      "sourceNoteTerm": "民心",
+      "sourceNoteDefinition": "指屈原自己的心。一说指人心。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "s",
+      "sourceHash": "b6dd49e5006704ea565a8ae0222519731ae13085f52a0c42198104853f0d0839",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q053",
+      "revision": 1,
+      "annotationId": "lisao-a053",
+      "noteId": "lisao-p4-t",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "众女嫉余之蛾眉兮，谣诼谓余以善淫。",
+      "target": {
+        "text": "众女",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "lisao-a053-o2",
+          "text": "宫女",
+          "explanation": "“宫女”与本句语境不符。喻指小人。"
+        },
+        {
+          "id": "lisao-a053-o3",
+          "text": "贵族女子",
+          "explanation": "“贵族女子”与本句语境不符。喻指小人。"
+        },
+        {
+          "id": "lisao-a053-o4",
+          "text": "女神",
+          "explanation": "“女神”与本句语境不符。喻指小人。"
+        },
+        {
+          "id": "lisao-a053-o1",
+          "text": "小人",
+          "explanation": "喻指小人。"
+        }
+      ],
+      "correctOptionId": "lisao-a053-o1",
+      "explanation": "喻指小人。",
+      "definition": "喻指小人。",
+      "sourceNoteTerm": "众女嫉余之蛾眉兮，谣诼谓余以善淫",
+      "sourceNoteDefinition": "众多小人嫉妒我秀美的蛾眉，诽谤我好做淫邪之事。众女，喻指小人。蛾眉，喻指美好的品德。谣诼，毁谤。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "t",
+      "sourceHash": "39b50609ca0abdd9a5adf16fcd362afdce1fcf19a75e0b4b3370d3eaa39014c2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q054",
+      "revision": 1,
+      "annotationId": "lisao-a054",
+      "noteId": "lisao-p4-t",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "众女嫉余之蛾眉兮，谣诼谓余以善淫。",
+      "target": {
+        "text": "蛾眉",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "lisao-a054-o3",
+          "text": "纤细的眉毛",
+          "explanation": "“纤细的眉毛”与本句语境不符。喻指美好的品德。"
+        },
+        {
+          "id": "lisao-a054-o4",
+          "text": "受宠的地位",
+          "explanation": "“受宠的地位”与本句语境不符。喻指美好的品德。"
+        },
+        {
+          "id": "lisao-a054-o1",
+          "text": "美好品德",
+          "explanation": "喻指美好的品德。"
+        },
+        {
+          "id": "lisao-a054-o2",
+          "text": "美丽的容貌",
+          "explanation": "“美丽的容貌”与本句语境不符。喻指美好的品德。"
+        }
+      ],
+      "correctOptionId": "lisao-a054-o1",
+      "explanation": "喻指美好的品德。",
+      "definition": "喻指美好的品德。",
+      "sourceNoteTerm": "众女嫉余之蛾眉兮，谣诼谓余以善淫",
+      "sourceNoteDefinition": "众多小人嫉妒我秀美的蛾眉，诽谤我好做淫邪之事。众女，喻指小人。蛾眉，喻指美好的品德。谣诼，毁谤。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "t",
+      "sourceHash": "fea36257a8f0db710166384605b1984f5eefbfb19e813e4e5fac10f0003263fb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q055",
+      "revision": 1,
+      "annotationId": "lisao-a055",
+      "noteId": "lisao-p4-t",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "众女嫉余之蛾眉兮，谣诼谓余以善淫。",
+      "target": {
+        "text": "谣诼",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "lisao-a055-o4",
+          "text": "劝告",
+          "explanation": "“劝告”与本句语境不符。毁谤。"
+        },
+        {
+          "id": "lisao-a055-o1",
+          "text": "毁谤",
+          "explanation": "毁谤。"
+        },
+        {
+          "id": "lisao-a055-o2",
+          "text": "赞扬",
+          "explanation": "“赞扬”与本句语境不符。毁谤。"
+        },
+        {
+          "id": "lisao-a055-o3",
+          "text": "传唱",
+          "explanation": "“传唱”与本句语境不符。毁谤。"
+        }
+      ],
+      "correctOptionId": "lisao-a055-o1",
+      "explanation": "毁谤。",
+      "definition": "毁谤。",
+      "sourceNoteTerm": "众女嫉余之蛾眉兮，谣诼谓余以善淫",
+      "sourceNoteDefinition": "众多小人嫉妒我秀美的蛾眉，诽谤我好做淫邪之事。众女，喻指小人。蛾眉，喻指美好的品德。谣诼，毁谤。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "t",
+      "sourceHash": "d743ef77b8bb32347a11747bc38d8b1d83730cfe98f579ff0932bc5a33d7824f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q056",
+      "revision": 1,
+      "annotationId": "lisao-a056",
+      "noteId": "lisao-p4-u",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "固时俗之工巧兮，偭规矩而改错。",
+      "target": {
+        "text": "固",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "lisao-a056-o1",
+          "text": "本来",
+          "explanation": "本来。"
+        },
+        {
+          "id": "lisao-a056-o2",
+          "text": "坚固",
+          "explanation": "“坚固”与本句语境不符。本来。"
+        },
+        {
+          "id": "lisao-a056-o3",
+          "text": "坚持",
+          "explanation": "“坚持”与本句语境不符。本来。"
+        },
+        {
+          "id": "lisao-a056-o4",
+          "text": "一定",
+          "explanation": "“一定”与本句语境不符。本来。"
+        }
+      ],
+      "correctOptionId": "lisao-a056-o1",
+      "explanation": "本来。",
+      "definition": "本来。",
+      "sourceNoteTerm": "固时俗之工巧兮，偭规矩而改错",
+      "sourceNoteDefinition": "世俗本来是善于取巧的，违背规矩而任意改变正常的措施。固，本来。时俗，世俗。偭，违背。错，同“措”，举措。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "u",
+      "sourceHash": "4227d1b74d32400de0a117c239f5da04c7b079706a64e25112de4237ef51342c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q057",
+      "revision": 1,
+      "annotationId": "lisao-a057",
+      "noteId": "lisao-p4-u",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "固时俗之工巧兮，偭规矩而改错。",
+      "target": {
+        "text": "时俗",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "lisao-a057-o2",
+          "text": "季节习惯",
+          "explanation": "“季节习惯”与本句语境不符。世俗。"
+        },
+        {
+          "id": "lisao-a057-o3",
+          "text": "时势",
+          "explanation": "“时势”与本句语境不符。世俗。"
+        },
+        {
+          "id": "lisao-a057-o4",
+          "text": "风景",
+          "explanation": "“风景”与本句语境不符。世俗。"
+        },
+        {
+          "id": "lisao-a057-o1",
+          "text": "世俗",
+          "explanation": "世俗。"
+        }
+      ],
+      "correctOptionId": "lisao-a057-o1",
+      "explanation": "世俗。",
+      "definition": "世俗。",
+      "sourceNoteTerm": "固时俗之工巧兮，偭规矩而改错",
+      "sourceNoteDefinition": "世俗本来是善于取巧的，违背规矩而任意改变正常的措施。固，本来。时俗，世俗。偭，违背。错，同“措”，举措。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "u",
+      "sourceHash": "75c2dab771b93006d8d6d5453b21d1f82e96ecd21588eef0d4593ba7054fff9a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q058",
+      "revision": 1,
+      "annotationId": "lisao-a058",
+      "noteId": "lisao-p4-u",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "固时俗之工巧兮，偭规矩而改错。",
+      "target": {
+        "text": "偭",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "lisao-a058-o3",
+          "text": "遵循",
+          "explanation": "“遵循”与本句语境不符。违背。"
+        },
+        {
+          "id": "lisao-a058-o4",
+          "text": "仰慕",
+          "explanation": "“仰慕”与本句语境不符。违背。"
+        },
+        {
+          "id": "lisao-a058-o1",
+          "text": "违背",
+          "explanation": "违背。"
+        },
+        {
+          "id": "lisao-a058-o2",
+          "text": "面对",
+          "explanation": "“面对”与本句语境不符。违背。"
+        }
+      ],
+      "correctOptionId": "lisao-a058-o1",
+      "explanation": "违背。",
+      "definition": "违背。",
+      "sourceNoteTerm": "固时俗之工巧兮，偭规矩而改错",
+      "sourceNoteDefinition": "世俗本来是善于取巧的，违背规矩而任意改变正常的措施。固，本来。时俗，世俗。偭，违背。错，同“措”，举措。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "u",
+      "sourceHash": "0c9950b46d0248ec1519aac6a452ed64bc0caf27ff38ead4e90f4a2ffcb9cdf1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q059",
+      "revision": 1,
+      "annotationId": "lisao-a059",
+      "noteId": "lisao-p4-u",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "固时俗之工巧兮，偭规矩而改错。",
+      "target": {
+        "text": "错",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "lisao-a059-o4",
+          "text": "放弃",
+          "explanation": "“放弃”与本句语境不符。同“措”，举措。"
+        },
+        {
+          "id": "lisao-a059-o1",
+          "text": "举措",
+          "explanation": "同“措”，举措。"
+        },
+        {
+          "id": "lisao-a059-o2",
+          "text": "过错",
+          "explanation": "“过错”与本句语境不符。同“措”，举措。"
+        },
+        {
+          "id": "lisao-a059-o3",
+          "text": "交错",
+          "explanation": "“交错”与本句语境不符。同“措”，举措。"
+        }
+      ],
+      "correctOptionId": "lisao-a059-o1",
+      "explanation": "同“措”，举措。",
+      "definition": "同“措”，举措。",
+      "sourceNoteTerm": "固时俗之工巧兮，偭规矩而改错",
+      "sourceNoteDefinition": "世俗本来是善于取巧的，违背规矩而任意改变正常的措施。固，本来。时俗，世俗。偭，违背。错，同“措”，举措。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "u",
+      "sourceHash": "ce1ae2d0e4cbbce0724ceb6d4a4ee4186b00a83df847da13f01ce8cfa169fbdd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q060",
+      "revision": 1,
+      "annotationId": "lisao-a060",
+      "noteId": "lisao-p5-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "背绳墨以追曲兮，竞周容以为度。",
+      "target": {
+        "text": "绳墨",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "lisao-a060-o1",
+          "text": "准绳、准则",
+          "explanation": "木匠画直线用的工具，喻指准绳、准则。"
+        },
+        {
+          "id": "lisao-a060-o2",
+          "text": "木材的纹理",
+          "explanation": "“木材的纹理”与本句语境不符。木匠画直线用的工具，喻指准绳、准则。"
+        },
+        {
+          "id": "lisao-a060-o3",
+          "text": "写字的笔墨",
+          "explanation": "“写字的笔墨”与本句语境不符。木匠画直线用的工具，喻指准绳、准则。"
+        },
+        {
+          "id": "lisao-a060-o4",
+          "text": "编织的绳索",
+          "explanation": "“编织的绳索”与本句语境不符。木匠画直线用的工具，喻指准绳、准则。"
+        }
+      ],
+      "correctOptionId": "lisao-a060-o1",
+      "explanation": "木匠画直线用的工具，喻指准绳、准则。",
+      "definition": "木匠画直线用的工具，喻指准绳、准则。",
+      "sourceNoteTerm": "背绳墨以追曲兮，竞周容以为度",
+      "sourceNoteDefinition": "违背准绳而追随邪曲，竞相把迎合讨好奉作法度。绳墨，木匠画直线用的工具，喻指准绳、准则。追曲，追随邪佞。周容，迎合讨好。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "a",
+      "sourceHash": "dd1fb9d909b11603c4e670a7c5cd54450bfc544d0bfb2747681d53ec0c6dbe1c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q061",
+      "revision": 1,
+      "annotationId": "lisao-a061",
+      "noteId": "lisao-p5-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "背绳墨以追曲兮，竞周容以为度。",
+      "target": {
+        "text": "追曲",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "lisao-a061-o2",
+          "text": "追求曲折",
+          "explanation": "“追求曲折”与本句语境不符。追随邪佞。"
+        },
+        {
+          "id": "lisao-a061-o3",
+          "text": "谱写乐曲",
+          "explanation": "“谱写乐曲”与本句语境不符。追随邪佞。"
+        },
+        {
+          "id": "lisao-a061-o4",
+          "text": "追查隐情",
+          "explanation": "“追查隐情”与本句语境不符。追随邪佞。"
+        },
+        {
+          "id": "lisao-a061-o1",
+          "text": "追随邪佞",
+          "explanation": "追随邪佞。"
+        }
+      ],
+      "correctOptionId": "lisao-a061-o1",
+      "explanation": "追随邪佞。",
+      "definition": "追随邪佞。",
+      "sourceNoteTerm": "背绳墨以追曲兮，竞周容以为度",
+      "sourceNoteDefinition": "违背准绳而追随邪曲，竞相把迎合讨好奉作法度。绳墨，木匠画直线用的工具，喻指准绳、准则。追曲，追随邪佞。周容，迎合讨好。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "a",
+      "sourceHash": "3887d88b00d41d3f3e1f87087d7b5d6a7ea8f83323645d7e6fabe4210dbe6956",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q062",
+      "revision": 1,
+      "annotationId": "lisao-a062",
+      "noteId": "lisao-p5-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "背绳墨以追曲兮，竞周容以为度。",
+      "target": {
+        "text": "周容",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "lisao-a062-o3",
+          "text": "周密谋划",
+          "explanation": "“周密谋划”与本句语境不符。迎合讨好。"
+        },
+        {
+          "id": "lisao-a062-o4",
+          "text": "容貌端正",
+          "explanation": "“容貌端正”与本句语境不符。迎合讨好。"
+        },
+        {
+          "id": "lisao-a062-o1",
+          "text": "迎合讨好",
+          "explanation": "迎合讨好。"
+        },
+        {
+          "id": "lisao-a062-o2",
+          "text": "宽容待人",
+          "explanation": "“宽容待人”与本句语境不符。迎合讨好。"
+        }
+      ],
+      "correctOptionId": "lisao-a062-o1",
+      "explanation": "迎合讨好。",
+      "definition": "迎合讨好。",
+      "sourceNoteTerm": "背绳墨以追曲兮，竞周容以为度",
+      "sourceNoteDefinition": "违背准绳而追随邪曲，竞相把迎合讨好奉作法度。绳墨，木匠画直线用的工具，喻指准绳、准则。追曲，追随邪佞。周容，迎合讨好。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "a",
+      "sourceHash": "081fc281e63c809ddcc6b591d823b56272e2b1ce27983033f0832bcce00ab090",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q063",
+      "revision": 1,
+      "annotationId": "lisao-a063",
+      "noteId": "lisao-p5-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "忳郁邑余侘傺兮，吾独穷困乎此时也。",
+      "target": {
+        "text": "侘傺",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "lisao-a063-o4",
+          "text": "得意的样子",
+          "explanation": "“得意的样子”与本句语境不符。失意的样子。"
+        },
+        {
+          "id": "lisao-a063-o1",
+          "text": "失意的样子",
+          "explanation": "失意的样子。"
+        },
+        {
+          "id": "lisao-a063-o2",
+          "text": "骄傲的样子",
+          "explanation": "“骄傲的样子”与本句语境不符。失意的样子。"
+        },
+        {
+          "id": "lisao-a063-o3",
+          "text": "安闲的样子",
+          "explanation": "“安闲的样子”与本句语境不符。失意的样子。"
+        }
+      ],
+      "correctOptionId": "lisao-a063-o1",
+      "explanation": "失意的样子。",
+      "definition": "失意的样子。",
+      "sourceNoteTerm": "忳郁邑余侘傺兮，吾独穷困乎此时也",
+      "sourceNoteDefinition": "忧愁烦闷而又失意，独有我在此时走投无路。忳郁邑，强调忧闷之深切。忳、郁邑，都是“忧愁烦闷”的意思。侘傺，失意的样子。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "b",
+      "sourceHash": "73e84d62bae09d39aa24d8434dacdd4790d50fab73d8cbef131c1b3654c4540a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q064",
+      "revision": 1,
+      "annotationId": "lisao-a064",
+      "noteId": "lisao-p5-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "忳郁邑余侘傺兮，吾独穷困乎此时也。",
+      "target": {
+        "text": "忳",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "lisao-a064-o1",
+          "text": "忧愁烦闷",
+          "explanation": "都是“忧愁烦闷”的意思。"
+        },
+        {
+          "id": "lisao-a064-o2",
+          "text": "敦厚诚恳",
+          "explanation": "“敦厚诚恳”与本句语境不符。都是“忧愁烦闷”的意思。"
+        },
+        {
+          "id": "lisao-a064-o3",
+          "text": "急躁易怒",
+          "explanation": "“急躁易怒”与本句语境不符。都是“忧愁烦闷”的意思。"
+        },
+        {
+          "id": "lisao-a064-o4",
+          "text": "疲倦困乏",
+          "explanation": "“疲倦困乏”与本句语境不符。都是“忧愁烦闷”的意思。"
+        }
+      ],
+      "correctOptionId": "lisao-a064-o1",
+      "explanation": "都是“忧愁烦闷”的意思。",
+      "definition": "都是“忧愁烦闷”的意思。",
+      "sourceNoteTerm": "忳郁邑余侘傺兮，吾独穷困乎此时也",
+      "sourceNoteDefinition": "忧愁烦闷而又失意，独有我在此时走投无路。忳郁邑，强调忧闷之深切。忳、郁邑，都是“忧愁烦闷”的意思。侘傺，失意的样子。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "b",
+      "sourceHash": "62defebd0ec36839af1d4508637824613f83aae15186476f006be9e10aa27434",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q065",
+      "revision": 1,
+      "annotationId": "lisao-a065",
+      "noteId": "lisao-p5-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "忳郁邑余侘傺兮，吾独穷困乎此时也。",
+      "target": {
+        "text": "郁邑",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "lisao-a065-o2",
+          "text": "城邑繁华",
+          "explanation": "“城邑繁华”与本句语境不符。都是“忧愁烦闷”的意思。"
+        },
+        {
+          "id": "lisao-a065-o3",
+          "text": "香气浓郁",
+          "explanation": "“香气浓郁”与本句语境不符。都是“忧愁烦闷”的意思。"
+        },
+        {
+          "id": "lisao-a065-o4",
+          "text": "意志坚定",
+          "explanation": "“意志坚定”与本句语境不符。都是“忧愁烦闷”的意思。"
+        },
+        {
+          "id": "lisao-a065-o1",
+          "text": "忧愁烦闷",
+          "explanation": "都是“忧愁烦闷”的意思。"
+        }
+      ],
+      "correctOptionId": "lisao-a065-o1",
+      "explanation": "都是“忧愁烦闷”的意思。",
+      "definition": "都是“忧愁烦闷”的意思。",
+      "sourceNoteTerm": "忳郁邑余侘傺兮，吾独穷困乎此时也",
+      "sourceNoteDefinition": "忧愁烦闷而又失意，独有我在此时走投无路。忳郁邑，强调忧闷之深切。忳、郁邑，都是“忧愁烦闷”的意思。侘傺，失意的样子。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "b",
+      "sourceHash": "f4ea1d1a12fd8c62e22e849a0bb10d64ca2050ea925f59b07d871be2dd4c76db",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q066",
+      "revision": 1,
+      "annotationId": "lisao-a066",
+      "noteId": "lisao-p5-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "宁溘死以流亡兮，余不忍为此态也！",
+      "target": {
+        "text": "溘",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "lisao-a066-o3",
+          "text": "长久",
+          "explanation": "“长久”与本句语境不符。突然。"
+        },
+        {
+          "id": "lisao-a066-o4",
+          "text": "终究",
+          "explanation": "“终究”与本句语境不符。突然。"
+        },
+        {
+          "id": "lisao-a066-o1",
+          "text": "突然",
+          "explanation": "突然。"
+        },
+        {
+          "id": "lisao-a066-o2",
+          "text": "渐渐",
+          "explanation": "“渐渐”与本句语境不符。突然。"
+        }
+      ],
+      "correctOptionId": "lisao-a066-o1",
+      "explanation": "突然。",
+      "definition": "突然。",
+      "sourceNoteTerm": "溘",
+      "sourceNoteDefinition": "突然。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "c",
+      "sourceHash": "fbc22a064b29a38c6c5376074dcc44db8648d2a0c055d32d4e78787419fe052d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q067",
+      "revision": 1,
+      "annotationId": "lisao-a067",
+      "noteId": "lisao-p5-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "宁溘死以流亡兮，余不忍为此态也！",
+      "target": {
+        "text": "流亡",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "lisao-a067-o4",
+          "text": "顺河远航",
+          "explanation": "“顺河远航”不符合此处语境。与“溘死”相接，写宁愿死而随水而去。"
+        },
+        {
+          "id": "lisao-a067-o1",
+          "text": "随流水消逝",
+          "explanation": "与“溘死”相接，写宁愿死而随水而去。"
+        },
+        {
+          "id": "lisao-a067-o2",
+          "text": "出国避难",
+          "explanation": "“出国避难”不符合此处语境。与“溘死”相接，写宁愿死而随水而去。"
+        },
+        {
+          "id": "lisao-a067-o3",
+          "text": "因洪水迁居",
+          "explanation": "“因洪水迁居”不符合此处语境。与“溘死”相接，写宁愿死而随水而去。"
+        }
+      ],
+      "correctOptionId": "lisao-a067-o1",
+      "explanation": "与“溘死”相接，写宁愿死而随水而去。",
+      "definition": "随流水消逝。",
+      "sourceNoteTerm": "流亡",
+      "sourceNoteDefinition": "随流水消逝。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "d",
+      "sourceHash": "0ed859b1cf44daa37ff88c6a5038bb622c046d98306c80b95c5b732095b21f41",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页（PDF第10页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q068",
+      "revision": 1,
+      "annotationId": "lisao-a068",
+      "noteId": "lisao-p5-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "宁溘死以流亡兮，余不忍为此态也！",
+      "target": {
+        "text": "此态",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "lisao-a068-o1",
+          "text": "迎合讨好他人的丑态",
+          "explanation": "指迎合讨好他人的丑态。"
+        },
+        {
+          "id": "lisao-a068-o2",
+          "text": "坚持自己原则的行为",
+          "explanation": "“坚持自己原则的行为”与本句语境不符。指迎合讨好他人的丑态。"
+        },
+        {
+          "id": "lisao-a068-o3",
+          "text": "忧愁烦闷的神情",
+          "explanation": "“忧愁烦闷的神情”与本句语境不符。指迎合讨好他人的丑态。"
+        },
+        {
+          "id": "lisao-a068-o4",
+          "text": "身姿修长的样子",
+          "explanation": "“身姿修长的样子”与本句语境不符。指迎合讨好他人的丑态。"
+        }
+      ],
+      "correctOptionId": "lisao-a068-o1",
+      "explanation": "指迎合讨好他人的丑态。",
+      "definition": "指迎合讨好他人的丑态。",
+      "sourceNoteTerm": "此态",
+      "sourceNoteDefinition": "指迎合讨好他人的丑态。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "e",
+      "sourceHash": "150e9b205d39803cb472b6656824833639cfe4c5ff53de317d9ab56b2090debc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q069",
+      "revision": 1,
+      "annotationId": "lisao-a069",
+      "noteId": "lisao-p5-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "鸷鸟之不群兮，自前世而固然。",
+      "target": {
+        "text": "鸷鸟",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "lisao-a069-o2",
+          "text": "成群的燕雀",
+          "explanation": "“成群的燕雀”与本句语境不符。凶猛的鸟，指鹰、雕等。"
+        },
+        {
+          "id": "lisao-a069-o3",
+          "text": "传说中的神鸟",
+          "explanation": "“传说中的神鸟”与本句语境不符。凶猛的鸟，指鹰、雕等。"
+        },
+        {
+          "id": "lisao-a069-o4",
+          "text": "家养的飞禽",
+          "explanation": "“家养的飞禽”与本句语境不符。凶猛的鸟，指鹰、雕等。"
+        },
+        {
+          "id": "lisao-a069-o1",
+          "text": "鹰雕等猛禽",
+          "explanation": "凶猛的鸟，指鹰、雕等。"
+        }
+      ],
+      "correctOptionId": "lisao-a069-o1",
+      "explanation": "凶猛的鸟，指鹰、雕等。",
+      "definition": "凶猛的鸟，指鹰、雕等。",
+      "sourceNoteTerm": "鸷鸟之不群",
+      "sourceNoteDefinition": "猛禽不与凡鸟同群。鸷鸟，凶猛的鸟，指鹰、雕等。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "f",
+      "sourceHash": "e7077e680f1e8e1113fb5f68ba7da6efe8a2d89ce9891cd8325f8d51deae5640",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q070",
+      "revision": 1,
+      "annotationId": "lisao-a070",
+      "noteId": "lisao-p5-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "何方圜之能周兮，夫孰异道而相安？",
+      "target": {
+        "text": "圜",
+        "start": 2,
+        "end": 3
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "lisao-a070-o3",
+          "text": "环",
+          "explanation": "“环”与本句语境不符。同“圆”。"
+        },
+        {
+          "id": "lisao-a070-o4",
+          "text": "园",
+          "explanation": "“园”与本句语境不符。同“圆”。"
+        },
+        {
+          "id": "lisao-a070-o1",
+          "text": "圆",
+          "explanation": "同“圆”。"
+        },
+        {
+          "id": "lisao-a070-o2",
+          "text": "原",
+          "explanation": "“原”与本句语境不符。同“圆”。"
+        }
+      ],
+      "correctOptionId": "lisao-a070-o1",
+      "explanation": "同“圆”。",
+      "definition": "同“圆”。",
+      "sourceNoteTerm": "何方圜之能周兮，夫孰异道而相安",
+      "sourceNoteDefinition": "哪有方枘（ruì）和圆凿能够相合，哪有道不同却能够相互安处的？方圜，方枘（榫头）和圆凿（榫眼）。圜，同“圆”。周，合。孰，何、怎么。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "g",
+      "sourceHash": "237b02af5ffddcec90638cac3976a1b2850660eb39c87ac79228216d2bd5b426",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q071",
+      "revision": 1,
+      "annotationId": "lisao-a071",
+      "noteId": "lisao-p5-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "何方圜之能周兮，夫孰异道而相安？",
+      "target": {
+        "text": "周",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "lisao-a071-o4",
+          "text": "环绕",
+          "explanation": "“环绕”与本句语境不符。合。"
+        },
+        {
+          "id": "lisao-a071-o1",
+          "text": "合",
+          "explanation": "合。"
+        },
+        {
+          "id": "lisao-a071-o2",
+          "text": "周围",
+          "explanation": "“周围”与本句语境不符。合。"
+        },
+        {
+          "id": "lisao-a071-o3",
+          "text": "完备",
+          "explanation": "“完备”与本句语境不符。合。"
+        }
+      ],
+      "correctOptionId": "lisao-a071-o1",
+      "explanation": "合。",
+      "definition": "合。",
+      "sourceNoteTerm": "何方圜之能周兮，夫孰异道而相安",
+      "sourceNoteDefinition": "哪有方枘（ruì）和圆凿能够相合，哪有道不同却能够相互安处的？方圜，方枘（榫头）和圆凿（榫眼）。圜，同“圆”。周，合。孰，何、怎么。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "g",
+      "sourceHash": "6be8f9c08cf22a9a58437631db45245aa93b1b7adb21fdce43c23edd242fa2fa",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q072",
+      "revision": 1,
+      "annotationId": "lisao-a072",
+      "noteId": "lisao-p5-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "何方圜之能周兮，夫孰异道而相安？",
+      "target": {
+        "text": "孰",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "lisao-a072-o1",
+          "text": "何、怎么",
+          "explanation": "何、怎么。"
+        },
+        {
+          "id": "lisao-a072-o2",
+          "text": "谁人",
+          "explanation": "“谁人”与本句语境不符。何、怎么。"
+        },
+        {
+          "id": "lisao-a072-o3",
+          "text": "哪一个",
+          "explanation": "“哪一个”与本句语境不符。何、怎么。"
+        },
+        {
+          "id": "lisao-a072-o4",
+          "text": "熟悉",
+          "explanation": "“熟悉”与本句语境不符。何、怎么。"
+        }
+      ],
+      "correctOptionId": "lisao-a072-o1",
+      "explanation": "何、怎么。",
+      "definition": "何、怎么。",
+      "sourceNoteTerm": "何方圜之能周兮，夫孰异道而相安",
+      "sourceNoteDefinition": "哪有方枘（ruì）和圆凿能够相合，哪有道不同却能够相互安处的？方圜，方枘（榫头）和圆凿（榫眼）。圜，同“圆”。周，合。孰，何、怎么。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "g",
+      "sourceHash": "eae2d549b1b39102fc11088eaf223a8809e9f73e8f83cdc7ed6171bd4bc978fd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q073",
+      "revision": 1,
+      "annotationId": "lisao-a073",
+      "noteId": "lisao-p5-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "屈心而抑志兮，忍尤而攘诟。",
+      "target": {
+        "text": "尤",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "lisao-a073-o2",
+          "text": "特别",
+          "explanation": "“特别”与本句语境不符。责备。"
+        },
+        {
+          "id": "lisao-a073-o3",
+          "text": "过错",
+          "explanation": "“过错”与本句语境不符。责备。"
+        },
+        {
+          "id": "lisao-a073-o4",
+          "text": "怨恨自己",
+          "explanation": "“怨恨自己”与本句语境不符。责备。"
+        },
+        {
+          "id": "lisao-a073-o1",
+          "text": "责备",
+          "explanation": "责备。"
+        }
+      ],
+      "correctOptionId": "lisao-a073-o1",
+      "explanation": "责备。",
+      "definition": "责备。",
+      "sourceNoteTerm": "屈心而抑志兮，忍尤而攘诟",
+      "sourceNoteDefinition": "受着委屈压抑着意志，忍受着责备和辱骂。尤，责备。攘，容忍。诟，辱骂。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "h",
+      "sourceHash": "ff49eb6d90838558ba6144e97d491da8220f0e03a634c1d45aa840d05810dd5c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q074",
+      "revision": 1,
+      "annotationId": "lisao-a074",
+      "noteId": "lisao-p5-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "屈心而抑志兮，忍尤而攘诟。",
+      "target": {
+        "text": "攘",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "lisao-a074-o3",
+          "text": "夺取",
+          "explanation": "“夺取”与本句语境不符。容忍。"
+        },
+        {
+          "id": "lisao-a074-o4",
+          "text": "挥动",
+          "explanation": "“挥动”与本句语境不符。容忍。"
+        },
+        {
+          "id": "lisao-a074-o1",
+          "text": "容忍",
+          "explanation": "容忍。"
+        },
+        {
+          "id": "lisao-a074-o2",
+          "text": "排斥",
+          "explanation": "“排斥”与本句语境不符。容忍。"
+        }
+      ],
+      "correctOptionId": "lisao-a074-o1",
+      "explanation": "容忍。",
+      "definition": "容忍。",
+      "sourceNoteTerm": "屈心而抑志兮，忍尤而攘诟",
+      "sourceNoteDefinition": "受着委屈压抑着意志，忍受着责备和辱骂。尤，责备。攘，容忍。诟，辱骂。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "h",
+      "sourceHash": "98ad5df88cb2897c9eb7e7baf3d5538eb4df2889611940ca57455dece9008bfd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q075",
+      "revision": 1,
+      "annotationId": "lisao-a075",
+      "noteId": "lisao-p5-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "屈心而抑志兮，忍尤而攘诟。",
+      "target": {
+        "text": "诟",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "lisao-a075-o4",
+          "text": "争辩",
+          "explanation": "“争辩”与本句语境不符。辱骂。"
+        },
+        {
+          "id": "lisao-a075-o1",
+          "text": "辱骂",
+          "explanation": "辱骂。"
+        },
+        {
+          "id": "lisao-a075-o2",
+          "text": "耻辱的根源",
+          "explanation": "“耻辱的根源”与本句语境不符。辱骂。"
+        },
+        {
+          "id": "lisao-a075-o3",
+          "text": "怀疑",
+          "explanation": "“怀疑”与本句语境不符。辱骂。"
+        }
+      ],
+      "correctOptionId": "lisao-a075-o1",
+      "explanation": "辱骂。",
+      "definition": "辱骂。",
+      "sourceNoteTerm": "屈心而抑志兮，忍尤而攘诟",
+      "sourceNoteDefinition": "受着委屈压抑着意志，忍受着责备和辱骂。尤，责备。攘，容忍。诟，辱骂。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "h",
+      "sourceHash": "f8de439f9e240da4cfebd0b8f71b6409a804c68a9b74fe3e88483892869e7cd2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q076",
+      "revision": 1,
+      "annotationId": "lisao-a076",
+      "noteId": "lisao-p5-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "伏清白以死直兮，固前圣之所厚。",
+      "target": {
+        "text": "伏",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "lisao-a076-o1",
+          "text": "保持",
+          "explanation": "同“服”，保持。"
+        },
+        {
+          "id": "lisao-a076-o2",
+          "text": "埋伏",
+          "explanation": "“埋伏”与本句语境不符。同“服”，保持。"
+        },
+        {
+          "id": "lisao-a076-o3",
+          "text": "趴下",
+          "explanation": "“趴下”与本句语境不符。同“服”，保持。"
+        },
+        {
+          "id": "lisao-a076-o4",
+          "text": "屈服",
+          "explanation": "“屈服”与本句语境不符。同“服”，保持。"
+        }
+      ],
+      "correctOptionId": "lisao-a076-o1",
+      "explanation": "同“服”，保持。",
+      "definition": "同“服”，保持。",
+      "sourceNoteTerm": "伏清白以死直兮，固前圣之所厚",
+      "sourceNoteDefinition": "保持清白而献身正道，本来是古代圣贤所推崇的。伏，同“服”，保持。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "i",
+      "sourceHash": "5ea69ec7e9c7610cc89533cfb7d8dc6a9337966332949629aaa58306125b3f85",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q077",
+      "revision": 1,
+      "annotationId": "lisao-a077",
+      "noteId": "lisao-p5-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "悔相道之不察兮，延伫乎吾将反。",
+      "target": {
+        "text": "相",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "lisao-a077-o2",
+          "text": "辅佐",
+          "explanation": "“辅佐”与本句语境不符。观察。"
+        },
+        {
+          "id": "lisao-a077-o3",
+          "text": "相互",
+          "explanation": "“相互”与本句语境不符。观察。"
+        },
+        {
+          "id": "lisao-a077-o4",
+          "text": "容貌",
+          "explanation": "“容貌”与本句语境不符。观察。"
+        },
+        {
+          "id": "lisao-a077-o1",
+          "text": "观察",
+          "explanation": "观察。"
+        }
+      ],
+      "correctOptionId": "lisao-a077-o1",
+      "explanation": "观察。",
+      "definition": "观察。",
+      "sourceNoteTerm": "悔相道之不察兮，延伫乎吾将反",
+      "sourceNoteDefinition": "后悔选择道路时没有看清，我久久伫立而想返回。相，观察。延伫，久立。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "j",
+      "sourceHash": "ec6346c140c06540e6e700367ea6c1d758ab30c26a2b25a4cab4e9d901f5748e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q078",
+      "revision": 1,
+      "annotationId": "lisao-a078",
+      "noteId": "lisao-p5-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "悔相道之不察兮，延伫乎吾将反。",
+      "target": {
+        "text": "延伫",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "lisao-a078-o3",
+          "text": "延长道路",
+          "explanation": "“延长道路”与本句语境不符。久立。"
+        },
+        {
+          "id": "lisao-a078-o4",
+          "text": "徘徊行走",
+          "explanation": "“徘徊行走”与本句语境不符。久立。"
+        },
+        {
+          "id": "lisao-a078-o1",
+          "text": "久立",
+          "explanation": "久立。"
+        },
+        {
+          "id": "lisao-a078-o2",
+          "text": "久等消息",
+          "explanation": "“久等消息”与本句语境不符。久立。"
+        }
+      ],
+      "correctOptionId": "lisao-a078-o1",
+      "explanation": "久立。",
+      "definition": "久立。",
+      "sourceNoteTerm": "悔相道之不察兮，延伫乎吾将反",
+      "sourceNoteDefinition": "后悔选择道路时没有看清，我久久伫立而想返回。相，观察。延伫，久立。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "j",
+      "sourceHash": "ca84b8580231a86504f373663a72649d2e5a9030ab88064b404c43d813218556",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q079",
+      "revision": 1,
+      "annotationId": "lisao-a079",
+      "noteId": "lisao-p5-k",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "回朕车以复路兮，及行迷之未远。",
+      "target": {
+        "text": "复路",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "lisao-a079-o4",
+          "text": "另寻道路",
+          "explanation": "“另寻道路”与本句语境不符。回原路。"
+        },
+        {
+          "id": "lisao-a079-o1",
+          "text": "回原路",
+          "explanation": "回原路。"
+        },
+        {
+          "id": "lisao-a079-o2",
+          "text": "重修道路",
+          "explanation": "“重修道路”与本句语境不符。回原路。"
+        },
+        {
+          "id": "lisao-a079-o3",
+          "text": "重复赶路",
+          "explanation": "“重复赶路”与本句语境不符。回原路。"
+        }
+      ],
+      "correctOptionId": "lisao-a079-o1",
+      "explanation": "回原路。",
+      "definition": "回原路。",
+      "sourceNoteTerm": "回朕车以复路兮，及行迷之未远",
+      "sourceNoteDefinition": "掉转我的车子返回原路，趁着迷路还不算远的时候。复路，回原路。及，趁着。行迷，走入迷途。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "k",
+      "sourceHash": "ea57aefb81d0bad7e2974b93e9a8386a17b15ed1b8271339d3a8a87133317f9d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q080",
+      "revision": 1,
+      "annotationId": "lisao-a080",
+      "noteId": "lisao-p5-k",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "回朕车以复路兮，及行迷之未远。",
+      "target": {
+        "text": "及",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "lisao-a080-o1",
+          "text": "趁着",
+          "explanation": "趁着。"
+        },
+        {
+          "id": "lisao-a080-o2",
+          "text": "到达",
+          "explanation": "“到达”与本句语境不符。趁着。"
+        },
+        {
+          "id": "lisao-a080-o3",
+          "text": "赶上某人",
+          "explanation": "“赶上某人”与本句语境不符。趁着。"
+        },
+        {
+          "id": "lisao-a080-o4",
+          "text": "以及",
+          "explanation": "“以及”与本句语境不符。趁着。"
+        }
+      ],
+      "correctOptionId": "lisao-a080-o1",
+      "explanation": "趁着。",
+      "definition": "趁着。",
+      "sourceNoteTerm": "回朕车以复路兮，及行迷之未远",
+      "sourceNoteDefinition": "掉转我的车子返回原路，趁着迷路还不算远的时候。复路，回原路。及，趁着。行迷，走入迷途。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "k",
+      "sourceHash": "fec0f7b323a0687ff522bdb4ebbd1c765dd83d69810d68874af03bbd3a802fcb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q081",
+      "revision": 1,
+      "annotationId": "lisao-a081",
+      "noteId": "lisao-p5-k",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "回朕车以复路兮，及行迷之未远。",
+      "target": {
+        "text": "行迷",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "lisao-a081-o2",
+          "text": "迷惑他人",
+          "explanation": "“迷惑他人”与本句语境不符。走入迷途。"
+        },
+        {
+          "id": "lisao-a081-o3",
+          "text": "行为隐秘",
+          "explanation": "“行为隐秘”与本句语境不符。走入迷途。"
+        },
+        {
+          "id": "lisao-a081-o4",
+          "text": "旅行归来",
+          "explanation": "“旅行归来”与本句语境不符。走入迷途。"
+        },
+        {
+          "id": "lisao-a081-o1",
+          "text": "走入迷途",
+          "explanation": "走入迷途。"
+        }
+      ],
+      "correctOptionId": "lisao-a081-o1",
+      "explanation": "走入迷途。",
+      "definition": "走入迷途。",
+      "sourceNoteTerm": "回朕车以复路兮，及行迷之未远",
+      "sourceNoteDefinition": "掉转我的车子返回原路，趁着迷路还不算远的时候。复路，回原路。及，趁着。行迷，走入迷途。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "k",
+      "sourceHash": "2956caf829eaaaf87300e2727a87b0e5b5731da90e59ee57d46e8cc9073f2dd3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q082",
+      "revision": 1,
+      "annotationId": "lisao-a082",
+      "noteId": "lisao-p5-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "步余马于兰皋兮，驰椒丘且焉止息。",
+      "target": {
+        "text": "步",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "lisao-a082-o3",
+          "text": "步数",
+          "explanation": "“步数”与本句语境不符。缓行。"
+        },
+        {
+          "id": "lisao-a082-o4",
+          "text": "快跑",
+          "explanation": "“快跑”与本句语境不符。缓行。"
+        },
+        {
+          "id": "lisao-a082-o1",
+          "text": "缓行",
+          "explanation": "缓行。"
+        },
+        {
+          "id": "lisao-a082-o2",
+          "text": "脚步",
+          "explanation": "“脚步”与本句语境不符。缓行。"
+        }
+      ],
+      "correctOptionId": "lisao-a082-o1",
+      "explanation": "缓行。",
+      "definition": "缓行。",
+      "sourceNoteTerm": "步余马于兰皋兮，驰椒丘且焉止息",
+      "sourceNoteDefinition": "让我的马缓缓走在长着兰草的水边，驱马疾行到长着椒树的山冈暂且在那里休息。步，缓行。皋，水边地。丘，山冈。焉，在那里。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "l",
+      "sourceHash": "e2afee9f98727fad260ff8efc52fb785bfcc7d05b30d2801d4bc813db4b2bcb1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q083",
+      "revision": 1,
+      "annotationId": "lisao-a083",
+      "noteId": "lisao-p5-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "步余马于兰皋兮，驰椒丘且焉止息。",
+      "target": {
+        "text": "皋",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "lisao-a083-o4",
+          "text": "泽中小岛",
+          "explanation": "“泽中小岛”与本句语境不符。水边地。"
+        },
+        {
+          "id": "lisao-a083-o1",
+          "text": "水边地",
+          "explanation": "水边地。"
+        },
+        {
+          "id": "lisao-a083-o2",
+          "text": "山顶",
+          "explanation": "“山顶”与本句语境不符。水边地。"
+        },
+        {
+          "id": "lisao-a083-o3",
+          "text": "树林",
+          "explanation": "“树林”与本句语境不符。水边地。"
+        }
+      ],
+      "correctOptionId": "lisao-a083-o1",
+      "explanation": "水边地。",
+      "definition": "水边地。",
+      "sourceNoteTerm": "步余马于兰皋兮，驰椒丘且焉止息",
+      "sourceNoteDefinition": "让我的马缓缓走在长着兰草的水边，驱马疾行到长着椒树的山冈暂且在那里休息。步，缓行。皋，水边地。丘，山冈。焉，在那里。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "l",
+      "sourceHash": "5816c37011d6bdd960b640f65bef9719d04094a902c5cd983a2fd086649da9c9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q084",
+      "revision": 1,
+      "annotationId": "lisao-a084",
+      "noteId": "lisao-p5-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "步余马于兰皋兮，驰椒丘且焉止息。",
+      "target": {
+        "text": "丘",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "lisao-a084-o1",
+          "text": "山冈",
+          "explanation": "山冈。"
+        },
+        {
+          "id": "lisao-a084-o2",
+          "text": "田野",
+          "explanation": "“田野”与本句语境不符。山冈。"
+        },
+        {
+          "id": "lisao-a084-o3",
+          "text": "深沟",
+          "explanation": "“深沟”与本句语境不符。山冈。"
+        },
+        {
+          "id": "lisao-a084-o4",
+          "text": "城邑",
+          "explanation": "“城邑”与本句语境不符。山冈。"
+        }
+      ],
+      "correctOptionId": "lisao-a084-o1",
+      "explanation": "山冈。",
+      "definition": "山冈。",
+      "sourceNoteTerm": "步余马于兰皋兮，驰椒丘且焉止息",
+      "sourceNoteDefinition": "让我的马缓缓走在长着兰草的水边，驱马疾行到长着椒树的山冈暂且在那里休息。步，缓行。皋，水边地。丘，山冈。焉，在那里。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "l",
+      "sourceHash": "a14fbffc454998f0c76de36c13a528342e192c067e6462d7c55cb88231d04e2e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q085",
+      "revision": 1,
+      "annotationId": "lisao-a085",
+      "noteId": "lisao-p5-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "步余马于兰皋兮，驰椒丘且焉止息。",
+      "target": {
+        "text": "焉",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "lisao-a085-o2",
+          "text": "哪里",
+          "explanation": "“哪里”与本句语境不符。在那里。"
+        },
+        {
+          "id": "lisao-a085-o3",
+          "text": "怎么",
+          "explanation": "“怎么”与本句语境不符。在那里。"
+        },
+        {
+          "id": "lisao-a085-o4",
+          "text": "语气词",
+          "explanation": "“语气词”与本句语境不符。在那里。"
+        },
+        {
+          "id": "lisao-a085-o1",
+          "text": "在那里",
+          "explanation": "在那里。"
+        }
+      ],
+      "correctOptionId": "lisao-a085-o1",
+      "explanation": "在那里。",
+      "definition": "在那里。",
+      "sourceNoteTerm": "步余马于兰皋兮，驰椒丘且焉止息",
+      "sourceNoteDefinition": "让我的马缓缓走在长着兰草的水边，驱马疾行到长着椒树的山冈暂且在那里休息。步，缓行。皋，水边地。丘，山冈。焉，在那里。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "l",
+      "sourceHash": "1b4437fe6f2e118736a9a611fcc62effe688a7cbc1d8aedcf8d0177f2d17c006",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q086",
+      "revision": 1,
+      "annotationId": "lisao-a086",
+      "noteId": "lisao-p5-m",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "进不入以离尤兮，退将复修吾初服。",
+      "target": {
+        "text": "不入",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "lisao-a086-o3",
+          "text": "不进入水中",
+          "explanation": "“不进入水中”与本句语境不符。不被容纳。"
+        },
+        {
+          "id": "lisao-a086-o4",
+          "text": "没有收入",
+          "explanation": "“没有收入”与本句语境不符。不被容纳。"
+        },
+        {
+          "id": "lisao-a086-o1",
+          "text": "不被容纳",
+          "explanation": "不被容纳。"
+        },
+        {
+          "id": "lisao-a086-o2",
+          "text": "不进门",
+          "explanation": "“不进门”与本句语境不符。不被容纳。"
+        }
+      ],
+      "correctOptionId": "lisao-a086-o1",
+      "explanation": "不被容纳。",
+      "definition": "不被容纳。",
+      "sourceNoteTerm": "进不入以离尤兮，退将复修吾初服",
+      "sourceNoteDefinition": "到朝廷做官不被（君王）接纳而又遭受指责，退下来重新整理我当初的衣服。不入，不被容纳。初服，指出仕前的服饰，比喻原先的志向。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "m",
+      "sourceHash": "2b6ec3fa64ef164e043ac079c2f15d871fff56c51469eb42ec9e39a628263ede",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q087",
+      "revision": 1,
+      "annotationId": "lisao-a087",
+      "noteId": "lisao-p5-m",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "进不入以离尤兮，退将复修吾初服。",
+      "target": {
+        "text": "初服",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "lisao-a087-o4",
+          "text": "新换的佩饰",
+          "explanation": "“新换的佩饰”与本句语境不符。指出仕前的服饰，比喻原先的志向。"
+        },
+        {
+          "id": "lisao-a087-o1",
+          "text": "原来的志向",
+          "explanation": "指出仕前的服饰，比喻原先的志向。"
+        },
+        {
+          "id": "lisao-a087-o2",
+          "text": "初次做官的官服",
+          "explanation": "“初次做官的官服”与本句语境不符。指出仕前的服饰，比喻原先的志向。"
+        },
+        {
+          "id": "lisao-a087-o3",
+          "text": "童年的装束",
+          "explanation": "“童年的装束”与本句语境不符。指出仕前的服饰，比喻原先的志向。"
+        }
+      ],
+      "correctOptionId": "lisao-a087-o1",
+      "explanation": "指出仕前的服饰，比喻原先的志向。",
+      "definition": "指出仕前的服饰，比喻原先的志向。",
+      "sourceNoteTerm": "进不入以离尤兮，退将复修吾初服",
+      "sourceNoteDefinition": "到朝廷做官不被（君王）接纳而又遭受指责，退下来重新整理我当初的衣服。不入，不被容纳。初服，指出仕前的服饰，比喻原先的志向。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "m",
+      "sourceHash": "e3452694efcd7ae0257c42f67b63fb5ba6da75b000f45f76e2486daab02bfec6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q088",
+      "revision": 1,
+      "annotationId": "lisao-a088",
+      "noteId": "lisao-p5-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "制芰荷以为衣兮，集芙蓉以为裳。",
+      "target": {
+        "text": "芰荷",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "lisao-a088-o1",
+          "text": "菱叶与荷叶",
+          "explanation": "菱叶与荷叶。"
+        },
+        {
+          "id": "lisao-a088-o2",
+          "text": "兰草与白芷",
+          "explanation": "“兰草与白芷”与本句语境不符。菱叶与荷叶。"
+        },
+        {
+          "id": "lisao-a088-o3",
+          "text": "菱角和莲子",
+          "explanation": "“菱角和莲子”与本句语境不符。菱叶与荷叶。"
+        },
+        {
+          "id": "lisao-a088-o4",
+          "text": "荷花与桂花",
+          "explanation": "“荷花与桂花”与本句语境不符。菱叶与荷叶。"
+        }
+      ],
+      "correctOptionId": "lisao-a088-o1",
+      "explanation": "菱叶与荷叶。",
+      "definition": "菱叶与荷叶。",
+      "sourceNoteTerm": "芰荷",
+      "sourceNoteDefinition": "菱叶与荷叶。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "n",
+      "sourceHash": "9c89a970e63426b1bc294fda978c86b52cd3bebeadf1030e9638daa3ca4e21d6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q089",
+      "revision": 1,
+      "annotationId": "lisao-a089",
+      "noteId": "lisao-p5-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "不吾知其亦已兮，苟余情其信芳。",
+      "target": {
+        "text": "不吾知",
+        "start": 0,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "lisao-a089-o2",
+          "text": "我不了解别人",
+          "explanation": "“我不了解别人”与本句语境不符。即“不知吾”。"
+        },
+        {
+          "id": "lisao-a089-o3",
+          "text": "不知道我的去向",
+          "explanation": "“不知道我的去向”与本句语境不符。即“不知吾”。"
+        },
+        {
+          "id": "lisao-a089-o4",
+          "text": "我没有知识",
+          "explanation": "“我没有知识”与本句语境不符。即“不知吾”。"
+        },
+        {
+          "id": "lisao-a089-o1",
+          "text": "即“不知吾”",
+          "explanation": "即“不知吾”。"
+        }
+      ],
+      "correctOptionId": "lisao-a089-o1",
+      "explanation": "即“不知吾”。",
+      "definition": "即“不知吾”。",
+      "sourceNoteTerm": "不吾知其亦已兮，苟余情其信芳",
+      "sourceNoteDefinition": "不了解我也就算了，只要我本心确实是美好的。不吾知，即“不知吾”。苟，如果、只要。芳，美好。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "o",
+      "sourceHash": "8786a0272e90a8031ce589ef5455aa1519256fc58bfd93b28906a07b698285fd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q090",
+      "revision": 1,
+      "annotationId": "lisao-a090",
+      "noteId": "lisao-p5-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "不吾知其亦已兮，苟余情其信芳。",
+      "target": {
+        "text": "苟",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "lisao-a090-o3",
+          "text": "暂且",
+          "explanation": "“暂且”与本句语境不符。如果、只要。"
+        },
+        {
+          "id": "lisao-a090-o4",
+          "text": "苟且",
+          "explanation": "“苟且”与本句语境不符。如果、只要。"
+        },
+        {
+          "id": "lisao-a090-o1",
+          "text": "如果、只要",
+          "explanation": "如果、只要。"
+        },
+        {
+          "id": "lisao-a090-o2",
+          "text": "随便",
+          "explanation": "“随便”与本句语境不符。如果、只要。"
+        }
+      ],
+      "correctOptionId": "lisao-a090-o1",
+      "explanation": "如果、只要。",
+      "definition": "如果、只要。",
+      "sourceNoteTerm": "不吾知其亦已兮，苟余情其信芳",
+      "sourceNoteDefinition": "不了解我也就算了，只要我本心确实是美好的。不吾知，即“不知吾”。苟，如果、只要。芳，美好。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "o",
+      "sourceHash": "867e2633d2284685c6155de0377cb1979b8555f7002ae75a685cb9d35ce17cbd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q091",
+      "revision": 1,
+      "annotationId": "lisao-a091",
+      "noteId": "lisao-p5-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "不吾知其亦已兮，苟余情其信芳。",
+      "target": {
+        "text": "芳",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "lisao-a091-o4",
+          "text": "花朵",
+          "explanation": "“花朵”与本句语境不符。美好。"
+        },
+        {
+          "id": "lisao-a091-o1",
+          "text": "美好",
+          "explanation": "美好。"
+        },
+        {
+          "id": "lisao-a091-o2",
+          "text": "芳香的草",
+          "explanation": "“芳香的草”与本句语境不符。美好。"
+        },
+        {
+          "id": "lisao-a091-o3",
+          "text": "名声",
+          "explanation": "“名声”与本句语境不符。美好。"
+        }
+      ],
+      "correctOptionId": "lisao-a091-o1",
+      "explanation": "美好。",
+      "definition": "美好。",
+      "sourceNoteTerm": "不吾知其亦已兮，苟余情其信芳",
+      "sourceNoteDefinition": "不了解我也就算了，只要我本心确实是美好的。不吾知，即“不知吾”。苟，如果、只要。芳，美好。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "o",
+      "sourceHash": "ed62f21be805c76cf7823ca367dea516b0c55209664bd8c1fa648c5ef8e7d857",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q092",
+      "revision": 1,
+      "annotationId": "lisao-a092",
+      "noteId": "lisao-p5-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "高余冠之岌岌兮，长余佩之陆离。",
+      "target": {
+        "text": "岌岌",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "lisao-a092-o1",
+          "text": "高耸的样子",
+          "explanation": "高耸的样子。"
+        },
+        {
+          "id": "lisao-a092-o2",
+          "text": "危险的样子",
+          "explanation": "“危险的样子”与本句语境不符。高耸的样子。"
+        },
+        {
+          "id": "lisao-a092-o3",
+          "text": "急切的样子",
+          "explanation": "“急切的样子”与本句语境不符。高耸的样子。"
+        },
+        {
+          "id": "lisao-a092-o4",
+          "text": "低垂的样子",
+          "explanation": "“低垂的样子”与本句语境不符。高耸的样子。"
+        }
+      ],
+      "correctOptionId": "lisao-a092-o1",
+      "explanation": "高耸的样子。",
+      "definition": "高耸的样子。",
+      "sourceNoteTerm": "高余冠之岌岌兮，长余佩之陆离",
+      "sourceNoteDefinition": "加高我高高的帽子，加长我长长的佩带。岌岌，高耸的样子。陆离，修长的样子。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "p",
+      "sourceHash": "9a700c1689d4aabbab79b2664a0360e3321a9b8e144fcea97ba0ea7583bb4156",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q093",
+      "revision": 1,
+      "annotationId": "lisao-a093",
+      "noteId": "lisao-p5-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "高余冠之岌岌兮，长余佩之陆离。",
+      "target": {
+        "text": "陆离",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "lisao-a093-o2",
+          "text": "色彩繁杂",
+          "explanation": "“色彩繁杂”与本句语境不符。修长的样子。"
+        },
+        {
+          "id": "lisao-a093-o3",
+          "text": "离散的样子",
+          "explanation": "“离散的样子”与本句语境不符。修长的样子。"
+        },
+        {
+          "id": "lisao-a093-o4",
+          "text": "怪异的样子",
+          "explanation": "“怪异的样子”与本句语境不符。修长的样子。"
+        },
+        {
+          "id": "lisao-a093-o1",
+          "text": "修长的样子",
+          "explanation": "修长的样子。"
+        }
+      ],
+      "correctOptionId": "lisao-a093-o1",
+      "explanation": "修长的样子。",
+      "definition": "修长的样子。",
+      "sourceNoteTerm": "高余冠之岌岌兮，长余佩之陆离",
+      "sourceNoteDefinition": "加高我高高的帽子，加长我长长的佩带。岌岌，高耸的样子。陆离，修长的样子。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "p",
+      "sourceHash": "31275e827c52b7429c258254b995aa1c47b5db4386fe9609c0bda5ae44b4f3f6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q094",
+      "revision": 1,
+      "annotationId": "lisao-a094",
+      "noteId": "lisao-p5-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "芳与泽其杂糅兮，唯昭质其犹未亏。",
+      "target": {
+        "text": "昭质",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "lisao-a094-o3",
+          "text": "耀眼的佩饰",
+          "explanation": "“耀眼的佩饰”与本句语境不符。光明纯洁的本质。"
+        },
+        {
+          "id": "lisao-a094-o4",
+          "text": "明亮的月光",
+          "explanation": "“明亮的月光”与本句语境不符。光明纯洁的本质。"
+        },
+        {
+          "id": "lisao-a094-o1",
+          "text": "光明纯洁的本质",
+          "explanation": "光明纯洁的本质。"
+        },
+        {
+          "id": "lisao-a094-o2",
+          "text": "显赫的地位",
+          "explanation": "“显赫的地位”与本句语境不符。光明纯洁的本质。"
+        }
+      ],
+      "correctOptionId": "lisao-a094-o1",
+      "explanation": "光明纯洁的本质。",
+      "definition": "光明纯洁的本质。",
+      "sourceNoteTerm": "芳与泽其杂糅兮，唯昭质其犹未亏",
+      "sourceNoteDefinition": "服饰的芳香和佩玉的润泽交织在一起，我光明纯洁的品质还是没有减损。昭质，光明纯洁的本质。亏，减损。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "q",
+      "sourceHash": "a649ace9d35538fcd06afaa90fe72434dff6fe4da62c21d7dd99c034c63f87c1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q095",
+      "revision": 1,
+      "annotationId": "lisao-a095",
+      "noteId": "lisao-p5-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "芳与泽其杂糅兮，唯昭质其犹未亏。",
+      "target": {
+        "text": "亏",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "lisao-a095-o4",
+          "text": "损害别人",
+          "explanation": "“损害别人”与本句语境不符。减损。"
+        },
+        {
+          "id": "lisao-a095-o1",
+          "text": "减损",
+          "explanation": "减损。"
+        },
+        {
+          "id": "lisao-a095-o2",
+          "text": "欠缺才智",
+          "explanation": "“欠缺才智”与本句语境不符。减损。"
+        },
+        {
+          "id": "lisao-a095-o3",
+          "text": "辜负",
+          "explanation": "“辜负”与本句语境不符。减损。"
+        }
+      ],
+      "correctOptionId": "lisao-a095-o1",
+      "explanation": "减损。",
+      "definition": "减损。",
+      "sourceNoteTerm": "芳与泽其杂糅兮，唯昭质其犹未亏",
+      "sourceNoteDefinition": "服饰的芳香和佩玉的润泽交织在一起，我光明纯洁的品质还是没有减损。昭质，光明纯洁的本质。亏，减损。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "q",
+      "sourceHash": "6184452e12f1e1d4c08bf3921324f8b5bd7104ff2fb12b3fe56f5de200563160",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q096",
+      "revision": 1,
+      "annotationId": "lisao-a096",
+      "noteId": "lisao-p5-r",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "忽反顾以游目兮，将往观乎四荒。",
+      "target": {
+        "text": "游目",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "lisao-a096-o1",
+          "text": "放眼观看",
+          "explanation": "放眼观看。"
+        },
+        {
+          "id": "lisao-a096-o2",
+          "text": "四处游历",
+          "explanation": "“四处游历”与本句语境不符。放眼观看。"
+        },
+        {
+          "id": "lisao-a096-o3",
+          "text": "移动脚步",
+          "explanation": "“移动脚步”与本句语境不符。放眼观看。"
+        },
+        {
+          "id": "lisao-a096-o4",
+          "text": "闭目想象",
+          "explanation": "“闭目想象”与本句语境不符。放眼观看。"
+        }
+      ],
+      "correctOptionId": "lisao-a096-o1",
+      "explanation": "放眼观看。",
+      "definition": "放眼观看。",
+      "sourceNoteTerm": "游目",
+      "sourceNoteDefinition": "放眼观看。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "r",
+      "sourceHash": "324dbf6325d13528cad28c1fa3d38afca8177b8df144952302a93fd64057e82d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q097",
+      "revision": 1,
+      "annotationId": "lisao-a097",
+      "noteId": "lisao-p5-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "佩缤纷其繁饰兮，芳菲菲其弥章。",
+      "target": {
+        "text": "菲菲",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "lisao-a097-o2",
+          "text": "花瓣飘落",
+          "explanation": "“花瓣飘落”与本句语境不符。香气浓烈。"
+        },
+        {
+          "id": "lisao-a097-o3",
+          "text": "细雨绵密",
+          "explanation": "“细雨绵密”与本句语境不符。香气浓烈。"
+        },
+        {
+          "id": "lisao-a097-o4",
+          "text": "草木稀疏",
+          "explanation": "“草木稀疏”与本句语境不符。香气浓烈。"
+        },
+        {
+          "id": "lisao-a097-o1",
+          "text": "香气浓烈",
+          "explanation": "香气浓烈。"
+        }
+      ],
+      "correctOptionId": "lisao-a097-o1",
+      "explanation": "香气浓烈。",
+      "definition": "香气浓烈。",
+      "sourceNoteTerm": "佩缤纷其繁饰兮，芳菲菲其弥章",
+      "sourceNoteDefinition": "佩戴的饰物缤纷多彩，浓烈的芳香更加显著。菲菲，香气浓烈。章，同“彰”。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "s",
+      "sourceHash": "a67d8b6bd0f8246dc81911f455896a0cfc9d7d2a93affab17817489796d367c5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q098",
+      "revision": 1,
+      "annotationId": "lisao-a098",
+      "noteId": "lisao-p5-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "佩缤纷其繁饰兮，芳菲菲其弥章。",
+      "target": {
+        "text": "章",
+        "start": 13,
+        "end": 14
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "lisao-a098-o3",
+          "text": "张",
+          "explanation": "“张”与本句语境不符。同“彰”。"
+        },
+        {
+          "id": "lisao-a098-o4",
+          "text": "璋",
+          "explanation": "“璋”与本句语境不符。同“彰”。"
+        },
+        {
+          "id": "lisao-a098-o1",
+          "text": "彰",
+          "explanation": "同“彰”。"
+        },
+        {
+          "id": "lisao-a098-o2",
+          "text": "障",
+          "explanation": "“障”与本句语境不符。同“彰”。"
+        }
+      ],
+      "correctOptionId": "lisao-a098-o1",
+      "explanation": "同“彰”。",
+      "definition": "同“彰”。",
+      "sourceNoteTerm": "佩缤纷其繁饰兮，芳菲菲其弥章",
+      "sourceNoteDefinition": "佩戴的饰物缤纷多彩，浓烈的芳香更加显著。菲菲，香气浓烈。章，同“彰”。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "s",
+      "sourceHash": "bf7f1a89f5870dda17204da4b5cc80241d26545e8d261bdfa09ff1e7bd1a684e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q099",
+      "revision": 1,
+      "annotationId": "lisao-a099",
+      "noteId": "lisao-p5-t",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "民生各有所乐兮，余独好修以为常。",
+      "target": {
+        "text": "民生各有所乐兮，余独好修以为常",
+        "start": 0,
+        "end": 15
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "lisao-a099-o4",
+          "text": "众人以追求美德为乐，我却以此为苦",
+          "explanation": "“众人以追求美德为乐，我却以此为苦”与本句语境不符。人生各有各的爱好，我独爱美好并且习以为常。"
+        },
+        {
+          "id": "lisao-a099-o1",
+          "text": "人各有爱好，我独爱美好并习以为常",
+          "explanation": "人生各有各的爱好，我独爱美好并且习以为常。"
+        },
+        {
+          "id": "lisao-a099-o2",
+          "text": "人人爱好相同，我却常改变志向",
+          "explanation": "“人人爱好相同，我却常改变志向”与本句语境不符。人生各有各的爱好，我独爱美好并且习以为常。"
+        },
+        {
+          "id": "lisao-a099-o3",
+          "text": "人生各有乐趣，我只喜欢修饰外表",
+          "explanation": "“人生各有乐趣，我只喜欢修饰外表”与本句语境不符。人生各有各的爱好，我独爱美好并且习以为常。"
+        }
+      ],
+      "correctOptionId": "lisao-a099-o1",
+      "explanation": "人生各有各的爱好，我独爱美好并且习以为常。",
+      "definition": "人生各有各的爱好，我独爱美好并且习以为常。",
+      "sourceNoteTerm": "民生各有所乐兮，余独好修以为常",
+      "sourceNoteDefinition": "人生各有各的爱好，我独爱美好并且习以为常。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "t",
+      "sourceHash": "da65a14b21e6e528ed2888e647462efcd017f5fa1f19f1bbc404c89c1e47d3da",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lisao-q100",
+      "revision": 1,
+      "annotationId": "lisao-a100",
+      "noteId": "lisao-p5-u",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lisao",
+      "title": "离骚（节选）",
+      "sentence": "虽体解吾犹未变兮，岂余心之可惩？",
+      "target": {
+        "text": "虽体解吾犹未变兮，岂余心之可惩",
+        "start": 0,
+        "end": 15
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "lisao-a100-o1",
+          "text": "即使被肢解也不改变，岂会因受罚而放弃正道",
+          "explanation": "即使被肢解我仍然不会改变，难道我的心会因为受到惩罚而停止（爱美好，从正道）？惩，因受创而戒止。"
+        },
+        {
+          "id": "lisao-a100-o2",
+          "text": "只要身体不受伤害，我就不改变主张",
+          "explanation": "“只要身体不受伤害，我就不改变主张”与本句语境不符。即使被肢解我仍然不会改变，难道我的心会因为受到惩罚而停止（爱美好，从正道）？惩，因受创而戒止。"
+        },
+        {
+          "id": "lisao-a100-o3",
+          "text": "即使改变了志向，内心仍会受到惩罚",
+          "explanation": "“即使改变了志向，内心仍会受到惩罚”与本句语境不符。即使被肢解我仍然不会改变，难道我的心会因为受到惩罚而停止（爱美好，从正道）？惩，因受创而戒止。"
+        },
+        {
+          "id": "lisao-a100-o4",
+          "text": "身体虽已康复，心志却因受罚而改变",
+          "explanation": "“身体虽已康复，心志却因受罚而改变”与本句语境不符。即使被肢解我仍然不会改变，难道我的心会因为受到惩罚而停止（爱美好，从正道）？惩，因受创而戒止。"
+        }
+      ],
+      "correctOptionId": "lisao-a100-o1",
+      "explanation": "即使被肢解我仍然不会改变，难道我的心会因为受到惩罚而停止（爱美好，从正道）？惩，因受创而戒止。",
+      "definition": "即使被肢解我仍然不会改变，难道我的心会因为受到惩罚而停止（爱美好，从正道）？惩，因受创而戒止。",
+      "sourceNoteTerm": "虽体解吾犹未变兮，岂余心之可惩",
+      "sourceNoteDefinition": "即使被肢解我仍然不会改变，难道我的心会因为受到惩罚而停止（爱美好，从正道）？惩，因受创而戒止。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "u",
+      "sourceHash": "d2c350891387db4b6be57b8f0c22ab6651de8a6871700feacd089fb43f7fdc89",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

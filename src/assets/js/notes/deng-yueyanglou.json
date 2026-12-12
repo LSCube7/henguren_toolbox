@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "id": "deng-yueyanglou",
+  "version": 3,
+  "bookId": "required-lower",
+  "book": "必修下",
+  "title": "登岳阳楼",
+  "questions": [
+    {
+      "id": "deng-yueyanglou-q001",
+      "revision": 1,
+      "annotationId": "deng-yueyanglou-a001",
+      "noteId": "deng-yueyanglou-p155-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "deng-yueyanglou",
+      "title": "登岳阳楼",
+      "sentence": "吴楚东南坼，乾坤日夜浮。",
+      "target": {
+        "text": "坼",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "deng-yueyanglou-a001-o2",
+          "text": "汇合",
+          "explanation": "“汇合”不符合此处语境。洞庭湖把吴楚地域分割开来。"
+        },
+        {
+          "id": "deng-yueyanglou-a001-o3",
+          "text": "遮盖",
+          "explanation": "“遮盖”不符合此处语境。洞庭湖把吴楚地域分割开来。"
+        },
+        {
+          "id": "deng-yueyanglou-a001-o4",
+          "text": "拓宽",
+          "explanation": "“拓宽”不符合此处语境。洞庭湖把吴楚地域分割开来。"
+        },
+        {
+          "id": "deng-yueyanglou-a001-o1",
+          "text": "分裂",
+          "explanation": "洞庭湖把吴楚地域分割开来。"
+        }
+      ],
+      "correctOptionId": "deng-yueyanglou-a001-o1",
+      "explanation": "洞庭湖把吴楚地域分割开来。",
+      "definition": "分裂。",
+      "sourceNoteTerm": "坼",
+      "sourceNoteDefinition": "分裂。",
+      "textbookPage": 155,
+      "sourceNoteLabel": "b",
+      "sourceHash": "286d8b5b41189402831233091d8445d4a9d1c4753d29b3b67efcdd7dbc64f01e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第155页（PDF第162页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "deng-yueyanglou-q002",
+      "revision": 1,
+      "annotationId": "deng-yueyanglou-a002",
+      "noteId": "deng-yueyanglou-p155-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "deng-yueyanglou",
+      "title": "登岳阳楼",
+      "sentence": "吴楚东南坼，乾坤日夜浮。",
+      "target": {
+        "text": "乾坤",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "deng-yueyanglou-a002-o3",
+          "text": "天上的星群",
+          "explanation": "“天上的星群”不符合此处语境。倒映湖中的日月像是昼夜浮动。"
+        },
+        {
+          "id": "deng-yueyanglou-a002-o4",
+          "text": "四季循环",
+          "explanation": "“四季循环”不符合此处语境。倒映湖中的日月像是昼夜浮动。"
+        },
+        {
+          "id": "deng-yueyanglou-a002-o1",
+          "text": "日月",
+          "explanation": "倒映湖中的日月像是昼夜浮动。"
+        },
+        {
+          "id": "deng-yueyanglou-a002-o2",
+          "text": "东南两方",
+          "explanation": "“东南两方”不符合此处语境。倒映湖中的日月像是昼夜浮动。"
+        }
+      ],
+      "correctOptionId": "deng-yueyanglou-a002-o1",
+      "explanation": "倒映湖中的日月像是昼夜浮动。",
+      "definition": "指日月。",
+      "sourceNoteTerm": "乾坤",
+      "sourceNoteDefinition": "指日月。",
+      "textbookPage": 155,
+      "sourceNoteLabel": "c",
+      "sourceHash": "e4cfb089e691172dbc79b0102f180fc30254aec2a2adfc9d05c1c3e49700b6a4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第155页（PDF第162页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "deng-yueyanglou-q003",
+      "revision": 1,
+      "annotationId": "deng-yueyanglou-a003",
+      "noteId": "deng-yueyanglou-p155-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "deng-yueyanglou",
+      "title": "登岳阳楼",
+      "sentence": "戎马关山北，凭轩涕泗流。",
+      "target": {
+        "text": "戎马",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "deng-yueyanglou-a003-o4",
+          "text": "边关的驿马",
+          "explanation": "“边关的驿马”与本句语境不符。战马，代指战争。"
+        },
+        {
+          "id": "deng-yueyanglou-a003-o1",
+          "text": "战争",
+          "explanation": "战马，代指战争。"
+        },
+        {
+          "id": "deng-yueyanglou-a003-o2",
+          "text": "马群",
+          "explanation": "“马群”与本句语境不符。战马，代指战争。"
+        },
+        {
+          "id": "deng-yueyanglou-a003-o3",
+          "text": "骑兵的坐骑",
+          "explanation": "“骑兵的坐骑”与本句语境不符。战马，代指战争。"
+        }
+      ],
+      "correctOptionId": "deng-yueyanglou-a003-o1",
+      "explanation": "战马，代指战争。",
+      "definition": "战马，代指战争。",
+      "sourceNoteTerm": "戎马关山北",
+      "sourceNoteDefinition": "指战事起于北部边境地区。当时吐蕃正侵扰陇右、关中一带。戎马，战马，代指战争。关山，在今宁夏南部。",
+      "textbookPage": 155,
+      "sourceNoteLabel": "d",
+      "sourceHash": "b0a64ebb8019f61074a91194a5767eed8953224945ab8246c7f03bec353a6587",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第155页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "deng-yueyanglou-q004",
+      "revision": 1,
+      "annotationId": "deng-yueyanglou-a004",
+      "noteId": "deng-yueyanglou-p155-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "deng-yueyanglou",
+      "title": "登岳阳楼",
+      "sentence": "戎马关山北，凭轩涕泗流。",
+      "target": {
+        "text": "凭轩",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "deng-yueyanglou-a004-o1",
+          "text": "倚窗",
+          "explanation": "倚窗。"
+        },
+        {
+          "id": "deng-yueyanglou-a004-o2",
+          "text": "乘车",
+          "explanation": "“乘车”与本句语境不符。倚窗。"
+        },
+        {
+          "id": "deng-yueyanglou-a004-o3",
+          "text": "登山",
+          "explanation": "“登山”与本句语境不符。倚窗。"
+        },
+        {
+          "id": "deng-yueyanglou-a004-o4",
+          "text": "靠着船舷",
+          "explanation": "“靠着船舷”与本句语境不符。倚窗。"
+        }
+      ],
+      "correctOptionId": "deng-yueyanglou-a004-o1",
+      "explanation": "倚窗。",
+      "definition": "倚窗。",
+      "sourceNoteTerm": "凭轩",
+      "sourceNoteDefinition": "倚窗。",
+      "textbookPage": 155,
+      "sourceNoteLabel": "e",
+      "sourceHash": "0ebacd0c43be7ce2bf1e4a2a14931e6ec8f4b9ce41eecf6051ef3997403507a8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第155页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "deng-yueyanglou-q005",
+      "revision": 1,
+      "annotationId": "deng-yueyanglou-a005",
+      "noteId": "deng-yueyanglou-p155-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "deng-yueyanglou",
+      "title": "登岳阳楼",
+      "sentence": "戎马关山北，凭轩涕泗流。",
+      "target": {
+        "text": "涕泗",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "deng-yueyanglou-a005-o2",
+          "text": "江上的浪花",
+          "explanation": "“江上的浪花”不符合此处语境。凭窗远念战事，忧伤哭泣。"
+        },
+        {
+          "id": "deng-yueyanglou-a005-o3",
+          "text": "清晨的露珠",
+          "explanation": "“清晨的露珠”不符合此处语境。凭窗远念战事，忧伤哭泣。"
+        },
+        {
+          "id": "deng-yueyanglou-a005-o4",
+          "text": "急流的泉水",
+          "explanation": "“急流的泉水”不符合此处语境。凭窗远念战事，忧伤哭泣。"
+        },
+        {
+          "id": "deng-yueyanglou-a005-o1",
+          "text": "眼泪和鼻涕",
+          "explanation": "凭窗远念战事，忧伤哭泣。"
+        }
+      ],
+      "correctOptionId": "deng-yueyanglou-a005-o1",
+      "explanation": "凭窗远念战事，忧伤哭泣。",
+      "definition": "眼泪鼻涕。",
+      "sourceNoteTerm": "涕泗",
+      "sourceNoteDefinition": "眼泪鼻涕。",
+      "textbookPage": 155,
+      "sourceNoteLabel": "f",
+      "sourceHash": "71c7f35611b679653c74c2b57e37ed5928f31a1958b4473074965981f06ac77d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第155页（PDF第162页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    }
+  ]
+}

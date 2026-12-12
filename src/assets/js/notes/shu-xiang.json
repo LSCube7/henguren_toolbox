@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "id": "shu-xiang",
+  "version": 3,
+  "bookId": "selective-lower",
+  "book": "选必下",
+  "title": "蜀相",
+  "questions": [
+    {
+      "id": "shu-xiang-q001",
+      "revision": 1,
+      "annotationId": "shu-xiang-a001",
+      "noteId": "shu-xiang-p16-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shu-xiang",
+      "title": "蜀相",
+      "sentence": "丞相祠堂何处寻？锦官城外柏森森。",
+      "target": {
+        "text": "丞相祠堂",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "shu-xiang-a001-o2",
+          "text": "杜甫草堂",
+          "explanation": "“杜甫草堂”不符合此处语境。“丞相”所指为诸葛亮，所寻是武侯祠。"
+        },
+        {
+          "id": "shu-xiang-a001-o3",
+          "text": "汉昭烈帝陵",
+          "explanation": "“汉昭烈帝陵”不符合此处语境。“丞相”所指为诸葛亮，所寻是武侯祠。"
+        },
+        {
+          "id": "shu-xiang-a001-o4",
+          "text": "成都府衙",
+          "explanation": "“成都府衙”不符合此处语境。“丞相”所指为诸葛亮，所寻是武侯祠。"
+        },
+        {
+          "id": "shu-xiang-a001-o1",
+          "text": "诸葛武侯祠",
+          "explanation": "“丞相”所指为诸葛亮，所寻是武侯祠。"
+        }
+      ],
+      "correctOptionId": "shu-xiang-a001-o1",
+      "explanation": "“丞相”所指为诸葛亮，所寻是武侯祠。",
+      "definition": "即诸葛武侯祠。",
+      "sourceNoteTerm": "丞相祠堂",
+      "sourceNoteDefinition": "即诸葛武侯祠。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "b",
+      "sourceHash": "ae84d74d4d953d6597ef5563161de973dd7c5fc8167856028f0c41649863c9ea",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第16页（PDF第21页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "shu-xiang-q002",
+      "revision": 1,
+      "annotationId": "shu-xiang-a002",
+      "noteId": "shu-xiang-p16-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shu-xiang",
+      "title": "蜀相",
+      "sentence": "映阶碧草自春色，隔叶黄鹂空好音。",
+      "target": {
+        "text": "映",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "shu-xiang-a002-o3",
+          "text": "倒映",
+          "explanation": "“倒映”不符合此处语境。在“映阶碧草”中，教材释为碧草遮蔽台阶。"
+        },
+        {
+          "id": "shu-xiang-a002-o4",
+          "text": "照镜",
+          "explanation": "“照镜”不符合此处语境。在“映阶碧草”中，教材释为碧草遮蔽台阶。"
+        },
+        {
+          "id": "shu-xiang-a002-o1",
+          "text": "遮蔽",
+          "explanation": "在“映阶碧草”中，教材释为碧草遮蔽台阶。"
+        },
+        {
+          "id": "shu-xiang-a002-o2",
+          "text": "照亮",
+          "explanation": "“照亮”不符合此处语境。在“映阶碧草”中，教材释为碧草遮蔽台阶。"
+        }
+      ],
+      "correctOptionId": "shu-xiang-a002-o1",
+      "explanation": "在“映阶碧草”中，教材释为碧草遮蔽台阶。",
+      "definition": "遮蔽。",
+      "sourceNoteTerm": "映阶碧草自春色，隔叶黄鹂空好音",
+      "sourceNoteDefinition": "遮着台阶的青草自绿，树上黄鹂徒然发出好听的声音。映，遮蔽。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "c",
+      "sourceHash": "49ffb3958abe95892cc6ca7e799a411bfef54f81d6b33bb906342df0182b67b9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第16页（PDF第21页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "shu-xiang-q003",
+      "revision": 1,
+      "annotationId": "shu-xiang-a003",
+      "noteId": "shu-xiang-p16-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shu-xiang",
+      "title": "蜀相",
+      "sentence": "三顾频烦天下计，两朝开济老臣心。",
+      "target": {
+        "text": "频烦",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "shu-xiang-a003-o4",
+          "text": "庄重",
+          "explanation": "“庄重”不符合此处语境。“三顾”说刘备多次拜访。"
+        },
+        {
+          "id": "shu-xiang-a003-o1",
+          "text": "频繁",
+          "explanation": "“三顾”说刘备多次拜访。"
+        },
+        {
+          "id": "shu-xiang-a003-o2",
+          "text": "烦躁",
+          "explanation": "“烦躁”不符合此处语境。“三顾”说刘备多次拜访。"
+        },
+        {
+          "id": "shu-xiang-a003-o3",
+          "text": "轻率",
+          "explanation": "“轻率”不符合此处语境。“三顾”说刘备多次拜访。"
+        }
+      ],
+      "correctOptionId": "shu-xiang-a003-o1",
+      "explanation": "“三顾”说刘备多次拜访。",
+      "definition": "即频繁。",
+      "sourceNoteTerm": "三顾频烦天下计",
+      "sourceNoteDefinition": "指刘备为统一天下三顾茅庐，问计于诸葛亮。频烦，即频繁。一说多次烦劳咨询。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "d",
+      "sourceHash": "3890fd5f8b177a21466a32e63a9685b897fcc2e81ad977e83e512b83ecb8e6df",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第16页（PDF第21页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "shu-xiang-q004",
+      "revision": 1,
+      "annotationId": "shu-xiang-a004",
+      "noteId": "shu-xiang-p16-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shu-xiang",
+      "title": "蜀相",
+      "sentence": "三顾频烦天下计，两朝开济老臣心。",
+      "target": {
+        "text": "开",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "shu-xiang-a004-o1",
+          "text": "开创",
+          "explanation": "开创。"
+        },
+        {
+          "id": "shu-xiang-a004-o2",
+          "text": "开放",
+          "explanation": "“开放”与本句语境不符。开创。"
+        },
+        {
+          "id": "shu-xiang-a004-o3",
+          "text": "开导",
+          "explanation": "“开导”与本句语境不符。开创。"
+        },
+        {
+          "id": "shu-xiang-a004-o4",
+          "text": "打开",
+          "explanation": "“打开”与本句语境不符。开创。"
+        }
+      ],
+      "correctOptionId": "shu-xiang-a004-o1",
+      "explanation": "开创。",
+      "definition": "开创。",
+      "sourceNoteTerm": "两朝开济",
+      "sourceNoteDefinition": "指诸葛亮辅助刘备开创帝业，后又辅佐刘禅。开，开创。济，扶助。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "e",
+      "sourceHash": "ed2ddc6e4a9e524cbe525b6363526d75ed5c29a58ddd77153622851ee8ea9877",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shu-xiang-q005",
+      "revision": 1,
+      "annotationId": "shu-xiang-a005",
+      "noteId": "shu-xiang-p16-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shu-xiang",
+      "title": "蜀相",
+      "sentence": "三顾频烦天下计，两朝开济老臣心。",
+      "target": {
+        "text": "济",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "shu-xiang-a005-o2",
+          "text": "渡过",
+          "explanation": "“渡过”与本句语境不符。扶助。"
+        },
+        {
+          "id": "shu-xiang-a005-o3",
+          "text": "成功",
+          "explanation": "“成功”与本句语境不符。扶助。"
+        },
+        {
+          "id": "shu-xiang-a005-o4",
+          "text": "救济百姓",
+          "explanation": "“救济百姓”与本句语境不符。扶助。"
+        },
+        {
+          "id": "shu-xiang-a005-o1",
+          "text": "扶助",
+          "explanation": "扶助。"
+        }
+      ],
+      "correctOptionId": "shu-xiang-a005-o1",
+      "explanation": "扶助。",
+      "definition": "扶助。",
+      "sourceNoteTerm": "两朝开济",
+      "sourceNoteDefinition": "指诸葛亮辅助刘备开创帝业，后又辅佐刘禅。开，开创。济，扶助。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "e",
+      "sourceHash": "0d024b9b8855cf9aa2971f9f857dea042b98e1e38d5d75e7253bc4b3c419912f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

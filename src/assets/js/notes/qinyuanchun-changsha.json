@@ -1,0 +1,1335 @@
+{
+  "schemaVersion": 1,
+  "id": "qinyuanchun-changsha",
+  "version": 3,
+  "bookId": "required-upper",
+  "book": "必修上",
+  "title": "沁园春·长沙",
+  "questions": [
+    {
+      "id": "qinyuanchun-changsha-q001",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a001",
+      "noteId": "qinyuanchun-changsha-p2-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "看万山红遍，层林尽染；漫江碧透，百舸争流。",
+      "target": {
+        "text": "层林尽染",
+        "start": 6,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a001-o2",
+          "text": "山林尽被暮色笼罩",
+          "explanation": "“山林尽被暮色笼罩”与本句语境不符。山上一层层的树林全都经霜变红，像染过一样。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a001-o3",
+          "text": "层层树林染上春绿",
+          "explanation": "“层层树林染上春绿”与本句语境不符。山上一层层的树林全都经霜变红，像染过一样。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a001-o4",
+          "text": "林木倒映染绿江水",
+          "explanation": "“林木倒映染绿江水”与本句语境不符。山上一层层的树林全都经霜变红，像染过一样。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a001-o1",
+          "text": "层层树林经霜变红",
+          "explanation": "山上一层层的树林全都经霜变红，像染过一样。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a001-o1",
+      "explanation": "山上一层层的树林全都经霜变红，像染过一样。",
+      "definition": "山上一层层的树林全都经霜变红，像染过一样。",
+      "sourceNoteTerm": "层林尽染",
+      "sourceNoteDefinition": "山上一层层的树林全都经霜变红，像染过一样。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "c",
+      "sourceHash": "cd346b09d2cbd6872ab41fd20441e38c9e9e6eb384e9ddac08c2e4c2a4306831",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q002",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a002",
+      "noteId": "qinyuanchun-changsha-p2-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "看万山红遍，层林尽染；漫江碧透，百舸争流。",
+      "target": {
+        "text": "漫",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a002-o3",
+          "text": "淹没",
+          "explanation": "“淹没”不符合此处语境。江水满布视野，描写湘江的开阔水面。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a002-o4",
+          "text": "溢出",
+          "explanation": "“溢出”不符合此处语境。江水满布视野，描写湘江的开阔水面。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a002-o1",
+          "text": "遍布",
+          "explanation": "江水满布视野，描写湘江的开阔水面。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a002-o2",
+          "text": "稀少",
+          "explanation": "“稀少”不符合此处语境。江水满布视野，描写湘江的开阔水面。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a002-o1",
+      "explanation": "江水满布视野，描写湘江的开阔水面。",
+      "definition": "遍布。",
+      "sourceNoteTerm": "漫江",
+      "sourceNoteDefinition": "满江。漫，遍布。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "d",
+      "sourceHash": "cf5c4d8311b2edd14a611a4052109fbca41975af674f3dfd9913b4adb8f064c5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第2页（PDF第9页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q003",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a003",
+      "noteId": "qinyuanchun-changsha-p2-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "看万山红遍，层林尽染；漫江碧透，百舸争流。",
+      "target": {
+        "text": "舸",
+        "start": 17,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a003-o4",
+          "text": "水鸟",
+          "explanation": "“水鸟”不符合此处语境。“百”和“争流”写众船竞发。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a003-o1",
+          "text": "大船，这里泛指船只",
+          "explanation": "“百”和“争流”写众船竞发。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a003-o2",
+          "text": "渡口",
+          "explanation": "“渡口”不符合此处语境。“百”和“争流”写众船竞发。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a003-o3",
+          "text": "小桥",
+          "explanation": "“小桥”不符合此处语境。“百”和“争流”写众船竞发。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a003-o1",
+      "explanation": "“百”和“争流”写众船竞发。",
+      "definition": "大船。这里泛指船只。",
+      "sourceNoteTerm": "舸",
+      "sourceNoteDefinition": "大船。这里泛指船只。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "e",
+      "sourceHash": "be3bbedb0bcce51a06ee3c1383744db0accc73ede8335bcdc383c6e2417412cc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第2页（PDF第9页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q004",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a004",
+      "noteId": "qinyuanchun-changsha-p2-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "鹰击长空，鱼翔浅底，万类霜天竞自由。",
+      "target": {
+        "text": "击",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a004-o1",
+          "text": "飞得矫健有力",
+          "explanation": "搏击，这里形容飞得矫健有力。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a004-o2",
+          "text": "急速俯冲",
+          "explanation": "“急速俯冲”与本句语境不符。搏击，这里形容飞得矫健有力。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a004-o3",
+          "text": "盘旋不前",
+          "explanation": "“盘旋不前”与本句语境不符。搏击，这里形容飞得矫健有力。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a004-o4",
+          "text": "拍打水面",
+          "explanation": "“拍打水面”与本句语境不符。搏击，这里形容飞得矫健有力。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a004-o1",
+      "explanation": "搏击，这里形容飞得矫健有力。",
+      "definition": "搏击，这里形容飞得矫健有力。",
+      "sourceNoteTerm": "鹰击长空，鱼翔浅底",
+      "sourceNoteDefinition": "鹰在广阔的天上飞，鱼在清澈的水里游。击，搏击，这里形容飞得矫健有力。翔，本指鸟盘旋飞翔，这里形容鱼游得轻快自由。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "f",
+      "sourceHash": "64a83851ee34af62d2443cdef5da1cef497bf0ba5adb1571423522f5ec736d05",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q005",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a005",
+      "noteId": "qinyuanchun-changsha-p2-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "鹰击长空，鱼翔浅底，万类霜天竞自由。",
+      "target": {
+        "text": "翔",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a005-o2",
+          "text": "浮在水面",
+          "explanation": "“浮在水面”与本句语境不符。本指鸟盘旋飞翔，这里形容鱼游得轻快自由。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a005-o3",
+          "text": "逆流奋游",
+          "explanation": "“逆流奋游”与本句语境不符。本指鸟盘旋飞翔，这里形容鱼游得轻快自由。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a005-o4",
+          "text": "跃出水面",
+          "explanation": "“跃出水面”与本句语境不符。本指鸟盘旋飞翔，这里形容鱼游得轻快自由。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a005-o1",
+          "text": "游得轻快自由",
+          "explanation": "本指鸟盘旋飞翔，这里形容鱼游得轻快自由。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a005-o1",
+      "explanation": "本指鸟盘旋飞翔，这里形容鱼游得轻快自由。",
+      "definition": "本指鸟盘旋飞翔，这里形容鱼游得轻快自由。",
+      "sourceNoteTerm": "鹰击长空，鱼翔浅底",
+      "sourceNoteDefinition": "鹰在广阔的天上飞，鱼在清澈的水里游。击，搏击，这里形容飞得矫健有力。翔，本指鸟盘旋飞翔，这里形容鱼游得轻快自由。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "f",
+      "sourceHash": "865315fa679a8b61e60b982e903d6583839a15b958ef0fee579c649ec49e99a7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q006",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a006",
+      "noteId": "qinyuanchun-changsha-p2-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "鹰击长空，鱼翔浅底，万类霜天竞自由。",
+      "target": {
+        "text": "霜天",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a006-o3",
+          "text": "早春天气",
+          "explanation": "“早春天气”与本句语境不符。深秋天气。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a006-o4",
+          "text": "初夏天气",
+          "explanation": "“初夏天气”与本句语境不符。深秋天气。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a006-o1",
+          "text": "深秋天气",
+          "explanation": "深秋天气。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a006-o2",
+          "text": "深冬天气",
+          "explanation": "“深冬天气”与本句语境不符。深秋天气。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a006-o1",
+      "explanation": "深秋天气。",
+      "definition": "深秋天气。",
+      "sourceNoteTerm": "万类霜天竞自由",
+      "sourceNoteDefinition": "万物都在深秋竞相自由地活动。霜天，深秋天气。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "g",
+      "sourceHash": "52f1038ad426d6e8f0f5cbce120f5ec56d54131a0489404fc491a8383fc8296a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q007",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a007",
+      "noteId": "qinyuanchun-changsha-p2-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "怅寥廓，问苍茫大地，谁主沉浮？",
+      "target": {
+        "text": "怅",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a007-o4",
+          "text": "临别而怅惘",
+          "explanation": "“临别而怅惘”与本句语境不符。失意，不畅快。这里用来表达由深思而引发的激昂慷慨的心绪。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a007-o1",
+          "text": "深思而激昂慷慨",
+          "explanation": "失意，不畅快。这里用来表达由深思而引发的激昂慷慨的心绪。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a007-o2",
+          "text": "思乡而忧愁",
+          "explanation": "“思乡而忧愁”与本句语境不符。失意，不畅快。这里用来表达由深思而引发的激昂慷慨的心绪。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a007-o3",
+          "text": "失意而消沉",
+          "explanation": "“失意而消沉”与本句语境不符。失意，不畅快。这里用来表达由深思而引发的激昂慷慨的心绪。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a007-o1",
+      "explanation": "失意，不畅快。这里用来表达由深思而引发的激昂慷慨的心绪。",
+      "definition": "失意，不畅快。这里用来表达由深思而引发的激昂慷慨的心绪。",
+      "sourceNoteTerm": "怅",
+      "sourceNoteDefinition": "失意，不畅快。这里用来表达由深思而引发的激昂慷慨的心绪。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "h",
+      "sourceHash": "e9998541afdce5f85fbab4acab6c3a82f7879673b51cf08aa516bdab351196b8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q008",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a008",
+      "noteId": "qinyuanchun-changsha-p2-i",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "怅寥廓，问苍茫大地，谁主沉浮？",
+      "target": {
+        "text": "寥廓",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a008-o1",
+          "text": "宇宙高远辽阔",
+          "explanation": "下句仰问苍茫大地，此处着眼天地的广阔。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a008-o2",
+          "text": "山峰崎岖陡峭",
+          "explanation": "“山峰崎岖陡峭”不符合此处语境。下句仰问苍茫大地，此处着眼天地的广阔。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a008-o3",
+          "text": "天色昏暗沉郁",
+          "explanation": "“天色昏暗沉郁”不符合此处语境。下句仰问苍茫大地，此处着眼天地的广阔。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a008-o4",
+          "text": "秋意萧条寂寥",
+          "explanation": "“秋意萧条寂寥”不符合此处语境。下句仰问苍茫大地，此处着眼天地的广阔。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a008-o1",
+      "explanation": "下句仰问苍茫大地，此处着眼天地的广阔。",
+      "definition": "指宇宙高远辽阔。",
+      "sourceNoteTerm": "寥廓",
+      "sourceNoteDefinition": "指宇宙高远辽阔。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "i",
+      "sourceHash": "8ff05715b3252835f2aea495b01f0b5a156252a5171dab2623a120cc2398378a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第2页（PDF第9页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q009",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a009",
+      "noteId": "qinyuanchun-changsha-p2-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "怅寥廓，问苍茫大地，谁主沉浮？",
+      "target": {
+        "text": "苍茫",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a009-o2",
+          "text": "明亮清朗",
+          "explanation": "“明亮清朗”与本句语境不符。旷远迷茫。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a009-o3",
+          "text": "青翠繁茂",
+          "explanation": "“青翠繁茂”与本句语境不符。旷远迷茫。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a009-o4",
+          "text": "幽深静谧",
+          "explanation": "“幽深静谧”与本句语境不符。旷远迷茫。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a009-o1",
+          "text": "旷远迷茫",
+          "explanation": "旷远迷茫。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a009-o1",
+      "explanation": "旷远迷茫。",
+      "definition": "旷远迷茫。",
+      "sourceNoteTerm": "苍茫",
+      "sourceNoteDefinition": "旷远迷茫。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "j",
+      "sourceHash": "79a6ff7439a51d633fce1a2a0e619ec7f1a55bf5ffa7c98b589dc00831af0189",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q010",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a010",
+      "noteId": "qinyuanchun-changsha-p2-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "怅寥廓，问苍茫大地，谁主沉浮？",
+      "target": {
+        "text": "主",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a010-o3",
+          "text": "主持",
+          "explanation": "“主持”与本句语境不符。主宰。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a010-o4",
+          "text": "居住",
+          "explanation": "“居住”与本句语境不符。主宰。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a010-o1",
+          "text": "主宰",
+          "explanation": "主宰。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a010-o2",
+          "text": "主张",
+          "explanation": "“主张”与本句语境不符。主宰。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a010-o1",
+      "explanation": "主宰。",
+      "definition": "主宰。",
+      "sourceNoteTerm": "主",
+      "sourceNoteDefinition": "主宰。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "k",
+      "sourceHash": "aeab02f040f1eff52fdc384e9005d83a56873cd653e717f8562ae636568db4d9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q011",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a011",
+      "noteId": "qinyuanchun-changsha-p2-l",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "怅寥廓，问苍茫大地，谁主沉浮？",
+      "target": {
+        "text": "沉浮",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a011-o4",
+          "text": "轻重",
+          "explanation": "“轻重”与本句语境不符。这里指盛衰。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a011-o1",
+          "text": "盛衰",
+          "explanation": "这里指盛衰。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a011-o2",
+          "text": "水位高低",
+          "explanation": "“水位高低”与本句语境不符。这里指盛衰。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a011-o3",
+          "text": "聚散",
+          "explanation": "“聚散”与本句语境不符。这里指盛衰。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a011-o1",
+      "explanation": "这里指盛衰。",
+      "definition": "这里指盛衰。",
+      "sourceNoteTerm": "沉浮",
+      "sourceNoteDefinition": "这里指盛衰。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "l",
+      "sourceHash": "4d9a996036a86c52fc846cf2b4dd851f3267c368e292907319d57798456ef135",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q012",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a012",
+      "noteId": "qinyuanchun-changsha-p3-a",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "携来百侣曾游。",
+      "target": {
+        "text": "侣",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a012-o1",
+          "text": "同学",
+          "explanation": "这里指同学。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a012-o2",
+          "text": "亲人",
+          "explanation": "“亲人”与本句语境不符。这里指同学。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a012-o3",
+          "text": "同乡",
+          "explanation": "“同乡”与本句语境不符。这里指同学。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a012-o4",
+          "text": "师长",
+          "explanation": "“师长”与本句语境不符。这里指同学。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a012-o1",
+      "explanation": "这里指同学。",
+      "definition": "这里指同学。",
+      "sourceNoteTerm": "百侣",
+      "sourceNoteDefinition": "众多同伴。侣，这里指同学。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "a",
+      "sourceHash": "75fefd8b1638e665d4b88149ebf47951ce324cf9edd67e4297c9c8f0f08f327f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q013",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a013",
+      "noteId": "qinyuanchun-changsha-p3-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "忆往昔峥嵘岁月稠。",
+      "target": {
+        "text": "峥嵘",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a013-o2",
+          "text": "高峻",
+          "explanation": "“高峻”与本句语境不符。不平凡、不寻常。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a013-o3",
+          "text": "漫长",
+          "explanation": "“漫长”与本句语境不符。不平凡、不寻常。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a013-o4",
+          "text": "艰苦",
+          "explanation": "“艰苦”与本句语境不符。不平凡、不寻常。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a013-o1",
+          "text": "不平凡",
+          "explanation": "不平凡、不寻常。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a013-o1",
+      "explanation": "不平凡、不寻常。",
+      "definition": "不平凡、不寻常。",
+      "sourceNoteTerm": "峥嵘岁月稠",
+      "sourceNoteDefinition": "不寻常的日子很多。峥嵘，不平凡、不寻常。稠，多。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "b",
+      "sourceHash": "8d2adafc0162a64c80270b1f85c7d2e0f3e25064e3b3fbc1aa87df3a6ff8a096",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q014",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a014",
+      "noteId": "qinyuanchun-changsha-p3-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "忆往昔峥嵘岁月稠。",
+      "target": {
+        "text": "稠",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a014-o3",
+          "text": "浓厚",
+          "explanation": "“浓厚”与本句语境不符。多。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a014-o4",
+          "text": "黏稠",
+          "explanation": "“黏稠”与本句语境不符。多。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a014-o1",
+          "text": "多",
+          "explanation": "多。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a014-o2",
+          "text": "密集",
+          "explanation": "“密集”与本句语境不符。多。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a014-o1",
+      "explanation": "多。",
+      "definition": "多。",
+      "sourceNoteTerm": "峥嵘岁月稠",
+      "sourceNoteDefinition": "不寻常的日子很多。峥嵘，不平凡、不寻常。稠，多。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "b",
+      "sourceHash": "e9d27c083dc05cbecb736dcfc1b2a36eb30a5c1904ca02a1f2e35a95811d31f3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q015",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a015",
+      "noteId": "qinyuanchun-changsha-p3-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "恰同学少年，风华正茂；书生意气，挥斥方遒。",
+      "target": {
+        "text": "风华正茂",
+        "start": 6,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a015-o4",
+          "text": "声誉正隆",
+          "explanation": "“声誉正隆”与本句语境不符。风采才华正盛。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a015-o1",
+          "text": "风采才华正盛",
+          "explanation": "风采才华正盛。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a015-o2",
+          "text": "容貌正美",
+          "explanation": "“容貌正美”与本句语境不符。风采才华正盛。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a015-o3",
+          "text": "花木繁盛",
+          "explanation": "“花木繁盛”与本句语境不符。风采才华正盛。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a015-o1",
+      "explanation": "风采才华正盛。",
+      "definition": "风采才华正盛。",
+      "sourceNoteTerm": "风华正茂",
+      "sourceNoteDefinition": "风采才华正盛。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "c",
+      "sourceHash": "6d4a7473a2b13a86444bfe91dda9a3c67c645a072c0b21397460570ae7751dc0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q016",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a016",
+      "noteId": "qinyuanchun-changsha-p3-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "恰同学少年，风华正茂；书生意气，挥斥方遒。",
+      "target": {
+        "text": "挥斥",
+        "start": 16,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a016-o1",
+          "text": "纵放、奔放",
+          "explanation": "纵放、奔放。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a016-o2",
+          "text": "斥责",
+          "explanation": "“斥责”与本句语境不符。纵放、奔放。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a016-o3",
+          "text": "挥动",
+          "explanation": "“挥动”与本句语境不符。纵放、奔放。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a016-o4",
+          "text": "指挥",
+          "explanation": "“指挥”与本句语境不符。纵放、奔放。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a016-o1",
+      "explanation": "纵放、奔放。",
+      "definition": "纵放、奔放。",
+      "sourceNoteTerm": "书生意气，挥斥方遒",
+      "sourceNoteDefinition": "同学们意气奔放，正强劲有力。挥斥，纵放、奔放。遒，强劲有力。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "d",
+      "sourceHash": "51e3686dd00aef500d9a5d9d090990dac2742f6342972cad758ca0fa15d224c1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q017",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a017",
+      "noteId": "qinyuanchun-changsha-p3-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "恰同学少年，风华正茂；书生意气，挥斥方遒。",
+      "target": {
+        "text": "遒",
+        "start": 19,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a017-o2",
+          "text": "稳重平和",
+          "explanation": "“稳重平和”与本句语境不符。强劲有力。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a017-o3",
+          "text": "急促短暂",
+          "explanation": "“急促短暂”与本句语境不符。强劲有力。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a017-o4",
+          "text": "宽容豁达",
+          "explanation": "“宽容豁达”与本句语境不符。强劲有力。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a017-o1",
+          "text": "强劲有力",
+          "explanation": "强劲有力。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a017-o1",
+      "explanation": "强劲有力。",
+      "definition": "强劲有力。",
+      "sourceNoteTerm": "书生意气，挥斥方遒",
+      "sourceNoteDefinition": "同学们意气奔放，正强劲有力。挥斥，纵放、奔放。遒，强劲有力。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "d",
+      "sourceHash": "1c0c61ae65a714a9b1c373042a6e95bd7d1c0182440fe961069010ee42f854da",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q018",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a018",
+      "noteId": "qinyuanchun-changsha-p3-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "指点江山，激扬文字，粪土当年万户侯。",
+      "target": {
+        "text": "指点",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a018-o3",
+          "text": "指责",
+          "explanation": "“指责”与本句语境不符。评论。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a018-o4",
+          "text": "传授",
+          "explanation": "“传授”与本句语境不符。评论。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a018-o1",
+          "text": "评论",
+          "explanation": "评论。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a018-o2",
+          "text": "指路",
+          "explanation": "“指路”与本句语境不符。评论。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a018-o1",
+      "explanation": "评论。",
+      "definition": "评论。",
+      "sourceNoteTerm": "指点江山，激扬文字",
+      "sourceNoteDefinition": "评论国家大事，写出激浊扬清的文章。指点，评论。江山，指国家。激扬，激浊扬清，抨击恶浊，褒扬清明。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "e",
+      "sourceHash": "02e215d71d54e1d0fedf4660e866c392b67d2068515a5a64531a88c61fdd1caa",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q019",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a019",
+      "noteId": "qinyuanchun-changsha-p3-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "指点江山，激扬文字，粪土当年万户侯。",
+      "target": {
+        "text": "江山",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a019-o4",
+          "text": "疆界",
+          "explanation": "“疆界”与本句语境不符。指国家。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a019-o1",
+          "text": "国家",
+          "explanation": "指国家。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a019-o2",
+          "text": "山水",
+          "explanation": "“山水”与本句语境不符。指国家。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a019-o3",
+          "text": "故乡",
+          "explanation": "“故乡”与本句语境不符。指国家。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a019-o1",
+      "explanation": "指国家。",
+      "definition": "指国家。",
+      "sourceNoteTerm": "指点江山，激扬文字",
+      "sourceNoteDefinition": "评论国家大事，写出激浊扬清的文章。指点，评论。江山，指国家。激扬，激浊扬清，抨击恶浊，褒扬清明。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "e",
+      "sourceHash": "a7ae0fc163638ca14c741482084f9711994e88474b80f50365cf0f7706915040",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q020",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a020",
+      "noteId": "qinyuanchun-changsha-p3-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "指点江山，激扬文字，粪土当年万户侯。",
+      "target": {
+        "text": "激扬",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a020-o1",
+          "text": "抨击恶浊，褒扬清明",
+          "explanation": "激浊扬清，抨击恶浊，褒扬清明。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a020-o2",
+          "text": "激动高声地朗读",
+          "explanation": "“激动高声地朗读”与本句语境不符。激浊扬清，抨击恶浊，褒扬清明。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a020-o3",
+          "text": "鼓舞众人出游",
+          "explanation": "“鼓舞众人出游”与本句语境不符。激浊扬清，抨击恶浊，褒扬清明。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a020-o4",
+          "text": "宣扬个人声望",
+          "explanation": "“宣扬个人声望”与本句语境不符。激浊扬清，抨击恶浊，褒扬清明。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a020-o1",
+      "explanation": "激浊扬清，抨击恶浊，褒扬清明。",
+      "definition": "激浊扬清，抨击恶浊，褒扬清明。",
+      "sourceNoteTerm": "指点江山，激扬文字",
+      "sourceNoteDefinition": "评论国家大事，写出激浊扬清的文章。指点，评论。江山，指国家。激扬，激浊扬清，抨击恶浊，褒扬清明。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "e",
+      "sourceHash": "fa981e2d58979e3421b6944e829516d257791d146d67b165eda9e2f8b13c587d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q021",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a021",
+      "noteId": "qinyuanchun-changsha-p3-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "指点江山，激扬文字，粪土当年万户侯。",
+      "target": {
+        "text": "粪土",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a021-o2",
+          "text": "埋葬",
+          "explanation": "“埋葬”与本句语境不符。视……如粪土，表鄙视。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a021-o3",
+          "text": "沾污",
+          "explanation": "“沾污”与本句语境不符。视……如粪土，表鄙视。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a021-o4",
+          "text": "仰慕",
+          "explanation": "“仰慕”与本句语境不符。视……如粪土，表鄙视。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a021-o1",
+          "text": "鄙视",
+          "explanation": "视……如粪土，表鄙视。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a021-o1",
+      "explanation": "视……如粪土，表鄙视。",
+      "definition": "视……如粪土，表鄙视。",
+      "sourceNoteTerm": "粪土当年万户侯",
+      "sourceNoteDefinition": "意思是把当时的军阀官僚看得同粪土一样。粪土，视……如粪土，表鄙视。万户侯，本指食邑万户的封侯者，这里借指大军阀、大官僚。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "f",
+      "sourceHash": "9e05e133e9aaf35a7562ec6887355c62b1126ea68cf7d37cd4d7652cf638c97c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q022",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a022",
+      "noteId": "qinyuanchun-changsha-p3-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "指点江山，激扬文字，粪土当年万户侯。",
+      "target": {
+        "text": "万户侯",
+        "start": 14,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a022-o3",
+          "text": "游说列国的谋士",
+          "explanation": "“游说列国的谋士”与本句语境不符。“粪土当年万户侯”用“万户侯”借指词人所蔑视的旧时显贵。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a022-o4",
+          "text": "前线造反的士兵",
+          "explanation": "“前线造反的士兵”与本句语境不符。“粪土当年万户侯”用“万户侯”借指词人所蔑视的旧时显贵。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a022-o1",
+          "text": "大军阀和大官僚",
+          "explanation": "“粪土当年万户侯”用“万户侯”借指词人所蔑视的旧时显贵。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a022-o2",
+          "text": "一般的地方小吏",
+          "explanation": "“一般的地方小吏”与本句语境不符。“粪土当年万户侯”用“万户侯”借指词人所蔑视的旧时显贵。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a022-o1",
+      "explanation": "“粪土当年万户侯”用“万户侯”借指词人所蔑视的旧时显贵。",
+      "definition": "本指食邑万户的封侯者，这里借指大军阀、大官僚。",
+      "sourceNoteTerm": "粪土当年万户侯",
+      "sourceNoteDefinition": "意思是把当时的军阀官僚看得同粪土一样。粪土，视……如粪土，表鄙视。万户侯，本指食邑万户的封侯者，这里借指大军阀、大官僚。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "f",
+      "sourceHash": "1eb1944784b8e853d7385c00c86e968a3a507718148585f435c01147425abb66",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q023",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a023",
+      "noteId": "qinyuanchun-changsha-p3-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "曾记否，到中流击水，浪遏飞舟？",
+      "target": {
+        "text": "中流",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a023-o4",
+          "text": "江边浅滩",
+          "explanation": "“江边浅滩”与本句语境不符。江河水流中央。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a023-o1",
+          "text": "江河水流中央",
+          "explanation": "江河水流中央。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a023-o2",
+          "text": "河流中段",
+          "explanation": "“河流中段”与本句语境不符。江河水流中央。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a023-o3",
+          "text": "水流尽头",
+          "explanation": "“水流尽头”与本句语境不符。江河水流中央。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a023-o1",
+      "explanation": "江河水流中央。",
+      "definition": "江河水流中央。",
+      "sourceNoteTerm": "中流",
+      "sourceNoteDefinition": "江河水流中央。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "g",
+      "sourceHash": "d3219cbda8c063b70a829d97b90628434a9cfda6ad8f7a80191f2d995cc66d43",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q024",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a024",
+      "noteId": "qinyuanchun-changsha-p3-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "曾记否，到中流击水，浪遏飞舟？",
+      "target": {
+        "text": "击水",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a024-o1",
+          "text": "游泳",
+          "explanation": "指游泳。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a024-o2",
+          "text": "划桨",
+          "explanation": "“划桨”与本句语境不符。指游泳。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a024-o3",
+          "text": "打水",
+          "explanation": "“打水”与本句语境不符。指游泳。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a024-o4",
+          "text": "拍浪",
+          "explanation": "“拍浪”与本句语境不符。指游泳。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a024-o1",
+      "explanation": "指游泳。",
+      "definition": "指游泳。",
+      "sourceNoteTerm": "击水",
+      "sourceNoteDefinition": "指游泳。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "h",
+      "sourceHash": "2dd4b287d5cad6f50f31f21db6a28e1fd948938cbbd9b84ab7fddafb5fd439f4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qinyuanchun-changsha-q025",
+      "revision": 1,
+      "annotationId": "qinyuanchun-changsha-a025",
+      "noteId": "qinyuanchun-changsha-p3-i",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "qinyuanchun-changsha",
+      "title": "沁园春·长沙",
+      "sentence": "曾记否，到中流击水，浪遏飞舟？",
+      "target": {
+        "text": "遏",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "qinyuanchun-changsha-a025-o2",
+          "text": "推动",
+          "explanation": "“推动”与本句语境不符。阻止。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a025-o3",
+          "text": "迎接",
+          "explanation": "“迎接”与本句语境不符。阻止。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a025-o4",
+          "text": "躲避",
+          "explanation": "“躲避”与本句语境不符。阻止。"
+        },
+        {
+          "id": "qinyuanchun-changsha-a025-o1",
+          "text": "阻止",
+          "explanation": "阻止。"
+        }
+      ],
+      "correctOptionId": "qinyuanchun-changsha-a025-o1",
+      "explanation": "阻止。",
+      "definition": "阻止。",
+      "sourceNoteTerm": "遏",
+      "sourceNoteDefinition": "阻止。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "i",
+      "sourceHash": "0f9210b36fbaa9ac06f6faa92f948c30660a2cea35e937279d3e3e941f47ae4f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

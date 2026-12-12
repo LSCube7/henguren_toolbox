@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "id": "yongyule-jingkou",
+  "version": 3,
+  "bookId": "required-upper",
+  "book": "必修上",
+  "title": "永遇乐·京口北固亭怀古",
+  "questions": [
+    {
+      "id": "yongyule-jingkou-q001",
+      "revision": 1,
+      "annotationId": "yongyule-jingkou-a001",
+      "noteId": "yongyule-jingkou-p66-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "yongyule-jingkou",
+      "title": "永遇乐·京口北固亭怀古",
+      "sentence": "想当年，金戈铁马，气吞万里如虎。",
+      "target": {
+        "text": "想当年，金戈铁马，气吞万里如虎",
+        "start": 0,
+        "end": 15
+      },
+      "promptKind": "reference",
+      "options": [
+        {
+          "id": "yongyule-jingkou-a001-o2",
+          "text": "刘义隆北伐仓促败退",
+          "explanation": "“刘义隆北伐仓促败退”与本句语境不符。刘裕曾两次率领东晋军队北伐，收复洛阳、长安等地。"
+        },
+        {
+          "id": "yongyule-jingkou-a001-o3",
+          "text": "拓跋焘南侵兵临长江",
+          "explanation": "“拓跋焘南侵兵临长江”与本句语境不符。刘裕曾两次率领东晋军队北伐，收复洛阳、长安等地。"
+        },
+        {
+          "id": "yongyule-jingkou-a001-o4",
+          "text": "孙权赤壁击败曹操",
+          "explanation": "“孙权赤壁击败曹操”与本句语境不符。刘裕曾两次率领东晋军队北伐，收复洛阳、长安等地。"
+        },
+        {
+          "id": "yongyule-jingkou-a001-o1",
+          "text": "刘裕北伐收复洛阳、长安",
+          "explanation": "刘裕曾两次率领东晋军队北伐，收复洛阳、长安等地。"
+        }
+      ],
+      "correctOptionId": "yongyule-jingkou-a001-o1",
+      "explanation": "刘裕曾两次率领东晋军队北伐，收复洛阳、长安等地。",
+      "definition": "刘裕曾两次率领东晋军队北伐，收复洛阳、长安等地。",
+      "sourceNoteTerm": "想当年，金戈铁马，气吞万里如虎",
+      "sourceNoteDefinition": "刘裕曾两次率领东晋军队北伐，收复洛阳、长安等地。",
+      "textbookPage": 66,
+      "sourceNoteLabel": "c",
+      "sourceHash": "f4bcf94d03f84d4f9689bd700b47c2469d6f7c0ad7537ddb979140ca17c5e909",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第66页。JSON 脚注提供了句子所指的具体史事，题干直接询问史事。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yongyule-jingkou-q002",
+      "revision": 1,
+      "annotationId": "yongyule-jingkou-a002",
+      "noteId": "yongyule-jingkou-p66-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "yongyule-jingkou",
+      "title": "永遇乐·京口北固亭怀古",
+      "sentence": "元嘉草草，封狼居胥，赢得仓皇北顾。",
+      "target": {
+        "text": "草草",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "yongyule-jingkou-a002-o3",
+          "text": "节省粮草",
+          "explanation": "“节省粮草”不符合此处语境。下句“仓皇”承接宋文帝草率出师的后果。"
+        },
+        {
+          "id": "yongyule-jingkou-a002-o4",
+          "text": "严密部署",
+          "explanation": "“严密部署”不符合此处语境。下句“仓皇”承接宋文帝草率出师的后果。"
+        },
+        {
+          "id": "yongyule-jingkou-a002-o1",
+          "text": "轻率",
+          "explanation": "下句“仓皇”承接宋文帝草率出师的后果。"
+        },
+        {
+          "id": "yongyule-jingkou-a002-o2",
+          "text": "匆忙归乡",
+          "explanation": "“匆忙归乡”不符合此处语境。下句“仓皇”承接宋文帝草率出师的后果。"
+        }
+      ],
+      "correctOptionId": "yongyule-jingkou-a002-o1",
+      "explanation": "下句“仓皇”承接宋文帝草率出师的后果。",
+      "definition": "轻率。",
+      "sourceNoteTerm": "元嘉草草",
+      "sourceNoteDefinition": "南朝宋文帝刘义隆好大喜功，仓促北伐，遭到重创。元嘉，宋文帝刘义隆的年号（424—453）。草草，轻率。",
+      "textbookPage": 66,
+      "sourceNoteLabel": "d",
+      "sourceHash": "90b3e48f0a8cb9eeb6b7d2fbe14e9bbba79be586bd16aff9922708a6a9980689",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第66页（PDF第73页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "yongyule-jingkou-q003",
+      "revision": 1,
+      "annotationId": "yongyule-jingkou-a003",
+      "noteId": "yongyule-jingkou-p66-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "yongyule-jingkou",
+      "title": "永遇乐·京口北固亭怀古",
+      "sentence": "元嘉草草，封狼居胥，赢得仓皇北顾。",
+      "target": {
+        "text": "封",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "yongyule-jingkou-a003-o4",
+          "text": "封存战报",
+          "explanation": "“封存战报”与本句语境不符。登山祭天，以纪功勋。"
+        },
+        {
+          "id": "yongyule-jingkou-a003-o1",
+          "text": "登山祭天纪功",
+          "explanation": "登山祭天，以纪功勋。"
+        },
+        {
+          "id": "yongyule-jingkou-a003-o2",
+          "text": "册封诸侯",
+          "explanation": "“册封诸侯”与本句语境不符。登山祭天，以纪功勋。"
+        },
+        {
+          "id": "yongyule-jingkou-a003-o3",
+          "text": "封闭边境",
+          "explanation": "“封闭边境”与本句语境不符。登山祭天，以纪功勋。"
+        }
+      ],
+      "correctOptionId": "yongyule-jingkou-a003-o1",
+      "explanation": "登山祭天，以纪功勋。",
+      "definition": "登山祭天，以纪功勋。",
+      "sourceNoteTerm": "封狼居胥",
+      "sourceNoteDefinition": "汉武帝元狩四年（前119），霍去病远征匈奴，歼敌七万余，封狼居胥山而还。封，登山祭天，以纪功勋。狼居胥，山名，即今蒙古国境内的肯特山。这里用“元嘉北伐”暗示南宋朝廷要汲取历史教训。《宋书·王玄谟传》载刘义隆对殷景仁说：“闻王玄谟陈说，使人有封狼居胥意。”",
+      "textbookPage": 66,
+      "sourceNoteLabel": "e",
+      "sourceHash": "6979049132ed9f0d224beb4cd77d7ef8b33d57127c3ce04ec84c60516ae75a5d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第66页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yongyule-jingkou-q004",
+      "revision": 1,
+      "annotationId": "yongyule-jingkou-a004",
+      "noteId": "yongyule-jingkou-p66-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "yongyule-jingkou",
+      "title": "永遇乐·京口北固亭怀古",
+      "sentence": "元嘉草草，封狼居胥，赢得仓皇北顾。",
+      "target": {
+        "text": "北顾",
+        "start": 14,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "yongyule-jingkou-a004-o1",
+          "text": "败逃中回头北望",
+          "explanation": "“仓皇”写败退时回头望敌。"
+        },
+        {
+          "id": "yongyule-jingkou-a004-o2",
+          "text": "立在北方远眺",
+          "explanation": "“立在北方远眺”不符合此处语境。“仓皇”写败退时回头望敌。"
+        },
+        {
+          "id": "yongyule-jingkou-a004-o3",
+          "text": "向北出师追敌",
+          "explanation": "“向北出师追敌”不符合此处语境。“仓皇”写败退时回头望敌。"
+        },
+        {
+          "id": "yongyule-jingkou-a004-o4",
+          "text": "向北派兵回援",
+          "explanation": "“向北派兵回援”不符合此处语境。“仓皇”写败退时回头望敌。"
+        }
+      ],
+      "correctOptionId": "yongyule-jingkou-a004-o1",
+      "explanation": "“仓皇”写败退时回头望敌。",
+      "definition": "败逃中回头北望。",
+      "sourceNoteTerm": "北顾",
+      "sourceNoteDefinition": "败逃中回头北望。",
+      "textbookPage": 66,
+      "sourceNoteLabel": "f",
+      "sourceHash": "e5bfdb775c43b27332dfcf96b6f537b58925af11d71c04908c1a6c3bef3c9269",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第66页（PDF第73页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "yongyule-jingkou-q005",
+      "revision": 1,
+      "annotationId": "yongyule-jingkou-a005",
+      "noteId": "yongyule-jingkou-p66-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "yongyule-jingkou",
+      "title": "永遇乐·京口北固亭怀古",
+      "sentence": "四十三年，望中犹记，烽火扬州路。",
+      "target": {
+        "text": "烽火扬州路",
+        "start": 10,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "yongyule-jingkou-a005-o2",
+          "text": "京口抵御北魏的烽火",
+          "explanation": "“京口抵御北魏的烽火”与本句语境不符。扬州一带抗金的烽火。"
+        },
+        {
+          "id": "yongyule-jingkou-a005-o3",
+          "text": "北伐攻入洛阳的烽火",
+          "explanation": "“北伐攻入洛阳的烽火”与本句语境不符。扬州一带抗金的烽火。"
+        },
+        {
+          "id": "yongyule-jingkou-a005-o4",
+          "text": "扬州城内的节庆灯火",
+          "explanation": "“扬州城内的节庆灯火”与本句语境不符。扬州一带抗金的烽火。"
+        },
+        {
+          "id": "yongyule-jingkou-a005-o1",
+          "text": "扬州一带抗金的烽火",
+          "explanation": "扬州一带抗金的烽火。"
+        }
+      ],
+      "correctOptionId": "yongyule-jingkou-a005-o1",
+      "explanation": "扬州一带抗金的烽火。",
+      "definition": "扬州一带抗金的烽火。",
+      "sourceNoteTerm": "烽火扬州路",
+      "sourceNoteDefinition": "扬州一带抗金的烽火。",
+      "textbookPage": 66,
+      "sourceNoteLabel": "h",
+      "sourceHash": "08edc17343aa43a595f92cac7261c6984b79bf39138c63757480703cd0837d46",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第66页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yongyule-jingkou-q006",
+      "revision": 1,
+      "annotationId": "yongyule-jingkou-a006",
+      "noteId": "yongyule-jingkou-p66-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "yongyule-jingkou",
+      "title": "永遇乐·京口北固亭怀古",
+      "sentence": "可堪回首，佛狸祠下，一片神鸦社鼓。",
+      "target": {
+        "text": "神鸦",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "yongyule-jingkou-a006-o3",
+          "text": "护守城门的猛禽",
+          "explanation": "“护守城门的猛禽”不符合此处语境。“佛狸祠”是祭祀场所，“神鸦”因祭品而来。"
+        },
+        {
+          "id": "yongyule-jingkou-a006-o4",
+          "text": "飞回故巢的燕子",
+          "explanation": "“飞回故巢的燕子”不符合此处语境。“佛狸祠”是祭祀场所，“神鸦”因祭品而来。"
+        },
+        {
+          "id": "yongyule-jingkou-a006-o1",
+          "text": "在庙里吃祭品的乌鸦",
+          "explanation": "“佛狸祠”是祭祀场所，“神鸦”因祭品而来。"
+        },
+        {
+          "id": "yongyule-jingkou-a006-o2",
+          "text": "传递军情的信鸽",
+          "explanation": "“传递军情的信鸽”不符合此处语境。“佛狸祠”是祭祀场所，“神鸦”因祭品而来。"
+        }
+      ],
+      "correctOptionId": "yongyule-jingkou-a006-o1",
+      "explanation": "“佛狸祠”是祭祀场所，“神鸦”因祭品而来。",
+      "definition": "指在庙里吃祭品的乌鸦。",
+      "sourceNoteTerm": "神鸦",
+      "sourceNoteDefinition": "指在庙里吃祭品的乌鸦。",
+      "textbookPage": 66,
+      "sourceNoteLabel": "j",
+      "sourceHash": "9eea760a213339b687bab90a666d0e95f98e6634a76025c916f7ad2d30df6c4c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第66页（PDF第73页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "yongyule-jingkou-q007",
+      "revision": 1,
+      "annotationId": "yongyule-jingkou-a007",
+      "noteId": "yongyule-jingkou-p66-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "yongyule-jingkou",
+      "title": "永遇乐·京口北固亭怀古",
+      "sentence": "可堪回首，佛狸祠下，一片神鸦社鼓。",
+      "target": {
+        "text": "社鼓",
+        "start": 14,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "yongyule-jingkou-a007-o4",
+          "text": "迎接皇帝巡行的鼓声",
+          "explanation": "“迎接皇帝巡行的鼓声”与本句语境不符。社日祭祀土地神的鼓声。南宋时期，当地老百姓只把佛狸祠当作一般祠庙来祭祀供奉，而不知道它过去曾是北魏皇帝的行宫。"
+        },
+        {
+          "id": "yongyule-jingkou-a007-o1",
+          "text": "社日祭祀土地神的鼓声",
+          "explanation": "社日祭祀土地神的鼓声。南宋时期，当地老百姓只把佛狸祠当作一般祠庙来祭祀供奉，而不知道它过去曾是北魏皇帝的行宫。"
+        },
+        {
+          "id": "yongyule-jingkou-a007-o2",
+          "text": "出征时鼓舞士气的鼓声",
+          "explanation": "“出征时鼓舞士气的鼓声”与本句语境不符。社日祭祀土地神的鼓声。南宋时期，当地老百姓只把佛狸祠当作一般祠庙来祭祀供奉，而不知道它过去曾是北魏皇帝的行宫。"
+        },
+        {
+          "id": "yongyule-jingkou-a007-o3",
+          "text": "军队巡夜报时的鼓声",
+          "explanation": "“军队巡夜报时的鼓声”与本句语境不符。社日祭祀土地神的鼓声。南宋时期，当地老百姓只把佛狸祠当作一般祠庙来祭祀供奉，而不知道它过去曾是北魏皇帝的行宫。"
+        }
+      ],
+      "correctOptionId": "yongyule-jingkou-a007-o1",
+      "explanation": "社日祭祀土地神的鼓声。南宋时期，当地老百姓只把佛狸祠当作一般祠庙来祭祀供奉，而不知道它过去曾是北魏皇帝的行宫。",
+      "definition": "社日祭祀土地神的鼓声。南宋时期，当地老百姓只把佛狸祠当作一般祠庙来祭祀供奉，而不知道它过去曾是北魏皇帝的行宫。",
+      "sourceNoteTerm": "社鼓",
+      "sourceNoteDefinition": "社日祭祀土地神的鼓声。南宋时期，当地老百姓只把佛狸祠当作一般祠庙来祭祀供奉，而不知道它过去曾是北魏皇帝的行宫。",
+      "textbookPage": 66,
+      "sourceNoteLabel": "k",
+      "sourceHash": "9485173e6ab497493405fbb2ab0d4db22e11acdd271e45c7283072631e375bed",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第66页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

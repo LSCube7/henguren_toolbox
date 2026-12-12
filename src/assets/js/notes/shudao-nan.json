@@ -1,0 +1,1707 @@
+{
+  "schemaVersion": 1,
+  "id": "shudao-nan",
+  "version": 3,
+  "bookId": "selective-lower",
+  "book": "选必下",
+  "title": "蜀道难",
+  "questions": [
+    {
+      "id": "shudao-nan-q001",
+      "revision": 1,
+      "annotationId": "shudao-nan-a001",
+      "noteId": "shudao-nan-p14-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "噫吁嚱，危乎高哉！",
+      "target": {
+        "text": "噫吁嚱",
+        "start": 0,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a001-o2",
+          "text": "三个字是蜀地方言地名",
+          "explanation": "“三个字是蜀地方言地名”不符合此处语境。开篇以叹声引出“危乎高哉”。"
+        },
+        {
+          "id": "shudao-nan-a001-o3",
+          "text": "三个字是山鸟鸣叫",
+          "explanation": "“三个字是山鸟鸣叫”不符合此处语境。开篇以叹声引出“危乎高哉”。"
+        },
+        {
+          "id": "shudao-nan-a001-o4",
+          "text": "三个字是旅人自称",
+          "explanation": "“三个字是旅人自称”不符合此处语境。开篇以叹声引出“危乎高哉”。"
+        },
+        {
+          "id": "shudao-nan-a001-o1",
+          "text": "三个字都是叹词",
+          "explanation": "开篇以叹声引出“危乎高哉”。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a001-o1",
+      "explanation": "开篇以叹声引出“危乎高哉”。",
+      "definition": "三个字都是叹词。",
+      "sourceNoteTerm": "噫吁嚱",
+      "sourceNoteDefinition": "三个字都是叹词。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "b",
+      "sourceHash": "28d510a4db2a4b7e83fa41c9382cd43bfb14a24e00996e21fd43910168613242",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页（PDF第19页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q002",
+      "revision": 1,
+      "annotationId": "shudao-nan-a002",
+      "noteId": "shudao-nan-p14-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "蚕丛及鱼凫，开国何茫然！",
+      "target": {
+        "text": "茫然",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a002-o3",
+          "text": "茫茫无边的样子",
+          "explanation": "“茫茫无边的样子”不符合此处语境。蚕丛、鱼凫时代久远，开国往事难知。"
+        },
+        {
+          "id": "shudao-nan-a002-o4",
+          "text": "蒙受羞耻的样子",
+          "explanation": "“蒙受羞耻的样子”不符合此处语境。蚕丛、鱼凫时代久远，开国往事难知。"
+        },
+        {
+          "id": "shudao-nan-a002-o1",
+          "text": "模糊难知的样子",
+          "explanation": "蚕丛、鱼凫时代久远，开国往事难知。"
+        },
+        {
+          "id": "shudao-nan-a002-o2",
+          "text": "惊恐失措的样子",
+          "explanation": "“惊恐失措的样子”不符合此处语境。蚕丛、鱼凫时代久远，开国往事难知。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a002-o1",
+      "explanation": "蚕丛、鱼凫时代久远，开国往事难知。",
+      "definition": "模糊难知的样子。",
+      "sourceNoteTerm": "茫然",
+      "sourceNoteDefinition": "模糊难知的样子。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "d",
+      "sourceHash": "cbec23b195f003076f3a1376c4aa18f27ad4b83be3653df36a0de617a6d47d36",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页（PDF第19页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q003",
+      "revision": 1,
+      "annotationId": "shudao-nan-a003",
+      "noteId": "shudao-nan-p14-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "尔来四万八千岁，不与秦塞通人烟。",
+      "target": {
+        "text": "尔来",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a003-o4",
+          "text": "诗人入蜀以来",
+          "explanation": "“诗人入蜀以来”与本句语境不符。从那时以来，指古蜀国开国以来。"
+        },
+        {
+          "id": "shudao-nan-a003-o1",
+          "text": "古蜀开国以来",
+          "explanation": "从那时以来，指古蜀国开国以来。"
+        },
+        {
+          "id": "shudao-nan-a003-o2",
+          "text": "你来到以后",
+          "explanation": "“你来到以后”与本句语境不符。从那时以来，指古蜀国开国以来。"
+        },
+        {
+          "id": "shudao-nan-a003-o3",
+          "text": "秦国灭蜀以来",
+          "explanation": "“秦国灭蜀以来”与本句语境不符。从那时以来，指古蜀国开国以来。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a003-o1",
+      "explanation": "从那时以来，指古蜀国开国以来。",
+      "definition": "从那时以来，指古蜀国开国以来。",
+      "sourceNoteTerm": "尔来",
+      "sourceNoteDefinition": "从那时以来，指古蜀国开国以来。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "e",
+      "sourceHash": "35a1d29cf8aa5d31873c5bce9cacd6cda8dfb9215c57123ff56c19264a43a17b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q004",
+      "revision": 1,
+      "annotationId": "shudao-nan-a004",
+      "noteId": "shudao-nan-p14-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "尔来四万八千岁，不与秦塞通人烟。",
+      "target": {
+        "text": "秦塞",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a004-o1",
+          "text": "秦地的关塞",
+          "explanation": "秦地的关塞。"
+        },
+        {
+          "id": "shudao-nan-a004-o2",
+          "text": "秦朝的都城",
+          "explanation": "“秦朝的都城”与本句语境不符。秦地的关塞。"
+        },
+        {
+          "id": "shudao-nan-a004-o3",
+          "text": "蜀地的关卡",
+          "explanation": "“蜀地的关卡”与本句语境不符。秦地的关塞。"
+        },
+        {
+          "id": "shudao-nan-a004-o4",
+          "text": "秦地的军营",
+          "explanation": "“秦地的军营”与本句语境不符。秦地的关塞。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a004-o1",
+      "explanation": "秦地的关塞。",
+      "definition": "秦地的关塞。",
+      "sourceNoteTerm": "秦塞",
+      "sourceNoteDefinition": "秦地的关塞。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "f",
+      "sourceHash": "5a070c380279a16dbbb1808b741003721e6c5721ba328d54edcf0aa6ed88fa2b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q005",
+      "revision": 1,
+      "annotationId": "shudao-nan-a005",
+      "noteId": "shudao-nan-p14-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "西当太白有鸟道，可以横绝峨眉巅。",
+      "target": {
+        "text": "当",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a005-o2",
+          "text": "应当",
+          "explanation": "“应当”与本句语境不符。正对着。"
+        },
+        {
+          "id": "shudao-nan-a005-o3",
+          "text": "阻挡",
+          "explanation": "“阻挡”与本句语境不符。正对着。"
+        },
+        {
+          "id": "shudao-nan-a005-o4",
+          "text": "担当",
+          "explanation": "“担当”与本句语境不符。正对着。"
+        },
+        {
+          "id": "shudao-nan-a005-o1",
+          "text": "正对着",
+          "explanation": "正对着。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a005-o1",
+      "explanation": "正对着。",
+      "definition": "正对着。",
+      "sourceNoteTerm": "西当太白有鸟道",
+      "sourceNoteDefinition": "意思是，秦地西面有太白山阻隔了入蜀之路，山势高峻，道路狭窄，只有鸟才能飞过。当，正对着。鸟道，人兽皆不能至的险峻狭窄山路。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "g",
+      "sourceHash": "e5bf1c4064cb220f5bd0194a5c993fe39c2c56ebebb1da7ce0ca05b0aba1b73f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q006",
+      "revision": 1,
+      "annotationId": "shudao-nan-a006",
+      "noteId": "shudao-nan-p14-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "西当太白有鸟道，可以横绝峨眉巅。",
+      "target": {
+        "text": "鸟道",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a006-o3",
+          "text": "山间的水道",
+          "explanation": "“山间的水道”与本句语境不符。人兽皆不能至的险峻狭窄山路。"
+        },
+        {
+          "id": "shudao-nan-a006-o4",
+          "text": "山顶宽阔的驿道",
+          "explanation": "“山顶宽阔的驿道”与本句语境不符。人兽皆不能至的险峻狭窄山路。"
+        },
+        {
+          "id": "shudao-nan-a006-o1",
+          "text": "险峻狭窄的山路",
+          "explanation": "人兽皆不能至的险峻狭窄山路。"
+        },
+        {
+          "id": "shudao-nan-a006-o2",
+          "text": "鸟群迁徙的路线",
+          "explanation": "“鸟群迁徙的路线”与本句语境不符。人兽皆不能至的险峻狭窄山路。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a006-o1",
+      "explanation": "人兽皆不能至的险峻狭窄山路。",
+      "definition": "人兽皆不能至的险峻狭窄山路。",
+      "sourceNoteTerm": "西当太白有鸟道",
+      "sourceNoteDefinition": "意思是，秦地西面有太白山阻隔了入蜀之路，山势高峻，道路狭窄，只有鸟才能飞过。当，正对着。鸟道，人兽皆不能至的险峻狭窄山路。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "g",
+      "sourceHash": "3dd93241d88dae80083d9fee2f7d72338bd44cf402d9fde2bc25cb57c44518d4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q007",
+      "revision": 1,
+      "annotationId": "shudao-nan-a007",
+      "noteId": "shudao-nan-p14-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "西当太白有鸟道，可以横绝峨眉巅。",
+      "target": {
+        "text": "横绝",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a007-o4",
+          "text": "沿河顺流而下",
+          "explanation": "“沿河顺流而下”不符合此处语境。鸟道险绝，诗句想象从山巅越过。"
+        },
+        {
+          "id": "shudao-nan-a007-o1",
+          "text": "横越、飞越",
+          "explanation": "鸟道险绝，诗句想象从山巅越过。"
+        },
+        {
+          "id": "shudao-nan-a007-o2",
+          "text": "停止、断绝",
+          "explanation": "“停止、断绝”不符合此处语境。鸟道险绝，诗句想象从山巅越过。"
+        },
+        {
+          "id": "shudao-nan-a007-o3",
+          "text": "攀爬、上升",
+          "explanation": "“攀爬、上升”不符合此处语境。鸟道险绝，诗句想象从山巅越过。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a007-o1",
+      "explanation": "鸟道险绝，诗句想象从山巅越过。",
+      "definition": "横越，飞越。",
+      "sourceNoteTerm": "横绝",
+      "sourceNoteDefinition": "横越，飞越。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "h",
+      "sourceHash": "75da407a43288ad90f9a4ce97211e1ac3b581725524c988e228dccd3fc67081b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页（PDF第19页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q008",
+      "revision": 1,
+      "annotationId": "shudao-nan-a008",
+      "noteId": "shudao-nan-p14-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "地崩山摧壮士死，然后天梯石栈相钩连。",
+      "target": {
+        "text": "摧",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a008-o1",
+          "text": "崩塌",
+          "explanation": "毁坏，这里指崩塌。"
+        },
+        {
+          "id": "shudao-nan-a008-o2",
+          "text": "挫败",
+          "explanation": "“挫败”与本句语境不符。毁坏，这里指崩塌。"
+        },
+        {
+          "id": "shudao-nan-a008-o3",
+          "text": "催促",
+          "explanation": "“催促”与本句语境不符。毁坏，这里指崩塌。"
+        },
+        {
+          "id": "shudao-nan-a008-o4",
+          "text": "折断",
+          "explanation": "“折断”与本句语境不符。毁坏，这里指崩塌。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a008-o1",
+      "explanation": "毁坏，这里指崩塌。",
+      "definition": "毁坏，这里指崩塌。",
+      "sourceNoteTerm": "地崩山摧壮士死",
+      "sourceNoteDefinition": "相传秦惠王想征服蜀国，知道蜀王好色，答应送给他五个美女。蜀王派五个力士迎接。返回时路经梓潼（今四川剑阁南），看见一条大蛇钻入穴中，五个力士用力往外拽。结果，山崩地裂，力士和女子全被压死，山分为五岭，入蜀之路遂通。摧，毁坏，这里指崩塌。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "i",
+      "sourceHash": "068b46851e851339980beec4baa26a8457801735ad155c226d0db31e20f3cd0c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q009",
+      "revision": 1,
+      "annotationId": "shudao-nan-a009",
+      "noteId": "shudao-nan-p14-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "地崩山摧壮士死，然后天梯石栈相钩连。",
+      "target": {
+        "text": "天梯",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a009-o2",
+          "text": "登天的云梯",
+          "explanation": "“登天的云梯”与本句语境不符。指高险的山路。"
+        },
+        {
+          "id": "shudao-nan-a009-o3",
+          "text": "宫殿的台阶",
+          "explanation": "“宫殿的台阶”与本句语境不符。指高险的山路。"
+        },
+        {
+          "id": "shudao-nan-a009-o4",
+          "text": "天上的彩虹",
+          "explanation": "“天上的彩虹”与本句语境不符。指高险的山路。"
+        },
+        {
+          "id": "shudao-nan-a009-o1",
+          "text": "指高险的山路",
+          "explanation": "指高险的山路。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a009-o1",
+      "explanation": "指高险的山路。",
+      "definition": "指高险的山路。",
+      "sourceNoteTerm": "天梯石栈",
+      "sourceNoteDefinition": "天梯，指高险的山路。一说指木制的栈道。石栈，俗称“栈道”，在山崖上凿石架木建成的通道。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "j",
+      "sourceHash": "dce24e1c8f12dce8de16a291e650e698e06905ba62c034a991cc3e8d5afaa0b3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q010",
+      "revision": 1,
+      "annotationId": "shudao-nan-a010",
+      "noteId": "shudao-nan-p14-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "地崩山摧壮士死，然后天梯石栈相钩连。",
+      "target": {
+        "text": "石栈",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a010-o3",
+          "text": "石阶铺成的小路",
+          "explanation": "“石阶铺成的小路”与本句语境不符。俗称“栈道”，在山崖上凿石架木建成的通道。"
+        },
+        {
+          "id": "shudao-nan-a010-o4",
+          "text": "横跨江面的石桥",
+          "explanation": "“横跨江面的石桥”与本句语境不符。俗称“栈道”，在山崖上凿石架木建成的通道。"
+        },
+        {
+          "id": "shudao-nan-a010-o1",
+          "text": "山崖凿石架木的栈道",
+          "explanation": "俗称“栈道”，在山崖上凿石架木建成的通道。"
+        },
+        {
+          "id": "shudao-nan-a010-o2",
+          "text": "石头砌成的旅舍",
+          "explanation": "“石头砌成的旅舍”与本句语境不符。俗称“栈道”，在山崖上凿石架木建成的通道。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a010-o1",
+      "explanation": "俗称“栈道”，在山崖上凿石架木建成的通道。",
+      "definition": "俗称“栈道”，在山崖上凿石架木建成的通道。",
+      "sourceNoteTerm": "天梯石栈",
+      "sourceNoteDefinition": "天梯，指高险的山路。一说指木制的栈道。石栈，俗称“栈道”，在山崖上凿石架木建成的通道。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "j",
+      "sourceHash": "d22a3e419e8622ad942534b8b926417ef4d998a6cadb58f590b4670d253967b2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q011",
+      "revision": 1,
+      "annotationId": "shudao-nan-a011",
+      "noteId": "shudao-nan-p14-k",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "上有六龙回日之高标，下有冲波逆折之回川。",
+      "target": {
+        "text": "回",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a011-o4",
+          "text": "答复",
+          "explanation": "“答复”与本句语境不符。回转。"
+        },
+        {
+          "id": "shudao-nan-a011-o1",
+          "text": "回转",
+          "explanation": "回转。"
+        },
+        {
+          "id": "shudao-nan-a011-o2",
+          "text": "返回故乡",
+          "explanation": "“返回故乡”与本句语境不符。回转。"
+        },
+        {
+          "id": "shudao-nan-a011-o3",
+          "text": "环绕",
+          "explanation": "“环绕”与本句语境不符。回转。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a011-o1",
+      "explanation": "回转。",
+      "definition": "回转。",
+      "sourceNoteTerm": "六龙回日之高标",
+      "sourceNoteDefinition": "迫使太阳神的车驾回转的高峻的山峰。六龙，传说太阳神的车由六条龙拉着，羲和是其御者。回，回转。高标，指高耸的山峰。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "k",
+      "sourceHash": "a29ff9253cb8201fa7f9eabdae47e3467c3a2329a2ba8fde6c4e929c3abe664f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q012",
+      "revision": 1,
+      "annotationId": "shudao-nan-a012",
+      "noteId": "shudao-nan-p14-k",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "上有六龙回日之高标，下有冲波逆折之回川。",
+      "target": {
+        "text": "高标",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a012-o1",
+          "text": "高耸的山峰",
+          "explanation": "指高耸的山峰。"
+        },
+        {
+          "id": "shudao-nan-a012-o2",
+          "text": "高大的路标",
+          "explanation": "“高大的路标”与本句语境不符。指高耸的山峰。"
+        },
+        {
+          "id": "shudao-nan-a012-o3",
+          "text": "高尚的品格",
+          "explanation": "“高尚的品格”与本句语境不符。指高耸的山峰。"
+        },
+        {
+          "id": "shudao-nan-a012-o4",
+          "text": "山峰的高度",
+          "explanation": "“山峰的高度”与本句语境不符。指高耸的山峰。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a012-o1",
+      "explanation": "指高耸的山峰。",
+      "definition": "指高耸的山峰。",
+      "sourceNoteTerm": "六龙回日之高标",
+      "sourceNoteDefinition": "迫使太阳神的车驾回转的高峻的山峰。六龙，传说太阳神的车由六条龙拉着，羲和是其御者。回，回转。高标，指高耸的山峰。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "k",
+      "sourceHash": "1da1aebc3d4a4ecdc9bed8e82de6af242edb45ecdc0c61598b6bc90c996d7930",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q013",
+      "revision": 1,
+      "annotationId": "shudao-nan-a013",
+      "noteId": "shudao-nan-p14-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "上有六龙回日之高标，下有冲波逆折之回川。",
+      "target": {
+        "text": "冲波",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a013-o2",
+          "text": "缓流",
+          "explanation": "“缓流”与本句语境不符。激浪。"
+        },
+        {
+          "id": "shudao-nan-a013-o3",
+          "text": "瀑布",
+          "explanation": "“瀑布”与本句语境不符。激浪。"
+        },
+        {
+          "id": "shudao-nan-a013-o4",
+          "text": "旋涡",
+          "explanation": "“旋涡”与本句语境不符。激浪。"
+        },
+        {
+          "id": "shudao-nan-a013-o1",
+          "text": "激浪",
+          "explanation": "激浪。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a013-o1",
+      "explanation": "激浪。",
+      "definition": "激浪。",
+      "sourceNoteTerm": "冲波逆折之回川",
+      "sourceNoteDefinition": "激浪冲撞岩石倒流形成的回旋急流。冲波，激浪。逆折，倒流。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "l",
+      "sourceHash": "1dae236da843c32c099176976be9182bc31c64073936d529a5ad270e6c0a3a42",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q014",
+      "revision": 1,
+      "annotationId": "shudao-nan-a014",
+      "noteId": "shudao-nan-p14-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "上有六龙回日之高标，下有冲波逆折之回川。",
+      "target": {
+        "text": "逆折",
+        "start": 14,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a014-o3",
+          "text": "反向折断",
+          "explanation": "“反向折断”与本句语境不符。倒流。"
+        },
+        {
+          "id": "shudao-nan-a014-o4",
+          "text": "波浪平息",
+          "explanation": "“波浪平息”与本句语境不符。倒流。"
+        },
+        {
+          "id": "shudao-nan-a014-o1",
+          "text": "倒流",
+          "explanation": "倒流。"
+        },
+        {
+          "id": "shudao-nan-a014-o2",
+          "text": "曲折前行",
+          "explanation": "“曲折前行”与本句语境不符。倒流。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a014-o1",
+      "explanation": "倒流。",
+      "definition": "倒流。",
+      "sourceNoteTerm": "冲波逆折之回川",
+      "sourceNoteDefinition": "激浪冲撞岩石倒流形成的回旋急流。冲波，激浪。逆折，倒流。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "l",
+      "sourceHash": "be646d6383746e8aa3c83541392d037ae8d139938b54d9de7287341204769976",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q015",
+      "revision": 1,
+      "annotationId": "shudao-nan-a015",
+      "noteId": "shudao-nan-p14-m",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "黄鹤之飞尚不得过，猿猱欲度愁攀援。",
+      "target": {
+        "text": "黄鹤",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a015-o4",
+          "text": "善潜水的水鸟",
+          "explanation": "“善潜水的水鸟”与本句语境不符。即黄鹄，善高飞的大鸟。"
+        },
+        {
+          "id": "shudao-nan-a015-o1",
+          "text": "善高飞的黄鹄",
+          "explanation": "即黄鹄，善高飞的大鸟。"
+        },
+        {
+          "id": "shudao-nan-a015-o2",
+          "text": "黄鹤楼",
+          "explanation": "“黄鹤楼”与本句语境不符。即黄鹄，善高飞的大鸟。"
+        },
+        {
+          "id": "shudao-nan-a015-o3",
+          "text": "黄色的鹦鹉",
+          "explanation": "“黄色的鹦鹉”与本句语境不符。即黄鹄，善高飞的大鸟。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a015-o1",
+      "explanation": "即黄鹄，善高飞的大鸟。",
+      "definition": "即黄鹄，善高飞的大鸟。",
+      "sourceNoteTerm": "黄鹤",
+      "sourceNoteDefinition": "即黄鹄，善高飞的大鸟。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "m",
+      "sourceHash": "e1829ba45480b95d73df2b843d6cb2a0ff93a955eb3604f85f3c5b4ffdf23225",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q016",
+      "revision": 1,
+      "annotationId": "shudao-nan-a016",
+      "noteId": "shudao-nan-p14-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "黄鹤之飞尚不得过，猿猱欲度愁攀援。",
+      "target": {
+        "text": "猱",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a016-o1",
+          "text": "善攀援的猿类",
+          "explanation": "猿的一种，善攀援。"
+        },
+        {
+          "id": "shudao-nan-a016-o2",
+          "text": "山间的飞鸟",
+          "explanation": "“山间的飞鸟”与本句语境不符。猿的一种，善攀援。"
+        },
+        {
+          "id": "shudao-nan-a016-o3",
+          "text": "善奔跑的野马",
+          "explanation": "“善奔跑的野马”与本句语境不符。猿的一种，善攀援。"
+        },
+        {
+          "id": "shudao-nan-a016-o4",
+          "text": "山中的猛虎",
+          "explanation": "“山中的猛虎”与本句语境不符。猿的一种，善攀援。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a016-o1",
+      "explanation": "猿的一种，善攀援。",
+      "definition": "猿的一种，善攀援。",
+      "sourceNoteTerm": "猱",
+      "sourceNoteDefinition": "猿的一种，善攀援。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "n",
+      "sourceHash": "1af9f4451a058c2c576914e54eab6f87e2dbe13e6face66fbd6307b753827ce7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q017",
+      "revision": 1,
+      "annotationId": "shudao-nan-a017",
+      "noteId": "shudao-nan-p14-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "青泥何盘盘，百步九折萦岩峦。",
+      "target": {
+        "text": "盘盘",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a017-o2",
+          "text": "山势平缓",
+          "explanation": "“山势平缓”与本句语境不符。盘旋曲折的样子。"
+        },
+        {
+          "id": "shudao-nan-a017-o3",
+          "text": "巨石堆叠",
+          "explanation": "“巨石堆叠”与本句语境不符。盘旋曲折的样子。"
+        },
+        {
+          "id": "shudao-nan-a017-o4",
+          "text": "水流湍急",
+          "explanation": "“水流湍急”与本句语境不符。盘旋曲折的样子。"
+        },
+        {
+          "id": "shudao-nan-a017-o1",
+          "text": "盘旋曲折的样子",
+          "explanation": "盘旋曲折的样子。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a017-o1",
+      "explanation": "盘旋曲折的样子。",
+      "definition": "盘旋曲折的样子。",
+      "sourceNoteTerm": "盘盘",
+      "sourceNoteDefinition": "盘旋曲折的样子。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "p",
+      "sourceHash": "180c88b23c909f8bd8e146419b41ac7e173224ec62c4175ede5dc4624ec9f865",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q018",
+      "revision": 1,
+      "annotationId": "shudao-nan-a018",
+      "noteId": "shudao-nan-p14-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "扪参历井仰胁息，以手抚膺坐长叹。",
+      "target": {
+        "text": "扪",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a018-o3",
+          "text": "掩盖",
+          "explanation": "“掩盖”与本句语境不符。摸。"
+        },
+        {
+          "id": "shudao-nan-a018-o4",
+          "text": "拍打",
+          "explanation": "“拍打”与本句语境不符。摸。"
+        },
+        {
+          "id": "shudao-nan-a018-o1",
+          "text": "摸",
+          "explanation": "摸。"
+        },
+        {
+          "id": "shudao-nan-a018-o2",
+          "text": "捉住",
+          "explanation": "“捉住”与本句语境不符。摸。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a018-o1",
+      "explanation": "摸。",
+      "definition": "摸。",
+      "sourceNoteTerm": "扪参历井",
+      "sourceNoteDefinition": "意思是，山高入天，由秦入蜀的人在山上，可以用手触摸到星宿，甚至可以从中穿过。参、井，星宿名，二者邻近，分别是蜀和秦的分野（古人把地域与星宿分别对应，称为分野）。扪，摸。历，穿越。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "q",
+      "sourceHash": "6b8181f46fd35925c84ab4b33f8283d88d4e5e0a5f8ca918643abad02efe8da7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q019",
+      "revision": 1,
+      "annotationId": "shudao-nan-a019",
+      "noteId": "shudao-nan-p14-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "扪参历井仰胁息，以手抚膺坐长叹。",
+      "target": {
+        "text": "历",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a019-o4",
+          "text": "排列",
+          "explanation": "“排列”与本句语境不符。穿越。"
+        },
+        {
+          "id": "shudao-nan-a019-o1",
+          "text": "穿越",
+          "explanation": "穿越。"
+        },
+        {
+          "id": "shudao-nan-a019-o2",
+          "text": "经历",
+          "explanation": "“经历”与本句语境不符。穿越。"
+        },
+        {
+          "id": "shudao-nan-a019-o3",
+          "text": "数清",
+          "explanation": "“数清”与本句语境不符。穿越。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a019-o1",
+      "explanation": "穿越。",
+      "definition": "穿越。",
+      "sourceNoteTerm": "扪参历井",
+      "sourceNoteDefinition": "意思是，山高入天，由秦入蜀的人在山上，可以用手触摸到星宿，甚至可以从中穿过。参、井，星宿名，二者邻近，分别是蜀和秦的分野（古人把地域与星宿分别对应，称为分野）。扪，摸。历，穿越。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "q",
+      "sourceHash": "8356494fa748a0540f7a59817cd5b79e082de4b9ef66c6a727335e5b13b924d1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q020",
+      "revision": 1,
+      "annotationId": "shudao-nan-a020",
+      "noteId": "shudao-nan-p14-r",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "扪参历井仰胁息，以手抚膺坐长叹。",
+      "target": {
+        "text": "胁息",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a020-o1",
+          "text": "屏住呼吸",
+          "explanation": "屏住呼吸。"
+        },
+        {
+          "id": "shudao-nan-a020-o2",
+          "text": "急促喘气",
+          "explanation": "“急促喘气”与本句语境不符。屏住呼吸。"
+        },
+        {
+          "id": "shudao-nan-a020-o3",
+          "text": "侧身休息",
+          "explanation": "“侧身休息”与本句语境不符。屏住呼吸。"
+        },
+        {
+          "id": "shudao-nan-a020-o4",
+          "text": "大声呼喊",
+          "explanation": "“大声呼喊”与本句语境不符。屏住呼吸。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a020-o1",
+      "explanation": "屏住呼吸。",
+      "definition": "屏住呼吸。",
+      "sourceNoteTerm": "仰胁息",
+      "sourceNoteDefinition": "仰着头，屏住呼吸。胁息，屏住呼吸。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "r",
+      "sourceHash": "a946c8dc0d10279dae1c1687a534fc8e5cabc6e896d1c8c8fe23efad560a533a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q021",
+      "revision": 1,
+      "annotationId": "shudao-nan-a021",
+      "noteId": "shudao-nan-p14-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "扪参历井仰胁息，以手抚膺坐长叹。",
+      "target": {
+        "text": "坐",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a021-o2",
+          "text": "由于",
+          "explanation": "“由于”与本句语境不符。空，徒然。一说坐下来。"
+        },
+        {
+          "id": "shudao-nan-a021-o3",
+          "text": "获罪",
+          "explanation": "“获罪”与本句语境不符。空，徒然。一说坐下来。"
+        },
+        {
+          "id": "shudao-nan-a021-o4",
+          "text": "座位",
+          "explanation": "“座位”与本句语境不符。空，徒然。一说坐下来。"
+        },
+        {
+          "id": "shudao-nan-a021-o1",
+          "text": "徒然",
+          "explanation": "空，徒然。一说坐下来。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a021-o1",
+      "explanation": "空，徒然。一说坐下来。",
+      "definition": "空，徒然。一说坐下来。",
+      "sourceNoteTerm": "坐",
+      "sourceNoteDefinition": "空，徒然。一说坐下来。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "s",
+      "sourceHash": "078b18d2da44324a284007719fc7ed7a39984d1f94724175b860131b043f2079",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q022",
+      "revision": 1,
+      "annotationId": "shudao-nan-a022",
+      "noteId": "shudao-nan-p14-t",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "问君西游何时还？畏途巉岩不可攀。",
+      "target": {
+        "text": "西游",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a022-o3",
+          "text": "西归长安",
+          "explanation": "“西归长安”与本句语境不符。指入蜀。"
+        },
+        {
+          "id": "shudao-nan-a022-o4",
+          "text": "游览西湖",
+          "explanation": "“游览西湖”与本句语境不符。指入蜀。"
+        },
+        {
+          "id": "shudao-nan-a022-o1",
+          "text": "入蜀",
+          "explanation": "指入蜀。"
+        },
+        {
+          "id": "shudao-nan-a022-o2",
+          "text": "去西域",
+          "explanation": "“去西域”与本句语境不符。指入蜀。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a022-o1",
+      "explanation": "指入蜀。",
+      "definition": "指入蜀。",
+      "sourceNoteTerm": "西游",
+      "sourceNoteDefinition": "指入蜀。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "t",
+      "sourceHash": "5072b624bcbb909791f7bd473c06ed4777af4af76a0bd8384ea80f07418bd960",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q023",
+      "revision": 1,
+      "annotationId": "shudao-nan-a023",
+      "noteId": "shudao-nan-p14-u",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "问君西游何时还？畏途巉岩不可攀。",
+      "target": {
+        "text": "巉岩",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a023-o4",
+          "text": "陡峭的栈道",
+          "explanation": "“陡峭的栈道”与本句语境不符。高而险的山岩。"
+        },
+        {
+          "id": "shudao-nan-a023-o1",
+          "text": "高而险的山岩",
+          "explanation": "高而险的山岩。"
+        },
+        {
+          "id": "shudao-nan-a023-o2",
+          "text": "高大的树木",
+          "explanation": "“高大的树木”与本句语境不符。高而险的山岩。"
+        },
+        {
+          "id": "shudao-nan-a023-o3",
+          "text": "深幽的山谷",
+          "explanation": "“深幽的山谷”与本句语境不符。高而险的山岩。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a023-o1",
+      "explanation": "高而险的山岩。",
+      "definition": "高而险的山岩。",
+      "sourceNoteTerm": "巉岩",
+      "sourceNoteDefinition": "高而险的山岩。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "u",
+      "sourceHash": "4f50553a23b508180a39720d4c6e841b6a512dd132f553cc0d73d950d608bb0f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q024",
+      "revision": 1,
+      "annotationId": "shudao-nan-a024",
+      "noteId": "shudao-nan-p14-v",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "蜀道之难，难于上青天，使人听此凋朱颜！",
+      "target": {
+        "text": "凋",
+        "start": 15,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a024-o1",
+          "text": "使……凋谢",
+          "explanation": "用作使动，使……凋谢。"
+        },
+        {
+          "id": "shudao-nan-a024-o2",
+          "text": "自然凋落",
+          "explanation": "“自然凋落”与本句语境不符。用作使动，使……凋谢。"
+        },
+        {
+          "id": "shudao-nan-a024-o3",
+          "text": "雕刻",
+          "explanation": "“雕刻”与本句语境不符。用作使动，使……凋谢。"
+        },
+        {
+          "id": "shudao-nan-a024-o4",
+          "text": "衰败",
+          "explanation": "“衰败”与本句语境不符。用作使动，使……凋谢。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a024-o1",
+      "explanation": "用作使动，使……凋谢。",
+      "definition": "用作使动，使……凋谢。",
+      "sourceNoteTerm": "凋朱颜",
+      "sourceNoteDefinition": "使容颜大变。凋，用作使动，使……凋谢。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "v",
+      "sourceHash": "9513b43a0e26074772c0ec34b50ebd62de04409e4ec036810a4ebaf516648458",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q025",
+      "revision": 1,
+      "annotationId": "shudao-nan-a025",
+      "noteId": "shudao-nan-p14-w",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "飞湍瀑流争喧豗，砯崖转石万壑雷。",
+      "target": {
+        "text": "飞湍",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a025-o2",
+          "text": "瀑布",
+          "explanation": "“瀑布”与本句语境不符。急流。"
+        },
+        {
+          "id": "shudao-nan-a025-o3",
+          "text": "急风",
+          "explanation": "“急风”与本句语境不符。急流。"
+        },
+        {
+          "id": "shudao-nan-a025-o4",
+          "text": "飞石",
+          "explanation": "“飞石”与本句语境不符。急流。"
+        },
+        {
+          "id": "shudao-nan-a025-o1",
+          "text": "急流",
+          "explanation": "急流。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a025-o1",
+      "explanation": "急流。",
+      "definition": "急流。",
+      "sourceNoteTerm": "飞湍",
+      "sourceNoteDefinition": "急流。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "w",
+      "sourceHash": "a77fc65b7f6314516a007d4cc1fa565861556e712564f6d1640e72fd4278a274",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第14页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q026",
+      "revision": 1,
+      "annotationId": "shudao-nan-a026",
+      "noteId": "shudao-nan-p15-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "飞湍瀑流争喧豗，砯崖转石万壑雷。",
+      "target": {
+        "text": "喧豗",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a026-o3",
+          "text": "形容悄无声息",
+          "explanation": "“形容悄无声息”与本句语境不符。此处写急流与瀑布相互激荡的巨大声响。"
+        },
+        {
+          "id": "shudao-nan-a026-o4",
+          "text": "形容若有若无",
+          "explanation": "“形容若有若无”与本句语境不符。此处写急流与瀑布相互激荡的巨大声响。"
+        },
+        {
+          "id": "shudao-nan-a026-o1",
+          "text": "形容轰响",
+          "explanation": "此处写急流与瀑布相互激荡的巨大声响。"
+        },
+        {
+          "id": "shudao-nan-a026-o2",
+          "text": "形容清脆",
+          "explanation": "“形容清脆”与本句语境不符。此处写急流与瀑布相互激荡的巨大声响。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a026-o1",
+      "explanation": "此处写急流与瀑布相互激荡的巨大声响。",
+      "definition": "形容轰响。",
+      "sourceNoteTerm": "喧豗",
+      "sourceNoteDefinition": "形容轰响。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "a",
+      "sourceHash": "e2be172f5c4adec0e3a46b7769b661bf79bfaf4735b6560d29972dec38302a0f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第15页。教材第14—15页之间分开“喧豗”两字，题面保留整句。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q027",
+      "revision": 1,
+      "annotationId": "shudao-nan-a027",
+      "noteId": "shudao-nan-p15-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "飞湍瀑流争喧豗，砯崖转石万壑雷。",
+      "target": {
+        "text": "砯",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a027-o4",
+          "text": "震响",
+          "explanation": "“震响”与本句语境不符。水冲击石壁发出的响声，这里用作动词，“冲击”的意思。"
+        },
+        {
+          "id": "shudao-nan-a027-o1",
+          "text": "冲击",
+          "explanation": "水冲击石壁发出的响声，这里用作动词，“冲击”的意思。"
+        },
+        {
+          "id": "shudao-nan-a027-o2",
+          "text": "凝结",
+          "explanation": "“凝结”与本句语境不符。水冲击石壁发出的响声，这里用作动词，“冲击”的意思。"
+        },
+        {
+          "id": "shudao-nan-a027-o3",
+          "text": "崩裂",
+          "explanation": "“崩裂”与本句语境不符。水冲击石壁发出的响声，这里用作动词，“冲击”的意思。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a027-o1",
+      "explanation": "水冲击石壁发出的响声，这里用作动词，“冲击”的意思。",
+      "definition": "水冲击石壁发出的响声，这里用作动词，“冲击”的意思。",
+      "sourceNoteTerm": "砯崖转石万壑雷",
+      "sourceNoteDefinition": "（急流和瀑布）冲击山崖，使大石滚动而下，千山万壑间响起雷鸣般的声音。砯，水冲击石壁发出的响声，这里用作动词，“冲击”的意思。转，使滚动。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "b",
+      "sourceHash": "61261380887da7949f03da7a24e84127c61dc42a14c0869f246d946af73999a2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第15页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q028",
+      "revision": 1,
+      "annotationId": "shudao-nan-a028",
+      "noteId": "shudao-nan-p15-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "飞湍瀑流争喧豗，砯崖转石万壑雷。",
+      "target": {
+        "text": "转",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a028-o1",
+          "text": "使滚动",
+          "explanation": "使滚动。"
+        },
+        {
+          "id": "shudao-nan-a028-o2",
+          "text": "自行转身",
+          "explanation": "“自行转身”与本句语境不符。使滚动。"
+        },
+        {
+          "id": "shudao-nan-a028-o3",
+          "text": "辗转",
+          "explanation": "“辗转”与本句语境不符。使滚动。"
+        },
+        {
+          "id": "shudao-nan-a028-o4",
+          "text": "转交",
+          "explanation": "“转交”与本句语境不符。使滚动。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a028-o1",
+      "explanation": "使滚动。",
+      "definition": "使滚动。",
+      "sourceNoteTerm": "砯崖转石万壑雷",
+      "sourceNoteDefinition": "（急流和瀑布）冲击山崖，使大石滚动而下，千山万壑间响起雷鸣般的声音。砯，水冲击石壁发出的响声，这里用作动词，“冲击”的意思。转，使滚动。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "b",
+      "sourceHash": "1f194642a7ed267ef95d72aa15a8c965fa6cb12fa575df341dfca57cf35e8207",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第15页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q029",
+      "revision": 1,
+      "annotationId": "shudao-nan-a029",
+      "noteId": "shudao-nan-p15-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "其险也如此，嗟尔远道之人胡为乎来哉！",
+      "target": {
+        "text": "嗟",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a029-o2",
+          "text": "询问",
+          "explanation": "“询问”与本句语境不符。叹词。"
+        },
+        {
+          "id": "shudao-nan-a029-o3",
+          "text": "称赞",
+          "explanation": "“称赞”与本句语境不符。叹词。"
+        },
+        {
+          "id": "shudao-nan-a029-o4",
+          "text": "告诫",
+          "explanation": "“告诫”与本句语境不符。叹词。"
+        },
+        {
+          "id": "shudao-nan-a029-o1",
+          "text": "叹词",
+          "explanation": "叹词。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a029-o1",
+      "explanation": "叹词。",
+      "definition": "叹词。",
+      "sourceNoteTerm": "嗟尔远道之人胡为乎来哉",
+      "sourceNoteDefinition": "啊！你这远方的人为什么要来这里呢？嗟，叹词。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "c",
+      "sourceHash": "b4d390ec994f1c6823d03af2809e1610fc55f6ad0e0a7b1b815aa65528f3a6b5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第15页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q030",
+      "revision": 1,
+      "annotationId": "shudao-nan-a030",
+      "noteId": "shudao-nan-p15-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "剑阁峥嵘而崔嵬，一夫当关，万夫莫开。",
+      "target": {
+        "text": "一夫当关，万夫莫开",
+        "start": 8,
+        "end": 17
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "shudao-nan-a030-o3",
+          "text": "剑阁兵力众多",
+          "explanation": "“剑阁兵力众多”与本句语境不符。形容剑阁易守难攻。"
+        },
+        {
+          "id": "shudao-nan-a030-o4",
+          "text": "剑阁无人驻守",
+          "explanation": "“剑阁无人驻守”与本句语境不符。形容剑阁易守难攻。"
+        },
+        {
+          "id": "shudao-nan-a030-o1",
+          "text": "形容剑阁易守难攻",
+          "explanation": "形容剑阁易守难攻。"
+        },
+        {
+          "id": "shudao-nan-a030-o2",
+          "text": "剑阁道路四通八达",
+          "explanation": "“剑阁道路四通八达”与本句语境不符。形容剑阁易守难攻。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a030-o1",
+      "explanation": "形容剑阁易守难攻。",
+      "definition": "形容剑阁易守难攻。",
+      "sourceNoteTerm": "一夫当关，万夫莫开",
+      "sourceNoteDefinition": "形容剑阁易守难攻。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "e",
+      "sourceHash": "68d141ac6b0fda13afd17f0fcec47702ad432adca1a477cbcb4bb3eb1d3f0b40",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第15页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q031",
+      "revision": 1,
+      "annotationId": "shudao-nan-a031",
+      "noteId": "shudao-nan-p15-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "所守或匪亲，化为狼与豺。",
+      "target": {
+        "text": "狼与豺",
+        "start": 8,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a031-o4",
+          "text": "指山里的野兽",
+          "explanation": "“指山里的野兽”与本句语境不符。比喻叛乱为害的人。"
+        },
+        {
+          "id": "shudao-nan-a031-o1",
+          "text": "比喻叛乱为害的人",
+          "explanation": "比喻叛乱为害的人。"
+        },
+        {
+          "id": "shudao-nan-a031-o2",
+          "text": "比喻畏途的行人",
+          "explanation": "“比喻畏途的行人”与本句语境不符。比喻叛乱为害的人。"
+        },
+        {
+          "id": "shudao-nan-a031-o3",
+          "text": "比喻忠勇的卫士",
+          "explanation": "“比喻忠勇的卫士”与本句语境不符。比喻叛乱为害的人。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a031-o1",
+      "explanation": "比喻叛乱为害的人。",
+      "definition": "比喻叛乱为害的人。",
+      "sourceNoteTerm": "所守或匪亲，化为狼与豺",
+      "sourceNoteDefinition": "守关的将领倘若不是（自己的）亲信，就会变成叛乱者。此句与上句语本西晋张载《剑阁铭》：“一人荷戟，万夫趑趄（zī jū）。形胜之地，匪亲勿居。”狼与豺，比喻叛乱为害的人。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "f",
+      "sourceHash": "7782ca1ec63f82286a142e46dadaae998d50da8757939208a89dfac33b2a54c2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第15页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shudao-nan-q032",
+      "revision": 1,
+      "annotationId": "shudao-nan-a032",
+      "noteId": "shudao-nan-p15-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shudao-nan",
+      "title": "蜀道难",
+      "sentence": "蜀道之难，难于上青天，侧身西望长咨嗟！",
+      "target": {
+        "text": "咨嗟",
+        "start": 16,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "shudao-nan-a032-o1",
+          "text": "叹息",
+          "explanation": "叹息。"
+        },
+        {
+          "id": "shudao-nan-a032-o2",
+          "text": "咨询",
+          "explanation": "“咨询”与本句语境不符。叹息。"
+        },
+        {
+          "id": "shudao-nan-a032-o3",
+          "text": "呼喊",
+          "explanation": "“呼喊”与本句语境不符。叹息。"
+        },
+        {
+          "id": "shudao-nan-a032-o4",
+          "text": "赞美",
+          "explanation": "“赞美”与本句语境不符。叹息。"
+        }
+      ],
+      "correctOptionId": "shudao-nan-a032-o1",
+      "explanation": "叹息。",
+      "definition": "叹息。",
+      "sourceNoteTerm": "咨嗟",
+      "sourceNoteDefinition": "叹息。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "g",
+      "sourceHash": "3b3d093adc369f65be5f6ad06b4c483acf487456d7e048fa6f31bad1cc3727e3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第15页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

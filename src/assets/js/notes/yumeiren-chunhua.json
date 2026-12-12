@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "id": "yumeiren-chunhua",
+  "version": 3,
+  "bookId": "required-upper",
+  "book": "必修上",
+  "title": "虞美人（春花秋月何时了）",
+  "questions": [
+    {
+      "id": "yumeiren-chunhua-q001",
+      "revision": 1,
+      "annotationId": "yumeiren-chunhua-a001",
+      "noteId": "yumeiren-chunhua-p142-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "yumeiren-chunhua",
+      "title": "虞美人（春花秋月何时了）",
+      "sentence": "春花秋月何时了，往事知多少。",
+      "target": {
+        "text": "春花秋月",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "yumeiren-chunhua-a001-o2",
+          "text": "一夜之间的景色变化",
+          "explanation": "“一夜之间的景色变化”不符合此处语境。春花、秋月相对，寄托时序循环带来的感慨。"
+        },
+        {
+          "id": "yumeiren-chunhua-a001-o3",
+          "text": "花木遭秋霜摧折",
+          "explanation": "“花木遭秋霜摧折”不符合此处语境。春花、秋月相对，寄托时序循环带来的感慨。"
+        },
+        {
+          "id": "yumeiren-chunhua-a001-o4",
+          "text": "宫廷春日赏月的仪式",
+          "explanation": "“宫廷春日赏月的仪式”不符合此处语境。春花、秋月相对，寄托时序循环带来的感慨。"
+        },
+        {
+          "id": "yumeiren-chunhua-a001-o1",
+          "text": "季节的更替",
+          "explanation": "春花、秋月相对，寄托时序循环带来的感慨。"
+        }
+      ],
+      "correctOptionId": "yumeiren-chunhua-a001-o1",
+      "explanation": "春花、秋月相对，寄托时序循环带来的感慨。",
+      "definition": "指季节的更替。",
+      "sourceNoteTerm": "春花秋月",
+      "sourceNoteDefinition": "指季节的更替。",
+      "textbookPage": 142,
+      "sourceNoteLabel": "b",
+      "sourceHash": "448d0f780fcefd066a60f930c993dd12d267891958a34cbd0e9afa1b5e936805",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第142页（PDF第149页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "yumeiren-chunhua-q002",
+      "revision": 1,
+      "annotationId": "yumeiren-chunhua-a002",
+      "noteId": "yumeiren-chunhua-p142-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "yumeiren-chunhua",
+      "title": "虞美人（春花秋月何时了）",
+      "sentence": "春花秋月何时了，往事知多少。",
+      "target": {
+        "text": "往事知多少",
+        "start": 8,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "yumeiren-chunhua-a002-o3",
+          "text": "往事无须再去追问",
+          "explanation": "“往事无须再去追问”与本句语境不符。意思是多少往事都难以忘却。"
+        },
+        {
+          "id": "yumeiren-chunhua-a002-o4",
+          "text": "只有少数人知道往事",
+          "explanation": "“只有少数人知道往事”与本句语境不符。意思是多少往事都难以忘却。"
+        },
+        {
+          "id": "yumeiren-chunhua-a002-o1",
+          "text": "许多往事难以忘却",
+          "explanation": "意思是多少往事都难以忘却。"
+        },
+        {
+          "id": "yumeiren-chunhua-a002-o2",
+          "text": "已经忘记所有往事",
+          "explanation": "“已经忘记所有往事”与本句语境不符。意思是多少往事都难以忘却。"
+        }
+      ],
+      "correctOptionId": "yumeiren-chunhua-a002-o1",
+      "explanation": "意思是多少往事都难以忘却。",
+      "definition": "意思是多少往事都难以忘却。",
+      "sourceNoteTerm": "往事知多少",
+      "sourceNoteDefinition": "意思是多少往事都难以忘却。",
+      "textbookPage": 142,
+      "sourceNoteLabel": "c",
+      "sourceHash": "45245a91449a9355d36c5a282ad30ae4fd65056f13301ca94b0abe7c64aa17bf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第142页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yumeiren-chunhua-q003",
+      "revision": 1,
+      "annotationId": "yumeiren-chunhua-a003",
+      "noteId": "yumeiren-chunhua-p142-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "yumeiren-chunhua",
+      "title": "虞美人（春花秋月何时了）",
+      "sentence": "小楼昨夜又东风，故国不堪回首月明中。",
+      "target": {
+        "text": "故国",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "yumeiren-chunhua-a003-o4",
+          "text": "小楼所在的城池",
+          "explanation": "“小楼所在的城池”不符合此处语境。此处追念李煜曾经的故国南唐。"
+        },
+        {
+          "id": "yumeiren-chunhua-a003-o1",
+          "text": "南唐",
+          "explanation": "此处追念李煜曾经的故国南唐。"
+        },
+        {
+          "id": "yumeiren-chunhua-a003-o2",
+          "text": "北宋",
+          "explanation": "“北宋”不符合此处语境。此处追念李煜曾经的故国南唐。"
+        },
+        {
+          "id": "yumeiren-chunhua-a003-o3",
+          "text": "江南家乡泛称",
+          "explanation": "“江南家乡泛称”不符合此处语境。此处追念李煜曾经的故国南唐。"
+        }
+      ],
+      "correctOptionId": "yumeiren-chunhua-a003-o1",
+      "explanation": "此处追念李煜曾经的故国南唐。",
+      "definition": "指南唐。",
+      "sourceNoteTerm": "故国",
+      "sourceNoteDefinition": "指南唐。",
+      "textbookPage": 142,
+      "sourceNoteLabel": "d",
+      "sourceHash": "43f3294cdd67eaca8b3c0d9710fc187b372647c7c1b978cbc38f2db04c3f4c23",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第142页（PDF第149页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "yumeiren-chunhua-q004",
+      "revision": 1,
+      "annotationId": "yumeiren-chunhua-a004",
+      "noteId": "yumeiren-chunhua-p142-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "yumeiren-chunhua",
+      "title": "虞美人（春花秋月何时了）",
+      "sentence": "雕栏玉砌应犹在，只是朱颜改。",
+      "target": {
+        "text": "雕栏玉砌",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "yumeiren-chunhua-a004-o1",
+          "text": "华美的宫殿建筑",
+          "explanation": "雕饰华美的栏杆与用玉石砌成的台阶，指宫殿建筑。"
+        },
+        {
+          "id": "yumeiren-chunhua-a004-o2",
+          "text": "山中的亭台",
+          "explanation": "“山中的亭台”与本句语境不符。雕饰华美的栏杆与用玉石砌成的台阶，指宫殿建筑。"
+        },
+        {
+          "id": "yumeiren-chunhua-a004-o3",
+          "text": "庭院的花木",
+          "explanation": "“庭院的花木”与本句语境不符。雕饰华美的栏杆与用玉石砌成的台阶，指宫殿建筑。"
+        },
+        {
+          "id": "yumeiren-chunhua-a004-o4",
+          "text": "江边的石桥",
+          "explanation": "“江边的石桥”与本句语境不符。雕饰华美的栏杆与用玉石砌成的台阶，指宫殿建筑。"
+        }
+      ],
+      "correctOptionId": "yumeiren-chunhua-a004-o1",
+      "explanation": "雕饰华美的栏杆与用玉石砌成的台阶，指宫殿建筑。",
+      "definition": "雕饰华美的栏杆与用玉石砌成的台阶，指宫殿建筑。",
+      "sourceNoteTerm": "雕栏玉砌",
+      "sourceNoteDefinition": "雕饰华美的栏杆与用玉石砌成的台阶，指宫殿建筑。",
+      "textbookPage": 142,
+      "sourceNoteLabel": "e",
+      "sourceHash": "f2a71464a48da5c78b7eb9c0a39342b9e5a615da533824d4582faea063e50547",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第142页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yumeiren-chunhua-q005",
+      "revision": 1,
+      "annotationId": "yumeiren-chunhua-a005",
+      "noteId": "yumeiren-chunhua-p142-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "yumeiren-chunhua",
+      "title": "虞美人（春花秋月何时了）",
+      "sentence": "雕栏玉砌应犹在，只是朱颜改。",
+      "target": {
+        "text": "朱颜改",
+        "start": 10,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "yumeiren-chunhua-a005-o2",
+          "text": "宫殿的红漆褪色",
+          "explanation": "“宫殿的红漆褪色”不符合此处语境。人与“雕栏玉砌应犹在”形成对比。"
+        },
+        {
+          "id": "yumeiren-chunhua-a005-o3",
+          "text": "春花的颜色变淡",
+          "explanation": "“春花的颜色变淡”不符合此处语境。人与“雕栏玉砌应犹在”形成对比。"
+        },
+        {
+          "id": "yumeiren-chunhua-a005-o4",
+          "text": "新妆更显红润",
+          "explanation": "“新妆更显红润”不符合此处语境。人与“雕栏玉砌应犹在”形成对比。"
+        },
+        {
+          "id": "yumeiren-chunhua-a005-o1",
+          "text": "红润容颜改变，人已憔悴",
+          "explanation": "人与“雕栏玉砌应犹在”形成对比。"
+        }
+      ],
+      "correctOptionId": "yumeiren-chunhua-a005-o1",
+      "explanation": "人与“雕栏玉砌应犹在”形成对比。",
+      "definition": "红润的容颜改变了，指人已憔悴。",
+      "sourceNoteTerm": "朱颜改",
+      "sourceNoteDefinition": "红润的容颜改变了，指人已憔悴。",
+      "textbookPage": 142,
+      "sourceNoteLabel": "f",
+      "sourceHash": "b14102618eb9266263cb2e3071087e7da82c87347756030d9e8f39291b30feba",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第142页（PDF第149页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "yumeiren-chunhua-q006",
+      "revision": 1,
+      "annotationId": "yumeiren-chunhua-a006",
+      "noteId": "yumeiren-chunhua-p142-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "yumeiren-chunhua",
+      "title": "虞美人（春花秋月何时了）",
+      "sentence": "问君能有几多愁，恰似一江春水向东流。",
+      "target": {
+        "text": "几多",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "yumeiren-chunhua-a006-o3",
+          "text": "许多",
+          "explanation": "“许多”与本句语境不符。多少。"
+        },
+        {
+          "id": "yumeiren-chunhua-a006-o4",
+          "text": "几次",
+          "explanation": "“几次”与本句语境不符。多少。"
+        },
+        {
+          "id": "yumeiren-chunhua-a006-o1",
+          "text": "多少",
+          "explanation": "多少。"
+        },
+        {
+          "id": "yumeiren-chunhua-a006-o2",
+          "text": "很少",
+          "explanation": "“很少”与本句语境不符。多少。"
+        }
+      ],
+      "correctOptionId": "yumeiren-chunhua-a006-o1",
+      "explanation": "多少。",
+      "definition": "多少。",
+      "sourceNoteTerm": "几多",
+      "sourceNoteDefinition": "多少。",
+      "textbookPage": 142,
+      "sourceNoteLabel": "g",
+      "sourceHash": "d3ea97f0de4f627469de3cc4511c0146d6a852d0c7629f31476859d3a89f04cd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第142页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 1,
+  "id": "denggao",
+  "version": 3,
+  "bookId": "required-upper",
+  "book": "必修上",
+  "title": "登高",
+  "questions": [
+    {
+      "id": "denggao-q001",
+      "revision": 1,
+      "annotationId": "denggao-a001",
+      "noteId": "denggao-p61-n",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "denggao",
+      "title": "登高",
+      "sentence": "风急天高猿啸哀，渚清沙白鸟飞回。",
+      "target": {
+        "text": "鸟飞回",
+        "start": 12,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "denggao-a001-o2",
+          "text": "飞回旧巢",
+          "explanation": "“飞回旧巢”与本句语境不符。鸟（在急风中）飞舞盘旋。"
+        },
+        {
+          "id": "denggao-a001-o3",
+          "text": "向南迁徙",
+          "explanation": "“向南迁徙”与本句语境不符。鸟（在急风中）飞舞盘旋。"
+        },
+        {
+          "id": "denggao-a001-o4",
+          "text": "从高空俯冲",
+          "explanation": "“从高空俯冲”与本句语境不符。鸟（在急风中）飞舞盘旋。"
+        },
+        {
+          "id": "denggao-a001-o1",
+          "text": "在急风中飞舞盘旋",
+          "explanation": "鸟（在急风中）飞舞盘旋。"
+        }
+      ],
+      "correctOptionId": "denggao-a001-o1",
+      "explanation": "鸟（在急风中）飞舞盘旋。",
+      "definition": "鸟（在急风中）飞舞盘旋。",
+      "sourceNoteTerm": "鸟飞回",
+      "sourceNoteDefinition": "鸟（在急风中）飞舞盘旋。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "n",
+      "sourceHash": "9949dcbad8b9e53a068312af049b29372fd1b26a7144c440217c776eea567625",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "denggao-q002",
+      "revision": 1,
+      "annotationId": "denggao-a002",
+      "noteId": "denggao-p61-o",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "denggao",
+      "title": "登高",
+      "sentence": "无边落木萧萧下，不尽长江滚滚来。",
+      "target": {
+        "text": "落木",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "denggao-a002-o3",
+          "text": "光秃的树干",
+          "explanation": "“光秃的树干”与本句语境不符。落叶。"
+        },
+        {
+          "id": "denggao-a002-o4",
+          "text": "漂流的木头",
+          "explanation": "“漂流的木头”与本句语境不符。落叶。"
+        },
+        {
+          "id": "denggao-a002-o1",
+          "text": "落叶",
+          "explanation": "落叶。"
+        },
+        {
+          "id": "denggao-a002-o2",
+          "text": "倒下的树木",
+          "explanation": "“倒下的树木”与本句语境不符。落叶。"
+        }
+      ],
+      "correctOptionId": "denggao-a002-o1",
+      "explanation": "落叶。",
+      "definition": "落叶。",
+      "sourceNoteTerm": "落木",
+      "sourceNoteDefinition": "落叶。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "o",
+      "sourceHash": "6a62fbd03ca2925a00d16df1148446d79cc7bcd1062f649d73ba40ebc2f2091f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "denggao-q003",
+      "revision": 1,
+      "annotationId": "denggao-a003",
+      "noteId": "denggao-p61-p",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "denggao",
+      "title": "登高",
+      "sentence": "无边落木萧萧下，不尽长江滚滚来。",
+      "target": {
+        "text": "萧萧",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "denggao-a003-o4",
+          "text": "马匹嘶鸣的声音",
+          "explanation": "“马匹嘶鸣的声音”不符合此处语境。“萧萧”修饰“落木”。"
+        },
+        {
+          "id": "denggao-a003-o1",
+          "text": "草木摇落的声音",
+          "explanation": "“萧萧”修饰“落木”。"
+        },
+        {
+          "id": "denggao-a003-o2",
+          "text": "长江奔流的声音",
+          "explanation": "“长江奔流的声音”不符合此处语境。“萧萧”修饰“落木”。"
+        },
+        {
+          "id": "denggao-a003-o3",
+          "text": "猿猴哀啼的声音",
+          "explanation": "“猿猴哀啼的声音”不符合此处语境。“萧萧”修饰“落木”。"
+        }
+      ],
+      "correctOptionId": "denggao-a003-o1",
+      "explanation": "“萧萧”修饰“落木”。",
+      "definition": "草木摇落的声音。",
+      "sourceNoteTerm": "萧萧",
+      "sourceNoteDefinition": "草木摇落的声音。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "p",
+      "sourceHash": "e28a77d835837d1543b9fc9f0a0a4063d92b12d2fb9544509ac21db9e955b80c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页（PDF第68页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "denggao-q004",
+      "revision": 1,
+      "annotationId": "denggao-a004",
+      "noteId": "denggao-p61-q",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "denggao",
+      "title": "登高",
+      "sentence": "万里悲秋常作客，百年多病独登台。",
+      "target": {
+        "text": "万里",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "denggao-a004-o1",
+          "text": "远离故乡",
+          "explanation": "指远离故乡。"
+        },
+        {
+          "id": "denggao-a004-o2",
+          "text": "登高远望",
+          "explanation": "“登高远望”与本句语境不符。指远离故乡。"
+        },
+        {
+          "id": "denggao-a004-o3",
+          "text": "疆土辽阔",
+          "explanation": "“疆土辽阔”与本句语境不符。指远离故乡。"
+        },
+        {
+          "id": "denggao-a004-o4",
+          "text": "长江绵延",
+          "explanation": "“长江绵延”与本句语境不符。指远离故乡。"
+        }
+      ],
+      "correctOptionId": "denggao-a004-o1",
+      "explanation": "指远离故乡。",
+      "definition": "指远离故乡。",
+      "sourceNoteTerm": "万里",
+      "sourceNoteDefinition": "指远离故乡。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "q",
+      "sourceHash": "c480caaf7ac113b481ac81ccc3879d1195ede61b060ee827e163469d180837d5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "denggao-q005",
+      "revision": 1,
+      "annotationId": "denggao-a005",
+      "noteId": "denggao-p61-r",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "denggao",
+      "title": "登高",
+      "sentence": "万里悲秋常作客，百年多病独登台。",
+      "target": {
+        "text": "百年",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "denggao-a005-o2",
+          "text": "一百年整",
+          "explanation": "“一百年整”不符合此处语境。“多病独登台”写暮年身世。"
+        },
+        {
+          "id": "denggao-a005-o3",
+          "text": "一生的开端",
+          "explanation": "“一生的开端”不符合此处语境。“多病独登台”写暮年身世。"
+        },
+        {
+          "id": "denggao-a005-o4",
+          "text": "过去的一百年",
+          "explanation": "“过去的一百年”不符合此处语境。“多病独登台”写暮年身世。"
+        },
+        {
+          "id": "denggao-a005-o1",
+          "text": "晚年",
+          "explanation": "“多病独登台”写暮年身世。"
+        }
+      ],
+      "correctOptionId": "denggao-a005-o1",
+      "explanation": "“多病独登台”写暮年身世。",
+      "definition": "这里借指晚年。",
+      "sourceNoteTerm": "百年",
+      "sourceNoteDefinition": "这里借指晚年。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "r",
+      "sourceHash": "871eea99146254e40d513dd61dcfad492123e3b1bed12e54d611908c2ad8b820",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页（PDF第68页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "denggao-q006",
+      "revision": 1,
+      "annotationId": "denggao-a006",
+      "noteId": "denggao-p61-s",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "denggao",
+      "title": "登高",
+      "sentence": "艰难苦恨繁霜鬓，潦倒新停浊酒杯。",
+      "target": {
+        "text": "艰难",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "denggao-a006-o3",
+          "text": "年老体弱行动困难",
+          "explanation": "“年老体弱行动困难”与本句语境不符。指自己生活多艰，又指国家多难。"
+        },
+        {
+          "id": "denggao-a006-o4",
+          "text": "秋风猛烈难以站稳",
+          "explanation": "“秋风猛烈难以站稳”与本句语境不符。指自己生活多艰，又指国家多难。"
+        },
+        {
+          "id": "denggao-a006-o1",
+          "text": "身世艰辛与国事多难",
+          "explanation": "指自己生活多艰，又指国家多难。"
+        },
+        {
+          "id": "denggao-a006-o2",
+          "text": "登山道路艰险",
+          "explanation": "“登山道路艰险”与本句语境不符。指自己生活多艰，又指国家多难。"
+        }
+      ],
+      "correctOptionId": "denggao-a006-o1",
+      "explanation": "指自己生活多艰，又指国家多难。",
+      "definition": "指自己生活多艰，又指国家多难。",
+      "sourceNoteTerm": "艰难苦恨繁霜鬓",
+      "sourceNoteDefinition": "意思是，一生艰难，常常抱恨于志业无成而身已衰老。艰难，指自己生活多艰，又指国家多难。苦恨，极恨。繁霜鬓，像浓霜一样的鬓发。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "s",
+      "sourceHash": "431a70b33222012801f3b6ec027aa08d313778b4d598bfe81af1abd5c4cec390",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "denggao-q007",
+      "revision": 1,
+      "annotationId": "denggao-a007",
+      "noteId": "denggao-p61-s",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "denggao",
+      "title": "登高",
+      "sentence": "艰难苦恨繁霜鬓，潦倒新停浊酒杯。",
+      "target": {
+        "text": "苦恨",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "denggao-a007-o4",
+          "text": "苦苦等待",
+          "explanation": "“苦苦等待”与本句语境不符。极恨。"
+        },
+        {
+          "id": "denggao-a007-o1",
+          "text": "极为遗憾",
+          "explanation": "极恨。"
+        },
+        {
+          "id": "denggao-a007-o2",
+          "text": "饱受劳苦",
+          "explanation": "“饱受劳苦”与本句语境不符。极恨。"
+        },
+        {
+          "id": "denggao-a007-o3",
+          "text": "痛恨他人",
+          "explanation": "“痛恨他人”与本句语境不符。极恨。"
+        }
+      ],
+      "correctOptionId": "denggao-a007-o1",
+      "explanation": "极恨。",
+      "definition": "极恨。",
+      "sourceNoteTerm": "艰难苦恨繁霜鬓",
+      "sourceNoteDefinition": "意思是，一生艰难，常常抱恨于志业无成而身已衰老。艰难，指自己生活多艰，又指国家多难。苦恨，极恨。繁霜鬓，像浓霜一样的鬓发。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "s",
+      "sourceHash": "b053043481854f53fcdf3d2697044e7a9ab420f78f0888c60ae1f30ea50390ee",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "denggao-q008",
+      "revision": 1,
+      "annotationId": "denggao-a008",
+      "noteId": "denggao-p61-s",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "denggao",
+      "title": "登高",
+      "sentence": "艰难苦恨繁霜鬓，潦倒新停浊酒杯。",
+      "target": {
+        "text": "繁霜鬓",
+        "start": 4,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "denggao-a008-o1",
+          "text": "像浓霜一样的鬓发",
+          "explanation": "像浓霜一样的鬓发。"
+        },
+        {
+          "id": "denggao-a008-o2",
+          "text": "沾满霜露的头发",
+          "explanation": "“沾满霜露的头发”与本句语境不符。像浓霜一样的鬓发。"
+        },
+        {
+          "id": "denggao-a008-o3",
+          "text": "因劳累而脱落的头发",
+          "explanation": "“因劳累而脱落的头发”与本句语境不符。像浓霜一样的鬓发。"
+        },
+        {
+          "id": "denggao-a008-o4",
+          "text": "被风吹乱的黑发",
+          "explanation": "“被风吹乱的黑发”与本句语境不符。像浓霜一样的鬓发。"
+        }
+      ],
+      "correctOptionId": "denggao-a008-o1",
+      "explanation": "像浓霜一样的鬓发。",
+      "definition": "像浓霜一样的鬓发。",
+      "sourceNoteTerm": "艰难苦恨繁霜鬓",
+      "sourceNoteDefinition": "意思是，一生艰难，常常抱恨于志业无成而身已衰老。艰难，指自己生活多艰，又指国家多难。苦恨，极恨。繁霜鬓，像浓霜一样的鬓发。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "s",
+      "sourceHash": "66b5067fb3fe01adb8850ba8662c11325ca84f5a591b083d91f390584bf618a1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "denggao-q009",
+      "revision": 1,
+      "annotationId": "denggao-a009",
+      "noteId": "denggao-p61-t",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "denggao",
+      "title": "登高",
+      "sentence": "艰难苦恨繁霜鬓，潦倒新停浊酒杯。",
+      "target": {
+        "text": "潦倒",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "denggao-a009-o2",
+          "text": "豪迈，奋发",
+          "explanation": "“豪迈，奋发”不符合此处语境。两句寄寓年老多病与身世失意。"
+        },
+        {
+          "id": "denggao-a009-o3",
+          "text": "从容，安适",
+          "explanation": "“从容，安适”不符合此处语境。两句寄寓年老多病与身世失意。"
+        },
+        {
+          "id": "denggao-a009-o4",
+          "text": "醉酒后跌倒",
+          "explanation": "“醉酒后跌倒”不符合此处语境。两句寄寓年老多病与身世失意。"
+        },
+        {
+          "id": "denggao-a009-o1",
+          "text": "衰颓，失意",
+          "explanation": "两句寄寓年老多病与身世失意。"
+        }
+      ],
+      "correctOptionId": "denggao-a009-o1",
+      "explanation": "两句寄寓年老多病与身世失意。",
+      "definition": "衰颓，失意。",
+      "sourceNoteTerm": "潦倒",
+      "sourceNoteDefinition": "衰颓，失意。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "t",
+      "sourceHash": "6e127a775798eadd5f3a271518a6df29454b8517ff05a150a958f50633308561",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页（PDF第68页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "denggao-q010",
+      "revision": 1,
+      "annotationId": "denggao-a010",
+      "noteId": "denggao-p61-u",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "denggao",
+      "title": "登高",
+      "sentence": "艰难苦恨繁霜鬓，潦倒新停浊酒杯。",
+      "target": {
+        "text": "新停",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "denggao-a010-o3",
+          "text": "暂且推迟",
+          "explanation": "“暂且推迟”与本句语境不符。刚刚停止。杜甫晚年因病戒酒，所以说“ 新停”。"
+        },
+        {
+          "id": "denggao-a010-o4",
+          "text": "早已结束",
+          "explanation": "“早已结束”与本句语境不符。刚刚停止。杜甫晚年因病戒酒，所以说“ 新停”。"
+        },
+        {
+          "id": "denggao-a010-o1",
+          "text": "刚刚停止",
+          "explanation": "刚刚停止。杜甫晚年因病戒酒，所以说“ 新停”。"
+        },
+        {
+          "id": "denggao-a010-o2",
+          "text": "重新开始",
+          "explanation": "“重新开始”与本句语境不符。刚刚停止。杜甫晚年因病戒酒，所以说“ 新停”。"
+        }
+      ],
+      "correctOptionId": "denggao-a010-o1",
+      "explanation": "刚刚停止。杜甫晚年因病戒酒，所以说“ 新停”。",
+      "definition": "刚刚停止。杜甫晚年因病戒酒，所以说“ 新停”。",
+      "sourceNoteTerm": "新停",
+      "sourceNoteDefinition": "刚刚停止。杜甫晚年因病戒酒，所以说“ 新停”。",
+      "textbookPage": 61,
+      "sourceNoteLabel": "u",
+      "sourceHash": "cd70333397e9da2a4dafb16468aa055dca3395b2c5716b8196f08c3a948ac669",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第61页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

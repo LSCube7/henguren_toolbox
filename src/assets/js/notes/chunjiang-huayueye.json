@@ -1,0 +1,806 @@
+{
+  "schemaVersion": 1,
+  "id": "chunjiang-huayueye",
+  "version": 3,
+  "bookId": "selective-upper",
+  "book": "选必上",
+  "title": "春江花月夜",
+  "questions": [
+    {
+      "id": "chunjiang-huayueye-q001",
+      "revision": 1,
+      "annotationId": "chunjiang-huayueye-a001",
+      "noteId": "chunjiang-huayueye-p103-b",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "chunjiang-huayueye",
+      "title": "春江花月夜",
+      "sentence": "滟滟随波千万里，何处春江无月明。",
+      "target": {
+        "text": "滟滟",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "chunjiang-huayueye-a001-o2",
+          "text": "林木摇曳的样子",
+          "explanation": "“林木摇曳的样子”不符合此处语境。“随波”写月光随水波展开。"
+        },
+        {
+          "id": "chunjiang-huayueye-a001-o3",
+          "text": "雾气弥漫的样子",
+          "explanation": "“雾气弥漫的样子”不符合此处语境。“随波”写月光随水波展开。"
+        },
+        {
+          "id": "chunjiang-huayueye-a001-o4",
+          "text": "潮水汹涌的样子",
+          "explanation": "“潮水汹涌的样子”不符合此处语境。“随波”写月光随水波展开。"
+        },
+        {
+          "id": "chunjiang-huayueye-a001-o1",
+          "text": "波光荡漾的样子",
+          "explanation": "“随波”写月光随水波展开。"
+        }
+      ],
+      "correctOptionId": "chunjiang-huayueye-a001-o1",
+      "explanation": "“随波”写月光随水波展开。",
+      "definition": "形容波光荡漾。",
+      "sourceNoteTerm": "滟滟",
+      "sourceNoteDefinition": "形容波光荡漾。",
+      "textbookPage": 103,
+      "sourceNoteLabel": "b",
+      "sourceHash": "b9db44b82334f816153b89a9618c075d239d1a89a9ed1d51e696133275df34d0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第103页（PDF第108页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "chunjiang-huayueye-q002",
+      "revision": 1,
+      "annotationId": "chunjiang-huayueye-a002",
+      "noteId": "chunjiang-huayueye-p103-c",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "chunjiang-huayueye",
+      "title": "春江花月夜",
+      "sentence": "滟滟随波千万里，何处春江无月明。",
+      "target": {
+        "text": "月明",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "chunjiang-huayueye-a002-o3",
+          "text": "月色昏暗",
+          "explanation": "“月色昏暗”与本句语境不符。月光。"
+        },
+        {
+          "id": "chunjiang-huayueye-a002-o4",
+          "text": "夜晚将尽",
+          "explanation": "“夜晚将尽”与本句语境不符。月光。"
+        },
+        {
+          "id": "chunjiang-huayueye-a002-o1",
+          "text": "月光",
+          "explanation": "月光。"
+        },
+        {
+          "id": "chunjiang-huayueye-a002-o2",
+          "text": "明月升起",
+          "explanation": "“明月升起”与本句语境不符。月光。"
+        }
+      ],
+      "correctOptionId": "chunjiang-huayueye-a002-o1",
+      "explanation": "月光。",
+      "definition": "月光。",
+      "sourceNoteTerm": "月明",
+      "sourceNoteDefinition": "月光。",
+      "textbookPage": 103,
+      "sourceNoteLabel": "c",
+      "sourceHash": "b8f4860aec918c4dacb9b9246fb649089ceb7f1660a14e9f5d999d3c86254960",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第103页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chunjiang-huayueye-q003",
+      "revision": 1,
+      "annotationId": "chunjiang-huayueye-a003",
+      "noteId": "chunjiang-huayueye-p103-d",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "chunjiang-huayueye",
+      "title": "春江花月夜",
+      "sentence": "江流宛转绕芳甸，月照花林皆似霰。",
+      "target": {
+        "text": "芳甸",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "chunjiang-huayueye-a003-o4",
+          "text": "春水流动的河道",
+          "explanation": "“春水流动的河道”与本句语境不符。花草茂盛的原野。"
+        },
+        {
+          "id": "chunjiang-huayueye-a003-o1",
+          "text": "花草繁茂的原野",
+          "explanation": "花草茂盛的原野。"
+        },
+        {
+          "id": "chunjiang-huayueye-a003-o2",
+          "text": "香气浓郁的庭院",
+          "explanation": "“香气浓郁的庭院”与本句语境不符。花草茂盛的原野。"
+        },
+        {
+          "id": "chunjiang-huayueye-a003-o3",
+          "text": "芦苇丛生的沙滩",
+          "explanation": "“芦苇丛生的沙滩”与本句语境不符。花草茂盛的原野。"
+        }
+      ],
+      "correctOptionId": "chunjiang-huayueye-a003-o1",
+      "explanation": "花草茂盛的原野。",
+      "definition": "花草茂盛的原野。",
+      "sourceNoteTerm": "芳甸",
+      "sourceNoteDefinition": "花草茂盛的原野。",
+      "textbookPage": 103,
+      "sourceNoteLabel": "d",
+      "sourceHash": "e16cfafbf374b4f287ea34206732c86ff3dffcc8421c03146ca1e5d61fb97fe1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第103页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chunjiang-huayueye-q004",
+      "revision": 1,
+      "annotationId": "chunjiang-huayueye-a004",
+      "noteId": "chunjiang-huayueye-p103-e",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "chunjiang-huayueye",
+      "title": "春江花月夜",
+      "sentence": "江流宛转绕芳甸，月照花林皆似霰。",
+      "target": {
+        "text": "霰",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "chunjiang-huayueye-a004-o1",
+          "text": "白色不透明的小冰粒",
+          "explanation": "“似霰”用白色细冰粒比喻月下花林。"
+        },
+        {
+          "id": "chunjiang-huayueye-a004-o2",
+          "text": "凝结在花瓣上的白霜",
+          "explanation": "“凝结在花瓣上的白霜”不符合此处语境。“似霰”用白色细冰粒比喻月下花林。"
+        },
+        {
+          "id": "chunjiang-huayueye-a004-o3",
+          "text": "无色透明的大冰雹",
+          "explanation": "“无色透明的大冰雹”不符合此处语境。“似霰”用白色细冰粒比喻月下花林。"
+        },
+        {
+          "id": "chunjiang-huayueye-a004-o4",
+          "text": "高空飘落的雪花",
+          "explanation": "“高空飘落的雪花”不符合此处语境。“似霰”用白色细冰粒比喻月下花林。"
+        }
+      ],
+      "correctOptionId": "chunjiang-huayueye-a004-o1",
+      "explanation": "“似霰”用白色细冰粒比喻月下花林。",
+      "definition": "白色不透明的小冰粒。",
+      "sourceNoteTerm": "霰",
+      "sourceNoteDefinition": "白色不透明的小冰粒。",
+      "textbookPage": 103,
+      "sourceNoteLabel": "e",
+      "sourceHash": "16e48c70a625b416928a9f57d3ad06fd492933899f89f657ca6d958e2ec66574",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第103页（PDF第108页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "chunjiang-huayueye-q005",
+      "revision": 1,
+      "annotationId": "chunjiang-huayueye-a005",
+      "noteId": "chunjiang-huayueye-p103-f",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "chunjiang-huayueye",
+      "title": "春江花月夜",
+      "sentence": "空里流霜不觉飞，汀上白沙看不见。",
+      "target": {
+        "text": "流霜",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "chunjiang-huayueye-a005-o2",
+          "text": "指江面结冰",
+          "explanation": "“指江面结冰”与本句语境不符。飞霜，比喻从空中洒落的月光。"
+        },
+        {
+          "id": "chunjiang-huayueye-a005-o3",
+          "text": "比喻飞舞的柳絮",
+          "explanation": "“比喻飞舞的柳絮”与本句语境不符。飞霜，比喻从空中洒落的月光。"
+        },
+        {
+          "id": "chunjiang-huayueye-a005-o4",
+          "text": "指秋天的白露",
+          "explanation": "“指秋天的白露”与本句语境不符。飞霜，比喻从空中洒落的月光。"
+        },
+        {
+          "id": "chunjiang-huayueye-a005-o1",
+          "text": "比喻洒落的月光",
+          "explanation": "飞霜，比喻从空中洒落的月光。"
+        }
+      ],
+      "correctOptionId": "chunjiang-huayueye-a005-o1",
+      "explanation": "飞霜，比喻从空中洒落的月光。",
+      "definition": "飞霜，比喻从空中洒落的月光。",
+      "sourceNoteTerm": "流霜",
+      "sourceNoteDefinition": "飞霜，比喻从空中洒落的月光。",
+      "textbookPage": 103,
+      "sourceNoteLabel": "f",
+      "sourceHash": "15cbd40ff7806a56cf0c94cdffa7e3e570bb6595c7a0a2bda11942106d0881d7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第103页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chunjiang-huayueye-q006",
+      "revision": 1,
+      "annotationId": "chunjiang-huayueye-a006",
+      "noteId": "chunjiang-huayueye-p103-h",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "chunjiang-huayueye",
+      "title": "春江花月夜",
+      "sentence": "谁家今夜扁舟子？何处相思明月楼？",
+      "target": {
+        "text": "扁舟子",
+        "start": 4,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "chunjiang-huayueye-a006-o3",
+          "text": "依水而居的渔夫",
+          "explanation": "“依水而居的渔夫”不符合此处语境。与“明月楼”上的相思相对，画出在外游子。"
+        },
+        {
+          "id": "chunjiang-huayueye-a006-o4",
+          "text": "修造小舟的木匠",
+          "explanation": "“修造小舟的木匠”不符合此处语境。与“明月楼”上的相思相对，画出在外游子。"
+        },
+        {
+          "id": "chunjiang-huayueye-a006-o1",
+          "text": "漂泊江湖的游子",
+          "explanation": "与“明月楼”上的相思相对，画出在外游子。"
+        },
+        {
+          "id": "chunjiang-huayueye-a006-o2",
+          "text": "载货往来的船商",
+          "explanation": "“载货往来的船商”不符合此处语境。与“明月楼”上的相思相对，画出在外游子。"
+        }
+      ],
+      "correctOptionId": "chunjiang-huayueye-a006-o1",
+      "explanation": "与“明月楼”上的相思相对，画出在外游子。",
+      "definition": "指飘荡江湖的游子。",
+      "sourceNoteTerm": "扁舟子",
+      "sourceNoteDefinition": "指飘荡江湖的游子。",
+      "textbookPage": 103,
+      "sourceNoteLabel": "h",
+      "sourceHash": "00ab13be8b602e3762662e3ee31214cf21cdcd3c889ee73ea4c489f4784db712",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第103页（PDF第108页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "chunjiang-huayueye-q007",
+      "revision": 1,
+      "annotationId": "chunjiang-huayueye-a007",
+      "noteId": "chunjiang-huayueye-p103-i",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "chunjiang-huayueye",
+      "title": "春江花月夜",
+      "sentence": "谁家今夜扁舟子？何处相思明月楼？",
+      "target": {
+        "text": "明月楼",
+        "start": 12,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "chunjiang-huayueye-a007-o4",
+          "text": "月中的宫殿",
+          "explanation": "“月中的宫殿”与本句语境不符。明月映照下的楼阁。这里指楼上的思妇。"
+        },
+        {
+          "id": "chunjiang-huayueye-a007-o1",
+          "text": "楼上的思妇",
+          "explanation": "明月映照下的楼阁。这里指楼上的思妇。"
+        },
+        {
+          "id": "chunjiang-huayueye-a007-o2",
+          "text": "江边的酒楼",
+          "explanation": "“江边的酒楼”与本句语境不符。明月映照下的楼阁。这里指楼上的思妇。"
+        },
+        {
+          "id": "chunjiang-huayueye-a007-o3",
+          "text": "楼下的游子",
+          "explanation": "“楼下的游子”与本句语境不符。明月映照下的楼阁。这里指楼上的思妇。"
+        }
+      ],
+      "correctOptionId": "chunjiang-huayueye-a007-o1",
+      "explanation": "明月映照下的楼阁。这里指楼上的思妇。",
+      "definition": "明月映照下的楼阁。这里指楼上的思妇。",
+      "sourceNoteTerm": "明月楼",
+      "sourceNoteDefinition": "明月映照下的楼阁。这里指楼上的思妇。",
+      "textbookPage": 103,
+      "sourceNoteLabel": "i",
+      "sourceHash": "4616387a83368ffbb1c5357484a7f694bc11adbd63fcf81fd89438b49b271064",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第103页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chunjiang-huayueye-q008",
+      "revision": 1,
+      "annotationId": "chunjiang-huayueye-a008",
+      "noteId": "chunjiang-huayueye-p103-j",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "chunjiang-huayueye",
+      "title": "春江花月夜",
+      "sentence": "可怜楼上月裴回，应照离人妆镜台。",
+      "target": {
+        "text": "裴回",
+        "start": 5,
+        "end": 7
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "chunjiang-huayueye-a008-o1",
+          "text": "徘徊",
+          "explanation": "同“徘徊”。"
+        },
+        {
+          "id": "chunjiang-huayueye-a008-o2",
+          "text": "徘谐",
+          "explanation": "“徘谐”与本句语境不符。同“徘徊”。"
+        },
+        {
+          "id": "chunjiang-huayueye-a008-o3",
+          "text": "排回",
+          "explanation": "“排回”与本句语境不符。同“徘徊”。"
+        },
+        {
+          "id": "chunjiang-huayueye-a008-o4",
+          "text": "陪还",
+          "explanation": "“陪还”与本句语境不符。同“徘徊”。"
+        }
+      ],
+      "correctOptionId": "chunjiang-huayueye-a008-o1",
+      "explanation": "同“徘徊”。",
+      "definition": "同“徘徊”。",
+      "sourceNoteTerm": "裴回",
+      "sourceNoteDefinition": "同“徘徊”。",
+      "textbookPage": 103,
+      "sourceNoteLabel": "j",
+      "sourceHash": "3f66107261d3f08973cdf5a6e3764be014673018d178d6d32bbda74b8966079a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第103页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chunjiang-huayueye-q009",
+      "revision": 1,
+      "annotationId": "chunjiang-huayueye-a009",
+      "noteId": "chunjiang-huayueye-p103-k",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "chunjiang-huayueye",
+      "title": "春江花月夜",
+      "sentence": "可怜楼上月裴回，应照离人妆镜台。",
+      "target": {
+        "text": "离人",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "chunjiang-huayueye-a009-o2",
+          "text": "乘舟远行的游子",
+          "explanation": "“乘舟远行的游子”与本句语境不符。指守候在家的思妇。"
+        },
+        {
+          "id": "chunjiang-huayueye-a009-o3",
+          "text": "传递书信的使者",
+          "explanation": "“传递书信的使者”与本句语境不符。指守候在家的思妇。"
+        },
+        {
+          "id": "chunjiang-huayueye-a009-o4",
+          "text": "饯行的朋友",
+          "explanation": "“饯行的朋友”与本句语境不符。指守候在家的思妇。"
+        },
+        {
+          "id": "chunjiang-huayueye-a009-o1",
+          "text": "守候在家的思妇",
+          "explanation": "指守候在家的思妇。"
+        }
+      ],
+      "correctOptionId": "chunjiang-huayueye-a009-o1",
+      "explanation": "指守候在家的思妇。",
+      "definition": "指守候在家的思妇。",
+      "sourceNoteTerm": "离人",
+      "sourceNoteDefinition": "指守候在家的思妇。",
+      "textbookPage": 103,
+      "sourceNoteLabel": "k",
+      "sourceHash": "6001b7cdc5bba3742dfcdb711de98cfd464407e065b82bc00d90265e80b9452c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第103页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chunjiang-huayueye-q010",
+      "revision": 1,
+      "annotationId": "chunjiang-huayueye-a010",
+      "noteId": "chunjiang-huayueye-p103-l",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "chunjiang-huayueye",
+      "title": "春江花月夜",
+      "sentence": "玉户帘中卷不去，捣衣砧上拂还来。",
+      "target": {
+        "text": "玉户",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "chunjiang-huayueye-a010-o3",
+          "text": "洁白的窗纱",
+          "explanation": "“洁白的窗纱”与本句语境不符。用玉装饰的门，也用作门的美称。"
+        },
+        {
+          "id": "chunjiang-huayueye-a010-o4",
+          "text": "珠玉装饰的帘子",
+          "explanation": "“珠玉装饰的帘子”与本句语境不符。用玉装饰的门，也用作门的美称。"
+        },
+        {
+          "id": "chunjiang-huayueye-a010-o1",
+          "text": "玉饰的门，门的美称",
+          "explanation": "用玉装饰的门，也用作门的美称。"
+        },
+        {
+          "id": "chunjiang-huayueye-a010-o2",
+          "text": "玉制的镜台",
+          "explanation": "“玉制的镜台”与本句语境不符。用玉装饰的门，也用作门的美称。"
+        }
+      ],
+      "correctOptionId": "chunjiang-huayueye-a010-o1",
+      "explanation": "用玉装饰的门，也用作门的美称。",
+      "definition": "用玉装饰的门，也用作门的美称。",
+      "sourceNoteTerm": "玉户帘中卷不去",
+      "sourceNoteDefinition": "意思是，月光洒在玉门帘上，欲卷而去之而不得。玉户，用玉装饰的门，也用作门的美称。",
+      "textbookPage": 103,
+      "sourceNoteLabel": "l",
+      "sourceHash": "0f3be716dedb228c53f43daed1e7d1e2f3b665c218ee4906cec066ea13064c0d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第103页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chunjiang-huayueye-q011",
+      "revision": 1,
+      "annotationId": "chunjiang-huayueye-a011",
+      "noteId": "chunjiang-huayueye-p103-m",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "chunjiang-huayueye",
+      "title": "春江花月夜",
+      "sentence": "此时相望不相闻，愿逐月华流照君。",
+      "target": {
+        "text": "月华",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "chunjiang-huayueye-a011-o4",
+          "text": "月季花",
+          "explanation": "“月季花”与本句语境不符。月光。"
+        },
+        {
+          "id": "chunjiang-huayueye-a011-o1",
+          "text": "月光",
+          "explanation": "月光。"
+        },
+        {
+          "id": "chunjiang-huayueye-a011-o2",
+          "text": "月中神仙",
+          "explanation": "“月中神仙”与本句语境不符。月光。"
+        },
+        {
+          "id": "chunjiang-huayueye-a011-o3",
+          "text": "月亮的倒影",
+          "explanation": "“月亮的倒影”与本句语境不符。月光。"
+        }
+      ],
+      "correctOptionId": "chunjiang-huayueye-a011-o1",
+      "explanation": "月光。",
+      "definition": "月光。",
+      "sourceNoteTerm": "月华",
+      "sourceNoteDefinition": "月光。",
+      "textbookPage": 103,
+      "sourceNoteLabel": "m",
+      "sourceHash": "579ae6c60dca638fdd35de1e214c8bd245736cc1ece9da7347c84398d47f5417",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第103页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chunjiang-huayueye-q012",
+      "revision": 1,
+      "annotationId": "chunjiang-huayueye-a012",
+      "noteId": "chunjiang-huayueye-p103-n",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "chunjiang-huayueye",
+      "title": "春江花月夜",
+      "sentence": "此时相望不相闻，愿逐月华流照君。",
+      "target": {
+        "text": "流照",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "chunjiang-huayueye-a012-o1",
+          "text": "照射",
+          "explanation": "照射。"
+        },
+        {
+          "id": "chunjiang-huayueye-a012-o2",
+          "text": "随水漂流",
+          "explanation": "“随水漂流”与本句语境不符。照射。"
+        },
+        {
+          "id": "chunjiang-huayueye-a012-o3",
+          "text": "光影消失",
+          "explanation": "“光影消失”与本句语境不符。照射。"
+        },
+        {
+          "id": "chunjiang-huayueye-a012-o4",
+          "text": "映入镜中",
+          "explanation": "“映入镜中”与本句语境不符。照射。"
+        }
+      ],
+      "correctOptionId": "chunjiang-huayueye-a012-o1",
+      "explanation": "照射。",
+      "definition": "照射。",
+      "sourceNoteTerm": "流照",
+      "sourceNoteDefinition": "照射。",
+      "textbookPage": 103,
+      "sourceNoteLabel": "n",
+      "sourceHash": "50e072566cb525b7f27457ba61959e5ae686ef7d2a01762e2134cf2d3bee9895",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第103页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chunjiang-huayueye-q013",
+      "revision": 1,
+      "annotationId": "chunjiang-huayueye-a013",
+      "noteId": "chunjiang-huayueye-p103-o",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "chunjiang-huayueye",
+      "title": "春江花月夜",
+      "sentence": "鸿雁长飞光不度，鱼龙潜跃水成文。",
+      "target": {
+        "text": "鸿雁长飞光不度",
+        "start": 0,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "chunjiang-huayueye-a013-o2",
+          "text": "雁飞得太远，月光已照不到",
+          "explanation": "“雁飞得太远，月光已照不到”与本句语境不符。大雁远飞却不能飞出月光。暗示鸿雁不能传书。"
+        },
+        {
+          "id": "chunjiang-huayueye-a013-o3",
+          "text": "大雁趁月色把书信送到了",
+          "explanation": "“大雁趁月色把书信送到了”与本句语境不符。大雁远飞却不能飞出月光。暗示鸿雁不能传书。"
+        },
+        {
+          "id": "chunjiang-huayueye-a013-o4",
+          "text": "大雁无法在月下飞过江面",
+          "explanation": "“大雁无法在月下飞过江面”与本句语境不符。大雁远飞却不能飞出月光。暗示鸿雁不能传书。"
+        },
+        {
+          "id": "chunjiang-huayueye-a013-o1",
+          "text": "雁飞不出月光，暗示不能传书",
+          "explanation": "大雁远飞却不能飞出月光。暗示鸿雁不能传书。"
+        }
+      ],
+      "correctOptionId": "chunjiang-huayueye-a013-o1",
+      "explanation": "大雁远飞却不能飞出月光。暗示鸿雁不能传书。",
+      "definition": "大雁远飞却不能飞出月光。暗示鸿雁不能传书。",
+      "sourceNoteTerm": "鸿雁长飞光不度",
+      "sourceNoteDefinition": "大雁远飞却不能飞出月光。暗示鸿雁不能传书。",
+      "textbookPage": 103,
+      "sourceNoteLabel": "o",
+      "sourceHash": "881f0c59cdee93d9ac1295884eb9de890df89299bce699773c5322bcf0b9e8e6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第103页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chunjiang-huayueye-q014",
+      "revision": 1,
+      "annotationId": "chunjiang-huayueye-a014",
+      "noteId": "chunjiang-huayueye-p103-p",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "chunjiang-huayueye",
+      "title": "春江花月夜",
+      "sentence": "鸿雁长飞光不度，鱼龙潜跃水成文。",
+      "target": {
+        "text": "鱼龙",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "chunjiang-huayueye-a014-o3",
+          "text": "水中的倒影",
+          "explanation": "“水中的倒影”与本句语境不符。这里指鱼。"
+        },
+        {
+          "id": "chunjiang-huayueye-a014-o4",
+          "text": "渔船",
+          "explanation": "“渔船”与本句语境不符。这里指鱼。"
+        },
+        {
+          "id": "chunjiang-huayueye-a014-o1",
+          "text": "这里指鱼",
+          "explanation": "这里指鱼。"
+        },
+        {
+          "id": "chunjiang-huayueye-a014-o2",
+          "text": "龙",
+          "explanation": "“龙”与本句语境不符。这里指鱼。"
+        }
+      ],
+      "correctOptionId": "chunjiang-huayueye-a014-o1",
+      "explanation": "这里指鱼。",
+      "definition": "这里指鱼。",
+      "sourceNoteTerm": "鱼龙潜跃水成文",
+      "sourceNoteDefinition": "鱼儿出没只能使水面泛出波纹。暗示鱼儿不能传书。古人有鱼儿传书一说。乐府诗《饮马长城窟行》：“呼儿烹鲤鱼，中有尺素书。”鱼龙，这里指鱼。",
+      "textbookPage": 103,
+      "sourceNoteLabel": "p",
+      "sourceHash": "3f87d08a9c9561cd0cc32b9c085b94d7e56d5371615098d0fe7d1ceed3b58324",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第103页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chunjiang-huayueye-q015",
+      "revision": 1,
+      "annotationId": "chunjiang-huayueye-a015",
+      "noteId": "chunjiang-huayueye-p104-b",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "chunjiang-huayueye",
+      "title": "春江花月夜",
+      "sentence": "不知乘月几人归，落月摇情满江树。",
+      "target": {
+        "text": "落月摇情满江树",
+        "start": 8,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "chunjiang-huayueye-a015-o4",
+          "text": "落月倒映江中，树影随波远去",
+          "explanation": "“落月倒映江中，树影随波远去”与本句语境不符。意思是，落月牵动着离人的别愁，将光辉洒满江畔的林木。"
+        },
+        {
+          "id": "chunjiang-huayueye-a015-o1",
+          "text": "落月牵动别愁，月光洒满江树",
+          "explanation": "意思是，落月牵动着离人的别愁，将光辉洒满江畔的林木。"
+        },
+        {
+          "id": "chunjiang-huayueye-a015-o2",
+          "text": "江树摇动遮住落月，离愁渐消",
+          "explanation": "“江树摇动遮住落月，离愁渐消”与本句语境不符。意思是，落月牵动着离人的别愁，将光辉洒满江畔的林木。"
+        },
+        {
+          "id": "chunjiang-huayueye-a015-o3",
+          "text": "月亮升起照亮树木，游子归来",
+          "explanation": "“月亮升起照亮树木，游子归来”与本句语境不符。意思是，落月牵动着离人的别愁，将光辉洒满江畔的林木。"
+        }
+      ],
+      "correctOptionId": "chunjiang-huayueye-a015-o1",
+      "explanation": "意思是，落月牵动着离人的别愁，将光辉洒满江畔的林木。",
+      "definition": "意思是，落月牵动着离人的别愁，将光辉洒满江畔的林木。",
+      "sourceNoteTerm": "落月摇情满江树",
+      "sourceNoteDefinition": "意思是，落月牵动着离人的别愁，将光辉洒满江畔的林木。",
+      "textbookPage": 104,
+      "sourceNoteLabel": "b",
+      "sourceHash": "4ff129ac5f4d5198c5384432c24536414d19df60891c7de1a917d74d9cab7212",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第104页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,5257 @@
+{
+  "schemaVersion": 1,
+  "id": "guiqulaixi",
+  "version": 3,
+  "bookId": "selective-lower",
+  "book": "选必下",
+  "title": "归去来兮辞并序",
+  "questions": [
+    {
+      "id": "guiqulaixi-q001",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a001",
+      "noteId": "guiqulaixi-p79-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "余家贫，耕植不足以自给。",
+      "target": {
+        "text": "耕植",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a001-o2",
+          "text": "放牧牲畜",
+          "explanation": "“放牧牲畜”不符合此处语境。说一家农耕的收获不足以维持生活。"
+        },
+        {
+          "id": "guiqulaixi-a001-o3",
+          "text": "买卖粮食",
+          "explanation": "“买卖粮食”不符合此处语境。说一家农耕的收获不足以维持生活。"
+        },
+        {
+          "id": "guiqulaixi-a001-o4",
+          "text": "修葺房屋",
+          "explanation": "“修葺房屋”不符合此处语境。说一家农耕的收获不足以维持生活。"
+        },
+        {
+          "id": "guiqulaixi-a001-o1",
+          "text": "耕田种植",
+          "explanation": "说一家农耕的收获不足以维持生活。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a001-o1",
+      "explanation": "说一家农耕的收获不足以维持生活。",
+      "definition": "耕田种植。",
+      "sourceNoteTerm": "耕植",
+      "sourceNoteDefinition": "耕田种植。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "b",
+      "sourceHash": "48303e92b8529458555f14f558572fc551bfe36885f7f9996100881d1fd802dc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页（PDF第84页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q002",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a002",
+      "noteId": "guiqulaixi-p79-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "余家贫，耕植不足以自给。",
+      "target": {
+        "text": "自给",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a002-o3",
+          "text": "供养父母",
+          "explanation": "“供养父母”与本句语境不符。供给自己生活。"
+        },
+        {
+          "id": "guiqulaixi-a002-o4",
+          "text": "备足礼物",
+          "explanation": "“备足礼物”与本句语境不符。供给自己生活。"
+        },
+        {
+          "id": "guiqulaixi-a002-o1",
+          "text": "供给自己生活",
+          "explanation": "供给自己生活。"
+        },
+        {
+          "id": "guiqulaixi-a002-o2",
+          "text": "自己给予别人",
+          "explanation": "“自己给予别人”与本句语境不符。供给自己生活。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a002-o1",
+      "explanation": "供给自己生活。",
+      "definition": "供给自己生活。",
+      "sourceNoteTerm": "自给",
+      "sourceNoteDefinition": "供给自己生活。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "c",
+      "sourceHash": "e8a7850054e8343d168b598a4af8217d59814686808cd7f85f696d72cfadea95",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q003",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a003",
+      "noteId": "guiqulaixi-p79-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "幼稚盈室，瓶无储粟，生生所资，未见其术。",
+      "target": {
+        "text": "幼稚",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a003-o4",
+          "text": "临时学徒",
+          "explanation": "“临时学徒”不符合此处语境。“盈室”说屋内孩子多，家中储粮不足。"
+        },
+        {
+          "id": "guiqulaixi-a003-o1",
+          "text": "小孩",
+          "explanation": "“盈室”说屋内孩子多，家中储粮不足。"
+        },
+        {
+          "id": "guiqulaixi-a003-o2",
+          "text": "言语不成熟的人",
+          "explanation": "“言语不成熟的人”不符合此处语境。“盈室”说屋内孩子多，家中储粮不足。"
+        },
+        {
+          "id": "guiqulaixi-a003-o3",
+          "text": "新抽的幼苗",
+          "explanation": "“新抽的幼苗”不符合此处语境。“盈室”说屋内孩子多，家中储粮不足。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a003-o1",
+      "explanation": "“盈室”说屋内孩子多，家中储粮不足。",
+      "definition": "小孩。",
+      "sourceNoteTerm": "幼稚盈室",
+      "sourceNoteDefinition": "指孩子多。幼稚，小孩。盈室，满屋。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "d",
+      "sourceHash": "488475cc0817a0447b39650e59dd18475f8898ce7f79dc70cc9f6b116dd4058a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页（PDF第84页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q004",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a004",
+      "noteId": "guiqulaixi-p79-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "幼稚盈室，瓶无储粟，生生所资，未见其术。",
+      "target": {
+        "text": "盈室",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a004-o1",
+          "text": "满屋",
+          "explanation": "满屋。"
+        },
+        {
+          "id": "guiqulaixi-a004-o2",
+          "text": "装满粮仓",
+          "explanation": "“装满粮仓”与本句语境不符。满屋。"
+        },
+        {
+          "id": "guiqulaixi-a004-o3",
+          "text": "占满庭院",
+          "explanation": "“占满庭院”与本句语境不符。满屋。"
+        },
+        {
+          "id": "guiqulaixi-a004-o4",
+          "text": "房间宽敞",
+          "explanation": "“房间宽敞”与本句语境不符。满屋。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a004-o1",
+      "explanation": "满屋。",
+      "definition": "满屋。",
+      "sourceNoteTerm": "幼稚盈室",
+      "sourceNoteDefinition": "指孩子多。幼稚，小孩。盈室，满屋。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "d",
+      "sourceHash": "a4ff2bed151338107dad64afb8190ad29cf89edf2a203f1ead71edaba85185f0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q005",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a005",
+      "noteId": "guiqulaixi-p79-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "幼稚盈室，瓶无储粟，生生所资，未见其术。",
+      "target": {
+        "text": "瓶",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a005-o2",
+          "text": "盛酒的器皿",
+          "explanation": "“盛酒的器皿”与本句语境不符。盛粮食的器皿。"
+        },
+        {
+          "id": "guiqulaixi-a005-o3",
+          "text": "盛水的器皿",
+          "explanation": "“盛水的器皿”与本句语境不符。盛粮食的器皿。"
+        },
+        {
+          "id": "guiqulaixi-a005-o4",
+          "text": "插花的器皿",
+          "explanation": "“插花的器皿”与本句语境不符。盛粮食的器皿。"
+        },
+        {
+          "id": "guiqulaixi-a005-o1",
+          "text": "盛粮食的器皿",
+          "explanation": "盛粮食的器皿。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a005-o1",
+      "explanation": "盛粮食的器皿。",
+      "definition": "盛粮食的器皿。",
+      "sourceNoteTerm": "瓶无储粟",
+      "sourceNoteDefinition": "指家无余粮。瓶，盛粮食的器皿。粟，谷子，脱壳后称为小米，这里泛指粮食。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "e",
+      "sourceHash": "38cb95267248bbbd1ca019d7514cbb0cd16a0e8c41c24eb64c1b6fea526fdb51",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q006",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a006",
+      "noteId": "guiqulaixi-p79-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "幼稚盈室，瓶无储粟，生生所资，未见其术。",
+      "target": {
+        "text": "粟",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a006-o3",
+          "text": "泛指蔬菜",
+          "explanation": "“泛指蔬菜”与本句语境不符。谷子，脱壳后称为小米，这里泛指粮食。"
+        },
+        {
+          "id": "guiqulaixi-a006-o4",
+          "text": "专指稻米",
+          "explanation": "“专指稻米”与本句语境不符。谷子，脱壳后称为小米，这里泛指粮食。"
+        },
+        {
+          "id": "guiqulaixi-a006-o1",
+          "text": "泛指粮食",
+          "explanation": "谷子，脱壳后称为小米，这里泛指粮食。"
+        },
+        {
+          "id": "guiqulaixi-a006-o2",
+          "text": "专指小米",
+          "explanation": "“专指小米”与本句语境不符。谷子，脱壳后称为小米，这里泛指粮食。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a006-o1",
+      "explanation": "谷子，脱壳后称为小米，这里泛指粮食。",
+      "definition": "谷子，脱壳后称为小米，这里泛指粮食。",
+      "sourceNoteTerm": "瓶无储粟",
+      "sourceNoteDefinition": "指家无余粮。瓶，盛粮食的器皿。粟，谷子，脱壳后称为小米，这里泛指粮食。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "e",
+      "sourceHash": "a332483076c7020938983be40fda37d36cc1a99d3010f19b7a9be56fa2768362",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q007",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a007",
+      "noteId": "guiqulaixi-p79-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "幼稚盈室，瓶无储粟，生生所资，未见其术。",
+      "target": {
+        "text": "生生",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a007-o4",
+          "text": "使人活命",
+          "explanation": "“使人活命”与本句语境不符。维持生活。"
+        },
+        {
+          "id": "guiqulaixi-a007-o1",
+          "text": "维持生活",
+          "explanation": "维持生活。"
+        },
+        {
+          "id": "guiqulaixi-a007-o2",
+          "text": "生生不息",
+          "explanation": "“生生不息”与本句语境不符。维持生活。"
+        },
+        {
+          "id": "guiqulaixi-a007-o3",
+          "text": "养育孩子",
+          "explanation": "“养育孩子”与本句语境不符。维持生活。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a007-o1",
+      "explanation": "维持生活。",
+      "definition": "维持生活。",
+      "sourceNoteTerm": "生生所资",
+      "sourceNoteDefinition": "所赖以维持生活的。生生，维持生活。资，凭借。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "f",
+      "sourceHash": "2f3ff30e550670efc996a18f5f819a07781aca23e4948cf6dc04b196cd0b6135",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q008",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a008",
+      "noteId": "guiqulaixi-p79-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "幼稚盈室，瓶无储粟，生生所资，未见其术。",
+      "target": {
+        "text": "资",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a008-o1",
+          "text": "凭借",
+          "explanation": "凭借。"
+        },
+        {
+          "id": "guiqulaixi-a008-o2",
+          "text": "资财",
+          "explanation": "“资财”与本句语境不符。凭借。"
+        },
+        {
+          "id": "guiqulaixi-a008-o3",
+          "text": "赠送",
+          "explanation": "“赠送”与本句语境不符。凭借。"
+        },
+        {
+          "id": "guiqulaixi-a008-o4",
+          "text": "天资",
+          "explanation": "“天资”与本句语境不符。凭借。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a008-o1",
+      "explanation": "凭借。",
+      "definition": "凭借。",
+      "sourceNoteTerm": "生生所资",
+      "sourceNoteDefinition": "所赖以维持生活的。生生，维持生活。资，凭借。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "f",
+      "sourceHash": "ed579208347ccc572a6902045f7657769154c3046aaf3e3fa197e9e8fe906ec7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q009",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a009",
+      "noteId": "guiqulaixi-p79-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "幼稚盈室，瓶无储粟，生生所资，未见其术。",
+      "target": {
+        "text": "术",
+        "start": 18,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a009-o2",
+          "text": "治国之术",
+          "explanation": "“治国之术”不符合此处语境。前面说家贫无粮，在谈维持生计的门路。"
+        },
+        {
+          "id": "guiqulaixi-a009-o3",
+          "text": "医治疾病的办法",
+          "explanation": "“医治疾病的办法”不符合此处语境。前面说家贫无粮，在谈维持生计的门路。"
+        },
+        {
+          "id": "guiqulaixi-a009-o4",
+          "text": "行路的捷径",
+          "explanation": "“行路的捷径”不符合此处语境。前面说家贫无粮，在谈维持生计的门路。"
+        },
+        {
+          "id": "guiqulaixi-a009-o1",
+          "text": "营生的本领",
+          "explanation": "前面说家贫无粮，在谈维持生计的门路。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a009-o1",
+      "explanation": "前面说家贫无粮，在谈维持生计的门路。",
+      "definition": "这里指营生的本领。",
+      "sourceNoteTerm": "术",
+      "sourceNoteDefinition": "这里指营生的本领。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "g",
+      "sourceHash": "7010886eda2038d6b5d6fb63a014d4c17f7b1eba6db8d89c7deb35552b5cdaf6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页（PDF第84页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q010",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a010",
+      "noteId": "guiqulaixi-p79-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "亲故多劝余为长吏，脱然有怀，求之靡途。",
+      "target": {
+        "text": "脱然",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a010-o3",
+          "text": "忽然离开的样子",
+          "explanation": "“忽然离开的样子”与本句语境不符。忧虑解除而放松的样子。"
+        },
+        {
+          "id": "guiqulaixi-a010-o4",
+          "text": "衣服脱落的样子",
+          "explanation": "“衣服脱落的样子”与本句语境不符。忧虑解除而放松的样子。"
+        },
+        {
+          "id": "guiqulaixi-a010-o1",
+          "text": "解除忧虑而放松的样子",
+          "explanation": "忧虑解除而放松的样子。"
+        },
+        {
+          "id": "guiqulaixi-a010-o2",
+          "text": "超然于世俗的样子",
+          "explanation": "“超然于世俗的样子”与本句语境不符。忧虑解除而放松的样子。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a010-o1",
+      "explanation": "忧虑解除而放松的样子。",
+      "definition": "忧虑解除而放松的样子。",
+      "sourceNoteTerm": "脱然",
+      "sourceNoteDefinition": "忧虑解除而放松的样子。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "i",
+      "sourceHash": "5b13677fe75b94625cfb8b678971189d0ab9869bc2b7d07a2a37e6fed8e74842",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q011",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a011",
+      "noteId": "guiqulaixi-p79-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "亲故多劝余为长吏，脱然有怀，求之靡途。",
+      "target": {
+        "text": "有怀",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a011-o4",
+          "text": "怀有怨恨",
+          "explanation": "“怀有怨恨”与本句语境不符。有了某种念头。"
+        },
+        {
+          "id": "guiqulaixi-a011-o1",
+          "text": "有了某种念头",
+          "explanation": "有了某种念头。"
+        },
+        {
+          "id": "guiqulaixi-a011-o2",
+          "text": "怀念故乡",
+          "explanation": "“怀念故乡”与本句语境不符。有了某种念头。"
+        },
+        {
+          "id": "guiqulaixi-a011-o3",
+          "text": "心怀亲人",
+          "explanation": "“心怀亲人”与本句语境不符。有了某种念头。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a011-o1",
+      "explanation": "有了某种念头。",
+      "definition": "有了某种念头。",
+      "sourceNoteTerm": "有怀",
+      "sourceNoteDefinition": "有了某种念头。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "j",
+      "sourceHash": "d969fde08cae66d75efca8a183f9bb6fdfccc8d3a67daaf9c833c4754af1f90a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q012",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a012",
+      "noteId": "guiqulaixi-p79-k",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "亲故多劝余为长吏，脱然有怀，求之靡途。",
+      "target": {
+        "text": "靡途",
+        "start": 16,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a012-o1",
+          "text": "没有门路",
+          "explanation": "没有门路。"
+        },
+        {
+          "id": "guiqulaixi-a012-o2",
+          "text": "路途遥远",
+          "explanation": "“路途遥远”与本句语境不符。没有门路。"
+        },
+        {
+          "id": "guiqulaixi-a012-o3",
+          "text": "道路曲折",
+          "explanation": "“道路曲折”与本句语境不符。没有门路。"
+        },
+        {
+          "id": "guiqulaixi-a012-o4",
+          "text": "没有归路",
+          "explanation": "“没有归路”与本句语境不符。没有门路。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a012-o1",
+      "explanation": "没有门路。",
+      "definition": "没有门路。",
+      "sourceNoteTerm": "靡途",
+      "sourceNoteDefinition": "没有门路。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "k",
+      "sourceHash": "d0f9b65240dec065f1c2baee8e1d1326ad2a0d7153111a9fbe01d65a4c76a41d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q013",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a013",
+      "noteId": "guiqulaixi-p79-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "会有四方之事，诸侯以惠爱为德，家叔以余贫苦，遂见用于小邑。",
+      "target": {
+        "text": "会",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a013-o2",
+          "text": "会见",
+          "explanation": "“会见”与本句语境不符。恰逢。"
+        },
+        {
+          "id": "guiqulaixi-a013-o3",
+          "text": "领会",
+          "explanation": "“领会”与本句语境不符。恰逢。"
+        },
+        {
+          "id": "guiqulaixi-a013-o4",
+          "text": "将要",
+          "explanation": "“将要”与本句语境不符。恰逢。"
+        },
+        {
+          "id": "guiqulaixi-a013-o1",
+          "text": "恰逢",
+          "explanation": "恰逢。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a013-o1",
+      "explanation": "恰逢。",
+      "definition": "恰逢。",
+      "sourceNoteTerm": "会有四方之事",
+      "sourceNoteDefinition": "指陶渊明接受建威将军江州刺史刘敬宣的任命出使的事。会，恰逢。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "l",
+      "sourceHash": "98c2ec885a84db9c083857ded54718bbe3d710dc446b5e9aa8dfd38c543776ca",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q014",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a014",
+      "noteId": "guiqulaixi-p79-m",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "会有四方之事，诸侯以惠爱为德，家叔以余贫苦，遂见用于小邑。",
+      "target": {
+        "text": "诸侯以惠爱为德",
+        "start": 7,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a014-o3",
+          "text": "地方官以得到恩惠为荣",
+          "explanation": "“地方官以得到恩惠为荣”与本句语境不符。地方大吏以爱惜人才为美德。"
+        },
+        {
+          "id": "guiqulaixi-a014-o4",
+          "text": "君王以爱护诸侯为德行",
+          "explanation": "“君王以爱护诸侯为德行”与本句语境不符。地方大吏以爱惜人才为美德。"
+        },
+        {
+          "id": "guiqulaixi-a014-o1",
+          "text": "地方大吏以爱惜人才为美德",
+          "explanation": "地方大吏以爱惜人才为美德。"
+        },
+        {
+          "id": "guiqulaixi-a014-o2",
+          "text": "诸侯把施舍钱财当作美德",
+          "explanation": "“诸侯把施舍钱财当作美德”与本句语境不符。地方大吏以爱惜人才为美德。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a014-o1",
+      "explanation": "地方大吏以爱惜人才为美德。",
+      "definition": "地方大吏以爱惜人才为美德。",
+      "sourceNoteTerm": "诸侯以惠爱为德",
+      "sourceNoteDefinition": "地方大吏以爱惜人才为美德。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "m",
+      "sourceHash": "4a77c8dd3eadaae9b1a26f213d652e6267342d293fdaf22fbd42fc662d1e0d02",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q015",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a015",
+      "noteId": "guiqulaixi-p79-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "会有四方之事，诸侯以惠爱为德，家叔以余贫苦，遂见用于小邑。",
+      "target": {
+        "text": "家叔",
+        "start": 15,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a015-o4",
+          "text": "指妻子的叔父",
+          "explanation": "“指妻子的叔父”与本句语境不符。可能是作者的叔父陶夔，当时任太常卿。"
+        },
+        {
+          "id": "guiqulaixi-a015-o1",
+          "text": "可能指叔父陶夔",
+          "explanation": "可能是作者的叔父陶夔，当时任太常卿。"
+        },
+        {
+          "id": "guiqulaixi-a015-o2",
+          "text": "指自己的舅父",
+          "explanation": "“指自己的舅父”与本句语境不符。可能是作者的叔父陶夔，当时任太常卿。"
+        },
+        {
+          "id": "guiqulaixi-a015-o3",
+          "text": "指家中幼弟",
+          "explanation": "“指家中幼弟”与本句语境不符。可能是作者的叔父陶夔，当时任太常卿。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a015-o1",
+      "explanation": "可能是作者的叔父陶夔，当时任太常卿。",
+      "definition": "可能是作者的叔父陶夔，当时任太常卿。",
+      "sourceNoteTerm": "家叔",
+      "sourceNoteDefinition": "可能是作者的叔父陶夔，当时任太常卿。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "n",
+      "sourceHash": "2b0fa2e9ffb9bc128298fd52d33c0dc42d7005987546adc21b85c1ef816b36e6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q016",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a016",
+      "noteId": "guiqulaixi-p79-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "于时风波未静，心惮远役，彭泽去家百里，公田之利，足以为酒。",
+      "target": {
+        "text": "风波未静",
+        "start": 2,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a016-o1",
+          "text": "战乱未停息",
+          "explanation": "指战乱未停息。"
+        },
+        {
+          "id": "guiqulaixi-a016-o2",
+          "text": "江上风浪未平",
+          "explanation": "“江上风浪未平”与本句语境不符。指战乱未停息。"
+        },
+        {
+          "id": "guiqulaixi-a016-o3",
+          "text": "家人争执不休",
+          "explanation": "“家人争执不休”与本句语境不符。指战乱未停息。"
+        },
+        {
+          "id": "guiqulaixi-a016-o4",
+          "text": "仕途遭遇挫折",
+          "explanation": "“仕途遭遇挫折”与本句语境不符。指战乱未停息。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a016-o1",
+      "explanation": "指战乱未停息。",
+      "definition": "指战乱未停息。",
+      "sourceNoteTerm": "风波未静",
+      "sourceNoteDefinition": "指战乱未停息。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "o",
+      "sourceHash": "c7958d83e12a196947328353d237c5d5d31c1ac30f00e88f824fbf80d814749c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q017",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a017",
+      "noteId": "guiqulaixi-p79-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "于时风波未静，心惮远役，彭泽去家百里，公田之利，足以为酒。",
+      "target": {
+        "text": "远役",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a017-o2",
+          "text": "到远方服兵役",
+          "explanation": "“到远方服兵役”与本句语境不符。到远方供职。"
+        },
+        {
+          "id": "guiqulaixi-a017-o3",
+          "text": "派人远行",
+          "explanation": "“派人远行”与本句语境不符。到远方供职。"
+        },
+        {
+          "id": "guiqulaixi-a017-o4",
+          "text": "远行游览",
+          "explanation": "“远行游览”与本句语境不符。到远方供职。"
+        },
+        {
+          "id": "guiqulaixi-a017-o1",
+          "text": "到远方供职",
+          "explanation": "到远方供职。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a017-o1",
+      "explanation": "到远方供职。",
+      "definition": "到远方供职。",
+      "sourceNoteTerm": "远役",
+      "sourceNoteDefinition": "到远方供职。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "p",
+      "sourceHash": "f812fccce81162c636a84f683397030aa37b8b8c23b7cd324f74b36f13af06ae",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q018",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a018",
+      "noteId": "guiqulaixi-p79-r",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "于时风波未静，心惮远役，彭泽去家百里，公田之利，足以为酒。",
+      "target": {
+        "text": "公田",
+        "start": 19,
+        "end": 21
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a018-o3",
+          "text": "自家耕种的田地",
+          "explanation": "“自家耕种的田地”与本句语境不符。即“官田”，政府控制的田地。"
+        },
+        {
+          "id": "guiqulaixi-a018-o4",
+          "text": "荒废的田地",
+          "explanation": "“荒废的田地”与本句语境不符。即“官田”，政府控制的田地。"
+        },
+        {
+          "id": "guiqulaixi-a018-o1",
+          "text": "政府控制的田地",
+          "explanation": "即“官田”，政府控制的田地。"
+        },
+        {
+          "id": "guiqulaixi-a018-o2",
+          "text": "族人共有的田地",
+          "explanation": "“族人共有的田地”与本句语境不符。即“官田”，政府控制的田地。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a018-o1",
+      "explanation": "即“官田”，政府控制的田地。",
+      "definition": "即“官田”，政府控制的田地。",
+      "sourceNoteTerm": "公田",
+      "sourceNoteDefinition": "即“官田”，政府控制的田地。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "r",
+      "sourceHash": "5a3c2feb3fc15006c675dd41fbd49e1569dd89f10944c68817a0a118924823b3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q019",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a019",
+      "noteId": "guiqulaixi-p79-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "及少日，眷然有“归欤”之情。",
+      "target": {
+        "text": "眷然",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a019-o4",
+          "text": "亲近",
+          "explanation": "“亲近”与本句语境不符。思念的样子。"
+        },
+        {
+          "id": "guiqulaixi-a019-o1",
+          "text": "思念的样子",
+          "explanation": "思念的样子。"
+        },
+        {
+          "id": "guiqulaixi-a019-o2",
+          "text": "回头看",
+          "explanation": "“回头看”与本句语境不符。思念的样子。"
+        },
+        {
+          "id": "guiqulaixi-a019-o3",
+          "text": "疲倦",
+          "explanation": "“疲倦”与本句语境不符。思念的样子。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a019-o1",
+      "explanation": "思念的样子。",
+      "definition": "思念的样子。",
+      "sourceNoteTerm": "眷然有归欤之情",
+      "sourceNoteDefinition": "有辞官回家的想法。眷然，思念的样子。归欤，语出《论语·公冶长》。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "s",
+      "sourceHash": "d5130e25f3eeed55d882ccf34dff1bf4082b26f7625d843f09c8e11498ef22ba",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q020",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a020",
+      "noteId": "guiqulaixi-p79-t",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "何则？质性自然，非矫厉所得。",
+      "target": {
+        "text": "何则",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a020-o1",
+          "text": "为什么呢？",
+          "explanation": "为什么呢？"
+        },
+        {
+          "id": "guiqulaixi-a020-o2",
+          "text": "怎么办呢",
+          "explanation": "“怎么办呢”与本句语境不符。为什么呢？"
+        },
+        {
+          "id": "guiqulaixi-a020-o3",
+          "text": "什么法则",
+          "explanation": "“什么法则”与本句语境不符。为什么呢？"
+        },
+        {
+          "id": "guiqulaixi-a020-o4",
+          "text": "何时呢",
+          "explanation": "“何时呢”与本句语境不符。为什么呢？"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a020-o1",
+      "explanation": "为什么呢？",
+      "definition": "为什么呢？",
+      "sourceNoteTerm": "何则",
+      "sourceNoteDefinition": "为什么呢？",
+      "textbookPage": 79,
+      "sourceNoteLabel": "t",
+      "sourceHash": "9e1326eb3b88811fa58fdb6a22bc019857aaa477a1fa68b9f3c33c079de09e55",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q021",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a021",
+      "noteId": "guiqulaixi-p79-u",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "何则？质性自然，非矫厉所得。",
+      "target": {
+        "text": "质性",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a021-o2",
+          "text": "品质和性别",
+          "explanation": "“品质和性别”与本句语境不符。本性。"
+        },
+        {
+          "id": "guiqulaixi-a021-o3",
+          "text": "质朴的外表",
+          "explanation": "“质朴的外表”与本句语境不符。本性。"
+        },
+        {
+          "id": "guiqulaixi-a021-o4",
+          "text": "才学",
+          "explanation": "“才学”与本句语境不符。本性。"
+        },
+        {
+          "id": "guiqulaixi-a021-o1",
+          "text": "本性",
+          "explanation": "本性。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a021-o1",
+      "explanation": "本性。",
+      "definition": "本性。",
+      "sourceNoteTerm": "质性",
+      "sourceNoteDefinition": "本性。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "u",
+      "sourceHash": "314c9919cd0ed694d159b5443e8781b2d3b36892c8f00870bcec8d68b7174e7f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q022",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a022",
+      "noteId": "guiqulaixi-p79-v",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "何则？质性自然，非矫厉所得。",
+      "target": {
+        "text": "矫厉",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a022-o3",
+          "text": "激励自己",
+          "explanation": "“激励自己”与本句语境不符。造作勉强。"
+        },
+        {
+          "id": "guiqulaixi-a022-o4",
+          "text": "掩饰缺点",
+          "explanation": "“掩饰缺点”与本句语境不符。造作勉强。"
+        },
+        {
+          "id": "guiqulaixi-a022-o1",
+          "text": "造作勉强",
+          "explanation": "造作勉强。"
+        },
+        {
+          "id": "guiqulaixi-a022-o2",
+          "text": "严厉纠正",
+          "explanation": "“严厉纠正”与本句语境不符。造作勉强。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a022-o1",
+      "explanation": "造作勉强。",
+      "definition": "造作勉强。",
+      "sourceNoteTerm": "矫厉",
+      "sourceNoteDefinition": "造作勉强。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "v",
+      "sourceHash": "e00a98196c346adb70cc002a90daf84b48c9cdf5afa51b9a6f8bd308c8ccbe54",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q023",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a023",
+      "noteId": "guiqulaixi-p79-w",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "饥冻虽切，违己交病。",
+      "target": {
+        "text": "违己",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a023-o4",
+          "text": "违背上命",
+          "explanation": "“违背上命”与本句语境不符。违反自己的意志。"
+        },
+        {
+          "id": "guiqulaixi-a023-o1",
+          "text": "违反自己的意志",
+          "explanation": "违反自己的意志。"
+        },
+        {
+          "id": "guiqulaixi-a023-o2",
+          "text": "别人违背自己",
+          "explanation": "“别人违背自己”与本句语境不符。违反自己的意志。"
+        },
+        {
+          "id": "guiqulaixi-a023-o3",
+          "text": "离开家人",
+          "explanation": "“离开家人”与本句语境不符。违反自己的意志。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a023-o1",
+      "explanation": "违反自己的意志。",
+      "definition": "违反自己的意志。",
+      "sourceNoteTerm": "违己",
+      "sourceNoteDefinition": "违反自己的意志。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "w",
+      "sourceHash": "5f8226ad3b3c35a452460194c3b354d49847dff69041b3b50afee92f18234e96",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q024",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a024",
+      "noteId": "guiqulaixi-p79-x",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "饥冻虽切，违己交病。",
+      "target": {
+        "text": "交",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a024-o1",
+          "text": "都",
+          "explanation": "都。"
+        },
+        {
+          "id": "guiqulaixi-a024-o2",
+          "text": "交替",
+          "explanation": "“交替”与本句语境不符。都。"
+        },
+        {
+          "id": "guiqulaixi-a024-o3",
+          "text": "交往",
+          "explanation": "“交往”与本句语境不符。都。"
+        },
+        {
+          "id": "guiqulaixi-a024-o4",
+          "text": "相逢",
+          "explanation": "“相逢”与本句语境不符。都。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a024-o1",
+      "explanation": "都。",
+      "definition": "都。",
+      "sourceNoteTerm": "交病",
+      "sourceNoteDefinition": "（身心）都感到痛苦。交，都。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "x",
+      "sourceHash": "7eb104d95c97049d4ea71003a6bbca519a7f1cb78928dd9bf4a3486e724cc8e0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q025",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a025",
+      "noteId": "guiqulaixi-p79-y",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "尝从人事，皆口腹自役。",
+      "target": {
+        "text": "从",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a025-o2",
+          "text": "顺从",
+          "explanation": "“顺从”与本句语境不符。从事。"
+        },
+        {
+          "id": "guiqulaixi-a025-o3",
+          "text": "跟随",
+          "explanation": "“跟随”与本句语境不符。从事。"
+        },
+        {
+          "id": "guiqulaixi-a025-o4",
+          "text": "从此",
+          "explanation": "“从此”与本句语境不符。从事。"
+        },
+        {
+          "id": "guiqulaixi-a025-o1",
+          "text": "从事",
+          "explanation": "从事。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a025-o1",
+      "explanation": "从事。",
+      "definition": "从事。",
+      "sourceNoteTerm": "尝从人事",
+      "sourceNoteDefinition": "曾经出仕。从，从事。人事，指做官。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "y",
+      "sourceHash": "c3412a391b5f6eb9143b9c8d24e7cac1377a909a83161978bfe959b894d5c695",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q026",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a026",
+      "noteId": "guiqulaixi-p79-y",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "尝从人事，皆口腹自役。",
+      "target": {
+        "text": "人事",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a026-o3",
+          "text": "世间的事",
+          "explanation": "“世间的事”与本句语境不符。指做官。"
+        },
+        {
+          "id": "guiqulaixi-a026-o4",
+          "text": "人的遭遇",
+          "explanation": "“人的遭遇”与本句语境不符。指做官。"
+        },
+        {
+          "id": "guiqulaixi-a026-o1",
+          "text": "指做官",
+          "explanation": "指做官。"
+        },
+        {
+          "id": "guiqulaixi-a026-o2",
+          "text": "人际往来",
+          "explanation": "“人际往来”与本句语境不符。指做官。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a026-o1",
+      "explanation": "指做官。",
+      "definition": "指做官。",
+      "sourceNoteTerm": "尝从人事",
+      "sourceNoteDefinition": "曾经出仕。从，从事。人事，指做官。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "y",
+      "sourceHash": "c81d36807a72b5e6b08e5c6cce722b9466f673421f747be7a4c945fc99882372",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q027",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a027",
+      "noteId": "guiqulaixi-p79-z",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "尝从人事，皆口腹自役。",
+      "target": {
+        "text": "皆口腹自役",
+        "start": 5,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a027-o4",
+          "text": "为口舌之争而劳累",
+          "explanation": "“为口舌之争而劳累”与本句语境不符。都是为了谋生糊口而役使自己。"
+        },
+        {
+          "id": "guiqulaixi-a027-o1",
+          "text": "为了糊口而役使自己",
+          "explanation": "都是为了谋生糊口而役使自己。"
+        },
+        {
+          "id": "guiqulaixi-a027-o2",
+          "text": "为了享受而驱使别人",
+          "explanation": "“为了享受而驱使别人”与本句语境不符。都是为了谋生糊口而役使自己。"
+        },
+        {
+          "id": "guiqulaixi-a027-o3",
+          "text": "为了家人而出远门",
+          "explanation": "“为了家人而出远门”与本句语境不符。都是为了谋生糊口而役使自己。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a027-o1",
+      "explanation": "都是为了谋生糊口而役使自己。",
+      "definition": "都是为了谋生糊口而役使自己。",
+      "sourceNoteTerm": "皆口腹自役",
+      "sourceNoteDefinition": "都是为了谋生糊口而役使自己。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "z",
+      "sourceHash": "0deb825485cc5b67a51e0f21c1b78612f80cc7cf7d423b2c79f0e873ea50bbcd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q028",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a028",
+      "noteId": "guiqulaixi-p79-@7",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "于是怅然慷慨，深愧平生之志。",
+      "target": {
+        "text": "慷慨",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a028-o1",
+          "text": "感叹",
+          "explanation": "感叹。"
+        },
+        {
+          "id": "guiqulaixi-a028-o2",
+          "text": "大方",
+          "explanation": "“大方”与本句语境不符。感叹。"
+        },
+        {
+          "id": "guiqulaixi-a028-o3",
+          "text": "激昂",
+          "explanation": "“激昂”与本句语境不符。感叹。"
+        },
+        {
+          "id": "guiqulaixi-a028-o4",
+          "text": "愤怒",
+          "explanation": "“愤怒”与本句语境不符。感叹。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a028-o1",
+      "explanation": "感叹。",
+      "definition": "感叹。",
+      "sourceNoteTerm": "慷慨",
+      "sourceNoteDefinition": "感叹。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "14205ad8ba6b7ac85da81e50cf4fae6017110b6f558417c6892804afc08d6ade",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q029",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a029",
+      "noteId": "guiqulaixi-p79-@8",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "犹望一稔，当敛裳宵逝。",
+      "target": {
+        "text": "一稔",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a029-o2",
+          "text": "一个月",
+          "explanation": "“一个月”与本句语境不符。庄稼成熟一次，引申为一年。"
+        },
+        {
+          "id": "guiqulaixi-a029-o3",
+          "text": "一个季节",
+          "explanation": "“一个季节”与本句语境不符。庄稼成熟一次，引申为一年。"
+        },
+        {
+          "id": "guiqulaixi-a029-o4",
+          "text": "一生",
+          "explanation": "“一生”与本句语境不符。庄稼成熟一次，引申为一年。"
+        },
+        {
+          "id": "guiqulaixi-a029-o1",
+          "text": "一年",
+          "explanation": "庄稼成熟一次，引申为一年。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a029-o1",
+      "explanation": "庄稼成熟一次，引申为一年。",
+      "definition": "庄稼成熟一次，引申为一年。",
+      "sourceNoteTerm": "一稔",
+      "sourceNoteDefinition": "庄稼成熟一次，引申为一年。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "@8",
+      "sourceHash": "b7eb5e1112e17090f003486519bd120e20d194071cfd8003bbda973a8f807796",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q030",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a030",
+      "noteId": "guiqulaixi-p79-@9",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "犹望一稔，当敛裳宵逝。",
+      "target": {
+        "text": "敛裳宵逝",
+        "start": 6,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a030-o3",
+          "text": "脱下衣服连夜休息",
+          "explanation": "“脱下衣服连夜休息”与本句语境不符。收拾衣装，连夜离去。"
+        },
+        {
+          "id": "guiqulaixi-a030-o4",
+          "text": "披上衣裳清晨出发",
+          "explanation": "“披上衣裳清晨出发”与本句语境不符。收拾衣装，连夜离去。"
+        },
+        {
+          "id": "guiqulaixi-a030-o1",
+          "text": "收拾衣装连夜离去",
+          "explanation": "收拾衣装，连夜离去。"
+        },
+        {
+          "id": "guiqulaixi-a030-o2",
+          "text": "整好衣服彻夜守候",
+          "explanation": "“整好衣服彻夜守候”与本句语境不符。收拾衣装，连夜离去。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a030-o1",
+      "explanation": "收拾衣装，连夜离去。",
+      "definition": "收拾衣装，连夜离去。",
+      "sourceNoteTerm": "敛裳宵逝",
+      "sourceNoteDefinition": "收拾衣装，连夜离去。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "@9",
+      "sourceHash": "525fa52353ea766e3dc859f1102fbfb42cb0f2f37c34b6ad56f440e881ff749a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q031",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a031",
+      "noteId": "guiqulaixi-p79-#0",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "寻程氏妹丧于武昌，情在骏奔，自免去职。",
+      "target": {
+        "text": "程氏妹",
+        "start": 1,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a031-o4",
+          "text": "妻子的妹妹",
+          "explanation": "“妻子的妹妹”与本句语境不符。嫁到程家的妹妹。"
+        },
+        {
+          "id": "guiqulaixi-a031-o1",
+          "text": "嫁到程家的妹妹",
+          "explanation": "嫁到程家的妹妹。"
+        },
+        {
+          "id": "guiqulaixi-a031-o2",
+          "text": "姓程的表妹",
+          "explanation": "“姓程的表妹”与本句语境不符。嫁到程家的妹妹。"
+        },
+        {
+          "id": "guiqulaixi-a031-o3",
+          "text": "程家的小女儿",
+          "explanation": "“程家的小女儿”与本句语境不符。嫁到程家的妹妹。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a031-o1",
+      "explanation": "嫁到程家的妹妹。",
+      "definition": "嫁到程家的妹妹。",
+      "sourceNoteTerm": "程氏妹",
+      "sourceNoteDefinition": "嫁到程家的妹妹。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "#0",
+      "sourceHash": "a46d33131f53647494a271a0711d6c59703ee43fd6f7993071153a5d8070afa9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q032",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a032",
+      "noteId": "guiqulaixi-p79-#1",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "寻程氏妹丧于武昌，情在骏奔，自免去职。",
+      "target": {
+        "text": "骏奔",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a032-o1",
+          "text": "急速奔驰",
+          "explanation": "急速奔驰。"
+        },
+        {
+          "id": "guiqulaixi-a032-o2",
+          "text": "骏马",
+          "explanation": "“骏马”与本句语境不符。急速奔驰。"
+        },
+        {
+          "id": "guiqulaixi-a032-o3",
+          "text": "飞奔的马群",
+          "explanation": "“飞奔的马群”与本句语境不符。急速奔驰。"
+        },
+        {
+          "id": "guiqulaixi-a032-o4",
+          "text": "奔走求官",
+          "explanation": "“奔走求官”与本句语境不符。急速奔驰。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a032-o1",
+      "explanation": "急速奔驰。",
+      "definition": "急速奔驰。",
+      "sourceNoteTerm": "情在骏奔",
+      "sourceNoteDefinition": "去吊丧的心情非常急迫。骏奔，急速奔驰。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "#1",
+      "sourceHash": "e15275ae65a75890d88545e9983ca87539f8dd6b95d52ceac2ae60ec375743a5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q033",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a033",
+      "noteId": "guiqulaixi-p79-#2",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "因事顺心，命篇曰《归去来兮》。",
+      "target": {
+        "text": "因事顺心",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a033-o2",
+          "text": "因升官而心满意足",
+          "explanation": "“因升官而心满意足”与本句语境不符。因辞官的事顺遂心意。"
+        },
+        {
+          "id": "guiqulaixi-a033-o3",
+          "text": "依照本心办理公事",
+          "explanation": "“依照本心办理公事”与本句语境不符。因辞官的事顺遂心意。"
+        },
+        {
+          "id": "guiqulaixi-a033-o4",
+          "text": "借机顺从他人心意",
+          "explanation": "“借机顺从他人心意”与本句语境不符。因辞官的事顺遂心意。"
+        },
+        {
+          "id": "guiqulaixi-a033-o1",
+          "text": "因辞官而顺遂心意",
+          "explanation": "因辞官的事顺遂心意。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a033-o1",
+      "explanation": "因辞官的事顺遂心意。",
+      "definition": "因辞官的事顺遂心意。",
+      "sourceNoteTerm": "因事顺心",
+      "sourceNoteDefinition": "因辞官的事顺遂心意。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "#2",
+      "sourceHash": "2c2cb903ca90ed0866293d2fa8af0bdd683d449e221b5f7c30fb12c0e9927526",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q034",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a034",
+      "noteId": "guiqulaixi-p80-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "归去来兮，田园将芜胡不归？",
+      "target": {
+        "text": "芜",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a034-o3",
+          "text": "文辞杂乱",
+          "explanation": "“文辞杂乱”与本句语境不符。田地荒废。"
+        },
+        {
+          "id": "guiqulaixi-a034-o4",
+          "text": "心绪纷乱",
+          "explanation": "“心绪纷乱”与本句语境不符。田地荒废。"
+        },
+        {
+          "id": "guiqulaixi-a034-o1",
+          "text": "田地荒废",
+          "explanation": "田地荒废。"
+        },
+        {
+          "id": "guiqulaixi-a034-o2",
+          "text": "草木繁盛",
+          "explanation": "“草木繁盛”与本句语境不符。田地荒废。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a034-o1",
+      "explanation": "田地荒废。",
+      "definition": "田地荒废。",
+      "sourceNoteTerm": "芜",
+      "sourceNoteDefinition": "田地荒废。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "a",
+      "sourceHash": "5d5a301f9d4b8e7f1457035bcc3c47cd276528203a8573cea1aa3f4d3ac33d1e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q035",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a035",
+      "noteId": "guiqulaixi-p80-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "既自以心为形役，奚惆怅而独悲？",
+      "target": {
+        "text": "以心为形役",
+        "start": 2,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a035-o4",
+          "text": "让精神摆脱形体束缚",
+          "explanation": "“让精神摆脱形体束缚”与本句语境不符。使精神被形体役使。"
+        },
+        {
+          "id": "guiqulaixi-a035-o1",
+          "text": "使精神被形体役使",
+          "explanation": "使精神被形体役使。"
+        },
+        {
+          "id": "guiqulaixi-a035-o2",
+          "text": "让身体听从内心支配",
+          "explanation": "“让身体听从内心支配”与本句语境不符。使精神被形体役使。"
+        },
+        {
+          "id": "guiqulaixi-a035-o3",
+          "text": "用心操持家务",
+          "explanation": "“用心操持家务”与本句语境不符。使精神被形体役使。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a035-o1",
+      "explanation": "使精神被形体役使。",
+      "definition": "使精神被形体役使。",
+      "sourceNoteTerm": "以心为形役",
+      "sourceNoteDefinition": "使精神被形体役使。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "b",
+      "sourceHash": "9929742ad07d6eb24fd3fc44b20296ac8780f9d8ab90a21e78f4009cdd0214b8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q036",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a036",
+      "noteId": "guiqulaixi-p80-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "既自以心为形役，奚惆怅而独悲？",
+      "target": {
+        "text": "奚",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a036-o1",
+          "text": "何，为什么",
+          "explanation": "何，为什么。"
+        },
+        {
+          "id": "guiqulaixi-a036-o2",
+          "text": "哪里",
+          "explanation": "“哪里”与本句语境不符。何，为什么。"
+        },
+        {
+          "id": "guiqulaixi-a036-o3",
+          "text": "什么人",
+          "explanation": "“什么人”与本句语境不符。何，为什么。"
+        },
+        {
+          "id": "guiqulaixi-a036-o4",
+          "text": "什么时候",
+          "explanation": "“什么时候”与本句语境不符。何，为什么。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a036-o1",
+      "explanation": "何，为什么。",
+      "definition": "何，为什么。",
+      "sourceNoteTerm": "奚",
+      "sourceNoteDefinition": "何，为什么。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "c",
+      "sourceHash": "8db38507fd1e9536c1c3f82a20a9ef37df95cf1ada003ddf095ac3dd516adb92",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q037",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a037",
+      "noteId": "guiqulaixi-p80-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "悟已往之不谏，知来者之可追。",
+      "target": {
+        "text": "谏",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a037-o2",
+          "text": "劝诫",
+          "explanation": "“劝诫”与本句语境不符。挽回。"
+        },
+        {
+          "id": "guiqulaixi-a037-o3",
+          "text": "进言",
+          "explanation": "“进言”与本句语境不符。挽回。"
+        },
+        {
+          "id": "guiqulaixi-a037-o4",
+          "text": "责备",
+          "explanation": "“责备”与本句语境不符。挽回。"
+        },
+        {
+          "id": "guiqulaixi-a037-o1",
+          "text": "挽回",
+          "explanation": "挽回。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a037-o1",
+      "explanation": "挽回。",
+      "definition": "挽回。",
+      "sourceNoteTerm": "悟已往之不谏，知来者之可追",
+      "sourceNoteDefinition": "认识到过去的错误已经不可挽回，知道未来的事还来得及补救。谏，挽回。追，补救。《论语·微子》中有“往者不可谏，来者犹可追”之语。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "d",
+      "sourceHash": "1d7e86ce8bc6c1b093469678e2250f260301c185902850a14204a0befd29f417",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q038",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a038",
+      "noteId": "guiqulaixi-p80-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "悟已往之不谏，知来者之可追。",
+      "target": {
+        "text": "追",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a038-o3",
+          "text": "追忆",
+          "explanation": "“追忆”与本句语境不符。补救。"
+        },
+        {
+          "id": "guiqulaixi-a038-o4",
+          "text": "追随",
+          "explanation": "“追随”与本句语境不符。补救。"
+        },
+        {
+          "id": "guiqulaixi-a038-o1",
+          "text": "补救",
+          "explanation": "补救。"
+        },
+        {
+          "id": "guiqulaixi-a038-o2",
+          "text": "追赶",
+          "explanation": "“追赶”与本句语境不符。补救。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a038-o1",
+      "explanation": "补救。",
+      "definition": "补救。",
+      "sourceNoteTerm": "悟已往之不谏，知来者之可追",
+      "sourceNoteDefinition": "认识到过去的错误已经不可挽回，知道未来的事还来得及补救。谏，挽回。追，补救。《论语·微子》中有“往者不可谏，来者犹可追”之语。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "d",
+      "sourceHash": "3c254aa01980345a5910d63482cf23642a99e6e1ca865732e2aa448ece168a99",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q039",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a039",
+      "noteId": "guiqulaixi-p80-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "实迷途其未远，觉今是而昨非。",
+      "target": {
+        "text": "迷途",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a039-o4",
+          "text": "离家经商",
+          "explanation": "“离家经商”与本句语境不符。指出来做官。"
+        },
+        {
+          "id": "guiqulaixi-a039-o1",
+          "text": "出来做官",
+          "explanation": "指出来做官。"
+        },
+        {
+          "id": "guiqulaixi-a039-o2",
+          "text": "走错归路",
+          "explanation": "“走错归路”与本句语境不符。指出来做官。"
+        },
+        {
+          "id": "guiqulaixi-a039-o3",
+          "text": "出门求学",
+          "explanation": "“出门求学”与本句语境不符。指出来做官。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a039-o1",
+      "explanation": "指出来做官。",
+      "definition": "指出来做官。",
+      "sourceNoteTerm": "实迷途其未远",
+      "sourceNoteDefinition": "确实迷了路，或许走得还不太远。迷途，指出来做官。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "e",
+      "sourceHash": "f34d66ad0bbe05faf7eed7f47d8d5b77a9c2cca1d5b753109343cf567f27718a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q040",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a040",
+      "noteId": "guiqulaixi-p80-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "舟遥遥以轻飏，风飘飘而吹衣。",
+      "target": {
+        "text": "遥遥",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a040-o1",
+          "text": "漂流摇荡的样子",
+          "explanation": "漂流摇荡的样子。"
+        },
+        {
+          "id": "guiqulaixi-a040-o2",
+          "text": "路程遥远",
+          "explanation": "“路程遥远”与本句语境不符。漂流摇荡的样子。"
+        },
+        {
+          "id": "guiqulaixi-a040-o3",
+          "text": "目光深远",
+          "explanation": "“目光深远”与本句语境不符。漂流摇荡的样子。"
+        },
+        {
+          "id": "guiqulaixi-a040-o4",
+          "text": "时间久远",
+          "explanation": "“时间久远”与本句语境不符。漂流摇荡的样子。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a040-o1",
+      "explanation": "漂流摇荡的样子。",
+      "definition": "漂流摇荡的样子。",
+      "sourceNoteTerm": "舟遥遥以轻飏",
+      "sourceNoteDefinition": "船在水面上轻轻地摇荡着前进。遥遥，漂流摇荡的样子。飏，船缓缓前进。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "f",
+      "sourceHash": "b0b2afce10e4db1384189fd0d21d59f0635d1563ba83f968a943f5e1c0eda7f5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q041",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a041",
+      "noteId": "guiqulaixi-p80-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "舟遥遥以轻飏，风飘飘而吹衣。",
+      "target": {
+        "text": "飏",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a041-o2",
+          "text": "风吹衣襟",
+          "explanation": "“风吹衣襟”与本句语境不符。船缓缓前进。"
+        },
+        {
+          "id": "guiqulaixi-a041-o3",
+          "text": "扬起船帆",
+          "explanation": "“扬起船帆”与本句语境不符。船缓缓前进。"
+        },
+        {
+          "id": "guiqulaixi-a041-o4",
+          "text": "急速奔跑",
+          "explanation": "“急速奔跑”与本句语境不符。船缓缓前进。"
+        },
+        {
+          "id": "guiqulaixi-a041-o1",
+          "text": "船缓缓前进",
+          "explanation": "船缓缓前进。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a041-o1",
+      "explanation": "船缓缓前进。",
+      "definition": "船缓缓前进。",
+      "sourceNoteTerm": "舟遥遥以轻飏",
+      "sourceNoteDefinition": "船在水面上轻轻地摇荡着前进。遥遥，漂流摇荡的样子。飏，船缓缓前进。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "f",
+      "sourceHash": "8fe45d77ed9185a2b9bb91f1b437e25f2bb3c0a8ba84158dbbfc4baca863491a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q042",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a042",
+      "noteId": "guiqulaixi-p80-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "问征夫以前路，恨晨光之熹微。",
+      "target": {
+        "text": "征夫",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a042-o3",
+          "text": "服役的农夫",
+          "explanation": "“服役的农夫”与本句语境不符。行人。"
+        },
+        {
+          "id": "guiqulaixi-a042-o4",
+          "text": "船夫",
+          "explanation": "“船夫”与本句语境不符。行人。"
+        },
+        {
+          "id": "guiqulaixi-a042-o1",
+          "text": "行人",
+          "explanation": "行人。"
+        },
+        {
+          "id": "guiqulaixi-a042-o2",
+          "text": "出征的士兵",
+          "explanation": "“出征的士兵”与本句语境不符。行人。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a042-o1",
+      "explanation": "行人。",
+      "definition": "行人。",
+      "sourceNoteTerm": "问征夫以前路",
+      "sourceNoteDefinition": "向行人问前面的路程。征夫，行人。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "g",
+      "sourceHash": "1efe7956c2f687e7189b5e515ad65e7c5e23efebc7519a87df50c55fc68d2060",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q043",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a043",
+      "noteId": "guiqulaixi-p80-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "问征夫以前路，恨晨光之熹微。",
+      "target": {
+        "text": "熹微",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a043-o4",
+          "text": "雾气消散",
+          "explanation": "“雾气消散”与本句语境不符。光线微弱。"
+        },
+        {
+          "id": "guiqulaixi-a043-o1",
+          "text": "光线微弱",
+          "explanation": "光线微弱。"
+        },
+        {
+          "id": "guiqulaixi-a043-o2",
+          "text": "晨光灿烂",
+          "explanation": "“晨光灿烂”与本句语境不符。光线微弱。"
+        },
+        {
+          "id": "guiqulaixi-a043-o3",
+          "text": "暮色浓重",
+          "explanation": "“暮色浓重”与本句语境不符。光线微弱。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a043-o1",
+      "explanation": "光线微弱。",
+      "definition": "光线微弱。",
+      "sourceNoteTerm": "恨晨光之熹微",
+      "sourceNoteDefinition": "怨晨光微弱（耽误行程）。熹微，光线微弱。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "h",
+      "sourceHash": "e88e4e48ea9f1a15685f6ae45fd583e19cc13fa5fb736ac3ce872d4d1a1a20f6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q044",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a044",
+      "noteId": "guiqulaixi-p80-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "乃瞻衡宇，载欣载奔。",
+      "target": {
+        "text": "衡",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a044-o1",
+          "text": "用作门的横木",
+          "explanation": "横木，横木为门，是贫者之居的布置。"
+        },
+        {
+          "id": "guiqulaixi-a044-o2",
+          "text": "称重的秤杆",
+          "explanation": "“称重的秤杆”与本句语境不符。横木，横木为门，是贫者之居的布置。"
+        },
+        {
+          "id": "guiqulaixi-a044-o3",
+          "text": "车上的横木",
+          "explanation": "“车上的横木”与本句语境不符。横木，横木为门，是贫者之居的布置。"
+        },
+        {
+          "id": "guiqulaixi-a044-o4",
+          "text": "平衡",
+          "explanation": "“平衡”与本句语境不符。横木，横木为门，是贫者之居的布置。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a044-o1",
+      "explanation": "横木，横木为门，是贫者之居的布置。",
+      "definition": "横木，横木为门，是贫者之居的布置。",
+      "sourceNoteTerm": "乃瞻衡宇",
+      "sourceNoteDefinition": "于是看见了自家的房子。衡宇，简陋的房屋。衡，横木，横木为门，是贫者之居的布置。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "i",
+      "sourceHash": "a070c3c62d26e52b82da860f2eaed86ec5039c09f016c5355ebd3c53c7dba46e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q045",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a045",
+      "noteId": "guiqulaixi-p80-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "乃瞻衡宇，载欣载奔。",
+      "target": {
+        "text": "载",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a045-o2",
+          "text": "承载",
+          "explanation": "“承载”与本句语境不符。语助词。"
+        },
+        {
+          "id": "guiqulaixi-a045-o3",
+          "text": "记载",
+          "explanation": "“记载”与本句语境不符。语助词。"
+        },
+        {
+          "id": "guiqulaixi-a045-o4",
+          "text": "年",
+          "explanation": "“年”与本句语境不符。语助词。"
+        },
+        {
+          "id": "guiqulaixi-a045-o1",
+          "text": "语助词",
+          "explanation": "语助词。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a045-o1",
+      "explanation": "语助词。",
+      "definition": "语助词。",
+      "sourceNoteTerm": "载欣载奔",
+      "sourceNoteDefinition": "高兴地奔跑。载，语助词。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "j",
+      "sourceHash": "7098d46c5615ceb57da39a3e52554bf3b741b614a3756f403f2346a5f64214b5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q046",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a046",
+      "noteId": "guiqulaixi-p80-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "引壶觞以自酌，眄庭柯以怡颜。",
+      "target": {
+        "text": "眄",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a046-o3",
+          "text": "转身",
+          "explanation": "“转身”与本句语境不符。看。"
+        },
+        {
+          "id": "guiqulaixi-a046-o4",
+          "text": "眨眼",
+          "explanation": "“眨眼”与本句语境不符。看。"
+        },
+        {
+          "id": "guiqulaixi-a046-o1",
+          "text": "看",
+          "explanation": "看。"
+        },
+        {
+          "id": "guiqulaixi-a046-o2",
+          "text": "闭眼",
+          "explanation": "“闭眼”与本句语境不符。看。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a046-o1",
+      "explanation": "看。",
+      "definition": "看。",
+      "sourceNoteTerm": "眄庭柯以怡颜",
+      "sourceNoteDefinition": "看着院子里的树木，喜形于色。眄，看。柯，草木的枝茎，这里指树。怡，愉快，使动用法，使愉快。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "l",
+      "sourceHash": "8ab1300ba4857df88b3db8c10d08569a6daeff7e62cdddebb468adcefa32e5c3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q047",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a047",
+      "noteId": "guiqulaixi-p80-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "引壶觞以自酌，眄庭柯以怡颜。",
+      "target": {
+        "text": "柯",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a047-o4",
+          "text": "指果实",
+          "explanation": "“指果实”与本句语境不符。草木的枝茎，这里指树。"
+        },
+        {
+          "id": "guiqulaixi-a047-o1",
+          "text": "指树",
+          "explanation": "草木的枝茎，这里指树。"
+        },
+        {
+          "id": "guiqulaixi-a047-o2",
+          "text": "指斧柄",
+          "explanation": "“指斧柄”与本句语境不符。草木的枝茎，这里指树。"
+        },
+        {
+          "id": "guiqulaixi-a047-o3",
+          "text": "指草叶",
+          "explanation": "“指草叶”与本句语境不符。草木的枝茎，这里指树。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a047-o1",
+      "explanation": "草木的枝茎，这里指树。",
+      "definition": "草木的枝茎，这里指树。",
+      "sourceNoteTerm": "眄庭柯以怡颜",
+      "sourceNoteDefinition": "看着院子里的树木，喜形于色。眄，看。柯，草木的枝茎，这里指树。怡，愉快，使动用法，使愉快。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "l",
+      "sourceHash": "45561f8bcacb61bbda08d0cafcbb3d532d4cb37a135160c83408455789eaf768",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q048",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a048",
+      "noteId": "guiqulaixi-p80-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "引壶觞以自酌，眄庭柯以怡颜。",
+      "target": {
+        "text": "怡",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a048-o1",
+          "text": "使……愉快",
+          "explanation": "愉快，使动用法，使愉快。"
+        },
+        {
+          "id": "guiqulaixi-a048-o2",
+          "text": "自己愉快",
+          "explanation": "“自己愉快”与本句语境不符。愉快，使动用法，使愉快。"
+        },
+        {
+          "id": "guiqulaixi-a048-o3",
+          "text": "讨好",
+          "explanation": "“讨好”与本句语境不符。愉快，使动用法，使愉快。"
+        },
+        {
+          "id": "guiqulaixi-a048-o4",
+          "text": "安静",
+          "explanation": "“安静”与本句语境不符。愉快，使动用法，使愉快。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a048-o1",
+      "explanation": "愉快，使动用法，使愉快。",
+      "definition": "愉快，使动用法，使愉快。",
+      "sourceNoteTerm": "眄庭柯以怡颜",
+      "sourceNoteDefinition": "看着院子里的树木，喜形于色。眄，看。柯，草木的枝茎，这里指树。怡，愉快，使动用法，使愉快。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "l",
+      "sourceHash": "ee4e64921fe3ca589a17dca23f96f6272d30fee2a3b35d39e398ece233a3fe11",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q049",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a049",
+      "noteId": "guiqulaixi-p80-m",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "倚南窗以寄傲，审容膝之易安。",
+      "target": {
+        "text": "寄傲",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a049-o2",
+          "text": "寄居山林",
+          "explanation": "“寄居山林”与本句语境不符。寄托傲世的情怀。"
+        },
+        {
+          "id": "guiqulaixi-a049-o3",
+          "text": "以傲慢自得",
+          "explanation": "“以傲慢自得”与本句语境不符。寄托傲世的情怀。"
+        },
+        {
+          "id": "guiqulaixi-a049-o4",
+          "text": "寄托思乡之情",
+          "explanation": "“寄托思乡之情”与本句语境不符。寄托傲世的情怀。"
+        },
+        {
+          "id": "guiqulaixi-a049-o1",
+          "text": "寄托傲世的情怀",
+          "explanation": "寄托傲世的情怀。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a049-o1",
+      "explanation": "寄托傲世的情怀。",
+      "definition": "寄托傲世的情怀。",
+      "sourceNoteTerm": "寄傲",
+      "sourceNoteDefinition": "寄托傲世的情怀。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "m",
+      "sourceHash": "206e5488c93c4cf1f36720da377fd7c81bfc2c7ef81cc820149d577adae8a3d9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q050",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a050",
+      "noteId": "guiqulaixi-p80-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "倚南窗以寄傲，审容膝之易安。",
+      "target": {
+        "text": "审",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a050-o3",
+          "text": "考察",
+          "explanation": "“考察”与本句语境不符。深知。"
+        },
+        {
+          "id": "guiqulaixi-a050-o4",
+          "text": "谨慎",
+          "explanation": "“谨慎”与本句语境不符。深知。"
+        },
+        {
+          "id": "guiqulaixi-a050-o1",
+          "text": "深知",
+          "explanation": "深知。"
+        },
+        {
+          "id": "guiqulaixi-a050-o2",
+          "text": "审问",
+          "explanation": "“审问”与本句语境不符。深知。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a050-o1",
+      "explanation": "深知。",
+      "definition": "深知。",
+      "sourceNoteTerm": "审容膝之易安",
+      "sourceNoteDefinition": "深知住在陋室中反而容易使人安适。审，深知。容膝，仅能容纳双膝，形容居处狭小。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "n",
+      "sourceHash": "f4990b8292706a5adc2525c4741bf46c6e796cc8149fa27cb3beb2ed6d79516d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q051",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a051",
+      "noteId": "guiqulaixi-p80-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "倚南窗以寄傲，审容膝之易安。",
+      "target": {
+        "text": "容膝",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a051-o4",
+          "text": "形容屋内空旷",
+          "explanation": "“形容屋内空旷”与本句语境不符。仅能容纳双膝，形容居处狭小。"
+        },
+        {
+          "id": "guiqulaixi-a051-o1",
+          "text": "形容住所狭小",
+          "explanation": "仅能容纳双膝，形容居处狭小。"
+        },
+        {
+          "id": "guiqulaixi-a051-o2",
+          "text": "形容跪坐端正",
+          "explanation": "“形容跪坐端正”与本句语境不符。仅能容纳双膝，形容居处狭小。"
+        },
+        {
+          "id": "guiqulaixi-a051-o3",
+          "text": "形容行动不便",
+          "explanation": "“形容行动不便”与本句语境不符。仅能容纳双膝，形容居处狭小。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a051-o1",
+      "explanation": "仅能容纳双膝，形容居处狭小。",
+      "definition": "仅能容纳双膝，形容居处狭小。",
+      "sourceNoteTerm": "审容膝之易安",
+      "sourceNoteDefinition": "深知住在陋室中反而容易使人安适。审，深知。容膝，仅能容纳双膝，形容居处狭小。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "n",
+      "sourceHash": "5438342da855785cc0b188c2a7eee7f058d95e81b8e0144addcc79220a218352",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q052",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a052",
+      "noteId": "guiqulaixi-p80-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "园日涉以成趣，门虽设而常关。",
+      "target": {
+        "text": "涉",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a052-o1",
+          "text": "游玩、游览",
+          "explanation": "游玩、游览。"
+        },
+        {
+          "id": "guiqulaixi-a052-o2",
+          "text": "渡水",
+          "explanation": "“渡水”与本句语境不符。游玩、游览。"
+        },
+        {
+          "id": "guiqulaixi-a052-o3",
+          "text": "进入",
+          "explanation": "“进入”与本句语境不符。游玩、游览。"
+        },
+        {
+          "id": "guiqulaixi-a052-o4",
+          "text": "涉及",
+          "explanation": "“涉及”与本句语境不符。游玩、游览。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a052-o1",
+      "explanation": "游玩、游览。",
+      "definition": "游玩、游览。",
+      "sourceNoteTerm": "园日涉以成趣",
+      "sourceNoteDefinition": "每天在园中游玩，成为乐趣。涉，游玩、游览。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "o",
+      "sourceHash": "9f0e5e6d4b81072de288eff424a8067505ca9f8848c977f28e4c2eaca4041067",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q053",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a053",
+      "noteId": "guiqulaixi-p80-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "策扶老以流憩，时矫首而遐观。",
+      "target": {
+        "text": "策",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a053-o2",
+          "text": "计谋",
+          "explanation": "“计谋”与本句语境不符。拄着。"
+        },
+        {
+          "id": "guiqulaixi-a053-o3",
+          "text": "鞭打",
+          "explanation": "“鞭打”与本句语境不符。拄着。"
+        },
+        {
+          "id": "guiqulaixi-a053-o4",
+          "text": "谋划",
+          "explanation": "“谋划”与本句语境不符。拄着。"
+        },
+        {
+          "id": "guiqulaixi-a053-o1",
+          "text": "拄着",
+          "explanation": "拄着。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a053-o1",
+      "explanation": "拄着。",
+      "definition": "拄着。",
+      "sourceNoteTerm": "策扶老以流憩",
+      "sourceNoteDefinition": "拄着拐杖出去，到处走走，随时随地休息。策，拄着。扶老，拐杖。流憩，指无目的地漫步和随时随地休息。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "p",
+      "sourceHash": "3d19170993d46378e37d94fa9d3e17047a1eafb9046e9924515510b7f37ff9af",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q054",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a054",
+      "noteId": "guiqulaixi-p80-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "策扶老以流憩，时矫首而遐观。",
+      "target": {
+        "text": "扶老",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a054-o3",
+          "text": "老者",
+          "explanation": "“老者”与本句语境不符。拐杖。"
+        },
+        {
+          "id": "guiqulaixi-a054-o4",
+          "text": "侍从",
+          "explanation": "“侍从”与本句语境不符。拐杖。"
+        },
+        {
+          "id": "guiqulaixi-a054-o1",
+          "text": "拐杖",
+          "explanation": "拐杖。"
+        },
+        {
+          "id": "guiqulaixi-a054-o2",
+          "text": "搀扶老人",
+          "explanation": "“搀扶老人”与本句语境不符。拐杖。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a054-o1",
+      "explanation": "拐杖。",
+      "definition": "拐杖。",
+      "sourceNoteTerm": "策扶老以流憩",
+      "sourceNoteDefinition": "拄着拐杖出去，到处走走，随时随地休息。策，拄着。扶老，拐杖。流憩，指无目的地漫步和随时随地休息。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "p",
+      "sourceHash": "ebea3dffb5e13ed95232bc292b0fcd0286bd5cdcb72e5eea4beee2eae7c7b0af",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q055",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a055",
+      "noteId": "guiqulaixi-p80-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "策扶老以流憩，时矫首而遐观。",
+      "target": {
+        "text": "流憩",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a055-o4",
+          "text": "流水停止流动",
+          "explanation": "“流水停止流动”与本句语境不符。指无目的地漫步和随时随地休息。"
+        },
+        {
+          "id": "guiqulaixi-a055-o1",
+          "text": "随意漫步，随时休息",
+          "explanation": "指无目的地漫步和随时随地休息。"
+        },
+        {
+          "id": "guiqulaixi-a055-o2",
+          "text": "沿河停船歇息",
+          "explanation": "“沿河停船歇息”与本句语境不符。指无目的地漫步和随时随地休息。"
+        },
+        {
+          "id": "guiqulaixi-a055-o3",
+          "text": "四处漂泊无处安身",
+          "explanation": "“四处漂泊无处安身”与本句语境不符。指无目的地漫步和随时随地休息。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a055-o1",
+      "explanation": "指无目的地漫步和随时随地休息。",
+      "definition": "指无目的地漫步和随时随地休息。",
+      "sourceNoteTerm": "策扶老以流憩",
+      "sourceNoteDefinition": "拄着拐杖出去，到处走走，随时随地休息。策，拄着。扶老，拐杖。流憩，指无目的地漫步和随时随地休息。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "p",
+      "sourceHash": "08f8b1ade174467cb40f590f694c0db008d5e98a87fc863f0430f99f69ed59c9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q056",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a056",
+      "noteId": "guiqulaixi-p80-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "策扶老以流憩，时矫首而遐观。",
+      "target": {
+        "text": "矫",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a056-o1",
+          "text": "举",
+          "explanation": "举。"
+        },
+        {
+          "id": "guiqulaixi-a056-o2",
+          "text": "矫正",
+          "explanation": "“矫正”与本句语境不符。举。"
+        },
+        {
+          "id": "guiqulaixi-a056-o3",
+          "text": "假装",
+          "explanation": "“假装”与本句语境不符。举。"
+        },
+        {
+          "id": "guiqulaixi-a056-o4",
+          "text": "强健",
+          "explanation": "“强健”与本句语境不符。举。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a056-o1",
+      "explanation": "举。",
+      "definition": "举。",
+      "sourceNoteTerm": "时矫首而遐观",
+      "sourceNoteDefinition": "常常抬起头遥望远方。矫，举。遐观，远望。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "q",
+      "sourceHash": "1f4079a0f3e1aaa8a9374167769b3ac6292d3333fe9d44bc8a12e6a260486968",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q057",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a057",
+      "noteId": "guiqulaixi-p80-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "策扶老以流憩，时矫首而遐观。",
+      "target": {
+        "text": "遐观",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a057-o2",
+          "text": "回顾",
+          "explanation": "“回顾”与本句语境不符。远望。"
+        },
+        {
+          "id": "guiqulaixi-a057-o3",
+          "text": "遐想",
+          "explanation": "“遐想”与本句语境不符。远望。"
+        },
+        {
+          "id": "guiqulaixi-a057-o4",
+          "text": "仔细观察",
+          "explanation": "“仔细观察”与本句语境不符。远望。"
+        },
+        {
+          "id": "guiqulaixi-a057-o1",
+          "text": "远望",
+          "explanation": "远望。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a057-o1",
+      "explanation": "远望。",
+      "definition": "远望。",
+      "sourceNoteTerm": "时矫首而遐观",
+      "sourceNoteDefinition": "常常抬起头遥望远方。矫，举。遐观，远望。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "q",
+      "sourceHash": "5b950903560e87124639de58aaf9b721d5cfdf9e36bfd39323025a2027fc810e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q058",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a058",
+      "noteId": "guiqulaixi-p80-r",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "云无心以出岫，鸟倦飞而知还。",
+      "target": {
+        "text": "无心",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a058-o3",
+          "text": "不肯",
+          "explanation": "“不肯”与本句语境不符。无意。"
+        },
+        {
+          "id": "guiqulaixi-a058-o4",
+          "text": "无情",
+          "explanation": "“无情”与本句语境不符。无意。"
+        },
+        {
+          "id": "guiqulaixi-a058-o1",
+          "text": "无意",
+          "explanation": "无意。"
+        },
+        {
+          "id": "guiqulaixi-a058-o2",
+          "text": "没有信心",
+          "explanation": "“没有信心”与本句语境不符。无意。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a058-o1",
+      "explanation": "无意。",
+      "definition": "无意。",
+      "sourceNoteTerm": "云无心以出岫",
+      "sourceNoteDefinition": "云气自然而然地冒出山头。无心，无意。岫，峰峦。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "r",
+      "sourceHash": "0b4750d7d010dc9d3196357c591f66e9158e42464b1eb4b77f4c8c1bf81061e7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q059",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a059",
+      "noteId": "guiqulaixi-p80-r",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "云无心以出岫，鸟倦飞而知还。",
+      "target": {
+        "text": "岫",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a059-o4",
+          "text": "山谷",
+          "explanation": "“山谷”与本句语境不符。峰峦。"
+        },
+        {
+          "id": "guiqulaixi-a059-o1",
+          "text": "峰峦",
+          "explanation": "峰峦。"
+        },
+        {
+          "id": "guiqulaixi-a059-o2",
+          "text": "山洞",
+          "explanation": "“山洞”与本句语境不符。峰峦。"
+        },
+        {
+          "id": "guiqulaixi-a059-o3",
+          "text": "云雾",
+          "explanation": "“云雾”与本句语境不符。峰峦。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a059-o1",
+      "explanation": "峰峦。",
+      "definition": "峰峦。",
+      "sourceNoteTerm": "云无心以出岫",
+      "sourceNoteDefinition": "云气自然而然地冒出山头。无心，无意。岫，峰峦。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "r",
+      "sourceHash": "f3ea1dc292cc2619b8a296bdcbca75b9d221f5460df116204caceefb69e1b668",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q060",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a060",
+      "noteId": "guiqulaixi-p80-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "景翳翳以将入，抚孤松而盘桓。",
+      "target": {
+        "text": "景",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a060-o1",
+          "text": "日光",
+          "explanation": "日光。"
+        },
+        {
+          "id": "guiqulaixi-a060-o2",
+          "text": "景色",
+          "explanation": "“景色”与本句语境不符。日光。"
+        },
+        {
+          "id": "guiqulaixi-a060-o3",
+          "text": "影子",
+          "explanation": "“影子”与本句语境不符。日光。"
+        },
+        {
+          "id": "guiqulaixi-a060-o4",
+          "text": "景仰",
+          "explanation": "“景仰”与本句语境不符。日光。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a060-o1",
+      "explanation": "日光。",
+      "definition": "日光。",
+      "sourceNoteTerm": "景翳翳以将入",
+      "sourceNoteDefinition": "阳光黯淡，太阳快要下山了。景，日光。翳翳，阴暗的样子。入，指太阳下山。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "s",
+      "sourceHash": "8b170640bc85c048598bf06ba06dbe942968e0198dc66f6ef0220f78967fdefc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q061",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a061",
+      "noteId": "guiqulaixi-p80-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "景翳翳以将入，抚孤松而盘桓。",
+      "target": {
+        "text": "翳翳",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a061-o2",
+          "text": "茂盛",
+          "explanation": "“茂盛”与本句语境不符。阴暗的样子。"
+        },
+        {
+          "id": "guiqulaixi-a061-o3",
+          "text": "隐约传来",
+          "explanation": "“隐约传来”与本句语境不符。阴暗的样子。"
+        },
+        {
+          "id": "guiqulaixi-a061-o4",
+          "text": "轻盈",
+          "explanation": "“轻盈”与本句语境不符。阴暗的样子。"
+        },
+        {
+          "id": "guiqulaixi-a061-o1",
+          "text": "阴暗的样子",
+          "explanation": "阴暗的样子。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a061-o1",
+      "explanation": "阴暗的样子。",
+      "definition": "阴暗的样子。",
+      "sourceNoteTerm": "景翳翳以将入",
+      "sourceNoteDefinition": "阳光黯淡，太阳快要下山了。景，日光。翳翳，阴暗的样子。入，指太阳下山。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "s",
+      "sourceHash": "fed7e1d95434fd92370dd4b14456d346927a06cd71275aff8419ff6ac02f4fd7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q062",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a062",
+      "noteId": "guiqulaixi-p80-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "景翳翳以将入，抚孤松而盘桓。",
+      "target": {
+        "text": "入",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a062-o3",
+          "text": "走进树林",
+          "explanation": "“走进树林”与本句语境不符。指太阳下山。"
+        },
+        {
+          "id": "guiqulaixi-a062-o4",
+          "text": "进入山洞",
+          "explanation": "“进入山洞”与本句语境不符。指太阳下山。"
+        },
+        {
+          "id": "guiqulaixi-a062-o1",
+          "text": "太阳下山",
+          "explanation": "指太阳下山。"
+        },
+        {
+          "id": "guiqulaixi-a062-o2",
+          "text": "回到家中",
+          "explanation": "“回到家中”与本句语境不符。指太阳下山。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a062-o1",
+      "explanation": "指太阳下山。",
+      "definition": "指太阳下山。",
+      "sourceNoteTerm": "景翳翳以将入",
+      "sourceNoteDefinition": "阳光黯淡，太阳快要下山了。景，日光。翳翳，阴暗的样子。入，指太阳下山。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "s",
+      "sourceHash": "b5496e165d75ad40ad3554509a88722e236ae7fcce75c9260b11b28f1a231213",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q063",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a063",
+      "noteId": "guiqulaixi-p80-t",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "景翳翳以将入，抚孤松而盘桓。",
+      "target": {
+        "text": "盘桓",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a063-o4",
+          "text": "安定居住",
+          "explanation": "“安定居住”与本句语境不符。徘徊。"
+        },
+        {
+          "id": "guiqulaixi-a063-o1",
+          "text": "徘徊",
+          "explanation": "徘徊。"
+        },
+        {
+          "id": "guiqulaixi-a063-o2",
+          "text": "犹豫不决",
+          "explanation": "“犹豫不决”与本句语境不符。徘徊。"
+        },
+        {
+          "id": "guiqulaixi-a063-o3",
+          "text": "盘旋上升",
+          "explanation": "“盘旋上升”与本句语境不符。徘徊。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a063-o1",
+      "explanation": "徘徊。",
+      "definition": "徘徊。",
+      "sourceNoteTerm": "盘桓",
+      "sourceNoteDefinition": "徘徊。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "t",
+      "sourceHash": "745e4483af261d2707b84442d2c437feb6730789aeb0d1d5cc8080078cd4d517",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q064",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a064",
+      "noteId": "guiqulaixi-p80-u",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "归去来兮，请息交以绝游。",
+      "target": {
+        "text": "请息交以绝游",
+        "start": 5,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a064-o1",
+          "text": "让我同外界断绝交游",
+          "explanation": "让我同外界断绝交游。"
+        },
+        {
+          "id": "guiqulaixi-a064-o2",
+          "text": "请朋友留下休息",
+          "explanation": "“请朋友留下休息”与本句语境不符。让我同外界断绝交游。"
+        },
+        {
+          "id": "guiqulaixi-a064-o3",
+          "text": "让我暂时停止游山玩水",
+          "explanation": "“让我暂时停止游山玩水”与本句语境不符。让我同外界断绝交游。"
+        },
+        {
+          "id": "guiqulaixi-a064-o4",
+          "text": "请允许我结交新朋友",
+          "explanation": "“请允许我结交新朋友”与本句语境不符。让我同外界断绝交游。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a064-o1",
+      "explanation": "让我同外界断绝交游。",
+      "definition": "让我同外界断绝交游。",
+      "sourceNoteTerm": "请息交以绝游",
+      "sourceNoteDefinition": "让我同外界断绝交游。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "u",
+      "sourceHash": "ffe85e0be5a95c368aa9f022e032094778d9c563cb540063534e34589db25b02",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q065",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a065",
+      "noteId": "guiqulaixi-p80-v",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "世与我而相违，复驾言兮焉求？",
+      "target": {
+        "text": "驾",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a065-o2",
+          "text": "马车",
+          "explanation": "“马车”与本句语境不符。驾车。"
+        },
+        {
+          "id": "guiqulaixi-a065-o3",
+          "text": "驾驭世事",
+          "explanation": "“驾驭世事”与本句语境不符。驾车。"
+        },
+        {
+          "id": "guiqulaixi-a065-o4",
+          "text": "乘船",
+          "explanation": "“乘船”与本句语境不符。驾车。"
+        },
+        {
+          "id": "guiqulaixi-a065-o1",
+          "text": "驾车",
+          "explanation": "驾车。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a065-o1",
+      "explanation": "驾车。",
+      "definition": "驾车。",
+      "sourceNoteTerm": "复驾言兮焉求",
+      "sourceNoteDefinition": "还要驾车出去追求什么？驾言，驾车出游。《诗经·邶风·泉水》有“驾言出游”之语。驾，驾车。言，助词。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "v",
+      "sourceHash": "c6cb9ccec02af1a0b92b887f8e4da557cc1362e577fee71a8df65d18ea9d2e2b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q066",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a066",
+      "noteId": "guiqulaixi-p80-v",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "世与我而相违，复驾言兮焉求？",
+      "target": {
+        "text": "言",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a066-o3",
+          "text": "言论",
+          "explanation": "“言论”与本句语境不符。助词。"
+        },
+        {
+          "id": "guiqulaixi-a066-o4",
+          "text": "我",
+          "explanation": "“我”与本句语境不符。助词。"
+        },
+        {
+          "id": "guiqulaixi-a066-o1",
+          "text": "助词",
+          "explanation": "助词。"
+        },
+        {
+          "id": "guiqulaixi-a066-o2",
+          "text": "说话",
+          "explanation": "“说话”与本句语境不符。助词。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a066-o1",
+      "explanation": "助词。",
+      "definition": "助词。",
+      "sourceNoteTerm": "复驾言兮焉求",
+      "sourceNoteDefinition": "还要驾车出去追求什么？驾言，驾车出游。《诗经·邶风·泉水》有“驾言出游”之语。驾，驾车。言，助词。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "v",
+      "sourceHash": "37da96c729137676b4bb7f6ee6afffc9f1be7accc9a5cea9e0107f09e806797f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q067",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a067",
+      "noteId": "guiqulaixi-p80-w",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "悦亲戚之情话，乐琴书以消忧。",
+      "target": {
+        "text": "情话",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a067-o4",
+          "text": "问候的话",
+          "explanation": "“问候的话”与本句语境不符。知心话。"
+        },
+        {
+          "id": "guiqulaixi-a067-o1",
+          "text": "知心话",
+          "explanation": "知心话。"
+        },
+        {
+          "id": "guiqulaixi-a067-o2",
+          "text": "男女间的爱语",
+          "explanation": "“男女间的爱语”与本句语境不符。知心话。"
+        },
+        {
+          "id": "guiqulaixi-a067-o3",
+          "text": "感慨之词",
+          "explanation": "“感慨之词”与本句语境不符。知心话。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a067-o1",
+      "explanation": "知心话。",
+      "definition": "知心话。",
+      "sourceNoteTerm": "情话",
+      "sourceNoteDefinition": "知心话。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "w",
+      "sourceHash": "5167f8b2f1a3c29abd414eb8777f4434b19494d62ba144c8a775e270c077e696",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q068",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a068",
+      "noteId": "guiqulaixi-p80-x",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "农人告余以春及，将有事于西畴。",
+      "target": {
+        "text": "春及",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a068-o1",
+          "text": "春天到了",
+          "explanation": "春天到了。"
+        },
+        {
+          "id": "guiqulaixi-a068-o2",
+          "text": "赶在春天以前",
+          "explanation": "“赶在春天以前”与本句语境不符。春天到了。"
+        },
+        {
+          "id": "guiqulaixi-a068-o3",
+          "text": "春天将尽",
+          "explanation": "“春天将尽”与本句语境不符。春天到了。"
+        },
+        {
+          "id": "guiqulaixi-a068-o4",
+          "text": "春耕结束",
+          "explanation": "“春耕结束”与本句语境不符。春天到了。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a068-o1",
+      "explanation": "春天到了。",
+      "definition": "春天到了。",
+      "sourceNoteTerm": "春及",
+      "sourceNoteDefinition": "春天到了。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "x",
+      "sourceHash": "a1ed1e0234709dbc65424223aff5691327251230ec0f899dd6837c09c6fd546b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q069",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a069",
+      "noteId": "guiqulaixi-p80-y",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "农人告余以春及，将有事于西畴。",
+      "target": {
+        "text": "事",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a069-o2",
+          "text": "出仕之事",
+          "explanation": "“出仕之事”与本句语境不符。指耕种之事。"
+        },
+        {
+          "id": "guiqulaixi-a069-o3",
+          "text": "祭祀之事",
+          "explanation": "“祭祀之事”与本句语境不符。指耕种之事。"
+        },
+        {
+          "id": "guiqulaixi-a069-o4",
+          "text": "游览之事",
+          "explanation": "“游览之事”与本句语境不符。指耕种之事。"
+        },
+        {
+          "id": "guiqulaixi-a069-o1",
+          "text": "耕种之事",
+          "explanation": "指耕种之事。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a069-o1",
+      "explanation": "指耕种之事。",
+      "definition": "指耕种之事。",
+      "sourceNoteTerm": "将有事于西畴",
+      "sourceNoteDefinition": "将要到西边的田里去春耕。事，指耕种之事。畴，田地。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "y",
+      "sourceHash": "942c3da3b63bed812caf79baf17dbfa06044aec5a8d4d1f23657614f94a2e511",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q070",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a070",
+      "noteId": "guiqulaixi-p80-y",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "农人告余以春及，将有事于西畴。",
+      "target": {
+        "text": "畴",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a070-o3",
+          "text": "谁",
+          "explanation": "“谁”与本句语境不符。田地。"
+        },
+        {
+          "id": "guiqulaixi-a070-o4",
+          "text": "往昔",
+          "explanation": "“往昔”与本句语境不符。田地。"
+        },
+        {
+          "id": "guiqulaixi-a070-o1",
+          "text": "田地",
+          "explanation": "田地。"
+        },
+        {
+          "id": "guiqulaixi-a070-o2",
+          "text": "同类",
+          "explanation": "“同类”与本句语境不符。田地。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a070-o1",
+      "explanation": "田地。",
+      "definition": "田地。",
+      "sourceNoteTerm": "将有事于西畴",
+      "sourceNoteDefinition": "将要到西边的田里去春耕。事，指耕种之事。畴，田地。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "y",
+      "sourceHash": "8f8acf4efb520a9117590b9daa0849fb2452673f88d78834b946485ac1baeacc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q071",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a071",
+      "noteId": "guiqulaixi-p80-z",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "或命巾车，或棹孤舟。",
+      "target": {
+        "text": "命",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a071-o4",
+          "text": "天命",
+          "explanation": "“天命”与本句语境不符。命人备置。"
+        },
+        {
+          "id": "guiqulaixi-a071-o1",
+          "text": "命人备置",
+          "explanation": "命人备置。"
+        },
+        {
+          "id": "guiqulaixi-a071-o2",
+          "text": "生命",
+          "explanation": "“生命”与本句语境不符。命人备置。"
+        },
+        {
+          "id": "guiqulaixi-a071-o3",
+          "text": "命名",
+          "explanation": "“命名”与本句语境不符。命人备置。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a071-o1",
+      "explanation": "命人备置。",
+      "definition": "命人备置。",
+      "sourceNoteTerm": "或命巾车",
+      "sourceNoteDefinition": "有时坐着有帷幕的小车。命，命人备置。巾车，外面覆盖着帷幕的小车。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "z",
+      "sourceHash": "b891480345b05e0001fe919bef96935c36295d21e925144800d4dc2f2a70fed0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q072",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a072",
+      "noteId": "guiqulaixi-p80-z",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "或命巾车，或棹孤舟。",
+      "target": {
+        "text": "巾车",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a072-o1",
+          "text": "覆有帷幕的小车",
+          "explanation": "外面覆盖着帷幕的小车。"
+        },
+        {
+          "id": "guiqulaixi-a072-o2",
+          "text": "运送丝绸的车",
+          "explanation": "“运送丝绸的车”与本句语境不符。外面覆盖着帷幕的小车。"
+        },
+        {
+          "id": "guiqulaixi-a072-o3",
+          "text": "没有帷幕的牛车",
+          "explanation": "“没有帷幕的牛车”与本句语境不符。外面覆盖着帷幕的小车。"
+        },
+        {
+          "id": "guiqulaixi-a072-o4",
+          "text": "农用水车",
+          "explanation": "“农用水车”与本句语境不符。外面覆盖着帷幕的小车。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a072-o1",
+      "explanation": "外面覆盖着帷幕的小车。",
+      "definition": "外面覆盖着帷幕的小车。",
+      "sourceNoteTerm": "或命巾车",
+      "sourceNoteDefinition": "有时坐着有帷幕的小车。命，命人备置。巾车，外面覆盖着帷幕的小车。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "z",
+      "sourceHash": "03dd046176612edf1ebb47b09d1c114db87f1bc9add46a08c81cd56d48fcd06e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q073",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a073",
+      "noteId": "guiqulaixi-p80-@7",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "或命巾车，或棹孤舟。",
+      "target": {
+        "text": "或棹孤舟",
+        "start": 5,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a073-o2",
+          "text": "有人独自停船",
+          "explanation": "“有人独自停船”与本句语境不符。有时划着一只小船。"
+        },
+        {
+          "id": "guiqulaixi-a073-o3",
+          "text": "有时乘车沿河走",
+          "explanation": "“有时乘车沿河走”与本句语境不符。有时划着一只小船。"
+        },
+        {
+          "id": "guiqulaixi-a073-o4",
+          "text": "或许要造一只小船",
+          "explanation": "“或许要造一只小船”与本句语境不符。有时划着一只小船。"
+        },
+        {
+          "id": "guiqulaixi-a073-o1",
+          "text": "有时划着一只小船",
+          "explanation": "有时划着一只小船。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a073-o1",
+      "explanation": "有时划着一只小船。",
+      "definition": "有时划着一只小船。",
+      "sourceNoteTerm": "或棹孤舟",
+      "sourceNoteDefinition": "有时划着一只小船。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "9cf37f16fda5604621ccaa4be3a321099cae648f23f4891c14104e764c7b98dc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q074",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a074",
+      "noteId": "guiqulaixi-p80-@8",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "既窈窕以寻壑，亦崎岖而经丘。",
+      "target": {
+        "text": "窈窕",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a074-o3",
+          "text": "身姿轻盈",
+          "explanation": "“身姿轻盈”与本句语境不符。幽深的样子。"
+        },
+        {
+          "id": "guiqulaixi-a074-o4",
+          "text": "曲折不平",
+          "explanation": "“曲折不平”与本句语境不符。幽深的样子。"
+        },
+        {
+          "id": "guiqulaixi-a074-o1",
+          "text": "幽深的样子",
+          "explanation": "幽深的样子。"
+        },
+        {
+          "id": "guiqulaixi-a074-o2",
+          "text": "美好的样子",
+          "explanation": "“美好的样子”与本句语境不符。幽深的样子。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a074-o1",
+      "explanation": "幽深的样子。",
+      "definition": "幽深的样子。",
+      "sourceNoteTerm": "窈窕以寻壑",
+      "sourceNoteDefinition": "沿着幽深曲折的山谷。窈窕，幽深的样子。寻，循着。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "@8",
+      "sourceHash": "1986a7bdfc1fbee2db3fb6d8e464a7f98b2c4f710c95faa43baaef026763424b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q075",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a075",
+      "noteId": "guiqulaixi-p80-@8",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "既窈窕以寻壑，亦崎岖而经丘。",
+      "target": {
+        "text": "寻",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a075-o4",
+          "text": "八尺",
+          "explanation": "“八尺”与本句语境不符。循着。"
+        },
+        {
+          "id": "guiqulaixi-a075-o1",
+          "text": "循着",
+          "explanation": "循着。"
+        },
+        {
+          "id": "guiqulaixi-a075-o2",
+          "text": "寻找",
+          "explanation": "“寻找”与本句语境不符。循着。"
+        },
+        {
+          "id": "guiqulaixi-a075-o3",
+          "text": "不久",
+          "explanation": "“不久”与本句语境不符。循着。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a075-o1",
+      "explanation": "循着。",
+      "definition": "循着。",
+      "sourceNoteTerm": "窈窕以寻壑",
+      "sourceNoteDefinition": "沿着幽深曲折的山谷。窈窕，幽深的样子。寻，循着。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "@8",
+      "sourceHash": "89861a44203b605970f1a2c47827159908e205b10a2cd3cf22dcdf79fb407d4b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q076",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a076",
+      "noteId": "guiqulaixi-p80-@9",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "既窈窕以寻壑，亦崎岖而经丘。",
+      "target": {
+        "text": "崎岖而经丘",
+        "start": 8,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a076-o1",
+          "text": "经过道路崎岖的山丘",
+          "explanation": "经过道路崎岖的山丘。"
+        },
+        {
+          "id": "guiqulaixi-a076-o2",
+          "text": "越过平坦的山顶",
+          "explanation": "“越过平坦的山顶”与本句语境不符。经过道路崎岖的山丘。"
+        },
+        {
+          "id": "guiqulaixi-a076-o3",
+          "text": "开辟山间小路",
+          "explanation": "“开辟山间小路”与本句语境不符。经过道路崎岖的山丘。"
+        },
+        {
+          "id": "guiqulaixi-a076-o4",
+          "text": "经过时筑起山丘",
+          "explanation": "“经过时筑起山丘”与本句语境不符。经过道路崎岖的山丘。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a076-o1",
+      "explanation": "经过道路崎岖的山丘。",
+      "definition": "经过道路崎岖的山丘。",
+      "sourceNoteTerm": "崎岖而经丘",
+      "sourceNoteDefinition": "经过道路崎岖的山丘。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "@9",
+      "sourceHash": "275472477c9189004dd39d2d7ba23d7a09f56efcccb17311ed370a3e4f8cc490",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q077",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a077",
+      "noteId": "guiqulaixi-p80-#0",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "善万物之得时，感吾生之行休。",
+      "target": {
+        "text": "善",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a077-o2",
+          "text": "擅长",
+          "explanation": "“擅长”与本句语境不符。羡慕。"
+        },
+        {
+          "id": "guiqulaixi-a077-o3",
+          "text": "善良",
+          "explanation": "“善良”与本句语境不符。羡慕。"
+        },
+        {
+          "id": "guiqulaixi-a077-o4",
+          "text": "赞许",
+          "explanation": "“赞许”与本句语境不符。羡慕。"
+        },
+        {
+          "id": "guiqulaixi-a077-o1",
+          "text": "羡慕",
+          "explanation": "羡慕。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a077-o1",
+      "explanation": "羡慕。",
+      "definition": "羡慕。",
+      "sourceNoteTerm": "善万物之得时",
+      "sourceNoteDefinition": "羡慕万物恰逢繁荣滋长的好时节。善，羡慕。得时，顺应天时。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "#0",
+      "sourceHash": "1d5e18526b7425d45835d393959dc19ef20598465e1bc0fed8b9e6e94a643756",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q078",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a078",
+      "noteId": "guiqulaixi-p80-#0",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "善万物之得时，感吾生之行休。",
+      "target": {
+        "text": "得时",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a078-o3",
+          "text": "按时到达",
+          "explanation": "“按时到达”与本句语境不符。顺应天时。"
+        },
+        {
+          "id": "guiqulaixi-a078-o4",
+          "text": "获得时间",
+          "explanation": "“获得时间”与本句语境不符。顺应天时。"
+        },
+        {
+          "id": "guiqulaixi-a078-o1",
+          "text": "顺应天时",
+          "explanation": "顺应天时。"
+        },
+        {
+          "id": "guiqulaixi-a078-o2",
+          "text": "得到机会",
+          "explanation": "“得到机会”与本句语境不符。顺应天时。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a078-o1",
+      "explanation": "顺应天时。",
+      "definition": "顺应天时。",
+      "sourceNoteTerm": "善万物之得时",
+      "sourceNoteDefinition": "羡慕万物恰逢繁荣滋长的好时节。善，羡慕。得时，顺应天时。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "#0",
+      "sourceHash": "2f3a95bf507e372efeb838c4a2a9a14dff9dcda518bbd3cb069e0690e9567cc5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q079",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a079",
+      "noteId": "guiqulaixi-p80-#1",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "善万物之得时，感吾生之行休。",
+      "target": {
+        "text": "行",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a079-o4",
+          "text": "远行",
+          "explanation": "“远行”与本句语境不符。将要。"
+        },
+        {
+          "id": "guiqulaixi-a079-o1",
+          "text": "将要",
+          "explanation": "将要。"
+        },
+        {
+          "id": "guiqulaixi-a079-o2",
+          "text": "行走",
+          "explanation": "“行走”与本句语境不符。将要。"
+        },
+        {
+          "id": "guiqulaixi-a079-o3",
+          "text": "实行",
+          "explanation": "“实行”与本句语境不符。将要。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a079-o1",
+      "explanation": "将要。",
+      "definition": "将要。",
+      "sourceNoteTerm": "感吾生之行休",
+      "sourceNoteDefinition": "感叹我的一生将要结束。行，将要。休，终结。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "#1",
+      "sourceHash": "3eae51123ea11da8a90d0fbf7e2ebb3eb59a35d186f18c2e9ee73a9121a1161a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q080",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a080",
+      "noteId": "guiqulaixi-p80-#1",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "善万物之得时，感吾生之行休。",
+      "target": {
+        "text": "休",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a080-o1",
+          "text": "终结",
+          "explanation": "终结。"
+        },
+        {
+          "id": "guiqulaixi-a080-o2",
+          "text": "休息",
+          "explanation": "“休息”与本句语境不符。终结。"
+        },
+        {
+          "id": "guiqulaixi-a080-o3",
+          "text": "美好",
+          "explanation": "“美好”与本句语境不符。终结。"
+        },
+        {
+          "id": "guiqulaixi-a080-o4",
+          "text": "辞官",
+          "explanation": "“辞官”与本句语境不符。终结。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a080-o1",
+      "explanation": "终结。",
+      "definition": "终结。",
+      "sourceNoteTerm": "感吾生之行休",
+      "sourceNoteDefinition": "感叹我的一生将要结束。行，将要。休，终结。",
+      "textbookPage": 80,
+      "sourceNoteLabel": "#1",
+      "sourceHash": "25a67b283e2446178ee6cc8ab4ba81290dc501fb174190916751a2faa82f72ca",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第80页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q081",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a081",
+      "noteId": "guiqulaixi-p81-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "已矣乎！",
+      "target": {
+        "text": "已矣乎",
+        "start": 0,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a081-o2",
+          "text": "事情已办完，表示肯定",
+          "explanation": "“事情已办完，表示肯定”与本句语境不符。算了吧！助词“矣”“乎”连用，加强感叹语气。"
+        },
+        {
+          "id": "guiqulaixi-a081-o3",
+          "text": "停止了吗，表示疑问",
+          "explanation": "“停止了吗，表示疑问”与本句语境不符。算了吧！助词“矣”“乎”连用，加强感叹语气。"
+        },
+        {
+          "id": "guiqulaixi-a081-o4",
+          "text": "来不及了，表示催促",
+          "explanation": "“来不及了，表示催促”与本句语境不符。算了吧！助词“矣”“乎”连用，加强感叹语气。"
+        },
+        {
+          "id": "guiqulaixi-a081-o1",
+          "text": "算了吧，表示感叹",
+          "explanation": "算了吧！助词“矣”“乎”连用，加强感叹语气。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a081-o1",
+      "explanation": "算了吧！助词“矣”“乎”连用，加强感叹语气。",
+      "definition": "算了吧！助词“矣”“乎”连用，加强感叹语气。",
+      "sourceNoteTerm": "已矣乎",
+      "sourceNoteDefinition": "算了吧！助词“矣”“乎”连用，加强感叹语气。",
+      "textbookPage": 81,
+      "sourceNoteLabel": "a",
+      "sourceHash": "fb1f38c3369215879016deffed8231a87c068423d45b58b1884375c73219d4a8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第81页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q082",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a082",
+      "noteId": "guiqulaixi-p81-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "寓形宇内复几时？曷不委心任去留？",
+      "target": {
+        "text": "宇内",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a082-o3",
+          "text": "庭院中",
+          "explanation": "“庭院中”与本句语境不符。天地间。"
+        },
+        {
+          "id": "guiqulaixi-a082-o4",
+          "text": "家乡",
+          "explanation": "“家乡”与本句语境不符。天地间。"
+        },
+        {
+          "id": "guiqulaixi-a082-o1",
+          "text": "天地间",
+          "explanation": "天地间。"
+        },
+        {
+          "id": "guiqulaixi-a082-o2",
+          "text": "房屋内",
+          "explanation": "“房屋内”与本句语境不符。天地间。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a082-o1",
+      "explanation": "天地间。",
+      "definition": "天地间。",
+      "sourceNoteTerm": "寓形宇内复几时",
+      "sourceNoteDefinition": "人寄身于天地间能有多长时间？寓形，寄托身体。宇内，天地间。",
+      "textbookPage": 81,
+      "sourceNoteLabel": "b",
+      "sourceHash": "ab5cea9b27788c80019f28d215be56b06a32dc49dcecf0c55dc6904a1bb83e19",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第81页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q083",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a083",
+      "noteId": "guiqulaixi-p81-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "寓形宇内复几时？曷不委心任去留？",
+      "target": {
+        "text": "寓形",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a083-o4",
+          "text": "寄托感情",
+          "explanation": "“寄托感情”与本句语境不符。寄托身体。"
+        },
+        {
+          "id": "guiqulaixi-a083-o1",
+          "text": "寄托身体",
+          "explanation": "寄托身体。"
+        },
+        {
+          "id": "guiqulaixi-a083-o2",
+          "text": "形容外貌",
+          "explanation": "“形容外貌”与本句语境不符。寄托身体。"
+        },
+        {
+          "id": "guiqulaixi-a083-o3",
+          "text": "寄居他乡",
+          "explanation": "“寄居他乡”与本句语境不符。寄托身体。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a083-o1",
+      "explanation": "寄托身体。",
+      "definition": "寄托身体。",
+      "sourceNoteTerm": "寓形宇内复几时",
+      "sourceNoteDefinition": "人寄身于天地间能有多长时间？寓形，寄托身体。宇内，天地间。",
+      "textbookPage": 81,
+      "sourceNoteLabel": "b",
+      "sourceHash": "40ef293353e126de33bd5d28640b46a34e84762487c44848e1bef304f2c39038",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第81页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q084",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a084",
+      "noteId": "guiqulaixi-p81-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "寓形宇内复几时？曷不委心任去留？",
+      "target": {
+        "text": "去留",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a084-o1",
+          "text": "生死",
+          "explanation": "指生死。"
+        },
+        {
+          "id": "guiqulaixi-a084-o2",
+          "text": "出仕和辞官",
+          "explanation": "“出仕和辞官”与本句语境不符。指生死。"
+        },
+        {
+          "id": "guiqulaixi-a084-o3",
+          "text": "出门与归家",
+          "explanation": "“出门与归家”与本句语境不符。指生死。"
+        },
+        {
+          "id": "guiqulaixi-a084-o4",
+          "text": "离开和挽留",
+          "explanation": "“离开和挽留”与本句语境不符。指生死。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a084-o1",
+      "explanation": "指生死。",
+      "definition": "指生死。",
+      "sourceNoteTerm": "曷不委心任去留",
+      "sourceNoteDefinition": "为什么不随心所欲，生与死都顺随自然？曷，相当于“何”，为什么。去留，指生死。",
+      "textbookPage": 81,
+      "sourceNoteLabel": "c",
+      "sourceHash": "ed943e1fadf28150d2962cd16947d21bf17f7cd661db554b3045228117d784d8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第81页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q085",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a085",
+      "noteId": "guiqulaixi-p81-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "胡为乎遑遑欲何之？",
+      "target": {
+        "text": "胡为乎遑遑欲何之",
+        "start": 0,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a085-o2",
+          "text": "为何匆匆赶路，不知何时能回家",
+          "explanation": "“为何匆匆赶路，不知何时能回家”与本句语境不符。为什么心神惶惶不安，到底想要到哪里去？遑遑，惊恐匆忙、心神不定。"
+        },
+        {
+          "id": "guiqulaixi-a085-o3",
+          "text": "为什么整天忙碌，还想追求什么",
+          "explanation": "“为什么整天忙碌，还想追求什么”与本句语境不符。为什么心神惶惶不安，到底想要到哪里去？遑遑，惊恐匆忙、心神不定。"
+        },
+        {
+          "id": "guiqulaixi-a085-o4",
+          "text": "为何安然自得，想去什么地方",
+          "explanation": "“为何安然自得，想去什么地方”与本句语境不符。为什么心神惶惶不安，到底想要到哪里去？遑遑，惊恐匆忙、心神不定。"
+        },
+        {
+          "id": "guiqulaixi-a085-o1",
+          "text": "为什么心神不安，究竟想到哪里去",
+          "explanation": "为什么心神惶惶不安，到底想要到哪里去？遑遑，惊恐匆忙、心神不定。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a085-o1",
+      "explanation": "为什么心神惶惶不安，到底想要到哪里去？遑遑，惊恐匆忙、心神不定。",
+      "definition": "为什么心神惶惶不安，到底想要到哪里去？遑遑，惊恐匆忙、心神不定。",
+      "sourceNoteTerm": "胡为乎遑遑欲何之",
+      "sourceNoteDefinition": "为什么心神惶惶不安，到底想要到哪里去？遑遑，惊恐匆忙、心神不定。",
+      "textbookPage": 81,
+      "sourceNoteLabel": "d",
+      "sourceHash": "dbb2b73c976554f9a2891de316f55c0170b323b5112c70be8a93dc92b6f9a716",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第81页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q086",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a086",
+      "noteId": "guiqulaixi-p81-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "富贵非吾愿，帝乡不可期。",
+      "target": {
+        "text": "帝乡",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a086-o3",
+          "text": "京城",
+          "explanation": "“京城”与本句语境不符。天帝居住的地方，也就是所谓仙境。"
+        },
+        {
+          "id": "guiqulaixi-a086-o4",
+          "text": "家乡",
+          "explanation": "“家乡”与本句语境不符。天帝居住的地方，也就是所谓仙境。"
+        },
+        {
+          "id": "guiqulaixi-a086-o1",
+          "text": "天帝居住的仙境",
+          "explanation": "天帝居住的地方，也就是所谓仙境。"
+        },
+        {
+          "id": "guiqulaixi-a086-o2",
+          "text": "皇帝的故乡",
+          "explanation": "“皇帝的故乡”与本句语境不符。天帝居住的地方，也就是所谓仙境。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a086-o1",
+      "explanation": "天帝居住的地方，也就是所谓仙境。",
+      "definition": "天帝居住的地方，也就是所谓仙境。",
+      "sourceNoteTerm": "帝乡不可期",
+      "sourceNoteDefinition": "仙境不可期求。帝乡，天帝居住的地方，也就是所谓仙境。期，期求。",
+      "textbookPage": 81,
+      "sourceNoteLabel": "e",
+      "sourceHash": "5808bf710ae662598d8136d8f6f459ae86fad6b58b811288db7aaaa9028fe091",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第81页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q087",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a087",
+      "noteId": "guiqulaixi-p81-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "富贵非吾愿，帝乡不可期。",
+      "target": {
+        "text": "期",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a087-o4",
+          "text": "等候",
+          "explanation": "“等候”与本句语境不符。期求。"
+        },
+        {
+          "id": "guiqulaixi-a087-o1",
+          "text": "期求",
+          "explanation": "期求。"
+        },
+        {
+          "id": "guiqulaixi-a087-o2",
+          "text": "约定日期",
+          "explanation": "“约定日期”与本句语境不符。期求。"
+        },
+        {
+          "id": "guiqulaixi-a087-o3",
+          "text": "期限",
+          "explanation": "“期限”与本句语境不符。期求。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a087-o1",
+      "explanation": "期求。",
+      "definition": "期求。",
+      "sourceNoteTerm": "帝乡不可期",
+      "sourceNoteDefinition": "仙境不可期求。帝乡，天帝居住的地方，也就是所谓仙境。期，期求。",
+      "textbookPage": 81,
+      "sourceNoteLabel": "e",
+      "sourceHash": "7fcf39344ab92ba5ab880485e74a9d7f8b42c8dba90c0a9517ecaaa6d9cbd22d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第81页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q088",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a088",
+      "noteId": "guiqulaixi-p81-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "怀良辰以孤往，或植杖而耘耔。",
+      "target": {
+        "text": "怀",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a088-o1",
+          "text": "留恋、爱惜",
+          "explanation": "留恋、爱惜。"
+        },
+        {
+          "id": "guiqulaixi-a088-o2",
+          "text": "怀抱",
+          "explanation": "“怀抱”与本句语境不符。留恋、爱惜。"
+        },
+        {
+          "id": "guiqulaixi-a088-o3",
+          "text": "包藏",
+          "explanation": "“包藏”与本句语境不符。留恋、爱惜。"
+        },
+        {
+          "id": "guiqulaixi-a088-o4",
+          "text": "胸怀",
+          "explanation": "“胸怀”与本句语境不符。留恋、爱惜。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a088-o1",
+      "explanation": "留恋、爱惜。",
+      "definition": "留恋、爱惜。",
+      "sourceNoteTerm": "怀良辰以孤往",
+      "sourceNoteDefinition": "爱惜美好的时光，独自外出。怀，留恋、爱惜。良辰，美好的时光，指上文所说万物得时的春天。",
+      "textbookPage": 81,
+      "sourceNoteLabel": "f",
+      "sourceHash": "caaf2ddad5d106559ed181cf0a28ae46e756172bdeb537f9496f994532cdbebf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第81页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q089",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a089",
+      "noteId": "guiqulaixi-p81-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "怀良辰以孤往，或植杖而耘耔。",
+      "target": {
+        "text": "良辰",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a089-o2",
+          "text": "良辰吉日",
+          "explanation": "“良辰吉日”与本句语境不符。美好的时光，指上文所说万物得时的春天。"
+        },
+        {
+          "id": "guiqulaixi-a089-o3",
+          "text": "清晨时分",
+          "explanation": "“清晨时分”与本句语境不符。美好的时光，指上文所说万物得时的春天。"
+        },
+        {
+          "id": "guiqulaixi-a089-o4",
+          "text": "秋收季节",
+          "explanation": "“秋收季节”与本句语境不符。美好的时光，指上文所说万物得时的春天。"
+        },
+        {
+          "id": "guiqulaixi-a089-o1",
+          "text": "万物得时的春天",
+          "explanation": "美好的时光，指上文所说万物得时的春天。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a089-o1",
+      "explanation": "美好的时光，指上文所说万物得时的春天。",
+      "definition": "美好的时光，指上文所说万物得时的春天。",
+      "sourceNoteTerm": "怀良辰以孤往",
+      "sourceNoteDefinition": "爱惜美好的时光，独自外出。怀，留恋、爱惜。良辰，美好的时光，指上文所说万物得时的春天。",
+      "textbookPage": 81,
+      "sourceNoteLabel": "f",
+      "sourceHash": "91d9e2e6a11752be80de3c114a51d0482604831c9355da8f666a57be5d23cc2b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第81页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q090",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a090",
+      "noteId": "guiqulaixi-p81-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "怀良辰以孤往，或植杖而耘耔。",
+      "target": {
+        "text": "植杖",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a090-o3",
+          "text": "制作拐杖",
+          "explanation": "“制作拐杖”与本句语境不符。倚杖、扶杖。"
+        },
+        {
+          "id": "guiqulaixi-a090-o4",
+          "text": "丢弃手杖",
+          "explanation": "“丢弃手杖”与本句语境不符。倚杖、扶杖。"
+        },
+        {
+          "id": "guiqulaixi-a090-o1",
+          "text": "倚杖、扶杖",
+          "explanation": "倚杖、扶杖。"
+        },
+        {
+          "id": "guiqulaixi-a090-o2",
+          "text": "栽下树苗",
+          "explanation": "“栽下树苗”与本句语境不符。倚杖、扶杖。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a090-o1",
+      "explanation": "倚杖、扶杖。",
+      "definition": "倚杖、扶杖。",
+      "sourceNoteTerm": "或植杖而耘耔",
+      "sourceNoteDefinition": "有时倚着棍杖除草培土。植杖，倚杖、扶杖。一说“植杖”是把手杖插在地上。耘，除草。耔，培土。《论语·微子》有“植其杖而芸”之语。",
+      "textbookPage": 81,
+      "sourceNoteLabel": "g",
+      "sourceHash": "8e7b04c6ac7dc59d8aa3f95f6241f8d759e8bb5e4cb60b4c26ad5dd7a443a268",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第81页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q091",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a091",
+      "noteId": "guiqulaixi-p81-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "怀良辰以孤往，或植杖而耘耔。",
+      "target": {
+        "text": "耘",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a091-o4",
+          "text": "播种",
+          "explanation": "“播种”与本句语境不符。除草。"
+        },
+        {
+          "id": "guiqulaixi-a091-o1",
+          "text": "除草",
+          "explanation": "除草。"
+        },
+        {
+          "id": "guiqulaixi-a091-o2",
+          "text": "培土",
+          "explanation": "“培土”与本句语境不符。除草。"
+        },
+        {
+          "id": "guiqulaixi-a091-o3",
+          "text": "收割",
+          "explanation": "“收割”与本句语境不符。除草。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a091-o1",
+      "explanation": "除草。",
+      "definition": "除草。",
+      "sourceNoteTerm": "或植杖而耘耔",
+      "sourceNoteDefinition": "有时倚着棍杖除草培土。植杖，倚杖、扶杖。一说“植杖”是把手杖插在地上。耘，除草。耔，培土。《论语·微子》有“植其杖而芸”之语。",
+      "textbookPage": 81,
+      "sourceNoteLabel": "g",
+      "sourceHash": "84809823bbb3968261e627c9c09429bc75d8c27d4584acfbd87071215d44afa7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第81页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q092",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a092",
+      "noteId": "guiqulaixi-p81-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "怀良辰以孤往，或植杖而耘耔。",
+      "target": {
+        "text": "耔",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a092-o1",
+          "text": "培土",
+          "explanation": "培土。"
+        },
+        {
+          "id": "guiqulaixi-a092-o2",
+          "text": "除草",
+          "explanation": "“除草”与本句语境不符。培土。"
+        },
+        {
+          "id": "guiqulaixi-a092-o3",
+          "text": "播种",
+          "explanation": "“播种”与本句语境不符。培土。"
+        },
+        {
+          "id": "guiqulaixi-a092-o4",
+          "text": "灌溉",
+          "explanation": "“灌溉”与本句语境不符。培土。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a092-o1",
+      "explanation": "培土。",
+      "definition": "培土。",
+      "sourceNoteTerm": "或植杖而耘耔",
+      "sourceNoteDefinition": "有时倚着棍杖除草培土。植杖，倚杖、扶杖。一说“植杖”是把手杖插在地上。耘，除草。耔，培土。《论语·微子》有“植其杖而芸”之语。",
+      "textbookPage": 81,
+      "sourceNoteLabel": "g",
+      "sourceHash": "03cae745abceaa7f24225ca0e962eb4a1dd7bd42357cd58b91ab3364a3cd1940",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第81页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q093",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a093",
+      "noteId": "guiqulaixi-p81-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "登东皋以舒啸，临清流而赋诗。",
+      "target": {
+        "text": "东皋",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a093-o2",
+          "text": "东面的田埂",
+          "explanation": "“东面的田埂”与本句语境不符。水边向阳的高地。"
+        },
+        {
+          "id": "guiqulaixi-a093-o3",
+          "text": "东边的树林",
+          "explanation": "“东边的树林”与本句语境不符。水边向阳的高地。"
+        },
+        {
+          "id": "guiqulaixi-a093-o4",
+          "text": "水中央的小岛",
+          "explanation": "“水中央的小岛”与本句语境不符。水边向阳的高地。"
+        },
+        {
+          "id": "guiqulaixi-a093-o1",
+          "text": "水边向阳的高地",
+          "explanation": "水边向阳的高地。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a093-o1",
+      "explanation": "水边向阳的高地。",
+      "definition": "水边向阳的高地。",
+      "sourceNoteTerm": "登东皋以舒啸",
+      "sourceNoteDefinition": "登上向阳的高地，放声长啸。东皋，水边向阳的高地。舒啸，放声长啸。",
+      "textbookPage": 81,
+      "sourceNoteLabel": "h",
+      "sourceHash": "0cb5aff9cfab9d78030866fda0b14d330194a72d9492ec0afa9c9f63b8d25f03",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第81页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q094",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a094",
+      "noteId": "guiqulaixi-p81-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "登东皋以舒啸，临清流而赋诗。",
+      "target": {
+        "text": "舒啸",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a094-o3",
+          "text": "舒展身体",
+          "explanation": "“舒展身体”与本句语境不符。放声长啸。"
+        },
+        {
+          "id": "guiqulaixi-a094-o4",
+          "text": "高声呼唤",
+          "explanation": "“高声呼唤”与本句语境不符。放声长啸。"
+        },
+        {
+          "id": "guiqulaixi-a094-o1",
+          "text": "放声长啸",
+          "explanation": "放声长啸。"
+        },
+        {
+          "id": "guiqulaixi-a094-o2",
+          "text": "低声吟唱",
+          "explanation": "“低声吟唱”与本句语境不符。放声长啸。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a094-o1",
+      "explanation": "放声长啸。",
+      "definition": "放声长啸。",
+      "sourceNoteTerm": "登东皋以舒啸",
+      "sourceNoteDefinition": "登上向阳的高地，放声长啸。东皋，水边向阳的高地。舒啸，放声长啸。",
+      "textbookPage": 81,
+      "sourceNoteLabel": "h",
+      "sourceHash": "05d759260772933a32093785e31a7279bde757fba81206fbb0b7b5e96be0fd9f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第81页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q095",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a095",
+      "noteId": "guiqulaixi-p81-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "聊乘化以归尽，乐夫天命复奚疑！",
+      "target": {
+        "text": "聊",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a095-o4",
+          "text": "略微",
+          "explanation": "“略微”与本句语境不符。姑且。"
+        },
+        {
+          "id": "guiqulaixi-a095-o1",
+          "text": "姑且",
+          "explanation": "姑且。"
+        },
+        {
+          "id": "guiqulaixi-a095-o2",
+          "text": "闲谈",
+          "explanation": "“闲谈”与本句语境不符。姑且。"
+        },
+        {
+          "id": "guiqulaixi-a095-o3",
+          "text": "依靠",
+          "explanation": "“依靠”与本句语境不符。姑且。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a095-o1",
+      "explanation": "姑且。",
+      "definition": "姑且。",
+      "sourceNoteTerm": "聊乘化以归尽",
+      "sourceNoteDefinition": "姑且顺随自然的变化，走到生命的尽头。聊，姑且。乘化，顺随自然。归尽，到生命的尽头。",
+      "textbookPage": 81,
+      "sourceNoteLabel": "i",
+      "sourceHash": "b237232711a71f83dee3e3eed39e3b1687076d30f995e087faeaf1b7aa98896d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第81页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q096",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a096",
+      "noteId": "guiqulaixi-p81-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "聊乘化以归尽，乐夫天命复奚疑！",
+      "target": {
+        "text": "乘化",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a096-o1",
+          "text": "顺随自然",
+          "explanation": "顺随自然。"
+        },
+        {
+          "id": "guiqulaixi-a096-o2",
+          "text": "乘机变化",
+          "explanation": "“乘机变化”与本句语境不符。顺随自然。"
+        },
+        {
+          "id": "guiqulaixi-a096-o3",
+          "text": "驾车远行",
+          "explanation": "“驾车远行”与本句语境不符。顺随自然。"
+        },
+        {
+          "id": "guiqulaixi-a096-o4",
+          "text": "接受教化",
+          "explanation": "“接受教化”与本句语境不符。顺随自然。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a096-o1",
+      "explanation": "顺随自然。",
+      "definition": "顺随自然。",
+      "sourceNoteTerm": "聊乘化以归尽",
+      "sourceNoteDefinition": "姑且顺随自然的变化，走到生命的尽头。聊，姑且。乘化，顺随自然。归尽，到生命的尽头。",
+      "textbookPage": 81,
+      "sourceNoteLabel": "i",
+      "sourceHash": "25da9b898fb466948278446672795abb0d6780ff0acadd9fa65315bb39354347",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第81页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q097",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a097",
+      "noteId": "guiqulaixi-p81-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "聊乘化以归尽，乐夫天命复奚疑！",
+      "target": {
+        "text": "归尽",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a097-o2",
+          "text": "全部归还",
+          "explanation": "“全部归还”与本句语境不符。到生命的尽头。"
+        },
+        {
+          "id": "guiqulaixi-a097-o3",
+          "text": "回乡隐居",
+          "explanation": "“回乡隐居”与本句语境不符。到生命的尽头。"
+        },
+        {
+          "id": "guiqulaixi-a097-o4",
+          "text": "耗尽家财",
+          "explanation": "“耗尽家财”与本句语境不符。到生命的尽头。"
+        },
+        {
+          "id": "guiqulaixi-a097-o1",
+          "text": "到生命的尽头",
+          "explanation": "到生命的尽头。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a097-o1",
+      "explanation": "到生命的尽头。",
+      "definition": "到生命的尽头。",
+      "sourceNoteTerm": "聊乘化以归尽",
+      "sourceNoteDefinition": "姑且顺随自然的变化，走到生命的尽头。聊，姑且。乘化，顺随自然。归尽，到生命的尽头。",
+      "textbookPage": 81,
+      "sourceNoteLabel": "i",
+      "sourceHash": "4c9055714a806e885c7336f22ab6ffe3ae430f92b2665269daafe252985de803",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第81页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q098",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a098",
+      "noteId": "guiqulaixi-p81-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "聊乘化以归尽，乐夫天命复奚疑！",
+      "target": {
+        "text": "乐夫天命复奚疑",
+        "start": 7,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a098-o3",
+          "text": "享尽天年，为什么又心生疑虑",
+          "explanation": "“享尽天年，为什么又心生疑虑”与本句语境不符。乐天安命，还有什么可疑虑的呢？"
+        },
+        {
+          "id": "guiqulaixi-a098-o4",
+          "text": "天命不可知，何必追求快乐",
+          "explanation": "“天命不可知，何必追求快乐”与本句语境不符。乐天安命，还有什么可疑虑的呢？"
+        },
+        {
+          "id": "guiqulaixi-a098-o1",
+          "text": "乐天安命，还有什么可疑虑的",
+          "explanation": "乐天安命，还有什么可疑虑的呢？"
+        },
+        {
+          "id": "guiqulaixi-a098-o2",
+          "text": "乐于听从君命，还有什么可怕的",
+          "explanation": "“乐于听从君命，还有什么可怕的”与本句语境不符。乐天安命，还有什么可疑虑的呢？"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a098-o1",
+      "explanation": "乐天安命，还有什么可疑虑的呢？",
+      "definition": "乐天安命，还有什么可疑虑的呢？",
+      "sourceNoteTerm": "乐夫天命复奚疑",
+      "sourceNoteDefinition": "乐天安命，还有什么可疑虑的呢？",
+      "textbookPage": 81,
+      "sourceNoteLabel": "j",
+      "sourceHash": "0dd96df5c3e70470d08d107948c01c5b64c315b06d42c7b43b3e9df5bcf86ba1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第81页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiqulaixi-q099",
+      "revision": 1,
+      "annotationId": "guiqulaixi-a099",
+      "noteId": "guiqulaixi-p79-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guiqulaixi",
+      "title": "归去来兮辞并序",
+      "sentence": "归去来兮辞并序",
+      "target": {
+        "text": "来",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "guiqulaixi-a099-o4",
+          "text": "回来",
+          "explanation": "“回来”与本句语境不符。助词，无实义。"
+        },
+        {
+          "id": "guiqulaixi-a099-o1",
+          "text": "助词，无实义",
+          "explanation": "助词，无实义。"
+        },
+        {
+          "id": "guiqulaixi-a099-o2",
+          "text": "到来",
+          "explanation": "“到来”与本句语境不符。助词，无实义。"
+        },
+        {
+          "id": "guiqulaixi-a099-o3",
+          "text": "将来",
+          "explanation": "“将来”与本句语境不符。助词，无实义。"
+        }
+      ],
+      "correctOptionId": "guiqulaixi-a099-o1",
+      "explanation": "助词，无实义。",
+      "definition": "助词，无实义。",
+      "sourceNoteTerm": "来",
+      "sourceNoteDefinition": "选自《陶渊明集》卷五（中华书局1979年版）。亦题作《归去来辞》。来，助词，无实义。辞，古代的一种文体，要求押韵。陶渊明二十九岁出仕，一直厌恶官场，向往田园，终于在东晋义熙元年（405）十一月辞去彭泽令。这篇文章就是其回归田园之初激动欣喜之情的自然流露。",
+      "textbookPage": 79,
+      "sourceNoteLabel": "a",
+      "sourceHash": "da8505da61bbf4457c83ec54d8b701eae2cef22ee5eb516b7054f1983c4c551d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第79页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

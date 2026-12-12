@@ -1,0 +1,5948 @@
+{
+  "schemaVersion": 1,
+  "id": "cuzhi",
+  "version": 3,
+  "bookId": "required-lower",
+  "book": "必修下",
+  "title": "促织",
+  "questions": [
+    {
+      "id": "cuzhi-q001",
+      "revision": 1,
+      "annotationId": "cuzhi-a001",
+      "noteId": "cuzhi-p119-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "宣德间，宫中尚促织之戏",
+      "target": {
+        "text": "促织",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "cuzhi-a001-o2",
+          "text": "蝼蛄",
+          "explanation": "“蝼蛄”与本句语境不符。蟋蟀的别名。"
+        },
+        {
+          "id": "cuzhi-a001-o3",
+          "text": "蝗虫",
+          "explanation": "“蝗虫”与本句语境不符。蟋蟀的别名。"
+        },
+        {
+          "id": "cuzhi-a001-o4",
+          "text": "螳螂",
+          "explanation": "“螳螂”与本句语境不符。蟋蟀的别名。"
+        },
+        {
+          "id": "cuzhi-a001-o1",
+          "text": "蟋蟀",
+          "explanation": "蟋蟀的别名。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a001-o1",
+      "explanation": "蟋蟀的别名。",
+      "definition": "蟋蟀的别名。",
+      "sourceNoteTerm": "促织",
+      "sourceNoteDefinition": "选自《聊斋志异会校会注会评本》卷四（上海古籍出版社1986年版）。促织，蟋蟀的别名。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "a",
+      "sourceHash": "07ef39d809b8ce57b3e83f90d2bcaa4e1d219d65dfd5a45ffaf9e00838c703e8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q002",
+      "revision": 1,
+      "annotationId": "cuzhi-a002",
+      "noteId": "cuzhi-p119-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "宣德间，宫中尚促织之戏",
+      "target": {
+        "text": "尚",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "cuzhi-a002-o3",
+          "text": "动词，掌管官员",
+          "explanation": "“动词，掌管官员”不符合此处语境。宫中喜好斗蟋蟀一事引出后文。"
+        },
+        {
+          "id": "cuzhi-a002-o4",
+          "text": "形容规格高",
+          "explanation": "“形容规格高”不符合此处语境。宫中喜好斗蟋蟀一事引出后文。"
+        },
+        {
+          "id": "cuzhi-a002-o1",
+          "text": "崇尚，喜好",
+          "explanation": "宫中喜好斗蟋蟀一事引出后文。"
+        },
+        {
+          "id": "cuzhi-a002-o2",
+          "text": "副词，仍然",
+          "explanation": "“副词，仍然”不符合此处语境。宫中喜好斗蟋蟀一事引出后文。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a002-o1",
+      "explanation": "宫中喜好斗蟋蟀一事引出后文。",
+      "definition": "崇尚，喜好。",
+      "sourceNoteTerm": "尚",
+      "sourceNoteDefinition": "崇尚，喜好。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "c",
+      "sourceHash": "884336fc7f3945add4a503ed0ed943a083b6744b42088f50bdaeb8fa19cac772",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页（PDF第126页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q003",
+      "revision": 1,
+      "annotationId": "cuzhi-a003",
+      "noteId": "cuzhi-p119-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "宣德间，宫中尚促织之戏",
+      "target": {
+        "text": "促织之戏",
+        "start": 7,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "cuzhi-a003-o4",
+          "text": "斗鸡游戏",
+          "explanation": "“斗鸡游戏”与本句语境不符。斗蟋蟀的游戏。"
+        },
+        {
+          "id": "cuzhi-a003-o1",
+          "text": "斗蟋蟀的游戏",
+          "explanation": "斗蟋蟀的游戏。"
+        },
+        {
+          "id": "cuzhi-a003-o2",
+          "text": "织布比赛",
+          "explanation": "“织布比赛”与本句语境不符。斗蟋蟀的游戏。"
+        },
+        {
+          "id": "cuzhi-a003-o3",
+          "text": "捕虫游戏",
+          "explanation": "“捕虫游戏”与本句语境不符。斗蟋蟀的游戏。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a003-o1",
+      "explanation": "斗蟋蟀的游戏。",
+      "definition": "斗蟋蟀的游戏。",
+      "sourceNoteTerm": "促织之戏",
+      "sourceNoteDefinition": "斗蟋蟀的游戏。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "d",
+      "sourceHash": "602a6c44c8063c6a548574acc1cdc442d5002795c559744dbad729ed0fb4b1ce",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q004",
+      "revision": 1,
+      "annotationId": "cuzhi-a004",
+      "noteId": "cuzhi-p119-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "宫中尚促织之戏，岁征民间。",
+      "target": {
+        "text": "征",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "cuzhi-a004-o1",
+          "text": "征收",
+          "explanation": "征收。"
+        },
+        {
+          "id": "cuzhi-a004-o2",
+          "text": "出征",
+          "explanation": "“出征”与本句语境不符。征收。"
+        },
+        {
+          "id": "cuzhi-a004-o3",
+          "text": "证明",
+          "explanation": "“证明”与本句语境不符。征收。"
+        },
+        {
+          "id": "cuzhi-a004-o4",
+          "text": "征兆",
+          "explanation": "“征兆”与本句语境不符。征收。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a004-o1",
+      "explanation": "征收。",
+      "definition": "征收。",
+      "sourceNoteTerm": "征",
+      "sourceNoteDefinition": "征收。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "e",
+      "sourceHash": "f9d7c279168fad3b82c2a5407068197bfa7c235cb6452bbdd464cb7c01b622f4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q005",
+      "revision": 1,
+      "annotationId": "cuzhi-a005",
+      "noteId": "cuzhi-p119-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "此物故非西产",
+      "target": {
+        "text": "西",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "cuzhi-a005-o2",
+          "text": "山西",
+          "explanation": "“山西”与本句语境不符。这里指陕西。"
+        },
+        {
+          "id": "cuzhi-a005-o3",
+          "text": "四川",
+          "explanation": "“四川”与本句语境不符。这里指陕西。"
+        },
+        {
+          "id": "cuzhi-a005-o4",
+          "text": "甘肃",
+          "explanation": "“甘肃”与本句语境不符。这里指陕西。"
+        },
+        {
+          "id": "cuzhi-a005-o1",
+          "text": "陕西",
+          "explanation": "这里指陕西。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a005-o1",
+      "explanation": "这里指陕西。",
+      "definition": "这里指陕西。",
+      "sourceNoteTerm": "西",
+      "sourceNoteDefinition": "这里指陕西。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "f",
+      "sourceHash": "c6cb19ddce2e532f2679280bcc14fc8e52c416e28d2b9561173f59b959f2b7a5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q006",
+      "revision": 1,
+      "annotationId": "cuzhi-a006",
+      "noteId": "cuzhi-p119-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "以一头进，试使斗而才",
+      "target": {
+        "text": "进",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "cuzhi-a006-o3",
+          "text": "进入",
+          "explanation": "“进入”与本句语境不符。进奉。"
+        },
+        {
+          "id": "cuzhi-a006-o4",
+          "text": "晋升",
+          "explanation": "“晋升”与本句语境不符。进奉。"
+        },
+        {
+          "id": "cuzhi-a006-o1",
+          "text": "进奉",
+          "explanation": "进奉。"
+        },
+        {
+          "id": "cuzhi-a006-o2",
+          "text": "前进",
+          "explanation": "“前进”与本句语境不符。进奉。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a006-o1",
+      "explanation": "进奉。",
+      "definition": "进奉。",
+      "sourceNoteTerm": "进",
+      "sourceNoteDefinition": "进奉。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "h",
+      "sourceHash": "2caeeeffaa85deec44a5f2b9ccd965deed7923326e391d5952a7d1e3237cb0e3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q007",
+      "revision": 1,
+      "annotationId": "cuzhi-a007",
+      "noteId": "cuzhi-p119-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "试使斗而才，因责常供。",
+      "target": {
+        "text": "才",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "cuzhi-a007-o4",
+          "text": "能够按令停下",
+          "explanation": "“能够按令停下”不符合此处语境。“试使斗”考的是蟋蟀斗性。"
+        },
+        {
+          "id": "cuzhi-a007-o1",
+          "text": "这里指勇猛善斗",
+          "explanation": "“试使斗”考的是蟋蟀斗性。"
+        },
+        {
+          "id": "cuzhi-a007-o2",
+          "text": "刚刚开始",
+          "explanation": "“刚刚开始”不符合此处语境。“试使斗”考的是蟋蟀斗性。"
+        },
+        {
+          "id": "cuzhi-a007-o3",
+          "text": "懂得鸣叫求偶",
+          "explanation": "“懂得鸣叫求偶”不符合此处语境。“试使斗”考的是蟋蟀斗性。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a007-o1",
+      "explanation": "“试使斗”考的是蟋蟀斗性。",
+      "definition": "有才能。这里指勇猛善斗。",
+      "sourceNoteTerm": "才",
+      "sourceNoteDefinition": "有才能。这里指勇猛善斗。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "i",
+      "sourceHash": "9c2e37d9686728e86e9e820b362780cf9226c850fb826767df1d3d4f9ee42907",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页（PDF第126页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q008",
+      "revision": 1,
+      "annotationId": "cuzhi-a008",
+      "noteId": "cuzhi-p119-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "试使斗而才，因责常供。",
+      "target": {
+        "text": "责",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "cuzhi-a008-o1",
+          "text": "责令",
+          "explanation": "责令。"
+        },
+        {
+          "id": "cuzhi-a008-o2",
+          "text": "责备",
+          "explanation": "“责备”与本句语境不符。责令。"
+        },
+        {
+          "id": "cuzhi-a008-o3",
+          "text": "责任",
+          "explanation": "“责任”与本句语境不符。责令。"
+        },
+        {
+          "id": "cuzhi-a008-o4",
+          "text": "索赔",
+          "explanation": "“索赔”与本句语境不符。责令。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a008-o1",
+      "explanation": "责令。",
+      "definition": "责令。",
+      "sourceNoteTerm": "责",
+      "sourceNoteDefinition": "责令。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "j",
+      "sourceHash": "b79b6750b6a9a40a1b89e159452bbeb568049517818d939e04db59d3b0fe1879",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q009",
+      "revision": 1,
+      "annotationId": "cuzhi-a009",
+      "noteId": "cuzhi-p119-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "令以责之里正。",
+      "target": {
+        "text": "里",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "cuzhi-a009-o2",
+          "text": "计算距离的单位",
+          "explanation": "“计算距离的单位”不符合此处语境。“里正”是这一层基层组织的负责人。"
+        },
+        {
+          "id": "cuzhi-a009-o3",
+          "text": "院内的一片空地",
+          "explanation": "“院内的一片空地”不符合此处语境。“里正”是这一层基层组织的负责人。"
+        },
+        {
+          "id": "cuzhi-a009-o4",
+          "text": "决策的官署",
+          "explanation": "“决策的官署”不符合此处语境。“里正”是这一层基层组织的负责人。"
+        },
+        {
+          "id": "cuzhi-a009-o1",
+          "text": "古代基层行政组织",
+          "explanation": "“里正”是这一层基层组织的负责人。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a009-o1",
+      "explanation": "“里正”是这一层基层组织的负责人。",
+      "definition": "古代基层行政组织。",
+      "sourceNoteTerm": "里正",
+      "sourceNoteDefinition": "里长。里，古代基层行政组织。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "k",
+      "sourceHash": "b5e0bbada6c53598a2bf47390be6226c5abe85830790e142177d846323712a44",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页（PDF第126页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q010",
+      "revision": 1,
+      "annotationId": "cuzhi-a010",
+      "noteId": "cuzhi-p119-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "市中游侠儿得佳者笼养之",
+      "target": {
+        "text": "游侠儿",
+        "start": 2,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "cuzhi-a010-o3",
+          "text": "外出求学的少年",
+          "explanation": "“外出求学的少年”与本句语境不符。这里指游手好闲、不务正业的年轻人。"
+        },
+        {
+          "id": "cuzhi-a010-o4",
+          "text": "四处旅行的商人",
+          "explanation": "“四处旅行的商人”与本句语境不符。这里指游手好闲、不务正业的年轻人。"
+        },
+        {
+          "id": "cuzhi-a010-o1",
+          "text": "游手好闲的年轻人",
+          "explanation": "这里指游手好闲、不务正业的年轻人。"
+        },
+        {
+          "id": "cuzhi-a010-o2",
+          "text": "行侠仗义的人",
+          "explanation": "“行侠仗义的人”与本句语境不符。这里指游手好闲、不务正业的年轻人。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a010-o1",
+      "explanation": "这里指游手好闲、不务正业的年轻人。",
+      "definition": "这里指游手好闲、不务正业的年轻人。",
+      "sourceNoteTerm": "游侠儿",
+      "sourceNoteDefinition": "这里指游手好闲、不务正业的年轻人。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "l",
+      "sourceHash": "2fa8e1619555cb3b260cdf57e7836106dfc8f664cdbd2ce8f64fad565042ef76",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q011",
+      "revision": 1,
+      "annotationId": "cuzhi-a011",
+      "noteId": "cuzhi-p119-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "市中游侠儿得佳者笼养之，昂其直",
+      "target": {
+        "text": "昂其直",
+        "start": 12,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "cuzhi-a011-o4",
+          "text": "称赞它正直",
+          "explanation": "“称赞它正直”与本句语境不符。抬高它的价钱。"
+        },
+        {
+          "id": "cuzhi-a011-o1",
+          "text": "抬高它的价钱",
+          "explanation": "抬高它的价钱。"
+        },
+        {
+          "id": "cuzhi-a011-o2",
+          "text": "抬头看它",
+          "explanation": "“抬头看它”与本句语境不符。抬高它的价钱。"
+        },
+        {
+          "id": "cuzhi-a011-o3",
+          "text": "提高地位",
+          "explanation": "“提高地位”与本句语境不符。抬高它的价钱。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a011-o1",
+      "explanation": "抬高它的价钱。",
+      "definition": "抬高它的价钱。",
+      "sourceNoteTerm": "昂其直",
+      "sourceNoteDefinition": "抬高它的价钱。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "m",
+      "sourceHash": "39ade80afd441dd4b523213d36e9a7c5ccac8fb7c2fb074f7396e418d951be95",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q012",
+      "revision": 1,
+      "annotationId": "cuzhi-a012",
+      "noteId": "cuzhi-p119-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "市中游侠儿得佳者笼养之，昂其直，居为奇货。",
+      "target": {
+        "text": "居",
+        "start": 16,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "cuzhi-a012-o1",
+          "text": "囤积、储存",
+          "explanation": "囤积、储存。"
+        },
+        {
+          "id": "cuzhi-a012-o2",
+          "text": "居住",
+          "explanation": "“居住”与本句语境不符。囤积、储存。"
+        },
+        {
+          "id": "cuzhi-a012-o3",
+          "text": "安置",
+          "explanation": "“安置”与本句语境不符。囤积、储存。"
+        },
+        {
+          "id": "cuzhi-a012-o4",
+          "text": "占据",
+          "explanation": "“占据”与本句语境不符。囤积、储存。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a012-o1",
+      "explanation": "囤积、储存。",
+      "definition": "囤积、储存。",
+      "sourceNoteTerm": "居为奇货",
+      "sourceNoteDefinition": "储存起来，当作稀奇的货物（等待高价）。居，囤积、储存。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "n",
+      "sourceHash": "4208b7a909fe428c8453aacab145df039a5eff310edbd6847badbad37f215cff",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q013",
+      "revision": 1,
+      "annotationId": "cuzhi-a013",
+      "noteId": "cuzhi-p119-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "里胥猾黠，假此科敛丁口",
+      "target": {
+        "text": "胥",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "cuzhi-a013-o2",
+          "text": "乡间商人",
+          "explanation": "“乡间商人”与本句语境不符。官府的小吏。"
+        },
+        {
+          "id": "cuzhi-a013-o3",
+          "text": "县令",
+          "explanation": "“县令”与本句语境不符。官府的小吏。"
+        },
+        {
+          "id": "cuzhi-a013-o4",
+          "text": "书生",
+          "explanation": "“书生”与本句语境不符。官府的小吏。"
+        },
+        {
+          "id": "cuzhi-a013-o1",
+          "text": "官府小吏",
+          "explanation": "官府的小吏。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a013-o1",
+      "explanation": "官府的小吏。",
+      "definition": "官府的小吏。",
+      "sourceNoteTerm": "里胥",
+      "sourceNoteDefinition": "管理乡里事务的小吏。胥，官府的小吏。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "o",
+      "sourceHash": "a96a90dcce9c838a92ce7958303512f481203a5c5c34c70316d1d1fa2e93f3bd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q014",
+      "revision": 1,
+      "annotationId": "cuzhi-a014",
+      "noteId": "cuzhi-p119-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "假此科敛丁口，每责一头",
+      "target": {
+        "text": "假",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "cuzhi-a014-o3",
+          "text": "借给",
+          "explanation": "“借给”与本句语境不符。凭借、利用。"
+        },
+        {
+          "id": "cuzhi-a014-o4",
+          "text": "虚假",
+          "explanation": "“虚假”与本句语境不符。凭借、利用。"
+        },
+        {
+          "id": "cuzhi-a014-o1",
+          "text": "凭借、利用",
+          "explanation": "凭借、利用。"
+        },
+        {
+          "id": "cuzhi-a014-o2",
+          "text": "假装",
+          "explanation": "“假装”与本句语境不符。凭借、利用。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a014-o1",
+      "explanation": "凭借、利用。",
+      "definition": "凭借、利用。",
+      "sourceNoteTerm": "假此科敛丁口",
+      "sourceNoteDefinition": "借此向百姓摊派（进贡蟋蟀的）有关费用。假，凭借、利用。科敛，摊派、征收。丁口，即人口。明清时期年满十六岁男子称丁，女子及未满十六岁男子称口。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "p",
+      "sourceHash": "3d9f4b4084ef1ffa66000e4410100e55b97442e5f2a0a4599719799d1f437f12",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q015",
+      "revision": 1,
+      "annotationId": "cuzhi-a015",
+      "noteId": "cuzhi-p119-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "假此科敛丁口，每责一头",
+      "target": {
+        "text": "科敛",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "cuzhi-a015-o4",
+          "text": "制定法令",
+          "explanation": "“制定法令”与本句语境不符。摊派、征收。"
+        },
+        {
+          "id": "cuzhi-a015-o1",
+          "text": "摊派、征收",
+          "explanation": "摊派、征收。"
+        },
+        {
+          "id": "cuzhi-a015-o2",
+          "text": "分科考试",
+          "explanation": "“分科考试”与本句语境不符。摊派、征收。"
+        },
+        {
+          "id": "cuzhi-a015-o3",
+          "text": "收集案卷",
+          "explanation": "“收集案卷”与本句语境不符。摊派、征收。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a015-o1",
+      "explanation": "摊派、征收。",
+      "definition": "摊派、征收。",
+      "sourceNoteTerm": "假此科敛丁口",
+      "sourceNoteDefinition": "借此向百姓摊派（进贡蟋蟀的）有关费用。假，凭借、利用。科敛，摊派、征收。丁口，即人口。明清时期年满十六岁男子称丁，女子及未满十六岁男子称口。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "p",
+      "sourceHash": "d11f19f6152db00934c799b7b955fea0d75cd49147c6d285c220885565376a11",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q016",
+      "revision": 1,
+      "annotationId": "cuzhi-a016",
+      "noteId": "cuzhi-p119-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "假此科敛丁口，每责一头",
+      "target": {
+        "text": "丁口",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "cuzhi-a016-o1",
+          "text": "即人口",
+          "explanation": "即人口。"
+        },
+        {
+          "id": "cuzhi-a016-o2",
+          "text": "壮丁",
+          "explanation": "“壮丁”与本句语境不符。即人口。"
+        },
+        {
+          "id": "cuzhi-a016-o3",
+          "text": "户数",
+          "explanation": "“户数”与本句语境不符。即人口。"
+        },
+        {
+          "id": "cuzhi-a016-o4",
+          "text": "税款",
+          "explanation": "“税款”与本句语境不符。即人口。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a016-o1",
+      "explanation": "即人口。",
+      "definition": "即人口。",
+      "sourceNoteTerm": "假此科敛丁口",
+      "sourceNoteDefinition": "借此向百姓摊派（进贡蟋蟀的）有关费用。假，凭借、利用。科敛，摊派、征收。丁口，即人口。明清时期年满十六岁男子称丁，女子及未满十六岁男子称口。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "p",
+      "sourceHash": "fb23fa0a235c5bd3a7e7528c91119e5313b0ea4a5c46ebe66b3a68b9555e45cb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q017",
+      "revision": 1,
+      "annotationId": "cuzhi-a017",
+      "noteId": "cuzhi-p119-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "邑有成名者，操童子业",
+      "target": {
+        "text": "操",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "cuzhi-a017-o2",
+          "text": "拿着",
+          "explanation": "“拿着”与本句语境不符。从事。"
+        },
+        {
+          "id": "cuzhi-a017-o3",
+          "text": "操练",
+          "explanation": "“操练”与本句语境不符。从事。"
+        },
+        {
+          "id": "cuzhi-a017-o4",
+          "text": "品行",
+          "explanation": "“品行”与本句语境不符。从事。"
+        },
+        {
+          "id": "cuzhi-a017-o1",
+          "text": "从事",
+          "explanation": "从事。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a017-o1",
+      "explanation": "从事。",
+      "definition": "从事。",
+      "sourceNoteTerm": "操童子业",
+      "sourceNoteDefinition": "意思是，正在读书，准备考秀才。操，从事。童子，童生。科举时代，还没考取秀才的读书人，不论年纪大小，都称为“童生”。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "q",
+      "sourceHash": "3e2facca5c0a287c251b7ea6143d0a9a8b1cbfff676fc829a52005d74dae3415",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q018",
+      "revision": 1,
+      "annotationId": "cuzhi-a018",
+      "noteId": "cuzhi-p119-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "邑有成名者，操童子业",
+      "target": {
+        "text": "童子",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "cuzhi-a018-o3",
+          "text": "仆人",
+          "explanation": "“仆人”与本句语境不符。童生。"
+        },
+        {
+          "id": "cuzhi-a018-o4",
+          "text": "秀才",
+          "explanation": "“秀才”与本句语境不符。童生。"
+        },
+        {
+          "id": "cuzhi-a018-o1",
+          "text": "童生",
+          "explanation": "童生。"
+        },
+        {
+          "id": "cuzhi-a018-o2",
+          "text": "小孩子",
+          "explanation": "“小孩子”与本句语境不符。童生。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a018-o1",
+      "explanation": "童生。",
+      "definition": "童生。",
+      "sourceNoteTerm": "操童子业",
+      "sourceNoteDefinition": "意思是，正在读书，准备考秀才。操，从事。童子，童生。科举时代，还没考取秀才的读书人，不论年纪大小，都称为“童生”。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "q",
+      "sourceHash": "1a5f8ace7057fbdf3ff9bb52ea7858b83c0d8f69f62735b5fb1aa32924956e57",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q019",
+      "revision": 1,
+      "annotationId": "cuzhi-a019",
+      "noteId": "cuzhi-p119-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "邑有成名者，操童子业，久不售。",
+      "target": {
+        "text": "售",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "cuzhi-a019-o4",
+          "text": "传授学问",
+          "explanation": "“传授学问”与本句语境不符。卖出。这里指考取秀才。"
+        },
+        {
+          "id": "cuzhi-a019-o1",
+          "text": "考取秀才",
+          "explanation": "卖出。这里指考取秀才。"
+        },
+        {
+          "id": "cuzhi-a019-o2",
+          "text": "卖出货物",
+          "explanation": "“卖出货物”与本句语境不符。卖出。这里指考取秀才。"
+        },
+        {
+          "id": "cuzhi-a019-o3",
+          "text": "得到官职",
+          "explanation": "“得到官职”与本句语境不符。卖出。这里指考取秀才。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a019-o1",
+      "explanation": "卖出。这里指考取秀才。",
+      "definition": "卖出。这里指考取秀才。",
+      "sourceNoteTerm": "售",
+      "sourceNoteDefinition": "卖出。这里指考取秀才。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "r",
+      "sourceHash": "79b6d37299cbcefd9966582c063375f842b11e546e6815d8dc38267d0eaaef02",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q020",
+      "revision": 1,
+      "annotationId": "cuzhi-a020",
+      "noteId": "cuzhi-p119-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "为人迂讷，遂为猾胥报充里正役",
+      "target": {
+        "text": "迂讷",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "cuzhi-a020-o1",
+          "text": "迂拙木讷",
+          "explanation": "迂拙而又不善于言辞。"
+        },
+        {
+          "id": "cuzhi-a020-o2",
+          "text": "圆滑善辩",
+          "explanation": "“圆滑善辩”与本句语境不符。迂拙而又不善于言辞。"
+        },
+        {
+          "id": "cuzhi-a020-o3",
+          "text": "性格急躁",
+          "explanation": "“性格急躁”与本句语境不符。迂拙而又不善于言辞。"
+        },
+        {
+          "id": "cuzhi-a020-o4",
+          "text": "学识浅薄",
+          "explanation": "“学识浅薄”与本句语境不符。迂拙而又不善于言辞。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a020-o1",
+      "explanation": "迂拙而又不善于言辞。",
+      "definition": "迂拙而又不善于言辞。",
+      "sourceNoteTerm": "迂讷",
+      "sourceNoteDefinition": "迂拙而又不善于言辞。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "s",
+      "sourceHash": "baababa8e4eaa538da9de0d73b03ee5b519ea6a02a3e4ea8d8c05267fa617799",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q021",
+      "revision": 1,
+      "annotationId": "cuzhi-a021",
+      "noteId": "cuzhi-p119-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "不终岁，薄产累尽。",
+      "target": {
+        "text": "累",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "cuzhi-a021-o2",
+          "text": "劳累",
+          "explanation": "“劳累”与本句语境不符。牵累，这里指受牵累。"
+        },
+        {
+          "id": "cuzhi-a021-o3",
+          "text": "屡次",
+          "explanation": "“屡次”与本句语境不符。牵累，这里指受牵累。"
+        },
+        {
+          "id": "cuzhi-a021-o4",
+          "text": "积累",
+          "explanation": "“积累”与本句语境不符。牵累，这里指受牵累。"
+        },
+        {
+          "id": "cuzhi-a021-o1",
+          "text": "受牵累",
+          "explanation": "牵累，这里指受牵累。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a021-o1",
+      "explanation": "牵累，这里指受牵累。",
+      "definition": "牵累，这里指受牵累。",
+      "sourceNoteTerm": "薄产累尽",
+      "sourceNoteDefinition": "微薄的家产受牵累而耗尽。累，牵累，这里指受牵累。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "t",
+      "sourceHash": "e7db5a758658db4f1b9ebdd6b4a60a909ef87d015a0d6d5ae546af3489b32536",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q022",
+      "revision": 1,
+      "annotationId": "cuzhi-a022",
+      "noteId": "cuzhi-p119-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "于败堵丛草处，探石发穴",
+      "target": {
+        "text": "败堵",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "cuzhi-a022-o3",
+          "text": "倒塌的屋顶",
+          "explanation": "“倒塌的屋顶”与本句语境不符。残破的墙垣。"
+        },
+        {
+          "id": "cuzhi-a022-o4",
+          "text": "荒废的田地",
+          "explanation": "“荒废的田地”与本句语境不符。残破的墙垣。"
+        },
+        {
+          "id": "cuzhi-a022-o1",
+          "text": "残破的墙垣",
+          "explanation": "残破的墙垣。"
+        },
+        {
+          "id": "cuzhi-a022-o2",
+          "text": "破旧的门",
+          "explanation": "“破旧的门”与本句语境不符。残破的墙垣。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a022-o1",
+      "explanation": "残破的墙垣。",
+      "definition": "残破的墙垣。",
+      "sourceNoteTerm": "败堵",
+      "sourceNoteDefinition": "残破的墙垣。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "u",
+      "sourceHash": "c789671c2dfff52a332c883d42d23440a78ab7a9eb9d243f56ee5e0adbfd8d32",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q023",
+      "revision": 1,
+      "annotationId": "cuzhi-a023",
+      "noteId": "cuzhi-p119-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "靡计不施，迄无济。",
+      "target": {
+        "text": "靡",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "cuzhi-a023-o4",
+          "text": "浪费",
+          "explanation": "“浪费”与本句语境不符。无。"
+        },
+        {
+          "id": "cuzhi-a023-o1",
+          "text": "无",
+          "explanation": "无。"
+        },
+        {
+          "id": "cuzhi-a023-o2",
+          "text": "奢侈",
+          "explanation": "“奢侈”与本句语境不符。无。"
+        },
+        {
+          "id": "cuzhi-a023-o3",
+          "text": "倒下",
+          "explanation": "“倒下”与本句语境不符。无。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a023-o1",
+      "explanation": "无。",
+      "definition": "无。",
+      "sourceNoteTerm": "靡计不施，迄无济",
+      "sourceNoteDefinition": "什么办法都用上了，最终也没有成功。靡，无。迄，最终。济，成功。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "v",
+      "sourceHash": "504c9c6ec7b9fa3cb6558ad2ffe207eaba14d032c6546765b328c4899dba66e5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q024",
+      "revision": 1,
+      "annotationId": "cuzhi-a024",
+      "noteId": "cuzhi-p119-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "靡计不施，迄无济。",
+      "target": {
+        "text": "迄",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "cuzhi-a024-o1",
+          "text": "最终",
+          "explanation": "最终。"
+        },
+        {
+          "id": "cuzhi-a024-o2",
+          "text": "开始",
+          "explanation": "“开始”与本句语境不符。最终。"
+        },
+        {
+          "id": "cuzhi-a024-o3",
+          "text": "立刻",
+          "explanation": "“立刻”与本句语境不符。最终。"
+        },
+        {
+          "id": "cuzhi-a024-o4",
+          "text": "从前",
+          "explanation": "“从前”与本句语境不符。最终。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a024-o1",
+      "explanation": "最终。",
+      "definition": "最终。",
+      "sourceNoteTerm": "靡计不施，迄无济",
+      "sourceNoteDefinition": "什么办法都用上了，最终也没有成功。靡，无。迄，最终。济，成功。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "v",
+      "sourceHash": "db78ff03c14ad0016d21f91405e28127cbf716043e2ffb91e54df9361425b854",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q025",
+      "revision": 1,
+      "annotationId": "cuzhi-a025",
+      "noteId": "cuzhi-p119-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "靡计不施，迄无济。",
+      "target": {
+        "text": "济",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "cuzhi-a025-o2",
+          "text": "渡过",
+          "explanation": "“渡过”与本句语境不符。成功。"
+        },
+        {
+          "id": "cuzhi-a025-o3",
+          "text": "救助",
+          "explanation": "“救助”与本句语境不符。成功。"
+        },
+        {
+          "id": "cuzhi-a025-o4",
+          "text": "补充",
+          "explanation": "“补充”与本句语境不符。成功。"
+        },
+        {
+          "id": "cuzhi-a025-o1",
+          "text": "成功",
+          "explanation": "成功。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a025-o1",
+      "explanation": "成功。",
+      "definition": "成功。",
+      "sourceNoteTerm": "靡计不施，迄无济",
+      "sourceNoteDefinition": "什么办法都用上了，最终也没有成功。靡，无。迄，最终。济，成功。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "v",
+      "sourceHash": "f2a750d162d7a47b1646634facfda749f9002fc6740c4b4d1681c744c956ca4c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q026",
+      "revision": 1,
+      "annotationId": "cuzhi-a026",
+      "noteId": "cuzhi-p119-@3",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "即捕得三两头，又劣弱不中于款。",
+      "target": {
+        "text": "款",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "cuzhi-a026-o3",
+          "text": "招待",
+          "explanation": "“招待”与本句语境不符。规格。"
+        },
+        {
+          "id": "cuzhi-a026-o4",
+          "text": "诚恳",
+          "explanation": "“诚恳”与本句语境不符。规格。"
+        },
+        {
+          "id": "cuzhi-a026-o1",
+          "text": "规格",
+          "explanation": "规格。"
+        },
+        {
+          "id": "cuzhi-a026-o2",
+          "text": "钱款",
+          "explanation": "“钱款”与本句语境不符。规格。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a026-o1",
+      "explanation": "规格。",
+      "definition": "规格。",
+      "sourceNoteTerm": "款",
+      "sourceNoteDefinition": "规格。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "@3",
+      "sourceHash": "272121ffc0a53629677c31536100e86cede3b9ea7e262e1082693e47b1da1dc1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q027",
+      "revision": 1,
+      "annotationId": "cuzhi-a027",
+      "noteId": "cuzhi-p119-@4",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "宰严限追比，旬余，杖至百",
+      "target": {
+        "text": "追比",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "cuzhi-a027-o4",
+          "text": "按户分发救济",
+          "explanation": "“按户分发救济”与本句语境不符。旧时地方官限期交税、交差等，过期以杖责、监禁等方式继续追逼。"
+        },
+        {
+          "id": "cuzhi-a027-o1",
+          "text": "限期催逼，逾期施罚",
+          "explanation": "旧时地方官限期交税、交差等，过期以杖责、监禁等方式继续追逼。"
+        },
+        {
+          "id": "cuzhi-a027-o2",
+          "text": "追赶并比较快慢",
+          "explanation": "“追赶并比较快慢”与本句语境不符。旧时地方官限期交税、交差等，过期以杖责、监禁等方式继续追逼。"
+        },
+        {
+          "id": "cuzhi-a027-o3",
+          "text": "逐户核对人口",
+          "explanation": "“逐户核对人口”与本句语境不符。旧时地方官限期交税、交差等，过期以杖责、监禁等方式继续追逼。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a027-o1",
+      "explanation": "旧时地方官限期交税、交差等，过期以杖责、监禁等方式继续追逼。",
+      "definition": "旧时地方官限期交税、交差等，过期以杖责、监禁等方式继续追逼。",
+      "sourceNoteTerm": "宰严限追比",
+      "sourceNoteDefinition": "县令严定期限，按期查验追逼。追比，旧时地方官限期交税、交差等，过期以杖责、监禁等方式继续追逼。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "@4",
+      "sourceHash": "eec2c260267e959b0fa8754305bfa8819b2bf21b118ad0feacaaed7f978f2d15",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q028",
+      "revision": 1,
+      "annotationId": "cuzhi-a028",
+      "noteId": "cuzhi-p119-@5",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "杖至百，两股间脓血流离",
+      "target": {
+        "text": "流离",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "cuzhi-a028-o1",
+          "text": "液体湿淋淋下滴",
+          "explanation": "形容液体湿淋淋地往下滴的样子。"
+        },
+        {
+          "id": "cuzhi-a028-o2",
+          "text": "四处漂泊无家可归",
+          "explanation": "“四处漂泊无家可归”与本句语境不符。形容液体湿淋淋地往下滴的样子。"
+        },
+        {
+          "id": "cuzhi-a028-o3",
+          "text": "光彩闪耀变幻",
+          "explanation": "“光彩闪耀变幻”与本句语境不符。形容液体湿淋淋地往下滴的样子。"
+        },
+        {
+          "id": "cuzhi-a028-o4",
+          "text": "人群接连散去",
+          "explanation": "“人群接连散去”与本句语境不符。形容液体湿淋淋地往下滴的样子。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a028-o1",
+      "explanation": "形容液体湿淋淋地往下滴的样子。",
+      "definition": "形容液体湿淋淋地往下滴的样子。",
+      "sourceNoteTerm": "流离",
+      "sourceNoteDefinition": "形容液体湿淋淋地往下滴的样子。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "@5",
+      "sourceHash": "c21435c69506780ca9550d4e3f6d3f7a9ba513ce7ef3b082628a22899d725825",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q029",
+      "revision": 1,
+      "annotationId": "cuzhi-a029",
+      "noteId": "cuzhi-p119-@6",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "两股间脓血流离，并虫亦不能行捉矣。",
+      "target": {
+        "text": "行",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "cuzhi-a029-o2",
+          "text": "行走",
+          "explanation": "“行走”与本句语境不符。做，从事。"
+        },
+        {
+          "id": "cuzhi-a029-o3",
+          "text": "将要",
+          "explanation": "“将要”与本句语境不符。做，从事。"
+        },
+        {
+          "id": "cuzhi-a029-o4",
+          "text": "可以",
+          "explanation": "“可以”与本句语境不符。做，从事。"
+        },
+        {
+          "id": "cuzhi-a029-o1",
+          "text": "做，从事",
+          "explanation": "做，从事。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a029-o1",
+      "explanation": "做，从事。",
+      "definition": "做，从事。",
+      "sourceNoteTerm": "行",
+      "sourceNoteDefinition": "做，从事。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "@6",
+      "sourceHash": "d3d6a7a2dc06c27bd832a9528b62d5bdd6b0f80df01e949873879c7e5a1072da",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q030",
+      "revision": 1,
+      "annotationId": "cuzhi-a030",
+      "noteId": "cuzhi-p119-@7",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "时村中来一驼背巫，能以神卜。",
+      "target": {
+        "text": "能以神卜",
+        "start": 9,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "cuzhi-a030-o3",
+          "text": "靠经验辨认虫类",
+          "explanation": "“靠经验辨认虫类”与本句语境不符。能够凭借神力占卜。"
+        },
+        {
+          "id": "cuzhi-a030-o4",
+          "text": "替神灵选择住所",
+          "explanation": "“替神灵选择住所”与本句语境不符。能够凭借神力占卜。"
+        },
+        {
+          "id": "cuzhi-a030-o1",
+          "text": "靠神力占卜",
+          "explanation": "能够凭借神力占卜。"
+        },
+        {
+          "id": "cuzhi-a030-o2",
+          "text": "能预先看透人心",
+          "explanation": "“能预先看透人心”与本句语境不符。能够凭借神力占卜。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a030-o1",
+      "explanation": "能够凭借神力占卜。",
+      "definition": "能够凭借神力占卜。",
+      "sourceNoteTerm": "能以神卜",
+      "sourceNoteDefinition": "能够凭借神力占卜。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "8c68d445a874a557586f35f75f89e36be51c7285d1ec857aafa9ca25631ddc5e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q031",
+      "revision": 1,
+      "annotationId": "cuzhi-a031",
+      "noteId": "cuzhi-p119-@8",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "成妻具资诣问。",
+      "target": {
+        "text": "具",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "cuzhi-a031-o4",
+          "text": "器具",
+          "explanation": "“器具”与本句语境不符。准备。"
+        },
+        {
+          "id": "cuzhi-a031-o1",
+          "text": "准备",
+          "explanation": "准备。"
+        },
+        {
+          "id": "cuzhi-a031-o2",
+          "text": "详细",
+          "explanation": "“详细”与本句语境不符。准备。"
+        },
+        {
+          "id": "cuzhi-a031-o3",
+          "text": "具备",
+          "explanation": "“具备”与本句语境不符。准备。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a031-o1",
+      "explanation": "准备。",
+      "definition": "准备。",
+      "sourceNoteTerm": "具资诣问",
+      "sourceNoteDefinition": "准备好钱财前去询问。具，准备。诣，到、前往。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "@8",
+      "sourceHash": "e4ad328947c9b8100b260aa8d823a2323f29665ab62f6ae932710963a683c9eb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q032",
+      "revision": 1,
+      "annotationId": "cuzhi-a032",
+      "noteId": "cuzhi-p119-@8",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "成妻具资诣问。",
+      "target": {
+        "text": "诣",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "cuzhi-a032-o1",
+          "text": "到、前往",
+          "explanation": "到、前往。"
+        },
+        {
+          "id": "cuzhi-a032-o2",
+          "text": "拜托",
+          "explanation": "“拜托”与本句语境不符。到、前往。"
+        },
+        {
+          "id": "cuzhi-a032-o3",
+          "text": "造诣",
+          "explanation": "“造诣”与本句语境不符。到、前往。"
+        },
+        {
+          "id": "cuzhi-a032-o4",
+          "text": "询问",
+          "explanation": "“询问”与本句语境不符。到、前往。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a032-o1",
+      "explanation": "到、前往。",
+      "definition": "到、前往。",
+      "sourceNoteTerm": "具资诣问",
+      "sourceNoteDefinition": "准备好钱财前去询问。具，准备。诣，到、前往。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "@8",
+      "sourceHash": "b14eab2ba2ca70d6f53f606da3b2ea9c12053164292511b44f89bc1df1aafc24",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q033",
+      "revision": 1,
+      "annotationId": "cuzhi-a033",
+      "noteId": "cuzhi-p119-@9",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "见红女白婆，填塞门户。",
+      "target": {
+        "text": "红女白婆",
+        "start": 1,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "cuzhi-a033-o2",
+          "text": "穿红白衣服的老妇",
+          "explanation": "“穿红白衣服的老妇”与本句语境不符。红装的少女，白发的老婆婆。"
+        },
+        {
+          "id": "cuzhi-a033-o3",
+          "text": "媒人和产婆",
+          "explanation": "“媒人和产婆”与本句语境不符。红装的少女，白发的老婆婆。"
+        },
+        {
+          "id": "cuzhi-a033-o4",
+          "text": "女儿和婆婆",
+          "explanation": "“女儿和婆婆”与本句语境不符。红装的少女，白发的老婆婆。"
+        },
+        {
+          "id": "cuzhi-a033-o1",
+          "text": "红装少女和白发老妇",
+          "explanation": "红装的少女，白发的老婆婆。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a033-o1",
+      "explanation": "红装的少女，白发的老婆婆。",
+      "definition": "红装的少女，白发的老婆婆。",
+      "sourceNoteTerm": "红女白婆",
+      "sourceNoteDefinition": "红装的少女，白发的老婆婆。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "@9",
+      "sourceHash": "13d2a6a919fdcc513802d472ec76e1474e8c8c535e028b9036054b9b05fbb246",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第119页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q034",
+      "revision": 1,
+      "annotationId": "cuzhi-a034",
+      "noteId": "cuzhi-p120-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "问者爇香于鼎，再拜。",
+      "target": {
+        "text": "爇香",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "cuzhi-a034-o3",
+          "text": "闻到香气",
+          "explanation": "“闻到香气”与本句语境不符。点燃香。"
+        },
+        {
+          "id": "cuzhi-a034-o4",
+          "text": "取来香炉",
+          "explanation": "“取来香炉”与本句语境不符。点燃香。"
+        },
+        {
+          "id": "cuzhi-a034-o1",
+          "text": "点燃香",
+          "explanation": "点燃香。"
+        },
+        {
+          "id": "cuzhi-a034-o2",
+          "text": "献上香料",
+          "explanation": "“献上香料”与本句语境不符。点燃香。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a034-o1",
+      "explanation": "点燃香。",
+      "definition": "点燃香。",
+      "sourceNoteTerm": "爇香",
+      "sourceNoteDefinition": "点燃香。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "a",
+      "sourceHash": "6b6e00baf3eba6beb25f07e0a45e44619100fb9539d29793d5c04ee2965a0900",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q035",
+      "revision": 1,
+      "annotationId": "cuzhi-a035",
+      "noteId": "cuzhi-p120-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "巫从旁望空代祝，唇吻翕辟",
+      "target": {
+        "text": "祝",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "cuzhi-a035-o4",
+          "text": "预言",
+          "explanation": "“预言”与本句语境不符。祷告。"
+        },
+        {
+          "id": "cuzhi-a035-o1",
+          "text": "祷告",
+          "explanation": "祷告。"
+        },
+        {
+          "id": "cuzhi-a035-o2",
+          "text": "祝贺",
+          "explanation": "“祝贺”与本句语境不符。祷告。"
+        },
+        {
+          "id": "cuzhi-a035-o3",
+          "text": "叮嘱",
+          "explanation": "“叮嘱”与本句语境不符。祷告。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a035-o1",
+      "explanation": "祷告。",
+      "definition": "祷告。",
+      "sourceNoteTerm": "祝",
+      "sourceNoteDefinition": "祷告。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "b",
+      "sourceHash": "28cfd52db2057c974e36aebbe2119323594479b408635f38fb90721f15c821ee",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q036",
+      "revision": 1,
+      "annotationId": "cuzhi-a036",
+      "noteId": "cuzhi-p120-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "巫从旁望空代祝，唇吻翕辟",
+      "target": {
+        "text": "翕",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "cuzhi-a036-o1",
+          "text": "合",
+          "explanation": "合。"
+        },
+        {
+          "id": "cuzhi-a036-o2",
+          "text": "张开",
+          "explanation": "“张开”与本句语境不符。合。"
+        },
+        {
+          "id": "cuzhi-a036-o3",
+          "text": "抖动",
+          "explanation": "“抖动”与本句语境不符。合。"
+        },
+        {
+          "id": "cuzhi-a036-o4",
+          "text": "飞起",
+          "explanation": "“飞起”与本句语境不符。合。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a036-o1",
+      "explanation": "合。",
+      "definition": "合。",
+      "sourceNoteTerm": "翕辟",
+      "sourceNoteDefinition": "开合。翕，合。辟，开。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "c",
+      "sourceHash": "71517f70f381f438e7910fb50837ed3e8dc62ef791025147b0807c0768702488",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q037",
+      "revision": 1,
+      "annotationId": "cuzhi-a037",
+      "noteId": "cuzhi-p120-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "巫从旁望空代祝，唇吻翕辟",
+      "target": {
+        "text": "辟",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "cuzhi-a037-o2",
+          "text": "躲开",
+          "explanation": "“躲开”与本句语境不符。开。"
+        },
+        {
+          "id": "cuzhi-a037-o3",
+          "text": "征召",
+          "explanation": "“征召”与本句语境不符。开。"
+        },
+        {
+          "id": "cuzhi-a037-o4",
+          "text": "反驳",
+          "explanation": "“反驳”与本句语境不符。开。"
+        },
+        {
+          "id": "cuzhi-a037-o1",
+          "text": "开",
+          "explanation": "开。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a037-o1",
+      "explanation": "开。",
+      "definition": "开。",
+      "sourceNoteTerm": "翕辟",
+      "sourceNoteDefinition": "开合。翕，合。辟，开。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "c",
+      "sourceHash": "6b8b46c37dad56c2bd37efbdc5497b67556146114e19aaa7d17e447a3b5bff8b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q038",
+      "revision": 1,
+      "annotationId": "cuzhi-a038",
+      "noteId": "cuzhi-p120-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "各各竦立以听。",
+      "target": {
+        "text": "竦立",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "cuzhi-a038-o3",
+          "text": "突然起身",
+          "explanation": "“突然起身”与本句语境不符。恭敬地站着。"
+        },
+        {
+          "id": "cuzhi-a038-o4",
+          "text": "彼此相对而立",
+          "explanation": "“彼此相对而立”与本句语境不符。恭敬地站着。"
+        },
+        {
+          "id": "cuzhi-a038-o1",
+          "text": "恭敬地站着",
+          "explanation": "恭敬地站着。"
+        },
+        {
+          "id": "cuzhi-a038-o2",
+          "text": "惊恐地跑开",
+          "explanation": "“惊恐地跑开”与本句语境不符。恭敬地站着。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a038-o1",
+      "explanation": "恭敬地站着。",
+      "definition": "恭敬地站着。",
+      "sourceNoteTerm": "竦立",
+      "sourceNoteDefinition": "恭敬地站着。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "d",
+      "sourceHash": "f8d757fc84b11f6b97660c05f8752f2baae0375cd192668b41d435dbb7460251",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q039",
+      "revision": 1,
+      "annotationId": "cuzhi-a039",
+      "noteId": "cuzhi-p120-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "即道人意中事，无毫发爽。",
+      "target": {
+        "text": "无毫发爽",
+        "start": 7,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "cuzhi-a039-o4",
+          "text": "没有一点好处",
+          "explanation": "“没有一点好处”与本句语境不符。没有丝毫差失。"
+        },
+        {
+          "id": "cuzhi-a039-o1",
+          "text": "没有丝毫差失",
+          "explanation": "没有丝毫差失。"
+        },
+        {
+          "id": "cuzhi-a039-o2",
+          "text": "没有一点爽快感",
+          "explanation": "“没有一点爽快感”与本句语境不符。没有丝毫差失。"
+        },
+        {
+          "id": "cuzhi-a039-o3",
+          "text": "没有一丝头发",
+          "explanation": "“没有一丝头发”与本句语境不符。没有丝毫差失。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a039-o1",
+      "explanation": "没有丝毫差失。",
+      "definition": "没有丝毫差失。",
+      "sourceNoteTerm": "无毫发爽",
+      "sourceNoteDefinition": "没有丝毫差失。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "e",
+      "sourceHash": "75ed557b20326f3a7d8d0b20688fcdf686e983e0e9edaa9c056a4ca56bbf4903",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q040",
+      "revision": 1,
+      "annotationId": "cuzhi-a040",
+      "noteId": "cuzhi-p120-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "食顷，帘动，片纸抛落。",
+      "target": {
+        "text": "食顷",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "cuzhi-a040-o1",
+          "text": "一顿饭的工夫",
+          "explanation": "一顿饭的工夫，形容时间很短。"
+        },
+        {
+          "id": "cuzhi-a040-o2",
+          "text": "一整天",
+          "explanation": "“一整天”与本句语境不符。一顿饭的工夫，形容时间很短。"
+        },
+        {
+          "id": "cuzhi-a040-o3",
+          "text": "吃饭之前",
+          "explanation": "“吃饭之前”与本句语境不符。一顿饭的工夫，形容时间很短。"
+        },
+        {
+          "id": "cuzhi-a040-o4",
+          "text": "一天半",
+          "explanation": "“一天半”与本句语境不符。一顿饭的工夫，形容时间很短。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a040-o1",
+      "explanation": "一顿饭的工夫，形容时间很短。",
+      "definition": "一顿饭的工夫，形容时间很短。",
+      "sourceNoteTerm": "食顷",
+      "sourceNoteDefinition": "一顿饭的工夫，形容时间很短。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "f",
+      "sourceHash": "d842235c8faf1922cfb3b0974bba6d7a59886c068d82612ad4d739644905bc13",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q041",
+      "revision": 1,
+      "annotationId": "cuzhi-a041",
+      "noteId": "cuzhi-p120-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "非字而画：中绘殿阁，类兰若",
+      "target": {
+        "text": "兰若",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "cuzhi-a041-o2",
+          "text": "香草",
+          "explanation": "“香草”与本句语境不符。寺庙，梵语“阿兰若”的省称。"
+        },
+        {
+          "id": "cuzhi-a041-o3",
+          "text": "村庄",
+          "explanation": "“村庄”与本句语境不符。寺庙，梵语“阿兰若”的省称。"
+        },
+        {
+          "id": "cuzhi-a041-o4",
+          "text": "道士",
+          "explanation": "“道士”与本句语境不符。寺庙，梵语“阿兰若”的省称。"
+        },
+        {
+          "id": "cuzhi-a041-o1",
+          "text": "寺庙",
+          "explanation": "寺庙，梵语“阿兰若”的省称。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a041-o1",
+      "explanation": "寺庙，梵语“阿兰若”的省称。",
+      "definition": "寺庙，梵语“阿兰若”的省称。",
+      "sourceNoteTerm": "兰若",
+      "sourceNoteDefinition": "寺庙，梵语“阿兰若”的省称。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "g",
+      "sourceHash": "dbcc83b7273f913a776f538d66cbdce9a3d14b962136fdb9f333ce07a58c57c9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q042",
+      "revision": 1,
+      "annotationId": "cuzhi-a042",
+      "noteId": "cuzhi-p120-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "针针丛棘，青麻头伏焉",
+      "target": {
+        "text": "青麻头",
+        "start": 5,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "cuzhi-a042-o3",
+          "text": "捕虫工具",
+          "explanation": "“捕虫工具”与本句语境不符。蟋蟀品名。下文的“蝴蝶”“螳螂”“油利挞”“青丝额”，也都是上品蟋蟀的名称。"
+        },
+        {
+          "id": "cuzhi-a042-o4",
+          "text": "蟋蟀的天敌",
+          "explanation": "“蟋蟀的天敌”与本句语境不符。蟋蟀品名。下文的“蝴蝶”“螳螂”“油利挞”“青丝额”，也都是上品蟋蟀的名称。"
+        },
+        {
+          "id": "cuzhi-a042-o1",
+          "text": "蟋蟀品名",
+          "explanation": "蟋蟀品名。下文的“蝴蝶”“螳螂”“油利挞”“青丝额”，也都是上品蟋蟀的名称。"
+        },
+        {
+          "id": "cuzhi-a042-o2",
+          "text": "一种草药",
+          "explanation": "“一种草药”与本句语境不符。蟋蟀品名。下文的“蝴蝶”“螳螂”“油利挞”“青丝额”，也都是上品蟋蟀的名称。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a042-o1",
+      "explanation": "蟋蟀品名。下文的“蝴蝶”“螳螂”“油利挞”“青丝额”，也都是上品蟋蟀的名称。",
+      "definition": "蟋蟀品名。下文的“蝴蝶”“螳螂”“油利挞”“青丝额”，也都是上品蟋蟀的名称。",
+      "sourceNoteTerm": "青麻头",
+      "sourceNoteDefinition": "蟋蟀品名。下文的“蝴蝶”“螳螂”“油利挞”“青丝额”，也都是上品蟋蟀的名称。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "h",
+      "sourceHash": "4f2783cc7b9b6dcf19ef2f62fa8b6cb7e407d503a7b855de9ccbaa1ce54120e2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q043",
+      "revision": 1,
+      "annotationId": "cuzhi-a043",
+      "noteId": "cuzhi-p120-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "成反复自念，得无教我猎虫所耶？",
+      "target": {
+        "text": "得无",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "cuzhi-a043-o4",
+          "text": "必须",
+          "explanation": "“必须”与本句语境不符。莫非。"
+        },
+        {
+          "id": "cuzhi-a043-o1",
+          "text": "莫非",
+          "explanation": "莫非。"
+        },
+        {
+          "id": "cuzhi-a043-o2",
+          "text": "不得",
+          "explanation": "“不得”与本句语境不符。莫非。"
+        },
+        {
+          "id": "cuzhi-a043-o3",
+          "text": "没有得到",
+          "explanation": "“没有得到”与本句语境不符。莫非。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a043-o1",
+      "explanation": "莫非。",
+      "definition": "莫非。",
+      "sourceNoteTerm": "得无",
+      "sourceNoteDefinition": "莫非。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "i",
+      "sourceHash": "54387939747234a489b7daaa4754da8fa97473ec517867655f7390e816f9877d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q044",
+      "revision": 1,
+      "annotationId": "cuzhi-a044",
+      "noteId": "cuzhi-p120-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "与村东大佛阁真逼似。",
+      "target": {
+        "text": "逼",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "cuzhi-a044-o1",
+          "text": "非常",
+          "explanation": "非常。"
+        },
+        {
+          "id": "cuzhi-a044-o2",
+          "text": "逼近",
+          "explanation": "“逼近”与本句语境不符。非常。"
+        },
+        {
+          "id": "cuzhi-a044-o3",
+          "text": "逼迫",
+          "explanation": "“逼迫”与本句语境不符。非常。"
+        },
+        {
+          "id": "cuzhi-a044-o4",
+          "text": "狭窄",
+          "explanation": "“狭窄”与本句语境不符。非常。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a044-o1",
+      "explanation": "非常。",
+      "definition": "非常。",
+      "sourceNoteTerm": "逼似",
+      "sourceNoteDefinition": "非常相似。逼，非常。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "j",
+      "sourceHash": "193ddc3a6acb268077e6eecba892c096d8407e7eccec61e5c30784080d281f66",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q045",
+      "revision": 1,
+      "annotationId": "cuzhi-a045",
+      "noteId": "cuzhi-p120-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "见蹲石鳞鳞，俨然类画。",
+      "target": {
+        "text": "蹲石鳞鳞",
+        "start": 1,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "cuzhi-a045-o2",
+          "text": "石头上附着鱼鳞",
+          "explanation": "“石头上附着鱼鳞”与本句语境不符。蹲踞着的一块块石头像鱼鳞般排列。"
+        },
+        {
+          "id": "cuzhi-a045-o3",
+          "text": "石间蹲着一条鱼",
+          "explanation": "“石间蹲着一条鱼”与本句语境不符。蹲踞着的一块块石头像鱼鳞般排列。"
+        },
+        {
+          "id": "cuzhi-a045-o4",
+          "text": "石头表面波光闪烁",
+          "explanation": "“石头表面波光闪烁”与本句语境不符。蹲踞着的一块块石头像鱼鳞般排列。"
+        },
+        {
+          "id": "cuzhi-a045-o1",
+          "text": "大石像鱼鳞一样排列",
+          "explanation": "蹲踞着的一块块石头像鱼鳞般排列。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a045-o1",
+      "explanation": "蹲踞着的一块块石头像鱼鳞般排列。",
+      "definition": "蹲踞着的一块块石头像鱼鳞般排列。",
+      "sourceNoteTerm": "蹲石鳞鳞",
+      "sourceNoteDefinition": "蹲踞着的一块块石头像鱼鳞般排列。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "k",
+      "sourceHash": "5ec79c4c4fceab237c61fac274a207d27293d32513666cf0b523d8e86027dc8a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q046",
+      "revision": 1,
+      "annotationId": "cuzhi-a046",
+      "noteId": "cuzhi-p120-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "冥搜未已，一癞头蟆猝然跃去。",
+      "target": {
+        "text": "冥搜",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "cuzhi-a046-o3",
+          "text": "闭目沉思",
+          "explanation": "“闭目沉思”与本句语境不符。尽力搜索。"
+        },
+        {
+          "id": "cuzhi-a046-o4",
+          "text": "入夜才寻找",
+          "explanation": "“入夜才寻找”与本句语境不符。尽力搜索。"
+        },
+        {
+          "id": "cuzhi-a046-o1",
+          "text": "尽力搜索",
+          "explanation": "尽力搜索。"
+        },
+        {
+          "id": "cuzhi-a046-o2",
+          "text": "暗中想象",
+          "explanation": "“暗中想象”与本句语境不符。尽力搜索。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a046-o1",
+      "explanation": "尽力搜索。",
+      "definition": "尽力搜索。",
+      "sourceNoteTerm": "冥搜",
+      "sourceNoteDefinition": "尽力搜索。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "l",
+      "sourceHash": "d16f0e78665f2dd4a0eafae072fcb9dfac23fb9050a4630abe51f13b822a2d48",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q047",
+      "revision": 1,
+      "annotationId": "cuzhi-a047",
+      "noteId": "cuzhi-p120-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "成益愕，急逐趁之，蟆入草间。",
+      "target": {
+        "text": "趁",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "cuzhi-a047-o4",
+          "text": "利用",
+          "explanation": "“利用”与本句语境不符。追逐。"
+        },
+        {
+          "id": "cuzhi-a047-o1",
+          "text": "追逐",
+          "explanation": "追逐。"
+        },
+        {
+          "id": "cuzhi-a047-o2",
+          "text": "趁机",
+          "explanation": "“趁机”与本句语境不符。追逐。"
+        },
+        {
+          "id": "cuzhi-a047-o3",
+          "text": "赶上时节",
+          "explanation": "“赶上时节”与本句语境不符。追逐。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a047-o1",
+      "explanation": "追逐。",
+      "definition": "追逐。",
+      "sourceNoteTerm": "趁",
+      "sourceNoteDefinition": "追逐。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "m",
+      "sourceHash": "901364a0a00475cc51a5313cc2021fdf6b8c04e4d117cca34862ac8a2e179df5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q048",
+      "revision": 1,
+      "annotationId": "cuzhi-a048",
+      "noteId": "cuzhi-p120-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "蹑迹披求，见有虫伏棘根。",
+      "target": {
+        "text": "蹑",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "cuzhi-a048-o1",
+          "text": "追随",
+          "explanation": "追随。"
+        },
+        {
+          "id": "cuzhi-a048-o2",
+          "text": "踮脚静立",
+          "explanation": "“踮脚静立”与本句语境不符。追随。"
+        },
+        {
+          "id": "cuzhi-a048-o3",
+          "text": "踩踏",
+          "explanation": "“踩踏”与本句语境不符。追随。"
+        },
+        {
+          "id": "cuzhi-a048-o4",
+          "text": "放轻脚步",
+          "explanation": "“放轻脚步”与本句语境不符。追随。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a048-o1",
+      "explanation": "追随。",
+      "definition": "追随。",
+      "sourceNoteTerm": "蹑迹披求",
+      "sourceNoteDefinition": "跟随（蛤蟆的）踪迹，拨开（丛草）寻求。蹑，追随。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "n",
+      "sourceHash": "15c3cb43d237860668ac6012015b557a05df54eba684941e66ed01ed6679b45b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q049",
+      "revision": 1,
+      "annotationId": "cuzhi-a049",
+      "noteId": "cuzhi-p120-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "掭以尖草，不出",
+      "target": {
+        "text": "掭",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "cuzhi-a049-o2",
+          "text": "用力按住",
+          "explanation": "“用力按住”与本句语境不符。轻轻拨动。"
+        },
+        {
+          "id": "cuzhi-a049-o3",
+          "text": "快速抽出",
+          "explanation": "“快速抽出”与本句语境不符。轻轻拨动。"
+        },
+        {
+          "id": "cuzhi-a049-o4",
+          "text": "慢慢盖住",
+          "explanation": "“慢慢盖住”与本句语境不符。轻轻拨动。"
+        },
+        {
+          "id": "cuzhi-a049-o1",
+          "text": "轻轻拨动",
+          "explanation": "轻轻拨动。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a049-o1",
+      "explanation": "轻轻拨动。",
+      "definition": "轻轻拨动。",
+      "sourceNoteTerm": "掭",
+      "sourceNoteDefinition": "轻轻拨动。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "o",
+      "sourceHash": "a134a4b6adb2724b178821ffff9ec0087c673842aa56baf7aa600fdb273f7796",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q050",
+      "revision": 1,
+      "annotationId": "cuzhi-a050",
+      "noteId": "cuzhi-p120-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "举家庆贺，虽连城拱璧不啻也。",
+      "target": {
+        "text": "拱璧",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "cuzhi-a050-o3",
+          "text": "完整的城墙",
+          "explanation": "“完整的城墙”与本句语境不符。大璧，指极为珍贵的东西。"
+        },
+        {
+          "id": "cuzhi-a050-o4",
+          "text": "收藏玉器的匣子",
+          "explanation": "“收藏玉器的匣子”与本句语境不符。大璧，指极为珍贵的东西。"
+        },
+        {
+          "id": "cuzhi-a050-o1",
+          "text": "极珍贵的东西",
+          "explanation": "大璧，指极为珍贵的东西。"
+        },
+        {
+          "id": "cuzhi-a050-o2",
+          "text": "拱形的墙壁",
+          "explanation": "“拱形的墙壁”与本句语境不符。大璧，指极为珍贵的东西。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a050-o1",
+      "explanation": "大璧，指极为珍贵的东西。",
+      "definition": "大璧，指极为珍贵的东西。",
+      "sourceNoteTerm": "虽连城拱璧不啻也",
+      "sourceNoteDefinition": "即使价值连城的宝玉也比不上它。拱璧，大璧，指极为珍贵的东西。不啻，比不上。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "p",
+      "sourceHash": "07111de02a924e29b7ba147aa7f96f2ef57f795ddf81a796b7644ba2b86337d9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q051",
+      "revision": 1,
+      "annotationId": "cuzhi-a051",
+      "noteId": "cuzhi-p120-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "举家庆贺，虽连城拱璧不啻也。",
+      "target": {
+        "text": "不啻",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "cuzhi-a051-o4",
+          "text": "远远超过",
+          "explanation": "“远远超过”与本句语境不符。比不上。"
+        },
+        {
+          "id": "cuzhi-a051-o1",
+          "text": "比不上",
+          "explanation": "比不上。"
+        },
+        {
+          "id": "cuzhi-a051-o2",
+          "text": "不只是",
+          "explanation": "“不只是”与本句语境不符。比不上。"
+        },
+        {
+          "id": "cuzhi-a051-o3",
+          "text": "几乎等于",
+          "explanation": "“几乎等于”与本句语境不符。比不上。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a051-o1",
+      "explanation": "比不上。",
+      "definition": "比不上。",
+      "sourceNoteTerm": "虽连城拱璧不啻也",
+      "sourceNoteDefinition": "即使价值连城的宝玉也比不上它。拱璧，大璧，指极为珍贵的东西。不啻，比不上。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "p",
+      "sourceHash": "ea5dc12965d5bc183c4587e59656a57dc537c373e341e465867d01499e614cb4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q052",
+      "revision": 1,
+      "annotationId": "cuzhi-a052",
+      "noteId": "cuzhi-p120-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "上于盆而养之，蟹白栗黄",
+      "target": {
+        "text": "蟹白栗黄",
+        "start": 7,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "cuzhi-a052-o1",
+          "text": "蟹肉和栗实",
+          "explanation": "蟹肉和栗实，指蟋蟀吃的精饲料。"
+        },
+        {
+          "id": "cuzhi-a052-o2",
+          "text": "白色和黄色",
+          "explanation": "“白色和黄色”与本句语境不符。蟹肉和栗实，指蟋蟀吃的精饲料。"
+        },
+        {
+          "id": "cuzhi-a052-o3",
+          "text": "蟹壳与栗皮",
+          "explanation": "“蟹壳与栗皮”与本句语境不符。蟹肉和栗实，指蟋蟀吃的精饲料。"
+        },
+        {
+          "id": "cuzhi-a052-o4",
+          "text": "米饭和蛋黄",
+          "explanation": "“米饭和蛋黄”与本句语境不符。蟹肉和栗实，指蟋蟀吃的精饲料。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a052-o1",
+      "explanation": "蟹肉和栗实，指蟋蟀吃的精饲料。",
+      "definition": "蟹肉和栗实，指蟋蟀吃的精饲料。",
+      "sourceNoteTerm": "蟹白栗黄",
+      "sourceNoteDefinition": "蟹肉和栗实，指蟋蟀吃的精饲料。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "q",
+      "sourceHash": "c3c33fdfba1c8ce734ca88a18708807add7b94cce80d9f7fc48042148514ab52",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q053",
+      "revision": 1,
+      "annotationId": "cuzhi-a053",
+      "noteId": "cuzhi-p120-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "备极护爱，留待限期，以塞官责。",
+      "target": {
+        "text": "塞",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "cuzhi-a053-o2",
+          "text": "堵住",
+          "explanation": "“堵住”与本句语境不符。充抵。"
+        },
+        {
+          "id": "cuzhi-a053-o3",
+          "text": "闭塞",
+          "explanation": "“闭塞”与本句语境不符。充抵。"
+        },
+        {
+          "id": "cuzhi-a053-o4",
+          "text": "边境",
+          "explanation": "“边境”与本句语境不符。充抵。"
+        },
+        {
+          "id": "cuzhi-a053-o1",
+          "text": "充抵",
+          "explanation": "充抵。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a053-o1",
+      "explanation": "充抵。",
+      "definition": "充抵。",
+      "sourceNoteTerm": "塞",
+      "sourceNoteDefinition": "充抵。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "r",
+      "sourceHash": "2cc544afc81c4fcb9b7a92392372f04f906c443b601092994502d61905ba77b8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q054",
+      "revision": 1,
+      "annotationId": "cuzhi-a054",
+      "noteId": "cuzhi-p120-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "成有子九岁，窥父不在，窃发盆。",
+      "target": {
+        "text": "发",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "cuzhi-a054-o3",
+          "text": "发出",
+          "explanation": "“发出”与本句语境不符。打开。"
+        },
+        {
+          "id": "cuzhi-a054-o4",
+          "text": "发现",
+          "explanation": "“发现”与本句语境不符。打开。"
+        },
+        {
+          "id": "cuzhi-a054-o1",
+          "text": "打开",
+          "explanation": "打开。"
+        },
+        {
+          "id": "cuzhi-a054-o2",
+          "text": "出发",
+          "explanation": "“出发”与本句语境不符。打开。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a054-o1",
+      "explanation": "打开。",
+      "definition": "打开。",
+      "sourceNoteTerm": "发",
+      "sourceNoteDefinition": "打开。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "s",
+      "sourceHash": "247591378ac0502798110c10f54b16757e9c1e3da22e83994082d248686debe2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q055",
+      "revision": 1,
+      "annotationId": "cuzhi-a055",
+      "noteId": "cuzhi-p120-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "已股落腹裂，斯须就毙。",
+      "target": {
+        "text": "斯须",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "cuzhi-a055-o4",
+          "text": "立即",
+          "explanation": "“立即”与本句语境不符。一会儿。"
+        },
+        {
+          "id": "cuzhi-a055-o1",
+          "text": "一会儿",
+          "explanation": "一会儿。"
+        },
+        {
+          "id": "cuzhi-a055-o2",
+          "text": "从前",
+          "explanation": "“从前”与本句语境不符。一会儿。"
+        },
+        {
+          "id": "cuzhi-a055-o3",
+          "text": "终于",
+          "explanation": "“终于”与本句语境不符。一会儿。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a055-o1",
+      "explanation": "一会儿。",
+      "definition": "一会儿。",
+      "sourceNoteTerm": "斯须",
+      "sourceNoteDefinition": "一会儿。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "t",
+      "sourceHash": "704f36f8be5c3cbd136fabda57e2cad798cb8f11b6ff153d40f34296cdc6d90e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q056",
+      "revision": 1,
+      "annotationId": "cuzhi-a056",
+      "noteId": "cuzhi-p120-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "大骂曰：“业根，死期至矣！",
+      "target": {
+        "text": "业",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "cuzhi-a056-o1",
+          "text": "招致恶果的行为",
+          "explanation": "恶业，造成恶果的言语行为等。"
+        },
+        {
+          "id": "cuzhi-a056-o2",
+          "text": "谋生的职业",
+          "explanation": "“谋生的职业”与本句语境不符。恶业，造成恶果的言语行为等。"
+        },
+        {
+          "id": "cuzhi-a056-o3",
+          "text": "家中产业",
+          "explanation": "“家中产业”与本句语境不符。恶业，造成恶果的言语行为等。"
+        },
+        {
+          "id": "cuzhi-a056-o4",
+          "text": "已经完成",
+          "explanation": "“已经完成”与本句语境不符。恶业，造成恶果的言语行为等。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a056-o1",
+      "explanation": "恶业，造成恶果的言语行为等。",
+      "definition": "恶业，造成恶果的言语行为等。",
+      "sourceNoteTerm": "业根",
+      "sourceNoteDefinition": "祸种，惹祸的东西。业，恶业，造成恶果的言语行为等。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "u",
+      "sourceHash": "5fea4869fe36877f2742bffa7c0dc44d46496f177948ee0754645ee3c01e5d66",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q057",
+      "revision": 1,
+      "annotationId": "cuzhi-a057",
+      "noteId": "cuzhi-p120-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "而翁归，自与汝覆算耳！”",
+      "target": {
+        "text": "而",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "cuzhi-a057-o2",
+          "text": "他的",
+          "explanation": "“他的”与本句语境不符。你。"
+        },
+        {
+          "id": "cuzhi-a057-o3",
+          "text": "而且",
+          "explanation": "“而且”与本句语境不符。你。"
+        },
+        {
+          "id": "cuzhi-a057-o4",
+          "text": "但是",
+          "explanation": "“但是”与本句语境不符。你。"
+        },
+        {
+          "id": "cuzhi-a057-o1",
+          "text": "你",
+          "explanation": "你。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a057-o1",
+      "explanation": "你。",
+      "definition": "你。",
+      "sourceNoteTerm": "而翁",
+      "sourceNoteDefinition": "你父亲。而，你。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "v",
+      "sourceHash": "628642a41cdfbafa3ee5c290b1854a4778ff2d642765768e8835b041418cb0ef",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q058",
+      "revision": 1,
+      "annotationId": "cuzhi-a058",
+      "noteId": "cuzhi-p120-w",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "而翁归，自与汝覆算耳！”",
+      "target": {
+        "text": "覆",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "cuzhi-a058-o3",
+          "text": "覆盖",
+          "explanation": "“覆盖”与本句语境不符。审核。"
+        },
+        {
+          "id": "cuzhi-a058-o4",
+          "text": "回复",
+          "explanation": "“回复”与本句语境不符。审核。"
+        },
+        {
+          "id": "cuzhi-a058-o1",
+          "text": "审核",
+          "explanation": "审核。"
+        },
+        {
+          "id": "cuzhi-a058-o2",
+          "text": "翻倒",
+          "explanation": "“翻倒”与本句语境不符。审核。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a058-o1",
+      "explanation": "审核。",
+      "definition": "审核。",
+      "sourceNoteTerm": "覆算",
+      "sourceNoteDefinition": "追究。覆，审核。算，算账。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "w",
+      "sourceHash": "cd205e51656d62570e18f390cd6bc54206058e1764c9468732a23b16fa08d733",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q059",
+      "revision": 1,
+      "annotationId": "cuzhi-a059",
+      "noteId": "cuzhi-p120-w",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "而翁归，自与汝覆算耳！”",
+      "target": {
+        "text": "算",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "cuzhi-a059-o4",
+          "text": "算命",
+          "explanation": "“算命”与本句语境不符。算账。"
+        },
+        {
+          "id": "cuzhi-a059-o1",
+          "text": "算账",
+          "explanation": "算账。"
+        },
+        {
+          "id": "cuzhi-a059-o2",
+          "text": "计算数目",
+          "explanation": "“计算数目”与本句语境不符。算账。"
+        },
+        {
+          "id": "cuzhi-a059-o3",
+          "text": "谋划",
+          "explanation": "“谋划”与本句语境不符。算账。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a059-o1",
+      "explanation": "算账。",
+      "definition": "算账。",
+      "sourceNoteTerm": "覆算",
+      "sourceNoteDefinition": "追究。覆，审核。算，算账。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "w",
+      "sourceHash": "6ab3810fbfa200654e15d356a24b6b7daf90db3e444caaa809bcf682a1f23278",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q060",
+      "revision": 1,
+      "annotationId": "cuzhi-a060",
+      "noteId": "cuzhi-p120-x",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "成归，闻妻言，如被冰雪。",
+      "target": {
+        "text": "被",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "cuzhi-a060-o1",
+          "text": "覆盖",
+          "explanation": "覆盖。"
+        },
+        {
+          "id": "cuzhi-a060-o2",
+          "text": "遭受",
+          "explanation": "“遭受”与本句语境不符。覆盖。"
+        },
+        {
+          "id": "cuzhi-a060-o3",
+          "text": "被子",
+          "explanation": "“被子”与本句语境不符。覆盖。"
+        },
+        {
+          "id": "cuzhi-a060-o4",
+          "text": "披散",
+          "explanation": "“披散”与本句语境不符。覆盖。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a060-o1",
+      "explanation": "覆盖。",
+      "definition": "覆盖。",
+      "sourceNoteTerm": "被",
+      "sourceNoteDefinition": "覆盖。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "x",
+      "sourceHash": "da74e2f345d747f80f1ff7c4d2e0b05d23b6ef8140e1bb9a0e67d357d8b9185b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q061",
+      "revision": 1,
+      "annotationId": "cuzhi-a061",
+      "noteId": "cuzhi-p120-y",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "因而化怒为悲，抢呼欲绝。",
+      "target": {
+        "text": "抢呼欲绝",
+        "start": 7,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "cuzhi-a061-o2",
+          "text": "争相呼喊，互不相让",
+          "explanation": "“争相呼喊，互不相让”与本句语境不符。头撞地，口呼天，几乎要绝命，形容十分悲痛。"
+        },
+        {
+          "id": "cuzhi-a061-o3",
+          "text": "拼命抢救，力气耗尽",
+          "explanation": "“拼命抢救，力气耗尽”与本句语境不符。头撞地，口呼天，几乎要绝命，形容十分悲痛。"
+        },
+        {
+          "id": "cuzhi-a061-o4",
+          "text": "惊恐呼救，仓皇逃走",
+          "explanation": "“惊恐呼救，仓皇逃走”与本句语境不符。头撞地，口呼天，几乎要绝命，形容十分悲痛。"
+        },
+        {
+          "id": "cuzhi-a061-o1",
+          "text": "撞地呼天，悲痛欲绝",
+          "explanation": "头撞地，口呼天，几乎要绝命，形容十分悲痛。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a061-o1",
+      "explanation": "头撞地，口呼天，几乎要绝命，形容十分悲痛。",
+      "definition": "头撞地，口呼天，几乎要绝命，形容十分悲痛。",
+      "sourceNoteTerm": "抢呼欲绝",
+      "sourceNoteDefinition": "头撞地，口呼天，几乎要绝命，形容十分悲痛。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "y",
+      "sourceHash": "2efc9fe9279f84eb5e51fd962bbbb493f2cb3a1a9f29df102250a29bcb798171",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q062",
+      "revision": 1,
+      "annotationId": "cuzhi-a062",
+      "noteId": "cuzhi-p120-z",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "夫妻向隅，茅舍无烟，相对默然",
+      "target": {
+        "text": "向隅",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "cuzhi-a062-o3",
+          "text": "向旁人求救",
+          "explanation": "“向旁人求救”与本句语境不符。面对着墙角（哭泣）。"
+        },
+        {
+          "id": "cuzhi-a062-o4",
+          "text": "退到门外等候",
+          "explanation": "“退到门外等候”与本句语境不符。面对着墙角（哭泣）。"
+        },
+        {
+          "id": "cuzhi-a062-o1",
+          "text": "面对墙角哭泣",
+          "explanation": "面对着墙角（哭泣）。"
+        },
+        {
+          "id": "cuzhi-a062-o2",
+          "text": "绕过墙角寻找",
+          "explanation": "“绕过墙角寻找”与本句语境不符。面对着墙角（哭泣）。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a062-o1",
+      "explanation": "面对着墙角（哭泣）。",
+      "definition": "面对着墙角（哭泣）。",
+      "sourceNoteTerm": "向隅",
+      "sourceNoteDefinition": "面对着墙角（哭泣）。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "z",
+      "sourceHash": "6ffe6d80747a946057c4122fb33f8fee53f35607cd3470b34ad46b8f58d1f2d2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q063",
+      "revision": 1,
+      "annotationId": "cuzhi-a063",
+      "noteId": "cuzhi-p120-@7",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "茅舍无烟，相对默然，不复聊赖。",
+      "target": {
+        "text": "聊赖",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "cuzhi-a063-o4",
+          "text": "怨恨",
+          "explanation": "“怨恨”与本句语境不符。依赖、指望。"
+        },
+        {
+          "id": "cuzhi-a063-o1",
+          "text": "依赖、指望",
+          "explanation": "依赖、指望。"
+        },
+        {
+          "id": "cuzhi-a063-o2",
+          "text": "闲谈",
+          "explanation": "“闲谈”与本句语境不符。依赖、指望。"
+        },
+        {
+          "id": "cuzhi-a063-o3",
+          "text": "无聊",
+          "explanation": "“无聊”与本句语境不符。依赖、指望。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a063-o1",
+      "explanation": "依赖、指望。",
+      "definition": "依赖、指望。",
+      "sourceNoteTerm": "不复聊赖",
+      "sourceNoteDefinition": "不再有所指望。意思是因绝望而精神郁闷。聊赖，依赖、指望。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "44351cc4d63189eb6bc362b577c7121bdd68ac3acf45cbc7c6f77feb474fb836",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q064",
+      "revision": 1,
+      "annotationId": "cuzhi-a064",
+      "noteId": "cuzhi-p120-@8",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "日将暮，取儿藁葬。",
+      "target": {
+        "text": "藁葬",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "cuzhi-a064-o1",
+          "text": "用草席裹尸埋葬",
+          "explanation": "用草席裹着尸体埋葬。"
+        },
+        {
+          "id": "cuzhi-a064-o2",
+          "text": "将尸体葬在草丛",
+          "explanation": "“将尸体葬在草丛”与本句语境不符。用草席裹着尸体埋葬。"
+        },
+        {
+          "id": "cuzhi-a064-o3",
+          "text": "用木棺盛殓尸体",
+          "explanation": "“用木棺盛殓尸体”与本句语境不符。用草席裹着尸体埋葬。"
+        },
+        {
+          "id": "cuzhi-a064-o4",
+          "text": "用草盖住坟墓",
+          "explanation": "“用草盖住坟墓”与本句语境不符。用草席裹着尸体埋葬。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a064-o1",
+      "explanation": "用草席裹着尸体埋葬。",
+      "definition": "用草席裹着尸体埋葬。",
+      "sourceNoteTerm": "藁葬",
+      "sourceNoteDefinition": "用草席裹着尸体埋葬。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "@8",
+      "sourceHash": "e05b60974d65d6777ee34d0726929901d39034458dcedabbf62df2cc3009caba",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q065",
+      "revision": 1,
+      "annotationId": "cuzhi-a065",
+      "noteId": "cuzhi-p120-@9",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "近抚之，气息惙然。",
+      "target": {
+        "text": "惙然",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "cuzhi-a065-o2",
+          "text": "神情慌乱",
+          "explanation": "“神情慌乱”与本句语境不符。气息微弱的样子。"
+        },
+        {
+          "id": "cuzhi-a065-o3",
+          "text": "精神振奋",
+          "explanation": "“精神振奋”与本句语境不符。气息微弱的样子。"
+        },
+        {
+          "id": "cuzhi-a065-o4",
+          "text": "伤心哭泣",
+          "explanation": "“伤心哭泣”与本句语境不符。气息微弱的样子。"
+        },
+        {
+          "id": "cuzhi-a065-o1",
+          "text": "气息微弱的样子",
+          "explanation": "气息微弱的样子。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a065-o1",
+      "explanation": "气息微弱的样子。",
+      "definition": "气息微弱的样子。",
+      "sourceNoteTerm": "惙然",
+      "sourceNoteDefinition": "气息微弱的样子。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "@9",
+      "sourceHash": "630ed14bd9c04aadaa45019fc354fac015eebe726a366ec2dc7a798287a4994d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q066",
+      "revision": 1,
+      "annotationId": "cuzhi-a066",
+      "noteId": "cuzhi-p121-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "但蟋蟀笼虚，顾之则气断声吞",
+      "target": {
+        "text": "气断声吞",
+        "start": 9,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "cuzhi-a066-o3",
+          "text": "因惊恐而屏住呼吸",
+          "explanation": "“因惊恐而屏住呼吸”与本句语境不符。出不来气，说不出话，形容极度悲伤。"
+        },
+        {
+          "id": "cuzhi-a066-o4",
+          "text": "因疲惫而沉沉入睡",
+          "explanation": "“因疲惫而沉沉入睡”与本句语境不符。出不来气，说不出话，形容极度悲伤。"
+        },
+        {
+          "id": "cuzhi-a066-o1",
+          "text": "悲痛得喘不过气、说不出话",
+          "explanation": "出不来气，说不出话，形容极度悲伤。"
+        },
+        {
+          "id": "cuzhi-a066-o2",
+          "text": "因愤怒而高声叫骂",
+          "explanation": "“因愤怒而高声叫骂”与本句语境不符。出不来气，说不出话，形容极度悲伤。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a066-o1",
+      "explanation": "出不来气，说不出话，形容极度悲伤。",
+      "definition": "出不来气，说不出话，形容极度悲伤。",
+      "sourceNoteTerm": "气断声吞",
+      "sourceNoteDefinition": "出不来气，说不出话，形容极度悲伤。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "a",
+      "sourceHash": "f4607d85b649ef95fc2b844d8a0d6675f5cc1065fc05f179fdd2a83669235925",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q067",
+      "revision": 1,
+      "annotationId": "cuzhi-a067",
+      "noteId": "cuzhi-p121-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "自昏达曙，目不交睫。",
+      "target": {
+        "text": "交睫",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "cuzhi-a067-o4",
+          "text": "低头闭目",
+          "explanation": "“低头闭目”与本句语境不符。上下睫毛相交，指睡觉。"
+        },
+        {
+          "id": "cuzhi-a067-o1",
+          "text": "睡觉",
+          "explanation": "上下睫毛相交，指睡觉。"
+        },
+        {
+          "id": "cuzhi-a067-o2",
+          "text": "眨眼示意",
+          "explanation": "“眨眼示意”与本句语境不符。上下睫毛相交，指睡觉。"
+        },
+        {
+          "id": "cuzhi-a067-o3",
+          "text": "面对面相看",
+          "explanation": "“面对面相看”与本句语境不符。上下睫毛相交，指睡觉。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a067-o1",
+      "explanation": "上下睫毛相交，指睡觉。",
+      "definition": "上下睫毛相交，指睡觉。",
+      "sourceNoteTerm": "交睫",
+      "sourceNoteDefinition": "上下睫毛相交，指睡觉。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "b",
+      "sourceHash": "4fd5088a7dc0e683dee3059f4ce6568f10cfc6147ba4d58783a3d325b7fe292f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q068",
+      "revision": 1,
+      "annotationId": "cuzhi-a068",
+      "noteId": "cuzhi-p121-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "东曦既驾，僵卧长愁。",
+      "target": {
+        "text": "东曦",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "cuzhi-a068-o1",
+          "text": "初升的太阳",
+          "explanation": "指初升的太阳。"
+        },
+        {
+          "id": "cuzhi-a068-o2",
+          "text": "东方的云霞",
+          "explanation": "“东方的云霞”与本句语境不符。指初升的太阳。"
+        },
+        {
+          "id": "cuzhi-a068-o3",
+          "text": "傍晚的太阳",
+          "explanation": "“傍晚的太阳”与本句语境不符。指初升的太阳。"
+        },
+        {
+          "id": "cuzhi-a068-o4",
+          "text": "月亮",
+          "explanation": "“月亮”与本句语境不符。指初升的太阳。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a068-o1",
+      "explanation": "指初升的太阳。",
+      "definition": "指初升的太阳。",
+      "sourceNoteTerm": "东曦既驾",
+      "sourceNoteDefinition": "太阳已经升起。东曦，指初升的太阳。既驾，已经乘车出来。古代传说，太阳乘着六龙拉的车。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "c",
+      "sourceHash": "3549973a13860073807eb0799a450d56b86f23ad7c102fb8725942454cf47a1a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q069",
+      "revision": 1,
+      "annotationId": "cuzhi-a069",
+      "noteId": "cuzhi-p121-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "东曦既驾，僵卧长愁。",
+      "target": {
+        "text": "既驾",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "cuzhi-a069-o2",
+          "text": "已驾车归来",
+          "explanation": "“已驾车归来”与本句语境不符。已经乘车出来。"
+        },
+        {
+          "id": "cuzhi-a069-o3",
+          "text": "刚套好车",
+          "explanation": "“刚套好车”与本句语境不符。已经乘车出来。"
+        },
+        {
+          "id": "cuzhi-a069-o4",
+          "text": "正在赶路",
+          "explanation": "“正在赶路”与本句语境不符。已经乘车出来。"
+        },
+        {
+          "id": "cuzhi-a069-o1",
+          "text": "已经乘车出来",
+          "explanation": "已经乘车出来。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a069-o1",
+      "explanation": "已经乘车出来。",
+      "definition": "已经乘车出来。",
+      "sourceNoteTerm": "东曦既驾",
+      "sourceNoteDefinition": "太阳已经升起。东曦，指初升的太阳。既驾，已经乘车出来。古代传说，太阳乘着六龙拉的车。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "c",
+      "sourceHash": "7136e6a9e07eba651dfdb094a1a6e55a9c88e6751140807bc7cfdfcd71d96f88",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q070",
+      "revision": 1,
+      "annotationId": "cuzhi-a070",
+      "noteId": "cuzhi-p121-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "惊起觇视，虫宛然尚在。",
+      "target": {
+        "text": "觇视",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "cuzhi-a070-o3",
+          "text": "远眺",
+          "explanation": "“远眺”与本句语境不符。窥视，探看。"
+        },
+        {
+          "id": "cuzhi-a070-o4",
+          "text": "检查",
+          "explanation": "“检查”与本句语境不符。窥视，探看。"
+        },
+        {
+          "id": "cuzhi-a070-o1",
+          "text": "窥视，探看",
+          "explanation": "窥视，探看。"
+        },
+        {
+          "id": "cuzhi-a070-o2",
+          "text": "直视",
+          "explanation": "“直视”与本句语境不符。窥视，探看。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a070-o1",
+      "explanation": "窥视，探看。",
+      "definition": "窥视，探看。",
+      "sourceNoteTerm": "觇视",
+      "sourceNoteDefinition": "窥视，探看。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "d",
+      "sourceHash": "5c0246de3a72e3a69fb8136b309858600ae369f8f3b8943b2e8f0113aac8290d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q071",
+      "revision": 1,
+      "annotationId": "cuzhi-a071",
+      "noteId": "cuzhi-p121-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "手裁举，则又超忽而跃。",
+      "target": {
+        "text": "裁",
+        "start": 1,
+        "end": 2
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "cuzhi-a071-o4",
+          "text": "采",
+          "explanation": "“采”与本句语境不符。同“才”。"
+        },
+        {
+          "id": "cuzhi-a071-o1",
+          "text": "才",
+          "explanation": "同“才”。"
+        },
+        {
+          "id": "cuzhi-a071-o2",
+          "text": "财",
+          "explanation": "“财”与本句语境不符。同“才”。"
+        },
+        {
+          "id": "cuzhi-a071-o3",
+          "text": "材",
+          "explanation": "“材”与本句语境不符。同“才”。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a071-o1",
+      "explanation": "同“才”。",
+      "definition": "同“才”。",
+      "sourceNoteTerm": "裁",
+      "sourceNoteDefinition": "同“才”。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "e",
+      "sourceHash": "0e806f0337b50c228ecfa301b24279fc7e922a2f7d53963278c4fdf7c4547bfe",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q072",
+      "revision": 1,
+      "annotationId": "cuzhi-a072",
+      "noteId": "cuzhi-p121-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "手裁举，则又超忽而跃。",
+      "target": {
+        "text": "超忽",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "cuzhi-a072-o1",
+          "text": "跳得轻快而高",
+          "explanation": "形容跳得轻快而高。"
+        },
+        {
+          "id": "cuzhi-a072-o2",
+          "text": "忽然停下不动",
+          "explanation": "“忽然停下不动”与本句语境不符。形容跳得轻快而高。"
+        },
+        {
+          "id": "cuzhi-a072-o3",
+          "text": "藏得无影无踪",
+          "explanation": "“藏得无影无踪”与本句语境不符。形容跳得轻快而高。"
+        },
+        {
+          "id": "cuzhi-a072-o4",
+          "text": "行动迟疑缓慢",
+          "explanation": "“行动迟疑缓慢”与本句语境不符。形容跳得轻快而高。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a072-o1",
+      "explanation": "形容跳得轻快而高。",
+      "definition": "形容跳得轻快而高。",
+      "sourceNoteTerm": "超忽",
+      "sourceNoteDefinition": "形容跳得轻快而高。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "f",
+      "sourceHash": "ca08fdb2d230ab31bc96c6ee22d9f81c65a0f6aa919961c2f73b15f1400abf0f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q073",
+      "revision": 1,
+      "annotationId": "cuzhi-a073",
+      "noteId": "cuzhi-p121-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "审谛之，短小，黑赤色，顿非前物。",
+      "target": {
+        "text": "谛",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "cuzhi-a073-o2",
+          "text": "细听",
+          "explanation": "“细听”与本句语境不符。细察。"
+        },
+        {
+          "id": "cuzhi-a073-o3",
+          "text": "谛理",
+          "explanation": "“谛理”与本句语境不符。细察。"
+        },
+        {
+          "id": "cuzhi-a073-o4",
+          "text": "相信",
+          "explanation": "“相信”与本句语境不符。细察。"
+        },
+        {
+          "id": "cuzhi-a073-o1",
+          "text": "细察",
+          "explanation": "细察。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a073-o1",
+      "explanation": "细察。",
+      "definition": "细察。",
+      "sourceNoteTerm": "审谛之",
+      "sourceNoteDefinition": "仔细地看它。谛，细察。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "g",
+      "sourceHash": "160ce455d223c6f4b1b99d460d099c63315e7ada005ce36489c7bebe345bd360",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q074",
+      "revision": 1,
+      "annotationId": "cuzhi-a074",
+      "noteId": "cuzhi-p121-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "形若土狗，梅花翅，方首",
+      "target": {
+        "text": "土狗",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "cuzhi-a074-o3",
+          "text": "蟋蟀",
+          "explanation": "“蟋蟀”与本句语境不符。蝼蛄的别名。"
+        },
+        {
+          "id": "cuzhi-a074-o4",
+          "text": "蝗虫",
+          "explanation": "“蝗虫”与本句语境不符。蝼蛄的别名。"
+        },
+        {
+          "id": "cuzhi-a074-o1",
+          "text": "蝼蛄",
+          "explanation": "蝼蛄的别名。"
+        },
+        {
+          "id": "cuzhi-a074-o2",
+          "text": "野狗",
+          "explanation": "“野狗”与本句语境不符。蝼蛄的别名。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a074-o1",
+      "explanation": "蝼蛄的别名。",
+      "definition": "蝼蛄的别名。",
+      "sourceNoteTerm": "土狗",
+      "sourceNoteDefinition": "蝼蛄的别名。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "h",
+      "sourceHash": "5810769827760b545d0580056dfb7c2c36a800da335dddf9ac3698d47fa99eff",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q075",
+      "revision": 1,
+      "annotationId": "cuzhi-a075",
+      "noteId": "cuzhi-p121-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "梅花翅，方首，长胫，意似良。",
+      "target": {
+        "text": "胫",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "cuzhi-a075-o4",
+          "text": "脖子",
+          "explanation": "“脖子”与本句语境不符。腿。"
+        },
+        {
+          "id": "cuzhi-a075-o1",
+          "text": "腿",
+          "explanation": "腿。"
+        },
+        {
+          "id": "cuzhi-a075-o2",
+          "text": "翅膀",
+          "explanation": "“翅膀”与本句语境不符。腿。"
+        },
+        {
+          "id": "cuzhi-a075-o3",
+          "text": "触角",
+          "explanation": "“触角”与本句语境不符。腿。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a075-o1",
+      "explanation": "腿。",
+      "definition": "腿。",
+      "sourceNoteTerm": "胫",
+      "sourceNoteDefinition": "腿。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "i",
+      "sourceHash": "0c26a428060ebba1f289a17983bb86d8eb78e3cd8a775c2fee53a8f0e6783a5c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q076",
+      "revision": 1,
+      "annotationId": "cuzhi-a076",
+      "noteId": "cuzhi-p121-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "自名“蟹壳青”，日与子弟角",
+      "target": {
+        "text": "子弟",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "cuzhi-a076-o1",
+          "text": "年轻人",
+          "explanation": "年轻人。"
+        },
+        {
+          "id": "cuzhi-a076-o2",
+          "text": "儿子和弟弟",
+          "explanation": "“儿子和弟弟”与本句语境不符。年轻人。"
+        },
+        {
+          "id": "cuzhi-a076-o3",
+          "text": "门生",
+          "explanation": "“门生”与本句语境不符。年轻人。"
+        },
+        {
+          "id": "cuzhi-a076-o4",
+          "text": "下属",
+          "explanation": "“下属”与本句语境不符。年轻人。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a076-o1",
+      "explanation": "年轻人。",
+      "definition": "年轻人。",
+      "sourceNoteTerm": "日与子弟角",
+      "sourceNoteDefinition": "天天和其他年轻人斗蟋蟀。子弟，年轻人。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "j",
+      "sourceHash": "d331558ccf2517ae8ce0f25054418fde8dc8dc3d12c3c5f8cce9b71975c5ade1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q077",
+      "revision": 1,
+      "annotationId": "cuzhi-a077",
+      "noteId": "cuzhi-p121-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "欲居之以为利，而高其直，亦无售者。",
+      "target": {
+        "text": "售者",
+        "start": 14,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "cuzhi-a077-o2",
+          "text": "卖主",
+          "explanation": "“卖主”与本句语境不符。这里指买主。"
+        },
+        {
+          "id": "cuzhi-a077-o3",
+          "text": "牙商",
+          "explanation": "“牙商”与本句语境不符。这里指买主。"
+        },
+        {
+          "id": "cuzhi-a077-o4",
+          "text": "收税人",
+          "explanation": "“收税人”与本句语境不符。这里指买主。"
+        },
+        {
+          "id": "cuzhi-a077-o1",
+          "text": "这里指买主",
+          "explanation": "这里指买主。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a077-o1",
+      "explanation": "这里指买主。",
+      "definition": "这里指买主。",
+      "sourceNoteTerm": "售者",
+      "sourceNoteDefinition": "这里指买主。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "k",
+      "sourceHash": "732a41dff97e43450538e45abb713a99699cccbbbd98c676dd4922d14c0a35d9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q078",
+      "revision": 1,
+      "annotationId": "cuzhi-a078",
+      "noteId": "cuzhi-p121-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "径造庐访成，视成所蓄",
+      "target": {
+        "text": "造",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "cuzhi-a078-o3",
+          "text": "成就",
+          "explanation": "“成就”与本句语境不符。到。"
+        },
+        {
+          "id": "cuzhi-a078-o4",
+          "text": "编造",
+          "explanation": "“编造”与本句语境不符。到。"
+        },
+        {
+          "id": "cuzhi-a078-o1",
+          "text": "到",
+          "explanation": "到。"
+        },
+        {
+          "id": "cuzhi-a078-o2",
+          "text": "制造",
+          "explanation": "“制造”与本句语境不符。到。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a078-o1",
+      "explanation": "到。",
+      "definition": "到。",
+      "sourceNoteTerm": "造庐",
+      "sourceNoteDefinition": "到家。造，到。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "l",
+      "sourceHash": "891dc8623b4b2fdd5106a9cc2e0bc5019cb867407da3e248e35f9b6688f7a9b9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q079",
+      "revision": 1,
+      "annotationId": "cuzhi-a079",
+      "noteId": "cuzhi-p121-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "视成所蓄，掩口胡卢而笑。",
+      "target": {
+        "text": "胡卢",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "cuzhi-a079-o4",
+          "text": "犹豫的叹息",
+          "explanation": "“犹豫的叹息”与本句语境不符。从喉咙发出的笑声，这里有轻蔑的意味。"
+        },
+        {
+          "id": "cuzhi-a079-o1",
+          "text": "带轻蔑的笑声",
+          "explanation": "从喉咙发出的笑声，这里有轻蔑的意味。"
+        },
+        {
+          "id": "cuzhi-a079-o2",
+          "text": "悲伤的哭声",
+          "explanation": "“悲伤的哭声”与本句语境不符。从喉咙发出的笑声，这里有轻蔑的意味。"
+        },
+        {
+          "id": "cuzhi-a079-o3",
+          "text": "惊恐的呼声",
+          "explanation": "“惊恐的呼声”与本句语境不符。从喉咙发出的笑声，这里有轻蔑的意味。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a079-o1",
+      "explanation": "从喉咙发出的笑声，这里有轻蔑的意味。",
+      "definition": "从喉咙发出的笑声，这里有轻蔑的意味。",
+      "sourceNoteTerm": "胡卢",
+      "sourceNoteDefinition": "从喉咙发出的笑声，这里有轻蔑的意味。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "m",
+      "sourceHash": "7f09576b1c1977118e797d24308f506dd02e5c56f487852118acf054858c9feb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q080",
+      "revision": 1,
+      "annotationId": "cuzhi-a080",
+      "noteId": "cuzhi-p121-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "因出己虫，纳比笼中。",
+      "target": {
+        "text": "比笼",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "cuzhi-a080-o1",
+          "text": "盛放准备打斗的蟋蟀的容器",
+          "explanation": "用以盛放准备打斗的蟋蟀的容器。"
+        },
+        {
+          "id": "cuzhi-a080-o2",
+          "text": "捕捉野虫的网",
+          "explanation": "“捕捉野虫的网”与本句语境不符。用以盛放准备打斗的蟋蟀的容器。"
+        },
+        {
+          "id": "cuzhi-a080-o3",
+          "text": "喂养家禽的竹笼",
+          "explanation": "“喂养家禽的竹笼”与本句语境不符。用以盛放准备打斗的蟋蟀的容器。"
+        },
+        {
+          "id": "cuzhi-a080-o4",
+          "text": "盛放赏钱的盒子",
+          "explanation": "“盛放赏钱的盒子”与本句语境不符。用以盛放准备打斗的蟋蟀的容器。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a080-o1",
+      "explanation": "用以盛放准备打斗的蟋蟀的容器。",
+      "definition": "用以盛放准备打斗的蟋蟀的容器。",
+      "sourceNoteTerm": "比笼",
+      "sourceNoteDefinition": "用以盛放准备打斗的蟋蟀的容器。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "n",
+      "sourceHash": "418d42289a2fa7c9afa7675112f0b075036ac3760987bac8e91e57808c936d9d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q081",
+      "revision": 1,
+      "annotationId": "cuzhi-a081",
+      "noteId": "cuzhi-p121-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "成视之，庞然修伟，自增惭怍，不敢与较。少年固强之。",
+      "target": {
+        "text": "固",
+        "start": 21,
+        "end": 22
+      },
+      "options": [
+        {
+          "id": "cuzhi-a081-o2",
+          "text": "本来",
+          "explanation": "“本来”与本句语境不符。坚持、一定。"
+        },
+        {
+          "id": "cuzhi-a081-o3",
+          "text": "坚固",
+          "explanation": "“坚固”与本句语境不符。坚持、一定。"
+        },
+        {
+          "id": "cuzhi-a081-o4",
+          "text": "固守",
+          "explanation": "“固守”与本句语境不符。坚持、一定。"
+        },
+        {
+          "id": "cuzhi-a081-o1",
+          "text": "坚持、一定",
+          "explanation": "坚持、一定。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a081-o1",
+      "explanation": "坚持、一定。",
+      "definition": "坚持、一定。",
+      "sourceNoteTerm": "固强之",
+      "sourceNoteDefinition": "意思是，坚持要较量较量。固，坚持、一定。强，强迫、迫使。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "o",
+      "sourceHash": "ce66faa91d0f8fadce133255990caf386a44a9220dbf2c858bdea37dac226349",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q082",
+      "revision": 1,
+      "annotationId": "cuzhi-a082",
+      "noteId": "cuzhi-p121-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "成视之，庞然修伟，自增惭怍，不敢与较。少年固强之。",
+      "target": {
+        "text": "强",
+        "start": 22,
+        "end": 23
+      },
+      "options": [
+        {
+          "id": "cuzhi-a082-o3",
+          "text": "勉强自己",
+          "explanation": "“勉强自己”与本句语境不符。强迫、迫使。"
+        },
+        {
+          "id": "cuzhi-a082-o4",
+          "text": "增强",
+          "explanation": "“增强”与本句语境不符。强迫、迫使。"
+        },
+        {
+          "id": "cuzhi-a082-o1",
+          "text": "强迫、迫使",
+          "explanation": "强迫、迫使。"
+        },
+        {
+          "id": "cuzhi-a082-o2",
+          "text": "强大",
+          "explanation": "“强大”与本句语境不符。强迫、迫使。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a082-o1",
+      "explanation": "强迫、迫使。",
+      "definition": "强迫、迫使。",
+      "sourceNoteTerm": "固强之",
+      "sourceNoteDefinition": "意思是，坚持要较量较量。固，坚持、一定。强，强迫、迫使。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "o",
+      "sourceHash": "ea44379e99b12ac2820744269366b9a217a39e1defad73a2a864b8a463f8ac9b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q083",
+      "revision": 1,
+      "annotationId": "cuzhi-a083",
+      "noteId": "cuzhi-p121-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "顾念蓄劣物终无所用",
+      "target": {
+        "text": "顾",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "cuzhi-a083-o4",
+          "text": "拜访",
+          "explanation": "“拜访”与本句语境不符。但。"
+        },
+        {
+          "id": "cuzhi-a083-o1",
+          "text": "但",
+          "explanation": "但。"
+        },
+        {
+          "id": "cuzhi-a083-o2",
+          "text": "回头看",
+          "explanation": "“回头看”与本句语境不符。但。"
+        },
+        {
+          "id": "cuzhi-a083-o3",
+          "text": "照顾",
+          "explanation": "“照顾”与本句语境不符。但。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a083-o1",
+      "explanation": "但。",
+      "definition": "但。",
+      "sourceNoteTerm": "顾",
+      "sourceNoteDefinition": "但。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "p",
+      "sourceHash": "2f5d42db272ba345c098032d75da38b7dd767ee25bae189a3585a1f3ce715f4f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q084",
+      "revision": 1,
+      "annotationId": "cuzhi-a084",
+      "noteId": "cuzhi-p121-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "小虫伏不动，蠢若木鸡。",
+      "target": {
+        "text": "蠢若木鸡",
+        "start": 6,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "cuzhi-a084-o1",
+          "text": "神情呆笨",
+          "explanation": "形容神貌呆笨。《庄子·达生》说，养斗鸡的，要把斗鸡训练得镇静沉着，仿佛是木头雕的，才能够不动声色，战胜别的斗鸡。"
+        },
+        {
+          "id": "cuzhi-a084-o2",
+          "text": "动作敏捷",
+          "explanation": "“动作敏捷”与本句语境不符。形容神貌呆笨。《庄子·达生》说，养斗鸡的，要把斗鸡训练得镇静沉着，仿佛是木头雕的，才能够不动声色，战胜别的斗鸡。"
+        },
+        {
+          "id": "cuzhi-a084-o3",
+          "text": "胆气过人",
+          "explanation": "“胆气过人”与本句语境不符。形容神貌呆笨。《庄子·达生》说，养斗鸡的，要把斗鸡训练得镇静沉着，仿佛是木头雕的，才能够不动声色，战胜别的斗鸡。"
+        },
+        {
+          "id": "cuzhi-a084-o4",
+          "text": "气势汹汹",
+          "explanation": "“气势汹汹”与本句语境不符。形容神貌呆笨。《庄子·达生》说，养斗鸡的，要把斗鸡训练得镇静沉着，仿佛是木头雕的，才能够不动声色，战胜别的斗鸡。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a084-o1",
+      "explanation": "形容神貌呆笨。《庄子·达生》说，养斗鸡的，要把斗鸡训练得镇静沉着，仿佛是木头雕的，才能够不动声色，战胜别的斗鸡。",
+      "definition": "形容神貌呆笨。《庄子·达生》说，养斗鸡的，要把斗鸡训练得镇静沉着，仿佛是木头雕的，才能够不动声色，战胜别的斗鸡。",
+      "sourceNoteTerm": "蠢若木鸡",
+      "sourceNoteDefinition": "形容神貌呆笨。《庄子·达生》说，养斗鸡的，要把斗鸡训练得镇静沉着，仿佛是木头雕的，才能够不动声色，战胜别的斗鸡。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "q",
+      "sourceHash": "c8b58f7873eaad49955d2cf0ea8311984b065d79ac33a9340b92b499e0731c2d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q085",
+      "revision": 1,
+      "annotationId": "cuzhi-a085",
+      "noteId": "cuzhi-p121-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "试以猪鬣毛撩拨虫须",
+      "target": {
+        "text": "猪鬣毛",
+        "start": 2,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "cuzhi-a085-o2",
+          "text": "猪腹部的软毛",
+          "explanation": "“猪腹部的软毛”与本句语境不符。猪颈项上稍长的毛，质硬而粗。"
+        },
+        {
+          "id": "cuzhi-a085-o3",
+          "text": "猪尾末端的毛",
+          "explanation": "“猪尾末端的毛”与本句语境不符。猪颈项上稍长的毛，质硬而粗。"
+        },
+        {
+          "id": "cuzhi-a085-o4",
+          "text": "猪皮制成的绳子",
+          "explanation": "“猪皮制成的绳子”与本句语境不符。猪颈项上稍长的毛，质硬而粗。"
+        },
+        {
+          "id": "cuzhi-a085-o1",
+          "text": "猪颈上粗硬的长毛",
+          "explanation": "猪颈项上稍长的毛，质硬而粗。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a085-o1",
+      "explanation": "猪颈项上稍长的毛，质硬而粗。",
+      "definition": "猪颈项上稍长的毛，质硬而粗。",
+      "sourceNoteTerm": "猪鬣毛",
+      "sourceNoteDefinition": "猪颈项上稍长的毛，质硬而粗。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "r",
+      "sourceHash": "966998f70ae23460c989ab4501b550820076baa49df883e2c7bfe0bd0a7fbe6f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q086",
+      "revision": 1,
+      "annotationId": "cuzhi-a086",
+      "noteId": "cuzhi-p121-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "直奔，遂相腾击，振奋作声。",
+      "target": {
+        "text": "腾击",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "cuzhi-a086-o3",
+          "text": "静伏待机",
+          "explanation": "“静伏待机”与本句语境不符。跳起来攻击。"
+        },
+        {
+          "id": "cuzhi-a086-o4",
+          "text": "同时鸣叫",
+          "explanation": "“同时鸣叫”与本句语境不符。跳起来攻击。"
+        },
+        {
+          "id": "cuzhi-a086-o1",
+          "text": "跳起来攻击",
+          "explanation": "跳起来攻击。"
+        },
+        {
+          "id": "cuzhi-a086-o2",
+          "text": "飞快逃走",
+          "explanation": "“飞快逃走”与本句语境不符。跳起来攻击。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a086-o1",
+      "explanation": "跳起来攻击。",
+      "definition": "跳起来攻击。",
+      "sourceNoteTerm": "腾击",
+      "sourceNoteDefinition": "跳起来攻击。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "s",
+      "sourceHash": "2d75ca111c7933f80836571fa187a84153b83dc15c50f2ca89d428f4da32cc11",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q087",
+      "revision": 1,
+      "annotationId": "cuzhi-a087",
+      "noteId": "cuzhi-p121-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "俄见小虫跃起，张尾伸须，直龁敌领。",
+      "target": {
+        "text": "龁",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "cuzhi-a087-o4",
+          "text": "抓",
+          "explanation": "“抓”与本句语境不符。咬。"
+        },
+        {
+          "id": "cuzhi-a087-o1",
+          "text": "咬",
+          "explanation": "咬。"
+        },
+        {
+          "id": "cuzhi-a087-o2",
+          "text": "吞咽",
+          "explanation": "“吞咽”与本句语境不符。咬。"
+        },
+        {
+          "id": "cuzhi-a087-o3",
+          "text": "踢",
+          "explanation": "“踢”与本句语境不符。咬。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a087-o1",
+      "explanation": "咬。",
+      "definition": "咬。",
+      "sourceNoteTerm": "直龁敌领",
+      "sourceNoteDefinition": "直接咬住敌方的脖子。龁，咬。领，脖子。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "t",
+      "sourceHash": "ac02b457fc60135bd98298db49ee4f7de5c77a54ed869d2f124ef5153a703840",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q088",
+      "revision": 1,
+      "annotationId": "cuzhi-a088",
+      "noteId": "cuzhi-p121-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "俄见小虫跃起，张尾伸须，直龁敌领。",
+      "target": {
+        "text": "领",
+        "start": 15,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "cuzhi-a088-o1",
+          "text": "脖子",
+          "explanation": "脖子。"
+        },
+        {
+          "id": "cuzhi-a088-o2",
+          "text": "率领",
+          "explanation": "“率领”与本句语境不符。脖子。"
+        },
+        {
+          "id": "cuzhi-a088-o3",
+          "text": "衣领",
+          "explanation": "“衣领”与本句语境不符。脖子。"
+        },
+        {
+          "id": "cuzhi-a088-o4",
+          "text": "领受",
+          "explanation": "“领受”与本句语境不符。脖子。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a088-o1",
+      "explanation": "脖子。",
+      "definition": "脖子。",
+      "sourceNoteTerm": "直龁敌领",
+      "sourceNoteDefinition": "直接咬住敌方的脖子。龁，咬。领，脖子。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "t",
+      "sourceHash": "f3fc39f80c7404c0d56a0ce6131437f2db7d31dddc85a4185eb6013224d9ea53",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q089",
+      "revision": 1,
+      "annotationId": "cuzhi-a089",
+      "noteId": "cuzhi-p121-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "虫翘然矜鸣，似报主知。",
+      "target": {
+        "text": "翘",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "cuzhi-a089-o2",
+          "text": "盼望",
+          "explanation": "“盼望”与本句语境不符。举。"
+        },
+        {
+          "id": "cuzhi-a089-o3",
+          "text": "突出",
+          "explanation": "“突出”与本句语境不符。举。"
+        },
+        {
+          "id": "cuzhi-a089-o4",
+          "text": "翻转",
+          "explanation": "“翻转”与本句语境不符。举。"
+        },
+        {
+          "id": "cuzhi-a089-o1",
+          "text": "举",
+          "explanation": "举。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a089-o1",
+      "explanation": "举。",
+      "definition": "举。",
+      "sourceNoteTerm": "翘然矜鸣",
+      "sourceNoteDefinition": "鼓起翅膀得意地叫。翘，举。矜，得意、骄傲。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "u",
+      "sourceHash": "0cde8202b1693042ee16644c7c642e27a31ba6f323c302a4ac6addcf0abbeed0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q090",
+      "revision": 1,
+      "annotationId": "cuzhi-a090",
+      "noteId": "cuzhi-p121-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "虫翘然矜鸣，似报主知。",
+      "target": {
+        "text": "矜",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "cuzhi-a090-o3",
+          "text": "谨慎拘束",
+          "explanation": "“谨慎拘束”与本句语境不符。得意、骄傲。"
+        },
+        {
+          "id": "cuzhi-a090-o4",
+          "text": "注重庄严",
+          "explanation": "“注重庄严”与本句语境不符。得意、骄傲。"
+        },
+        {
+          "id": "cuzhi-a090-o1",
+          "text": "自夸得意",
+          "explanation": "得意、骄傲。"
+        },
+        {
+          "id": "cuzhi-a090-o2",
+          "text": "同情怜悯",
+          "explanation": "“同情怜悯”与本句语境不符。得意、骄傲。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a090-o1",
+      "explanation": "得意、骄傲。",
+      "definition": "得意、骄傲。",
+      "sourceNoteTerm": "翘然矜鸣",
+      "sourceNoteDefinition": "鼓起翅膀得意地叫。翘，举。矜，得意、骄傲。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "u",
+      "sourceHash": "6527c19b954fc424a57eb4a7d9cde87885f61b732d5625de08943101eb48b7d3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q091",
+      "revision": 1,
+      "annotationId": "cuzhi-a091",
+      "noteId": "cuzhi-p121-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "方共瞻玩，一鸡瞥来，径进以啄。",
+      "target": {
+        "text": "瞥",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "cuzhi-a091-o4",
+          "text": "隐约",
+          "explanation": "“隐约”与本句语境不符。突然、倏然。"
+        },
+        {
+          "id": "cuzhi-a091-o1",
+          "text": "突然、倏然",
+          "explanation": "突然、倏然。"
+        },
+        {
+          "id": "cuzhi-a091-o2",
+          "text": "看一眼",
+          "explanation": "“看一眼”与本句语境不符。突然、倏然。"
+        },
+        {
+          "id": "cuzhi-a091-o3",
+          "text": "缓慢",
+          "explanation": "“缓慢”与本句语境不符。突然、倏然。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a091-o1",
+      "explanation": "突然、倏然。",
+      "definition": "突然、倏然。",
+      "sourceNoteTerm": "瞥来",
+      "sourceNoteDefinition": "突然而来。瞥，突然、倏然。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "v",
+      "sourceHash": "11b8f1d60283734645f32df8c02d6e3baea23e14d156f81cf8457996e167843a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q092",
+      "revision": 1,
+      "annotationId": "cuzhi-a092",
+      "noteId": "cuzhi-p122-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "啄不中，虫跃去尺有咫。",
+      "target": {
+        "text": "咫",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "cuzhi-a092-o1",
+          "text": "八寸",
+          "explanation": "八寸。"
+        },
+        {
+          "id": "cuzhi-a092-o2",
+          "text": "一尺",
+          "explanation": "“一尺”与本句语境不符。八寸。"
+        },
+        {
+          "id": "cuzhi-a092-o3",
+          "text": "五寸",
+          "explanation": "“五寸”与本句语境不符。八寸。"
+        },
+        {
+          "id": "cuzhi-a092-o4",
+          "text": "一丈",
+          "explanation": "“一丈”与本句语境不符。八寸。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a092-o1",
+      "explanation": "八寸。",
+      "definition": "八寸。",
+      "sourceNoteTerm": "尺有咫",
+      "sourceNoteDefinition": "一尺多。咫，八寸。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "a",
+      "sourceHash": "9aab283f61f838b23b8dda02438b6c0056b829c9c722091e56b1c8b3e0a14f54",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q093",
+      "revision": 1,
+      "annotationId": "cuzhi-a093",
+      "noteId": "cuzhi-p122-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "则虫集冠上，力叮不释。",
+      "target": {
+        "text": "集",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "cuzhi-a093-o2",
+          "text": "聚集",
+          "explanation": "“聚集”与本句语境不符。止。"
+        },
+        {
+          "id": "cuzhi-a093-o3",
+          "text": "收集",
+          "explanation": "“收集”与本句语境不符。止。"
+        },
+        {
+          "id": "cuzhi-a093-o4",
+          "text": "赶到",
+          "explanation": "“赶到”与本句语境不符。止。"
+        },
+        {
+          "id": "cuzhi-a093-o1",
+          "text": "止",
+          "explanation": "止。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a093-o1",
+      "explanation": "止。",
+      "definition": "止。",
+      "sourceNoteTerm": "虫集冠上",
+      "sourceNoteDefinition": "蟋蟀停落在鸡冠上。集，止。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "b",
+      "sourceHash": "bbc5f9f12850940a357af5ca7936da4267cba585793551f87046b36b61bb08b0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q094",
+      "revision": 1,
+      "annotationId": "cuzhi-a094",
+      "noteId": "cuzhi-p122-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "翼日进宰，宰见其小，怒诃成。",
+      "target": {
+        "text": "翼",
+        "start": 0,
+        "end": 1
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "cuzhi-a094-o3",
+          "text": "易",
+          "explanation": "“易”与本句语境不符。同“翌”。"
+        },
+        {
+          "id": "cuzhi-a094-o4",
+          "text": "役",
+          "explanation": "“役”与本句语境不符。同“翌”。"
+        },
+        {
+          "id": "cuzhi-a094-o1",
+          "text": "翌",
+          "explanation": "同“翌”。"
+        },
+        {
+          "id": "cuzhi-a094-o2",
+          "text": "益",
+          "explanation": "“益”与本句语境不符。同“翌”。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a094-o1",
+      "explanation": "同“翌”。",
+      "definition": "同“翌”。",
+      "sourceNoteTerm": "翼日",
+      "sourceNoteDefinition": "次日。翼，同“翌”。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "c",
+      "sourceHash": "5eec5fcb0ed52db9515f31ec1a6e8dc6a256e012c6973ff5e09cf4c3250ea388",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q095",
+      "revision": 1,
+      "annotationId": "cuzhi-a095",
+      "noteId": "cuzhi-p122-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "乃赏成，献诸抚军。",
+      "target": {
+        "text": "抚军",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "cuzhi-a095-o4",
+          "text": "县中小吏",
+          "explanation": "“县中小吏”与本句语境不符。即巡抚，总管一省民政和军政的高级官员。"
+        },
+        {
+          "id": "cuzhi-a095-o1",
+          "text": "巡抚",
+          "explanation": "即巡抚，总管一省民政和军政的高级官员。"
+        },
+        {
+          "id": "cuzhi-a095-o2",
+          "text": "知县",
+          "explanation": "“知县”与本句语境不符。即巡抚，总管一省民政和军政的高级官员。"
+        },
+        {
+          "id": "cuzhi-a095-o3",
+          "text": "学使",
+          "explanation": "“学使”与本句语境不符。即巡抚，总管一省民政和军政的高级官员。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a095-o1",
+      "explanation": "即巡抚，总管一省民政和军政的高级官员。",
+      "definition": "即巡抚，总管一省民政和军政的高级官员。",
+      "sourceNoteTerm": "抚军",
+      "sourceNoteDefinition": "即巡抚，总管一省民政和军政的高级官员。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "d",
+      "sourceHash": "911c406db00fc25b3565934337a389be52e42081cf1fbf64df80e4438b62cdb6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q096",
+      "revision": 1,
+      "annotationId": "cuzhi-a096",
+      "noteId": "cuzhi-p122-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "以金笼进上，细疏其能。",
+      "target": {
+        "text": "细疏",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "cuzhi-a096-o1",
+          "text": "在公文中逐条详述",
+          "explanation": "在公文上详细地分条陈述。"
+        },
+        {
+          "id": "cuzhi-a096-o2",
+          "text": "仔细疏通渠道",
+          "explanation": "“仔细疏通渠道”与本句语境不符。在公文上详细地分条陈述。"
+        },
+        {
+          "id": "cuzhi-a096-o3",
+          "text": "逐渐疏远某人",
+          "explanation": "“逐渐疏远某人”与本句语境不符。在公文上详细地分条陈述。"
+        },
+        {
+          "id": "cuzhi-a096-o4",
+          "text": "详细检查漏洞",
+          "explanation": "“详细检查漏洞”与本句语境不符。在公文上详细地分条陈述。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a096-o1",
+      "explanation": "在公文上详细地分条陈述。",
+      "definition": "在公文上详细地分条陈述。",
+      "sourceNoteTerm": "细疏",
+      "sourceNoteDefinition": "在公文上详细地分条陈述。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "e",
+      "sourceHash": "bd52546714dc9a5e872c6d401f47ff30a98339ccae7757565dae9f037a678969",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q097",
+      "revision": 1,
+      "annotationId": "cuzhi-a097",
+      "noteId": "cuzhi-p122-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "抚军不忘所自，无何，宰以卓异闻",
+      "target": {
+        "text": "所自",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "cuzhi-a097-o2",
+          "text": "自己",
+          "explanation": "“自己”与本句语境不符。由来，来源。"
+        },
+        {
+          "id": "cuzhi-a097-o3",
+          "text": "处所",
+          "explanation": "“处所”与本句语境不符。由来，来源。"
+        },
+        {
+          "id": "cuzhi-a097-o4",
+          "text": "缘故",
+          "explanation": "“缘故”与本句语境不符。由来，来源。"
+        },
+        {
+          "id": "cuzhi-a097-o1",
+          "text": "由来，来源",
+          "explanation": "由来，来源。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a097-o1",
+      "explanation": "由来，来源。",
+      "definition": "由来，来源。",
+      "sourceNoteTerm": "所自",
+      "sourceNoteDefinition": "由来，来源。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "f",
+      "sourceHash": "7b1e0c5b2850eeeccdef478a12f064339ba9235d78392eb66b58df9937071f06",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q098",
+      "revision": 1,
+      "annotationId": "cuzhi-a098",
+      "noteId": "cuzhi-p122-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "无何，宰以卓异闻，宰悦",
+      "target": {
+        "text": "卓异",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "cuzhi-a098-o3",
+          "text": "出身显贵",
+          "explanation": "“出身显贵”与本句语境不符。（才能）优异。这是考核官吏政绩的评语。"
+        },
+        {
+          "id": "cuzhi-a098-o4",
+          "text": "言辞怪异",
+          "explanation": "“言辞怪异”与本句语境不符。（才能）优异。这是考核官吏政绩的评语。"
+        },
+        {
+          "id": "cuzhi-a098-o1",
+          "text": "官员才能优异",
+          "explanation": "（才能）优异。这是考核官吏政绩的评语。"
+        },
+        {
+          "id": "cuzhi-a098-o2",
+          "text": "相貌奇特",
+          "explanation": "“相貌奇特”与本句语境不符。（才能）优异。这是考核官吏政绩的评语。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a098-o1",
+      "explanation": "（才能）优异。这是考核官吏政绩的评语。",
+      "definition": "（才能）优异。这是考核官吏政绩的评语。",
+      "sourceNoteTerm": "卓异",
+      "sourceNoteDefinition": "（才能）优异。这是考核官吏政绩的评语。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "g",
+      "sourceHash": "f3913559d2cdd34a5eba0d0366fc2cf8797a41c7793a2c3f28da3cccbe104970",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q099",
+      "revision": 1,
+      "annotationId": "cuzhi-a099",
+      "noteId": "cuzhi-p122-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "无何，宰以卓异闻，宰悦",
+      "target": {
+        "text": "闻",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "cuzhi-a099-o4",
+          "text": "名声",
+          "explanation": "“名声”与本句语境不符。上报。"
+        },
+        {
+          "id": "cuzhi-a099-o1",
+          "text": "上报",
+          "explanation": "上报。"
+        },
+        {
+          "id": "cuzhi-a099-o2",
+          "text": "听说",
+          "explanation": "“听说”与本句语境不符。上报。"
+        },
+        {
+          "id": "cuzhi-a099-o3",
+          "text": "闻到",
+          "explanation": "“闻到”与本句语境不符。上报。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a099-o1",
+      "explanation": "上报。",
+      "definition": "上报。",
+      "sourceNoteTerm": "闻",
+      "sourceNoteDefinition": "上报。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "h",
+      "sourceHash": "7ea4013fbafc621a3250f281eb03975cd98d1eef21de761db121731fa165b26d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q100",
+      "revision": 1,
+      "annotationId": "cuzhi-a100",
+      "noteId": "cuzhi-p122-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "又嘱学使俾入邑庠。",
+      "target": {
+        "text": "学使",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "cuzhi-a100-o1",
+          "text": "主管一省教育考试的官员",
+          "explanation": "即提学，负责一省学校事务，主持岁考、科考两试的官员。"
+        },
+        {
+          "id": "cuzhi-a100-o2",
+          "text": "管理赋税的官员",
+          "explanation": "“管理赋税的官员”与本句语境不符。即提学，负责一省学校事务，主持岁考、科考两试的官员。"
+        },
+        {
+          "id": "cuzhi-a100-o3",
+          "text": "奉命出使的使者",
+          "explanation": "“奉命出使的使者”与本句语境不符。即提学，负责一省学校事务，主持岁考、科考两试的官员。"
+        },
+        {
+          "id": "cuzhi-a100-o4",
+          "text": "主持乡里事务的小吏",
+          "explanation": "“主持乡里事务的小吏”与本句语境不符。即提学，负责一省学校事务，主持岁考、科考两试的官员。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a100-o1",
+      "explanation": "即提学，负责一省学校事务，主持岁考、科考两试的官员。",
+      "definition": "即提学，负责一省学校事务，主持岁考、科考两试的官员。",
+      "sourceNoteTerm": "学使",
+      "sourceNoteDefinition": "即提学，负责一省学校事务，主持岁考、科考两试的官员。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "i",
+      "sourceHash": "8b266a1c3643d4075d9915766596a244afacf3e2c15a069c788dbf02a92ccb30",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q101",
+      "revision": 1,
+      "annotationId": "cuzhi-a101",
+      "noteId": "cuzhi-p122-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "又嘱学使俾入邑庠。",
+      "target": {
+        "text": "俾",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "cuzhi-a101-o2",
+          "text": "帮助",
+          "explanation": "“帮助”与本句语境不符。使。"
+        },
+        {
+          "id": "cuzhi-a101-o3",
+          "text": "等待",
+          "explanation": "“等待”与本句语境不符。使。"
+        },
+        {
+          "id": "cuzhi-a101-o4",
+          "text": "请求",
+          "explanation": "“请求”与本句语境不符。使。"
+        },
+        {
+          "id": "cuzhi-a101-o1",
+          "text": "使",
+          "explanation": "使。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a101-o1",
+      "explanation": "使。",
+      "definition": "使。",
+      "sourceNoteTerm": "俾入邑庠",
+      "sourceNoteDefinition": "使（他）进入县学，即取中秀才。俾，使。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "j",
+      "sourceHash": "30db678bd5cb7042d48c6defe454fb68aa1a50bd0f317ed238dc1f2c829c0fb2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q102",
+      "revision": 1,
+      "annotationId": "cuzhi-a102",
+      "noteId": "cuzhi-p122-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "抚军亦厚赉成。",
+      "target": {
+        "text": "赉",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "cuzhi-a102-o3",
+          "text": "购买",
+          "explanation": "“购买”与本句语境不符。赠送，赏赐。"
+        },
+        {
+          "id": "cuzhi-a102-o4",
+          "text": "赔偿",
+          "explanation": "“赔偿”与本句语境不符。赠送，赏赐。"
+        },
+        {
+          "id": "cuzhi-a102-o1",
+          "text": "赠送，赏赐",
+          "explanation": "赠送，赏赐。"
+        },
+        {
+          "id": "cuzhi-a102-o2",
+          "text": "收取",
+          "explanation": "“收取”与本句语境不符。赠送，赏赐。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a102-o1",
+      "explanation": "赠送，赏赐。",
+      "definition": "赠送，赏赐。",
+      "sourceNoteTerm": "赉",
+      "sourceNoteDefinition": "赠送，赏赐。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "k",
+      "sourceHash": "8658ebcbf314811ec70fd61f79d4ec6befe06d5a721b8e8d62a69dd92b50a217",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q103",
+      "revision": 1,
+      "annotationId": "cuzhi-a103",
+      "noteId": "cuzhi-p122-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "不数岁，田百顷，楼阁万椽",
+      "target": {
+        "text": "百顷",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "cuzhi-a103-o4",
+          "text": "形容水域辽阔",
+          "explanation": "“形容水域辽阔”与本句语境不符。和下文的“万椽”“各千计”等，都极言其多。"
+        },
+        {
+          "id": "cuzhi-a103-o1",
+          "text": "极言田地之多",
+          "explanation": "和下文的“万椽”“各千计”等，都极言其多。"
+        },
+        {
+          "id": "cuzhi-a103-o2",
+          "text": "恰好一百顷",
+          "explanation": "“恰好一百顷”与本句语境不符。和下文的“万椽”“各千计”等，都极言其多。"
+        },
+        {
+          "id": "cuzhi-a103-o3",
+          "text": "形容时间很短",
+          "explanation": "“形容时间很短”与本句语境不符。和下文的“万椽”“各千计”等，都极言其多。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a103-o1",
+      "explanation": "和下文的“万椽”“各千计”等，都极言其多。",
+      "definition": "和下文的“万椽”“各千计”等，都极言其多。",
+      "sourceNoteTerm": "百顷",
+      "sourceNoteDefinition": "和下文的“万椽”“各千计”等，都极言其多。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "l",
+      "sourceHash": "82272abf676382fa0248df606204391d8ff755eeb20667ff33044aa6b0229df4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q104",
+      "revision": 1,
+      "annotationId": "cuzhi-a104",
+      "noteId": "cuzhi-p122-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "楼阁万椽，牛羊蹄躈各千计",
+      "target": {
+        "text": "蹄躈",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "cuzhi-a104-o1",
+          "text": "以四蹄加一窍为五计算牲畜",
+          "explanation": "也作“蹄噭”，蹄为脚，躈为肛门，噭为口，计算牲畜数量时，以四蹄加一窍（肛门或口）为五，算一头牲畜。"
+        },
+        {
+          "id": "cuzhi-a104-o2",
+          "text": "以一只蹄算一头牲畜",
+          "explanation": "“以一只蹄算一头牲畜”与本句语境不符。也作“蹄噭”，蹄为脚，躈为肛门，噭为口，计算牲畜数量时，以四蹄加一窍（肛门或口）为五，算一头牲畜。"
+        },
+        {
+          "id": "cuzhi-a104-o3",
+          "text": "以蹄印大小判断牲畜年龄",
+          "explanation": "“以蹄印大小判断牲畜年龄”与本句语境不符。也作“蹄噭”，蹄为脚，躈为肛门，噭为口，计算牲畜数量时，以四蹄加一窍（肛门或口）为五，算一头牲畜。"
+        },
+        {
+          "id": "cuzhi-a104-o4",
+          "text": "以叫声次数计算牲畜数量",
+          "explanation": "“以叫声次数计算牲畜数量”与本句语境不符。也作“蹄噭”，蹄为脚，躈为肛门，噭为口，计算牲畜数量时，以四蹄加一窍（肛门或口）为五，算一头牲畜。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a104-o1",
+      "explanation": "也作“蹄噭”，蹄为脚，躈为肛门，噭为口，计算牲畜数量时，以四蹄加一窍（肛门或口）为五，算一头牲畜。",
+      "definition": "也作“蹄噭”，蹄为脚，躈为肛门，噭为口，计算牲畜数量时，以四蹄加一窍（肛门或口）为五，算一头牲畜。",
+      "sourceNoteTerm": "蹄躈",
+      "sourceNoteDefinition": "也作“蹄噭”，蹄为脚，躈为肛门，噭为口，计算牲畜数量时，以四蹄加一窍（肛门或口）为五，算一头牲畜。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "m",
+      "sourceHash": "1fa23b79a8ebcda2c8245cd20811ec71c40b5759713e4e8e5df1a7390873fffa",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q105",
+      "revision": 1,
+      "annotationId": "cuzhi-a105",
+      "noteId": "cuzhi-p122-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "一出门，裘马过世家焉。",
+      "target": {
+        "text": "裘马过世家",
+        "start": 4,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "cuzhi-a105-o2",
+          "text": "穿皮衣骑马拜访世交",
+          "explanation": "“穿皮衣骑马拜访世交”与本句语境不符。穿的皮衣和驾车的马都超过世代做官的人家。"
+        },
+        {
+          "id": "cuzhi-a105-o3",
+          "text": "车马经过官宦人家门前",
+          "explanation": "“车马经过官宦人家门前”与本句语境不符。穿的皮衣和驾车的马都超过世代做官的人家。"
+        },
+        {
+          "id": "cuzhi-a105-o4",
+          "text": "皮衣车马都是祖辈传下",
+          "explanation": "“皮衣车马都是祖辈传下”与本句语境不符。穿的皮衣和驾车的马都超过世代做官的人家。"
+        },
+        {
+          "id": "cuzhi-a105-o1",
+          "text": "皮衣和车马超过世代做官的人家",
+          "explanation": "穿的皮衣和驾车的马都超过世代做官的人家。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a105-o1",
+      "explanation": "穿的皮衣和驾车的马都超过世代做官的人家。",
+      "definition": "穿的皮衣和驾车的马都超过世代做官的人家。",
+      "sourceNoteTerm": "裘马过世家",
+      "sourceNoteDefinition": "穿的皮衣和驾车的马都超过世代做官的人家。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "n",
+      "sourceHash": "1697e1581018f03c36901beb7ad63a9c316e0d6669161ffaf2a507c2f917745d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q106",
+      "revision": 1,
+      "annotationId": "cuzhi-a106",
+      "noteId": "cuzhi-p122-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "异史氏曰：“天子偶用一物",
+      "target": {
+        "text": "异史氏",
+        "start": 0,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "cuzhi-a106-o3",
+          "text": "故事中的县令",
+          "explanation": "“故事中的县令”与本句语境不符。作者自称。"
+        },
+        {
+          "id": "cuzhi-a106-o4",
+          "text": "成名的别号",
+          "explanation": "“成名的别号”与本句语境不符。作者自称。"
+        },
+        {
+          "id": "cuzhi-a106-o1",
+          "text": "作者自称",
+          "explanation": "作者自称。"
+        },
+        {
+          "id": "cuzhi-a106-o2",
+          "text": "地方史官",
+          "explanation": "“地方史官”与本句语境不符。作者自称。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a106-o1",
+      "explanation": "作者自称。",
+      "definition": "作者自称。",
+      "sourceNoteTerm": "异史氏",
+      "sourceNoteDefinition": "作者自称。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "o",
+      "sourceHash": "c7fa8389e4d11b0e4c247e8fe6efd59e75c795edf2bc0375c039ec18134908aa",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q107",
+      "revision": 1,
+      "annotationId": "cuzhi-a107",
+      "noteId": "cuzhi-p122-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "民日贴妇卖儿，更无休止。",
+      "target": {
+        "text": "贴",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "cuzhi-a107-o4",
+          "text": "靠近",
+          "explanation": "“靠近”与本句语境不符。抵押。"
+        },
+        {
+          "id": "cuzhi-a107-o1",
+          "text": "抵押",
+          "explanation": "抵押。"
+        },
+        {
+          "id": "cuzhi-a107-o2",
+          "text": "补贴",
+          "explanation": "“补贴”与本句语境不符。抵押。"
+        },
+        {
+          "id": "cuzhi-a107-o3",
+          "text": "粘贴",
+          "explanation": "“粘贴”与本句语境不符。抵押。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a107-o1",
+      "explanation": "抵押。",
+      "definition": "抵押。",
+      "sourceNoteTerm": "贴妇",
+      "sourceNoteDefinition": "以妻子作为抵押品去借钱。贴，抵押。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "p",
+      "sourceHash": "a7807f391e0ba307e2ef7966313cd00448bb01eff05d65c07be53d9e7dcefe80",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q108",
+      "revision": 1,
+      "annotationId": "cuzhi-a108",
+      "noteId": "cuzhi-p122-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "独是成氏子以蠹贫，以促织富",
+      "target": {
+        "text": "独是",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "cuzhi-a108-o1",
+          "text": "唯独这个",
+          "explanation": "唯独这个。"
+        },
+        {
+          "id": "cuzhi-a108-o2",
+          "text": "只有正确",
+          "explanation": "“只有正确”与本句语境不符。唯独这个。"
+        },
+        {
+          "id": "cuzhi-a108-o3",
+          "text": "独自前往",
+          "explanation": "“独自前往”与本句语境不符。唯独这个。"
+        },
+        {
+          "id": "cuzhi-a108-o4",
+          "text": "只是认为",
+          "explanation": "“只是认为”与本句语境不符。唯独这个。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a108-o1",
+      "explanation": "唯独这个。",
+      "definition": "唯独这个。",
+      "sourceNoteTerm": "独是",
+      "sourceNoteDefinition": "唯独这个。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "q",
+      "sourceHash": "2090c5edcc4536f2eca9e2b278f245b55d5e46f97ccfff0a091e8cd79c4749ae",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q109",
+      "revision": 1,
+      "annotationId": "cuzhi-a109",
+      "noteId": "cuzhi-p122-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "独是成氏子以蠹贫，以促织富",
+      "target": {
+        "text": "蠹",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "cuzhi-a109-o2",
+          "text": "蛀坏箱子的虫",
+          "explanation": "“蛀坏箱子的虫”与本句语境不符。蛀虫，这里比喻胥吏。"
+        },
+        {
+          "id": "cuzhi-a109-o3",
+          "text": "比喻凶恶的斗鸡",
+          "explanation": "“比喻凶恶的斗鸡”与本句语境不符。蛀虫，这里比喻胥吏。"
+        },
+        {
+          "id": "cuzhi-a109-o4",
+          "text": "捕食蟋蟀的虫",
+          "explanation": "“捕食蟋蟀的虫”与本句语境不符。蛀虫，这里比喻胥吏。"
+        },
+        {
+          "id": "cuzhi-a109-o1",
+          "text": "比喻胥吏的蛀虫",
+          "explanation": "蛀虫，这里比喻胥吏。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a109-o1",
+      "explanation": "蛀虫，这里比喻胥吏。",
+      "definition": "蛀虫，这里比喻胥吏。",
+      "sourceNoteTerm": "以蠹贫",
+      "sourceNoteDefinition": "因胥吏侵害而贫穷。蠹，蛀虫，这里比喻胥吏。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "r",
+      "sourceHash": "bda514ad56145321908ee834c5ffb764ae87c18cc2ffdfe9f3e677561079ad0a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q110",
+      "revision": 1,
+      "annotationId": "cuzhi-a110",
+      "noteId": "cuzhi-p122-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "独是成氏子以蠹贫，以促织富，裘马扬扬。",
+      "target": {
+        "text": "扬扬",
+        "start": 16,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "cuzhi-a110-o3",
+          "text": "声音洪亮",
+          "explanation": "“声音洪亮”与本句语境不符。得意的样子。"
+        },
+        {
+          "id": "cuzhi-a110-o4",
+          "text": "惊慌的样子",
+          "explanation": "“惊慌的样子”与本句语境不符。得意的样子。"
+        },
+        {
+          "id": "cuzhi-a110-o1",
+          "text": "得意的样子",
+          "explanation": "得意的样子。"
+        },
+        {
+          "id": "cuzhi-a110-o2",
+          "text": "忙碌的样子",
+          "explanation": "“忙碌的样子”与本句语境不符。得意的样子。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a110-o1",
+      "explanation": "得意的样子。",
+      "definition": "得意的样子。",
+      "sourceNoteTerm": "扬扬",
+      "sourceNoteDefinition": "得意的样子。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "s",
+      "sourceHash": "6e031b74f95abc84ff28167c8df5c117231bc51ee8186f356438c58a0f130666",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q111",
+      "revision": 1,
+      "annotationId": "cuzhi-a111",
+      "noteId": "cuzhi-p122-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "当其为里正、受扑责时",
+      "target": {
+        "text": "扑责",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "cuzhi-a111-o4",
+          "text": "关押审讯",
+          "explanation": "“关押审讯”与本句语境不符。杖击的责罚。"
+        },
+        {
+          "id": "cuzhi-a111-o1",
+          "text": "杖击的责罚",
+          "explanation": "杖击的责罚。"
+        },
+        {
+          "id": "cuzhi-a111-o2",
+          "text": "当面训诫",
+          "explanation": "“当面训诫”与本句语境不符。杖击的责罚。"
+        },
+        {
+          "id": "cuzhi-a111-o3",
+          "text": "追讨财物",
+          "explanation": "“追讨财物”与本句语境不符。杖击的责罚。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a111-o1",
+      "explanation": "杖击的责罚。",
+      "definition": "杖击的责罚。",
+      "sourceNoteTerm": "扑责",
+      "sourceNoteDefinition": "杖击的责罚。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "t",
+      "sourceHash": "6f713699b008a6c79cb9380fbd492bc9c9631170f7b1ee35aeae0b1a11664b2d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "cuzhi-q112",
+      "revision": 1,
+      "annotationId": "cuzhi-a112",
+      "noteId": "cuzhi-p122-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "cuzhi",
+      "title": "促织",
+      "sentence": "遂使抚臣、令尹，并受促织恩荫。",
+      "target": {
+        "text": "恩荫",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "cuzhi-a112-o1",
+          "text": "恩惠荫庇",
+          "explanation": "恩惠荫庇。"
+        },
+        {
+          "id": "cuzhi-a112-o2",
+          "text": "恩赐官职",
+          "explanation": "“恩赐官职”与本句语境不符。恩惠荫庇。"
+        },
+        {
+          "id": "cuzhi-a112-o3",
+          "text": "树木遮阴",
+          "explanation": "“树木遮阴”与本句语境不符。恩惠荫庇。"
+        },
+        {
+          "id": "cuzhi-a112-o4",
+          "text": "家族产业",
+          "explanation": "“家族产业”与本句语境不符。恩惠荫庇。"
+        }
+      ],
+      "correctOptionId": "cuzhi-a112-o1",
+      "explanation": "恩惠荫庇。",
+      "definition": "恩惠荫庇。",
+      "sourceNoteTerm": "恩荫",
+      "sourceNoteDefinition": "恩惠荫庇。",
+      "textbookPage": 122,
+      "sourceNoteLabel": "v",
+      "sourceHash": "d45ff6a85fa7b432ca7517991bf5ecc80f338f6db6f04f335c6d8ccba80b7def",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第122页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

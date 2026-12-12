@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "id": "deng-kuaige",
+  "version": 3,
+  "bookId": "selective-lower",
+  "book": "选必下",
+  "title": "登快阁",
+  "questions": [
+    {
+      "id": "deng-kuaige-q001",
+      "revision": 1,
+      "annotationId": "deng-kuaige-a001",
+      "noteId": "deng-kuaige-p117-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "deng-kuaige",
+      "title": "登快阁",
+      "sentence": "痴儿了却公家事，快阁东西倚晚晴。",
+      "target": {
+        "text": "痴儿",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "deng-kuaige-a001-o2",
+          "text": "家中的孩子",
+          "explanation": "“家中的孩子”与本句语境不符。痴人、呆子，这里是诗人自指。"
+        },
+        {
+          "id": "deng-kuaige-a001-o3",
+          "text": "年幼的书童",
+          "explanation": "“年幼的书童”与本句语境不符。痴人、呆子，这里是诗人自指。"
+        },
+        {
+          "id": "deng-kuaige-a001-o4",
+          "text": "同游的友人",
+          "explanation": "“同游的友人”与本句语境不符。痴人、呆子，这里是诗人自指。"
+        },
+        {
+          "id": "deng-kuaige-a001-o1",
+          "text": "诗人自指",
+          "explanation": "痴人、呆子，这里是诗人自指。"
+        }
+      ],
+      "correctOptionId": "deng-kuaige-a001-o1",
+      "explanation": "痴人、呆子，这里是诗人自指。",
+      "definition": "痴人、呆子，这里是诗人自指。",
+      "sourceNoteTerm": "痴儿了却公家事",
+      "sourceNoteDefinition": "意思是自己办完了公事。《晋书·傅咸传》载，杨济与傅咸书云：“生子痴，了官事。官事未易了，了事正作痴，复为快耳。”此句借用其意，自嘲“痴儿”忙于公事。痴儿，痴人、呆子，这里是诗人自指。",
+      "textbookPage": 117,
+      "sourceNoteLabel": "b",
+      "sourceHash": "09dfcbfbd478fb2919bdc17ec7ca8894101fdbf9ef37e1a282b2d1957c95dfa7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第117页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "deng-kuaige-q002",
+      "revision": 1,
+      "annotationId": "deng-kuaige-a002",
+      "noteId": "deng-kuaige-p117-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "deng-kuaige",
+      "title": "登快阁",
+      "sentence": "痴儿了却公家事，快阁东西倚晚晴。",
+      "target": {
+        "text": "倚",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "deng-kuaige-a002-o3",
+          "text": "靠着友人搀扶",
+          "explanation": "“靠着友人搀扶”不符合此处语境。办完公事登阁，靠栏看晚晴景色。"
+        },
+        {
+          "id": "deng-kuaige-a002-o4",
+          "text": "独坐案前读书",
+          "explanation": "“独坐案前读书”不符合此处语境。办完公事登阁，靠栏看晚晴景色。"
+        },
+        {
+          "id": "deng-kuaige-a002-o1",
+          "text": "倚栏欣赏",
+          "explanation": "办完公事登阁，靠栏看晚晴景色。"
+        },
+        {
+          "id": "deng-kuaige-a002-o2",
+          "text": "依仗官势",
+          "explanation": "“依仗官势”不符合此处语境。办完公事登阁，靠栏看晚晴景色。"
+        }
+      ],
+      "correctOptionId": "deng-kuaige-a002-o1",
+      "explanation": "办完公事登阁，靠栏看晚晴景色。",
+      "definition": "这里指倚栏欣赏。",
+      "sourceNoteTerm": "倚",
+      "sourceNoteDefinition": "这里指倚栏欣赏。",
+      "textbookPage": 117,
+      "sourceNoteLabel": "c",
+      "sourceHash": "27eb8803308e20c7f6f45597f251159226f64a7a4f5dbaca11e91a679a3ebe0d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第117页（PDF第122页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "deng-kuaige-q003",
+      "revision": 1,
+      "annotationId": "deng-kuaige-a003",
+      "noteId": "deng-kuaige-p117-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "deng-kuaige",
+      "title": "登快阁",
+      "sentence": "朱弦已为佳人绝，青眼聊因美酒横。",
+      "target": {
+        "text": "朱弦",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "deng-kuaige-a003-o4",
+          "text": "长笛",
+          "explanation": "“长笛”不符合此处语境。“朱弦绝”用琴弦与知音的典故。"
+        },
+        {
+          "id": "deng-kuaige-a003-o1",
+          "text": "琴",
+          "explanation": "“朱弦绝”用琴弦与知音的典故。"
+        },
+        {
+          "id": "deng-kuaige-a003-o2",
+          "text": "红色乐谱",
+          "explanation": "“红色乐谱”不符合此处语境。“朱弦绝”用琴弦与知音的典故。"
+        },
+        {
+          "id": "deng-kuaige-a003-o3",
+          "text": "弓弦",
+          "explanation": "“弓弦”不符合此处语境。“朱弦绝”用琴弦与知音的典故。"
+        }
+      ],
+      "correctOptionId": "deng-kuaige-a003-o1",
+      "explanation": "“朱弦绝”用琴弦与知音的典故。",
+      "definition": "指琴。",
+      "sourceNoteTerm": "朱弦已为佳人绝",
+      "sourceNoteDefinition": "这是借“伯牙绝弦”的典故慨叹世无知己。朱弦，指琴。佳人，指知己。",
+      "textbookPage": 117,
+      "sourceNoteLabel": "d",
+      "sourceHash": "fc3ca7ecde3c3e4bc7a52358977cc52eac6c05b39f9113d4616a2509201a1d64",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第117页（PDF第122页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "deng-kuaige-q004",
+      "revision": 1,
+      "annotationId": "deng-kuaige-a004",
+      "noteId": "deng-kuaige-p117-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "deng-kuaige",
+      "title": "登快阁",
+      "sentence": "朱弦已为佳人绝，青眼聊因美酒横。",
+      "target": {
+        "text": "佳人",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "deng-kuaige-a004-o1",
+          "text": "知己",
+          "explanation": "“佳人”与为知音绝弦的典故相应。"
+        },
+        {
+          "id": "deng-kuaige-a004-o2",
+          "text": "貌美的女子",
+          "explanation": "“貌美的女子”不符合此处语境。“佳人”与为知音绝弦的典故相应。"
+        },
+        {
+          "id": "deng-kuaige-a004-o3",
+          "text": "成年男子",
+          "explanation": "“成年男子”不符合此处语境。“佳人”与为知音绝弦的典故相应。"
+        },
+        {
+          "id": "deng-kuaige-a004-o4",
+          "text": "邻家客人",
+          "explanation": "“邻家客人”不符合此处语境。“佳人”与为知音绝弦的典故相应。"
+        }
+      ],
+      "correctOptionId": "deng-kuaige-a004-o1",
+      "explanation": "“佳人”与为知音绝弦的典故相应。",
+      "definition": "指知己。",
+      "sourceNoteTerm": "朱弦已为佳人绝",
+      "sourceNoteDefinition": "这是借“伯牙绝弦”的典故慨叹世无知己。朱弦，指琴。佳人，指知己。",
+      "textbookPage": 117,
+      "sourceNoteLabel": "d",
+      "sourceHash": "2fd6429e995f085c5774f8970eeb89074041dc9bff530a0ec957702ea76a8e1a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第117页（PDF第122页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "deng-kuaige-q005",
+      "revision": 1,
+      "annotationId": "deng-kuaige-a005",
+      "noteId": "deng-kuaige-p117-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "deng-kuaige",
+      "title": "登快阁",
+      "sentence": "朱弦已为佳人绝，青眼聊因美酒横。",
+      "target": {
+        "text": "横",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "deng-kuaige-a005-o2",
+          "text": "横跨",
+          "explanation": "“横跨”与本句语境不符。睨视、斜着眼看。"
+        },
+        {
+          "id": "deng-kuaige-a005-o3",
+          "text": "横放",
+          "explanation": "“横放”与本句语境不符。睨视、斜着眼看。"
+        },
+        {
+          "id": "deng-kuaige-a005-o4",
+          "text": "纵横",
+          "explanation": "“纵横”与本句语境不符。睨视、斜着眼看。"
+        },
+        {
+          "id": "deng-kuaige-a005-o1",
+          "text": "斜着眼看",
+          "explanation": "睨视、斜着眼看。"
+        }
+      ],
+      "correctOptionId": "deng-kuaige-a005-o1",
+      "explanation": "睨视、斜着眼看。",
+      "definition": "睨视、斜着眼看。",
+      "sourceNoteTerm": "青眼聊因美酒横",
+      "sourceNoteDefinition": "这是说唯有美酒值得加以青眼。《晋书·阮籍传》载，阮籍善为青白眼，用白眼看世俗礼法之士，用青眼看他喜欢的人。横，睨视、斜着眼看。",
+      "textbookPage": 117,
+      "sourceNoteLabel": "e",
+      "sourceHash": "e92807e54e1daec7aca0eb0a586dc59dd87181e7cb335586221057e65b8a637c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第117页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "deng-kuaige-q006",
+      "revision": 1,
+      "annotationId": "deng-kuaige-a006",
+      "noteId": "deng-kuaige-p117-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "deng-kuaige",
+      "title": "登快阁",
+      "sentence": "万里归船弄长笛，此心吾与白鸥盟。",
+      "target": {
+        "text": "盟",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "deng-kuaige-a006-o3",
+          "text": "会集",
+          "explanation": "“会集”与本句语境不符。订盟、盟誓。"
+        },
+        {
+          "id": "deng-kuaige-a006-o4",
+          "text": "证明",
+          "explanation": "“证明”与本句语境不符。订盟、盟誓。"
+        },
+        {
+          "id": "deng-kuaige-a006-o1",
+          "text": "订盟、盟誓",
+          "explanation": "订盟、盟誓。"
+        },
+        {
+          "id": "deng-kuaige-a006-o2",
+          "text": "盟友",
+          "explanation": "“盟友”与本句语境不符。订盟、盟誓。"
+        }
+      ],
+      "correctOptionId": "deng-kuaige-a006-o1",
+      "explanation": "订盟、盟誓。",
+      "definition": "订盟、盟誓。",
+      "sourceNoteTerm": "与白鸥盟",
+      "sourceNoteDefinition": "这是说与白鸥订盟，表示自己决意归隐江湖，而不存世俗机心。盟，订盟、盟誓。《列子·黄帝》载，海边有一人常和鸥鸟玩耍，其父让他把鸥鸟捉来与自己玩。第二天此人来到海边，鸥鸟在空中飞舞而不落下。后人常用与鸥订盟表示归隐之志已决，再无俗念牵挂。",
+      "textbookPage": 117,
+      "sourceNoteLabel": "f",
+      "sourceHash": "dd7f30ea8bf2df00f1e61564ceadfe0439fe66de3e0cb65a2b35cc8eb47fe7fc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第117页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3243 @@
+{
+  "schemaVersion": 1,
+  "id": "guo-tuotuo",
+  "version": 3,
+  "bookId": "selective-lower",
+  "book": "选必下",
+  "title": "种树郭橐驼传",
+  "questions": [
+    {
+      "id": "guo-tuotuo-q001",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a001",
+      "noteId": "guo-tuotuo-p83-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "郭橐驼，不知始何名。病偻，隆然伏行，有类橐驼者，故乡人号之“驼”。",
+      "target": {
+        "text": "病偻",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a001-o2",
+          "text": "患腿脚麻痹的病",
+          "explanation": "“患腿脚麻痹的病”不符合此处语境。后文“隆然伏行”具体描写驼背。"
+        },
+        {
+          "id": "guo-tuotuo-a001-o3",
+          "text": "患眼睛模糊的病",
+          "explanation": "“患眼睛模糊的病”不符合此处语境。后文“隆然伏行”具体描写驼背。"
+        },
+        {
+          "id": "guo-tuotuo-a001-o4",
+          "text": "患风寒发热的病",
+          "explanation": "“患风寒发热的病”不符合此处语境。后文“隆然伏行”具体描写驼背。"
+        },
+        {
+          "id": "guo-tuotuo-a001-o1",
+          "text": "患脊背弯曲的病",
+          "explanation": "后文“隆然伏行”具体描写驼背。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a001-o1",
+      "explanation": "后文“隆然伏行”具体描写驼背。",
+      "definition": "患了脊背弯曲的病。",
+      "sourceNoteTerm": "病偻",
+      "sourceNoteDefinition": "患了脊背弯曲的病。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "b",
+      "sourceHash": "355bed2f97b0ddebd5ba18eac532dd3db9ff5d69e8d0ff29182569a961070f71",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页（PDF第88页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q002",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a002",
+      "noteId": "guo-tuotuo-p83-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "郭橐驼，不知始何名。病偻，隆然伏行，有类橐驼者，故乡人号之“驼”。",
+      "target": {
+        "text": "隆然",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a002-o3",
+          "text": "身材高大",
+          "explanation": "“身材高大”与本句语境不符。脊背高起的样子。"
+        },
+        {
+          "id": "guo-tuotuo-a002-o4",
+          "text": "地势隆起",
+          "explanation": "“地势隆起”与本句语境不符。脊背高起的样子。"
+        },
+        {
+          "id": "guo-tuotuo-a002-o1",
+          "text": "脊背高起的样子",
+          "explanation": "脊背高起的样子。"
+        },
+        {
+          "id": "guo-tuotuo-a002-o2",
+          "text": "声音洪亮",
+          "explanation": "“声音洪亮”与本句语境不符。脊背高起的样子。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a002-o1",
+      "explanation": "脊背高起的样子。",
+      "definition": "脊背高起的样子。",
+      "sourceNoteTerm": "隆然",
+      "sourceNoteDefinition": "脊背高起的样子。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "c",
+      "sourceHash": "15ea623e345132b6bc17fb36f9ea34973b0c5f7452523f6e813fb427a43f3417",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q003",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a003",
+      "noteId": "guo-tuotuo-p83-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "郭橐驼，不知始何名。病偻，隆然伏行，有类橐驼者，故乡人号之“驼”。",
+      "target": {
+        "text": "伏行",
+        "start": 15,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a003-o4",
+          "text": "跪着不动",
+          "explanation": "“跪着不动”不符合此处语境。他脊背弯曲，走路时向前弯腰。"
+        },
+        {
+          "id": "guo-tuotuo-a003-o1",
+          "text": "弯着腰走",
+          "explanation": "他脊背弯曲，走路时向前弯腰。"
+        },
+        {
+          "id": "guo-tuotuo-a003-o2",
+          "text": "趴在地上爬",
+          "explanation": "“趴在地上爬”不符合此处语境。他脊背弯曲，走路时向前弯腰。"
+        },
+        {
+          "id": "guo-tuotuo-a003-o3",
+          "text": "仰起脖子走",
+          "explanation": "“仰起脖子走”不符合此处语境。他脊背弯曲，走路时向前弯腰。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a003-o1",
+      "explanation": "他脊背弯曲，走路时向前弯腰。",
+      "definition": "弯着腰走。",
+      "sourceNoteTerm": "伏行",
+      "sourceNoteDefinition": "弯着腰走。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "d",
+      "sourceHash": "f57207c7c979605dd9b2439a37c88fb7bb0846e5e2a245179afa3f0ff48e521c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页（PDF第88页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q004",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a004",
+      "noteId": "guo-tuotuo-p83-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "名我固当。",
+      "target": {
+        "text": "名我固当",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a004-o1",
+          "text": "用这个名字称呼我确实恰当",
+          "explanation": "用这个名字称呼我确实很恰当。"
+        },
+        {
+          "id": "guo-tuotuo-a004-o2",
+          "text": "我的名声原本就很响亮",
+          "explanation": "“我的名声原本就很响亮”与本句语境不符。用这个名字称呼我确实很恰当。"
+        },
+        {
+          "id": "guo-tuotuo-a004-o3",
+          "text": "我本来就应当出名",
+          "explanation": "“我本来就应当出名”与本句语境不符。用这个名字称呼我确实很恰当。"
+        },
+        {
+          "id": "guo-tuotuo-a004-o4",
+          "text": "替我取名是理所当然",
+          "explanation": "“替我取名是理所当然”与本句语境不符。用这个名字称呼我确实很恰当。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a004-o1",
+      "explanation": "用这个名字称呼我确实很恰当。",
+      "definition": "用这个名字称呼我确实很恰当。",
+      "sourceNoteTerm": "名我固当",
+      "sourceNoteDefinition": "用这个名字称呼我确实很恰当。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "e",
+      "sourceHash": "b2d859318438209ab85ba097dffc40f594654998612c0460dfd52c7d79c95e75",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q005",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a005",
+      "noteId": "guo-tuotuo-p83-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "驼业种树，凡长安豪富人为观游及卖果者，皆争迎取养。",
+      "target": {
+        "text": "业",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a005-o2",
+          "text": "学习一项新技艺",
+          "explanation": "“学习一项新技艺”不符合此处语境。“业种树”表明郭橐驼把种树当职业。"
+        },
+        {
+          "id": "guo-tuotuo-a005-o3",
+          "text": "继承祖业",
+          "explanation": "“继承祖业”不符合此处语境。“业种树”表明郭橐驼把种树当职业。"
+        },
+        {
+          "id": "guo-tuotuo-a005-o4",
+          "text": "为别人督办事情",
+          "explanation": "“为别人督办事情”不符合此处语境。“业种树”表明郭橐驼把种树当职业。"
+        },
+        {
+          "id": "guo-tuotuo-a005-o1",
+          "text": "以……为业",
+          "explanation": "“业种树”表明郭橐驼把种树当职业。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a005-o1",
+      "explanation": "“业种树”表明郭橐驼把种树当职业。",
+      "definition": "以……为业。",
+      "sourceNoteTerm": "业种树",
+      "sourceNoteDefinition": "以种树为业。业，以……为业。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "f",
+      "sourceHash": "51a4ae52b9964780dcf0099c66576f7a724e65bd446ae59a0b1d2bbab96d9490",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页（PDF第88页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q006",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a006",
+      "noteId": "guo-tuotuo-p83-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "驼业种树，凡长安豪富人为观游及卖果者，皆争迎取养。",
+      "target": {
+        "text": "观游",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a006-o3",
+          "text": "四处考察",
+          "explanation": "“四处考察”与本句语境不符。观赏游览。"
+        },
+        {
+          "id": "guo-tuotuo-a006-o4",
+          "text": "接待游客",
+          "explanation": "“接待游客”与本句语境不符。观赏游览。"
+        },
+        {
+          "id": "guo-tuotuo-a006-o1",
+          "text": "观赏游览",
+          "explanation": "观赏游览。"
+        },
+        {
+          "id": "guo-tuotuo-a006-o2",
+          "text": "观察树木",
+          "explanation": "“观察树木”与本句语境不符。观赏游览。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a006-o1",
+      "explanation": "观赏游览。",
+      "definition": "观赏游览。",
+      "sourceNoteTerm": "观游",
+      "sourceNoteDefinition": "观赏游览。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "g",
+      "sourceHash": "b835f9b4ddc56759a91939b36b5c9b6d6da03d08e4353a36e137c1e19b6d4efc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q007",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a007",
+      "noteId": "guo-tuotuo-p83-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "驼业种树，凡长安豪富人为观游及卖果者，皆争迎取养。",
+      "target": {
+        "text": "卖果",
+        "start": 15,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a007-o4",
+          "text": "售卖树苗",
+          "explanation": "“售卖树苗”与本句语境不符。指种树卖果。"
+        },
+        {
+          "id": "guo-tuotuo-a007-o1",
+          "text": "指种树卖果",
+          "explanation": "指种树卖果。"
+        },
+        {
+          "id": "guo-tuotuo-a007-o2",
+          "text": "贩运水果",
+          "explanation": "“贩运水果”与本句语境不符。指种树卖果。"
+        },
+        {
+          "id": "guo-tuotuo-a007-o3",
+          "text": "替人摘果",
+          "explanation": "“替人摘果”与本句语境不符。指种树卖果。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a007-o1",
+      "explanation": "指种树卖果。",
+      "definition": "指种树卖果。",
+      "sourceNoteTerm": "卖果",
+      "sourceNoteDefinition": "指种树卖果。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "h",
+      "sourceHash": "b567824caabb78c35b824dfe23e1d1579ee9d804f1dcd27255322a73e6f6c490",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q008",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a008",
+      "noteId": "guo-tuotuo-p83-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "驼业种树，凡长安豪富人为观游及卖果者，皆争迎取养。",
+      "target": {
+        "text": "迎取",
+        "start": 21,
+        "end": 23
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a008-o1",
+          "text": "迎接",
+          "explanation": "迎接。"
+        },
+        {
+          "id": "guo-tuotuo-a008-o2",
+          "text": "迎面取得",
+          "explanation": "“迎面取得”与本句语境不符。迎接。"
+        },
+        {
+          "id": "guo-tuotuo-a008-o3",
+          "text": "迎合",
+          "explanation": "“迎合”与本句语境不符。迎接。"
+        },
+        {
+          "id": "guo-tuotuo-a008-o4",
+          "text": "选取",
+          "explanation": "“选取”与本句语境不符。迎接。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a008-o1",
+      "explanation": "迎接。",
+      "definition": "迎接。",
+      "sourceNoteTerm": "争迎取养",
+      "sourceNoteDefinition": "争着迎接和雇用郭橐驼。迎取，迎接。养，用、使。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "i",
+      "sourceHash": "bf627f867f3e2a142de03adb4091100e0181bff2c8f1ecf71fcdfd6e02db7922",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q009",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a009",
+      "noteId": "guo-tuotuo-p83-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "驼业种树，凡长安豪富人为观游及卖果者，皆争迎取养。",
+      "target": {
+        "text": "养",
+        "start": 23,
+        "end": 24
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a009-o2",
+          "text": "供养",
+          "explanation": "“供养”与本句语境不符。用、使。"
+        },
+        {
+          "id": "guo-tuotuo-a009-o3",
+          "text": "抚育",
+          "explanation": "“抚育”与本句语境不符。用、使。"
+        },
+        {
+          "id": "guo-tuotuo-a009-o4",
+          "text": "保养",
+          "explanation": "“保养”与本句语境不符。用、使。"
+        },
+        {
+          "id": "guo-tuotuo-a009-o1",
+          "text": "用、使",
+          "explanation": "用、使。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a009-o1",
+      "explanation": "用、使。",
+      "definition": "用、使。",
+      "sourceNoteTerm": "争迎取养",
+      "sourceNoteDefinition": "争着迎接和雇用郭橐驼。迎取，迎接。养，用、使。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "i",
+      "sourceHash": "6c8f62dced1e6e1977244b7040e10f72cb1c3096490954abcb6955efd89dd143",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q010",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a010",
+      "noteId": "guo-tuotuo-p83-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "视驼所种树，或移徙，无不活；且硕茂，早实以蕃。",
+      "target": {
+        "text": "移徙",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a010-o3",
+          "text": "迁徙",
+          "explanation": "“迁徙”与本句语境不符。移植。"
+        },
+        {
+          "id": "guo-tuotuo-a010-o4",
+          "text": "转交",
+          "explanation": "“转交”与本句语境不符。移植。"
+        },
+        {
+          "id": "guo-tuotuo-a010-o1",
+          "text": "移植",
+          "explanation": "移植。"
+        },
+        {
+          "id": "guo-tuotuo-a010-o2",
+          "text": "搬家",
+          "explanation": "“搬家”与本句语境不符。移植。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a010-o1",
+      "explanation": "移植。",
+      "definition": "移植。",
+      "sourceNoteTerm": "移徙",
+      "sourceNoteDefinition": "移植。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "j",
+      "sourceHash": "1c98720f4e07899761b8c35a48f267b3310076e7f1e1149db794b1eaaf325f67",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q011",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a011",
+      "noteId": "guo-tuotuo-p83-k",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "视驼所种树，或移徙，无不活；且硕茂，早实以蕃。",
+      "target": {
+        "text": "硕茂",
+        "start": 15,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a011-o4",
+          "text": "树干粗短",
+          "explanation": "“树干粗短”与本句语境不符。高大茂盛。"
+        },
+        {
+          "id": "guo-tuotuo-a011-o1",
+          "text": "高大茂盛",
+          "explanation": "高大茂盛。"
+        },
+        {
+          "id": "guo-tuotuo-a011-o2",
+          "text": "果实硕大",
+          "explanation": "“果实硕大”与本句语境不符。高大茂盛。"
+        },
+        {
+          "id": "guo-tuotuo-a011-o3",
+          "text": "枝叶稀疏",
+          "explanation": "“枝叶稀疏”与本句语境不符。高大茂盛。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a011-o1",
+      "explanation": "高大茂盛。",
+      "definition": "高大茂盛。",
+      "sourceNoteTerm": "硕茂",
+      "sourceNoteDefinition": "高大茂盛。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "k",
+      "sourceHash": "6f3d7354946081cd88a7c86c7f8e7f784ac4c84b22ff1917f09d3bef2107701d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q012",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a012",
+      "noteId": "guo-tuotuo-p83-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "视驼所种树，或移徙，无不活；且硕茂，早实以蕃。",
+      "target": {
+        "text": "实",
+        "start": 19,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a012-o1",
+          "text": "结果实",
+          "explanation": "结果实。"
+        },
+        {
+          "id": "guo-tuotuo-a012-o2",
+          "text": "其实",
+          "explanation": "“其实”与本句语境不符。结果实。"
+        },
+        {
+          "id": "guo-tuotuo-a012-o3",
+          "text": "充实",
+          "explanation": "“充实”与本句语境不符。结果实。"
+        },
+        {
+          "id": "guo-tuotuo-a012-o4",
+          "text": "果实",
+          "explanation": "“果实”与本句语境不符。结果实。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a012-o1",
+      "explanation": "结果实。",
+      "definition": "结果实。",
+      "sourceNoteTerm": "早实以蕃",
+      "sourceNoteDefinition": "结果实早且多。实，结果实。蕃，多。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "l",
+      "sourceHash": "a61c1c45cbbe29505f50cb04e2577b6b3abe9a1975976226dd1b5566c6cb4176",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q013",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a013",
+      "noteId": "guo-tuotuo-p83-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "视驼所种树，或移徙，无不活；且硕茂，早实以蕃。",
+      "target": {
+        "text": "蕃",
+        "start": 21,
+        "end": 22
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a013-o2",
+          "text": "繁殖",
+          "explanation": "“繁殖”与本句语境不符。多。"
+        },
+        {
+          "id": "guo-tuotuo-a013-o3",
+          "text": "茂盛",
+          "explanation": "“茂盛”与本句语境不符。多。"
+        },
+        {
+          "id": "guo-tuotuo-a013-o4",
+          "text": "使增多",
+          "explanation": "“使增多”与本句语境不符。多。"
+        },
+        {
+          "id": "guo-tuotuo-a013-o1",
+          "text": "多",
+          "explanation": "多。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a013-o1",
+      "explanation": "多。",
+      "definition": "多。",
+      "sourceNoteTerm": "早实以蕃",
+      "sourceNoteDefinition": "结果实早且多。实，结果实。蕃，多。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "l",
+      "sourceHash": "6814bf81b87941c2c542c12f2252ff56c047a3c2ddda64e3229ff0388749b492",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q014",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a014",
+      "noteId": "guo-tuotuo-p83-m",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "他植者虽窥伺效慕，莫能如也。",
+      "target": {
+        "text": "效慕",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a014-o3",
+          "text": "爱慕",
+          "explanation": "“爱慕”与本句语境不符。仿效。"
+        },
+        {
+          "id": "guo-tuotuo-a014-o4",
+          "text": "赞美",
+          "explanation": "“赞美”与本句语境不符。仿效。"
+        },
+        {
+          "id": "guo-tuotuo-a014-o1",
+          "text": "仿效",
+          "explanation": "仿效。"
+        },
+        {
+          "id": "guo-tuotuo-a014-o2",
+          "text": "效力",
+          "explanation": "“效力”与本句语境不符。仿效。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a014-o1",
+      "explanation": "仿效。",
+      "definition": "仿效。",
+      "sourceNoteTerm": "窥伺效慕",
+      "sourceNoteDefinition": "暗中观察仿效。效慕，仿效。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "m",
+      "sourceHash": "81c9b4027b02a1038b96ea5b16ee044d6590af513d4bb6653174e78e749f3c79",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q015",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a015",
+      "noteId": "guo-tuotuo-p83-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "有问之，对曰：橐驼非能使木寿且孳也，能顺木之天，以致其性焉尔。",
+      "target": {
+        "text": "孳",
+        "start": 15,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a015-o4",
+          "text": "生长高大",
+          "explanation": "“生长高大”与本句语境不符。繁殖。"
+        },
+        {
+          "id": "guo-tuotuo-a015-o1",
+          "text": "繁殖",
+          "explanation": "繁殖。"
+        },
+        {
+          "id": "guo-tuotuo-a015-o2",
+          "text": "滋润",
+          "explanation": "“滋润”与本句语境不符。繁殖。"
+        },
+        {
+          "id": "guo-tuotuo-a015-o3",
+          "text": "勤勉",
+          "explanation": "“勤勉”与本句语境不符。繁殖。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a015-o1",
+      "explanation": "繁殖。",
+      "definition": "繁殖。",
+      "sourceNoteTerm": "寿且孳",
+      "sourceNoteDefinition": "活得长久且孳长茂盛。孳，繁殖。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "n",
+      "sourceHash": "4ac5a94c7452c58140c984c81e047e13aa22e1b82c77c28ac69af865ccf765a8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q016",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a016",
+      "noteId": "guo-tuotuo-p83-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "有问之，对曰：橐驼非能使木寿且孳也，能顺木之天，以致其性焉尔。",
+      "target": {
+        "text": "天",
+        "start": 22,
+        "end": 23
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a016-o1",
+          "text": "自然生长规律",
+          "explanation": "天性，指自然生长规律。"
+        },
+        {
+          "id": "guo-tuotuo-a016-o2",
+          "text": "天气变化",
+          "explanation": "“天气变化”与本句语境不符。天性，指自然生长规律。"
+        },
+        {
+          "id": "guo-tuotuo-a016-o3",
+          "text": "天命",
+          "explanation": "“天命”与本句语境不符。天性，指自然生长规律。"
+        },
+        {
+          "id": "guo-tuotuo-a016-o4",
+          "text": "自然灾害",
+          "explanation": "“自然灾害”与本句语境不符。天性，指自然生长规律。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a016-o1",
+      "explanation": "天性，指自然生长规律。",
+      "definition": "天性，指自然生长规律。",
+      "sourceNoteTerm": "天",
+      "sourceNoteDefinition": "天性，指自然生长规律。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "o",
+      "sourceHash": "2b5ad2f21ff2d2a3dc28555402499e4b1f8b76a7ee2e2bfdf258a8f4a7952c11",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q017",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a017",
+      "noteId": "guo-tuotuo-p83-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "有问之，对曰：橐驼非能使木寿且孳也，能顺木之天，以致其性焉尔。",
+      "target": {
+        "text": "致",
+        "start": 25,
+        "end": 26
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a017-o2",
+          "text": "招来",
+          "explanation": "“招来”与本句语境不符。使达到。"
+        },
+        {
+          "id": "guo-tuotuo-a017-o3",
+          "text": "表达",
+          "explanation": "“表达”与本句语境不符。使达到。"
+        },
+        {
+          "id": "guo-tuotuo-a017-o4",
+          "text": "送达",
+          "explanation": "“送达”与本句语境不符。使达到。"
+        },
+        {
+          "id": "guo-tuotuo-a017-o1",
+          "text": "使达到",
+          "explanation": "使达到。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a017-o1",
+      "explanation": "使达到。",
+      "definition": "使达到。",
+      "sourceNoteTerm": "致其性",
+      "sourceNoteDefinition": "使它依照本性生长。致，使达到。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "p",
+      "sourceHash": "1de66bf36c1764139c90f9fb1aabf6d25eb71cc0e5814a5e0952930c9aeaccf5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q018",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a018",
+      "noteId": "guo-tuotuo-p83-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "凡植木之性，其本欲舒，其培欲平，其土欲故，其筑欲密。",
+      "target": {
+        "text": "性",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a018-o3",
+          "text": "生命",
+          "explanation": "“生命”与本句语境不符。性质、方法。"
+        },
+        {
+          "id": "guo-tuotuo-a018-o4",
+          "text": "天赋",
+          "explanation": "“天赋”与本句语境不符。性质、方法。"
+        },
+        {
+          "id": "guo-tuotuo-a018-o1",
+          "text": "性质、方法",
+          "explanation": "性质、方法。"
+        },
+        {
+          "id": "guo-tuotuo-a018-o2",
+          "text": "性情脾气",
+          "explanation": "“性情脾气”与本句语境不符。性质、方法。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a018-o1",
+      "explanation": "性质、方法。",
+      "definition": "性质、方法。",
+      "sourceNoteTerm": "植木之性",
+      "sourceNoteDefinition": "指种树的方法。性，性质、方法。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "q",
+      "sourceHash": "db0492f5332bd3dd30d6931aac5a774ea1d8c613b45fbae1355d5a43b8472b97",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q019",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a019",
+      "noteId": "guo-tuotuo-p83-r",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "凡植木之性，其本欲舒，其培欲平，其土欲故，其筑欲密。",
+      "target": {
+        "text": "本",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a019-o4",
+          "text": "根本原因",
+          "explanation": "“根本原因”与本句语境不符。根。"
+        },
+        {
+          "id": "guo-tuotuo-a019-o1",
+          "text": "根",
+          "explanation": "根。"
+        },
+        {
+          "id": "guo-tuotuo-a019-o2",
+          "text": "树干",
+          "explanation": "“树干”与本句语境不符。根。"
+        },
+        {
+          "id": "guo-tuotuo-a019-o3",
+          "text": "本来",
+          "explanation": "“本来”与本句语境不符。根。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a019-o1",
+      "explanation": "根。",
+      "definition": "根。",
+      "sourceNoteTerm": "本",
+      "sourceNoteDefinition": "根。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "r",
+      "sourceHash": "14f80f019efcae184cffeb2a36e7f168c9971d7a0f0320398dc7479a6159e01b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q020",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a020",
+      "noteId": "guo-tuotuo-p83-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "凡植木之性，其本欲舒，其培欲平，其土欲故，其筑欲密。",
+      "target": {
+        "text": "培",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a020-o1",
+          "text": "培土",
+          "explanation": "培土。"
+        },
+        {
+          "id": "guo-tuotuo-a020-o2",
+          "text": "培养人才",
+          "explanation": "“培养人才”与本句语境不符。培土。"
+        },
+        {
+          "id": "guo-tuotuo-a020-o3",
+          "text": "施肥",
+          "explanation": "“施肥”与本句语境不符。培土。"
+        },
+        {
+          "id": "guo-tuotuo-a020-o4",
+          "text": "浇水",
+          "explanation": "“浇水”与本句语境不符。培土。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a020-o1",
+      "explanation": "培土。",
+      "definition": "培土。",
+      "sourceNoteTerm": "培",
+      "sourceNoteDefinition": "培土。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "s",
+      "sourceHash": "0147ba0c565a448f7102be016b21ef7aefe4d7d456aaa870998eb888ccd02a47",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q021",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a021",
+      "noteId": "guo-tuotuo-p83-t",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "凡植木之性，其本欲舒，其培欲平，其土欲故，其筑欲密。",
+      "target": {
+        "text": "其土欲故",
+        "start": 16,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a021-o2",
+          "text": "应当换成新土",
+          "explanation": "“应当换成新土”与本句语境不符。意思是种树要用旧土。"
+        },
+        {
+          "id": "guo-tuotuo-a021-o3",
+          "text": "要捣碎旧土",
+          "explanation": "“要捣碎旧土”与本句语境不符。意思是种树要用旧土。"
+        },
+        {
+          "id": "guo-tuotuo-a021-o4",
+          "text": "要多加肥土",
+          "explanation": "“要多加肥土”与本句语境不符。意思是种树要用旧土。"
+        },
+        {
+          "id": "guo-tuotuo-a021-o1",
+          "text": "种树要用旧土",
+          "explanation": "意思是种树要用旧土。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a021-o1",
+      "explanation": "意思是种树要用旧土。",
+      "definition": "意思是种树要用旧土。",
+      "sourceNoteTerm": "其土欲故",
+      "sourceNoteDefinition": "意思是种树要用旧土。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "t",
+      "sourceHash": "9d8906d0791d6d4c2f9542ce12751def63dadc4c6ad1207f53169433941e8936",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q022",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a022",
+      "noteId": "guo-tuotuo-p83-u",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "凡植木之性，其本欲舒，其培欲平，其土欲故，其筑欲密。",
+      "target": {
+        "text": "筑",
+        "start": 22,
+        "end": 23
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a022-o3",
+          "text": "挖坑",
+          "explanation": "“挖坑”与本句语境不符。捣土。"
+        },
+        {
+          "id": "guo-tuotuo-a022-o4",
+          "text": "填土",
+          "explanation": "“填土”与本句语境不符。捣土。"
+        },
+        {
+          "id": "guo-tuotuo-a022-o1",
+          "text": "捣土",
+          "explanation": "捣土。"
+        },
+        {
+          "id": "guo-tuotuo-a022-o2",
+          "text": "建造",
+          "explanation": "“建造”与本句语境不符。捣土。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a022-o1",
+      "explanation": "捣土。",
+      "definition": "捣土。",
+      "sourceNoteTerm": "筑",
+      "sourceNoteDefinition": "捣土。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "u",
+      "sourceHash": "d01341d0ee10df19e5429c269c67b48a3d92862c40e8bec59021f0d1d4928279",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q023",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a023",
+      "noteId": "guo-tuotuo-p83-v",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "既然已，勿动勿虑，去不复顾。",
+      "target": {
+        "text": "既",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a023-o4",
+          "text": "不久",
+          "explanation": "“不久”与本句语境不符。已经。"
+        },
+        {
+          "id": "guo-tuotuo-a023-o1",
+          "text": "已经",
+          "explanation": "已经。"
+        },
+        {
+          "id": "guo-tuotuo-a023-o2",
+          "text": "尽",
+          "explanation": "“尽”与本句语境不符。已经。"
+        },
+        {
+          "id": "guo-tuotuo-a023-o3",
+          "text": "既然",
+          "explanation": "“既然”与本句语境不符。已经。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a023-o1",
+      "explanation": "已经。",
+      "definition": "已经。",
+      "sourceNoteTerm": "既然已",
+      "sourceNoteDefinition": "已经种完了。既，已经。然，这样。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "v",
+      "sourceHash": "755bac0d1030023a789a3ac70699707ff6c35cbc67067446f1625beedb848114",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q024",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a024",
+      "noteId": "guo-tuotuo-p83-v",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "既然已，勿动勿虑，去不复顾。",
+      "target": {
+        "text": "然",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a024-o1",
+          "text": "这样",
+          "explanation": "这样。"
+        },
+        {
+          "id": "guo-tuotuo-a024-o2",
+          "text": "然而",
+          "explanation": "“然而”与本句语境不符。这样。"
+        },
+        {
+          "id": "guo-tuotuo-a024-o3",
+          "text": "正确",
+          "explanation": "“正确”与本句语境不符。这样。"
+        },
+        {
+          "id": "guo-tuotuo-a024-o4",
+          "text": "燃烧",
+          "explanation": "“燃烧”与本句语境不符。这样。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a024-o1",
+      "explanation": "这样。",
+      "definition": "这样。",
+      "sourceNoteTerm": "既然已",
+      "sourceNoteDefinition": "已经种完了。既，已经。然，这样。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "v",
+      "sourceHash": "ec0049e36e73786ed486811826127ee99f15f4ba80fb2db3064127c0ba150f5c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q025",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a025",
+      "noteId": "guo-tuotuo-p83-w",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "既然已，勿动勿虑，去不复顾。",
+      "target": {
+        "text": "勿动勿虑",
+        "start": 4,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a025-o2",
+          "text": "不要移动树，也不要考虑土质",
+          "explanation": "“不要移动树，也不要考虑土质”与本句语境不符。不要再动它，不要再惦记它。"
+        },
+        {
+          "id": "guo-tuotuo-a025-o3",
+          "text": "不用费力，也不用担忧收成",
+          "explanation": "“不用费力，也不用担忧收成”与本句语境不符。不要再动它，不要再惦记它。"
+        },
+        {
+          "id": "guo-tuotuo-a025-o4",
+          "text": "不要摇动树，要经常照看它",
+          "explanation": "“不要摇动树，要经常照看它”与本句语境不符。不要再动它，不要再惦记它。"
+        },
+        {
+          "id": "guo-tuotuo-a025-o1",
+          "text": "不要再动它，也不要再惦记它",
+          "explanation": "不要再动它，不要再惦记它。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a025-o1",
+      "explanation": "不要再动它，不要再惦记它。",
+      "definition": "不要再动它，不要再惦记它。",
+      "sourceNoteTerm": "勿动勿虑",
+      "sourceNoteDefinition": "不要再动它，不要再惦记它。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "w",
+      "sourceHash": "15879bdb96142be3ad9ecf941857b07d27835a77e6b9c20a3b145b8b9cfefdf3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q026",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a026",
+      "noteId": "guo-tuotuo-p83-x",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "既然已，勿动勿虑，去不复顾。",
+      "target": {
+        "text": "顾",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a026-o3",
+          "text": "只是",
+          "explanation": "“只是”与本句语境不符。照看。"
+        },
+        {
+          "id": "guo-tuotuo-a026-o4",
+          "text": "反而",
+          "explanation": "“反而”与本句语境不符。照看。"
+        },
+        {
+          "id": "guo-tuotuo-a026-o1",
+          "text": "照看",
+          "explanation": "照看。"
+        },
+        {
+          "id": "guo-tuotuo-a026-o2",
+          "text": "回头看",
+          "explanation": "“回头看”与本句语境不符。照看。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a026-o1",
+      "explanation": "照看。",
+      "definition": "照看。",
+      "sourceNoteTerm": "去不复顾",
+      "sourceNoteDefinition": "离开后就不再去照看它。顾，照看。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "x",
+      "sourceHash": "19e8a469519cd1ccb2686ee8032e56f576c65cd678e5cd46686936bb7d165940",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q027",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a027",
+      "noteId": "guo-tuotuo-p83-y",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "其莳也若子，其置也若弃，则其天者全而其性得矣。",
+      "target": {
+        "text": "莳",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a027-o4",
+          "text": "收获",
+          "explanation": "“收获”与本句语境不符。栽种。"
+        },
+        {
+          "id": "guo-tuotuo-a027-o1",
+          "text": "栽种",
+          "explanation": "栽种。"
+        },
+        {
+          "id": "guo-tuotuo-a027-o2",
+          "text": "除草",
+          "explanation": "“除草”与本句语境不符。栽种。"
+        },
+        {
+          "id": "guo-tuotuo-a027-o3",
+          "text": "移走",
+          "explanation": "“移走”与本句语境不符。栽种。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a027-o1",
+      "explanation": "栽种。",
+      "definition": "栽种。",
+      "sourceNoteTerm": "莳",
+      "sourceNoteDefinition": "栽种。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "y",
+      "sourceHash": "fd35cfa41cda6885e996d8b7787b24fa3303faeca9b6cce38b684451b1e21ae9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q028",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a028",
+      "noteId": "guo-tuotuo-p83-z",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "其莳也若子，其置也若弃，则其天者全而其性得矣。",
+      "target": {
+        "text": "若子",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a028-o1",
+          "text": "像对待孩子一样",
+          "explanation": "像对待孩子那样。"
+        },
+        {
+          "id": "guo-tuotuo-a028-o2",
+          "text": "像您一样",
+          "explanation": "“像您一样”与本句语境不符。像对待孩子那样。"
+        },
+        {
+          "id": "guo-tuotuo-a028-o3",
+          "text": "像幼苗一样",
+          "explanation": "“像幼苗一样”与本句语境不符。像对待孩子那样。"
+        },
+        {
+          "id": "guo-tuotuo-a028-o4",
+          "text": "如果是孩子",
+          "explanation": "“如果是孩子”与本句语境不符。像对待孩子那样。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a028-o1",
+      "explanation": "像对待孩子那样。",
+      "definition": "像对待孩子那样。",
+      "sourceNoteTerm": "若子",
+      "sourceNoteDefinition": "像对待孩子那样。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "z",
+      "sourceHash": "77b14a8f41d8e9c090d1d8a762ef6c26833bebb944cc43961d7526e1d4e0107b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q029",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a029",
+      "noteId": "guo-tuotuo-p83-@7",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "其莳也若子，其置也若弃，则其天者全而其性得矣。",
+      "target": {
+        "text": "置",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a029-o2",
+          "text": "购置",
+          "explanation": "“购置”与本句语境不符。放下。"
+        },
+        {
+          "id": "guo-tuotuo-a029-o3",
+          "text": "设置",
+          "explanation": "“设置”与本句语境不符。放下。"
+        },
+        {
+          "id": "guo-tuotuo-a029-o4",
+          "text": "种植",
+          "explanation": "“种植”与本句语境不符。放下。"
+        },
+        {
+          "id": "guo-tuotuo-a029-o1",
+          "text": "放下",
+          "explanation": "放下。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a029-o1",
+      "explanation": "放下。",
+      "definition": "放下。",
+      "sourceNoteTerm": "其置也若弃",
+      "sourceNoteDefinition": "意思是，种完后就像丢弃了一样不再管它。置，放下。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "7fc140a71e5393737a071283111cd24b0a965af8f723a10e756d3204fa9f3afc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q030",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a030",
+      "noteId": "guo-tuotuo-p83-@8",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "故吾不害其长而已，非有能硕茂之也；不抑耗其实而已，非有能早而蕃之也。",
+      "target": {
+        "text": "抑耗其实",
+        "start": 18,
+        "end": 22
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a030-o3",
+          "text": "减少枝叶",
+          "explanation": "“减少枝叶”与本句语境不符。损伤它的果实。"
+        },
+        {
+          "id": "guo-tuotuo-a030-o4",
+          "text": "掩盖实情",
+          "explanation": "“掩盖实情”与本句语境不符。损伤它的果实。"
+        },
+        {
+          "id": "guo-tuotuo-a030-o1",
+          "text": "损伤它的果实",
+          "explanation": "损伤它的果实。"
+        },
+        {
+          "id": "guo-tuotuo-a030-o2",
+          "text": "抑制开花",
+          "explanation": "“抑制开花”与本句语境不符。损伤它的果实。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a030-o1",
+      "explanation": "损伤它的果实。",
+      "definition": "损伤它的果实。",
+      "sourceNoteTerm": "抑耗其实",
+      "sourceNoteDefinition": "损伤它的果实。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "@8",
+      "sourceHash": "3bc54b5cf0c099d4bb996afcddd33d08b413c61aefb65316519ece1ee6454536",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q031",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a031",
+      "noteId": "guo-tuotuo-p83-@9",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "根拳而土易，其培之也，若不过焉则不及。",
+      "target": {
+        "text": "拳",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a031-o4",
+          "text": "细小",
+          "explanation": "“细小”与本句语境不符。拳曲，伸展不开。"
+        },
+        {
+          "id": "guo-tuotuo-a031-o1",
+          "text": "拳曲，伸展不开",
+          "explanation": "拳曲，伸展不开。"
+        },
+        {
+          "id": "guo-tuotuo-a031-o2",
+          "text": "手握成拳",
+          "explanation": "“手握成拳”与本句语境不符。拳曲，伸展不开。"
+        },
+        {
+          "id": "guo-tuotuo-a031-o3",
+          "text": "用力捶打",
+          "explanation": "“用力捶打”与本句语境不符。拳曲，伸展不开。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a031-o1",
+      "explanation": "拳曲，伸展不开。",
+      "definition": "拳曲，伸展不开。",
+      "sourceNoteTerm": "拳",
+      "sourceNoteDefinition": "拳曲，伸展不开。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "@9",
+      "sourceHash": "36ce22d13554156a305edad15699d833d2990834ec675f2634c2d873c55565d3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q032",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a032",
+      "noteId": "guo-tuotuo-p83-#0",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "根拳而土易，其培之也，若不过焉则不及。",
+      "target": {
+        "text": "土易",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a032-o1",
+          "text": "土换成了新的",
+          "explanation": "土换成了新的。"
+        },
+        {
+          "id": "guo-tuotuo-a032-o2",
+          "text": "土壤变得松软",
+          "explanation": "“土壤变得松软”与本句语境不符。土换成了新的。"
+        },
+        {
+          "id": "guo-tuotuo-a032-o3",
+          "text": "换土很容易",
+          "explanation": "“换土很容易”与本句语境不符。土换成了新的。"
+        },
+        {
+          "id": "guo-tuotuo-a032-o4",
+          "text": "土壤变得肥沃",
+          "explanation": "“土壤变得肥沃”与本句语境不符。土换成了新的。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a032-o1",
+      "explanation": "土换成了新的。",
+      "definition": "土换成了新的。",
+      "sourceNoteTerm": "土易",
+      "sourceNoteDefinition": "土换成了新的。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "#0",
+      "sourceHash": "134ae30515ea2d6a1b02fb731ec392b49d4dcb1dab18cf10dcbf77c65daf5adf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q033",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a033",
+      "noteId": "guo-tuotuo-p83-#1",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "根拳而土易，其培之也，若不过焉则不及。",
+      "target": {
+        "text": "若不过焉则不及",
+        "start": 11,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a033-o2",
+          "text": "如果不越过这里就到不了",
+          "explanation": "“如果不越过这里就到不了”与本句语境不符。（培土）如果不是多了，就是不够。"
+        },
+        {
+          "id": "guo-tuotuo-a033-o3",
+          "text": "如果没有过错就不及别人",
+          "explanation": "“如果没有过错就不及别人”与本句语境不符。（培土）如果不是多了，就是不够。"
+        },
+        {
+          "id": "guo-tuotuo-a033-o4",
+          "text": "若不赶紧去便来不及",
+          "explanation": "“若不赶紧去便来不及”与本句语境不符。（培土）如果不是多了，就是不够。"
+        },
+        {
+          "id": "guo-tuotuo-a033-o1",
+          "text": "培土不是多了就是不够",
+          "explanation": "（培土）如果不是多了，就是不够。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a033-o1",
+      "explanation": "（培土）如果不是多了，就是不够。",
+      "definition": "（培土）如果不是多了，就是不够。",
+      "sourceNoteTerm": "若不过焉则不及",
+      "sourceNoteDefinition": "（培土）如果不是多了，就是不够。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "#1",
+      "sourceHash": "b35acf369e2c8fc7691f16e5661d64a404f22650e81dc532d11bdd35a438f064",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q034",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a034",
+      "noteId": "guo-tuotuo-p84-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "苟有能反是者，则又爱之太恩，忧之太勤。",
+      "target": {
+        "text": "恩",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a034-o3",
+          "text": "感恩",
+          "explanation": "“感恩”与本句语境不符。宠爱。"
+        },
+        {
+          "id": "guo-tuotuo-a034-o4",
+          "text": "恩情",
+          "explanation": "“恩情”与本句语境不符。宠爱。"
+        },
+        {
+          "id": "guo-tuotuo-a034-o1",
+          "text": "宠爱",
+          "explanation": "宠爱。"
+        },
+        {
+          "id": "guo-tuotuo-a034-o2",
+          "text": "恩惠",
+          "explanation": "“恩惠”与本句语境不符。宠爱。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a034-o1",
+      "explanation": "宠爱。",
+      "definition": "宠爱。",
+      "sourceNoteTerm": "爱之太恩",
+      "sourceNoteDefinition": "这里指养护太过。恩，宠爱。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "a",
+      "sourceHash": "cc9788494a69b45a7f8a8014f70d95f1d54fd8bbc7c48e4571f7bab2136e38e2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q035",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a035",
+      "noteId": "guo-tuotuo-p84-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "甚者，爪其肤以验其生枯，摇其本以观其疏密，而木之性日以离矣。",
+      "target": {
+        "text": "爪",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a035-o4",
+          "text": "用刀削去",
+          "explanation": "“用刀削去”与本句语境不符。指甲，用作动词，用指甲抠、掐。"
+        },
+        {
+          "id": "guo-tuotuo-a035-o1",
+          "text": "用指甲抠掐",
+          "explanation": "指甲，用作动词，用指甲抠、掐。"
+        },
+        {
+          "id": "guo-tuotuo-a035-o2",
+          "text": "用爪子抓取",
+          "explanation": "“用爪子抓取”与本句语境不符。指甲，用作动词，用指甲抠、掐。"
+        },
+        {
+          "id": "guo-tuotuo-a035-o3",
+          "text": "用手掌拍打",
+          "explanation": "“用手掌拍打”与本句语境不符。指甲，用作动词，用指甲抠、掐。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a035-o1",
+      "explanation": "指甲，用作动词，用指甲抠、掐。",
+      "definition": "指甲，用作动词，用指甲抠、掐。",
+      "sourceNoteTerm": "爪其肤以验其生枯",
+      "sourceNoteDefinition": "用指甲抠树皮来察看它是活着还是枯死了。爪，指甲，用作动词，用指甲抠、掐。肤，指树皮。生枯，生死。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "b",
+      "sourceHash": "90b74962e750b055e240c26f6899acc0e6c6948361ca2243299d6862f12d0464",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q036",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a036",
+      "noteId": "guo-tuotuo-p84-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "甚者，爪其肤以验其生枯，摇其本以观其疏密，而木之性日以离矣。",
+      "target": {
+        "text": "肤",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a036-o1",
+          "text": "指树皮",
+          "explanation": "指树皮。"
+        },
+        {
+          "id": "guo-tuotuo-a036-o2",
+          "text": "树叶",
+          "explanation": "“树叶”与本句语境不符。指树皮。"
+        },
+        {
+          "id": "guo-tuotuo-a036-o3",
+          "text": "树根",
+          "explanation": "“树根”与本句语境不符。指树皮。"
+        },
+        {
+          "id": "guo-tuotuo-a036-o4",
+          "text": "树枝",
+          "explanation": "“树枝”与本句语境不符。指树皮。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a036-o1",
+      "explanation": "指树皮。",
+      "definition": "指树皮。",
+      "sourceNoteTerm": "爪其肤以验其生枯",
+      "sourceNoteDefinition": "用指甲抠树皮来察看它是活着还是枯死了。爪，指甲，用作动词，用指甲抠、掐。肤，指树皮。生枯，生死。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "b",
+      "sourceHash": "0c20f55523b2bcb8882a8b32ba644fe916fa440c9c6ffe9a5c530a3947a3205e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q037",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a037",
+      "noteId": "guo-tuotuo-p84-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "甚者，爪其肤以验其生枯，摇其本以观其疏密，而木之性日以离矣。",
+      "target": {
+        "text": "生枯",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a037-o2",
+          "text": "树龄长短",
+          "explanation": "“树龄长短”与本句语境不符。生死。"
+        },
+        {
+          "id": "guo-tuotuo-a037-o3",
+          "text": "树干粗细",
+          "explanation": "“树干粗细”与本句语境不符。生死。"
+        },
+        {
+          "id": "guo-tuotuo-a037-o4",
+          "text": "土壤干湿",
+          "explanation": "“土壤干湿”与本句语境不符。生死。"
+        },
+        {
+          "id": "guo-tuotuo-a037-o1",
+          "text": "生死",
+          "explanation": "生死。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a037-o1",
+      "explanation": "生死。",
+      "definition": "生死。",
+      "sourceNoteTerm": "爪其肤以验其生枯",
+      "sourceNoteDefinition": "用指甲抠树皮来察看它是活着还是枯死了。爪，指甲，用作动词，用指甲抠、掐。肤，指树皮。生枯，生死。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "b",
+      "sourceHash": "386e5a16324a98a2eaa34bf8bfad5848594ac2d6a4ad3f94f52a1c32cd244e69",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q038",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a038",
+      "noteId": "guo-tuotuo-p84-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "甚者，爪其肤以验其生枯，摇其本以观其疏密，而木之性日以离矣。",
+      "target": {
+        "text": "疏密",
+        "start": 18,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a038-o3",
+          "text": "栽种的间隔",
+          "explanation": "“栽种的间隔”与本句语境不符。指土的松紧。"
+        },
+        {
+          "id": "guo-tuotuo-a038-o4",
+          "text": "土壤的干湿",
+          "explanation": "“土壤的干湿”与本句语境不符。指土的松紧。"
+        },
+        {
+          "id": "guo-tuotuo-a038-o1",
+          "text": "土的松紧",
+          "explanation": "指土的松紧。"
+        },
+        {
+          "id": "guo-tuotuo-a038-o2",
+          "text": "枝叶的疏密",
+          "explanation": "“枝叶的疏密”与本句语境不符。指土的松紧。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a038-o1",
+      "explanation": "指土的松紧。",
+      "definition": "指土的松紧。",
+      "sourceNoteTerm": "疏密",
+      "sourceNoteDefinition": "指土的松紧。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "c",
+      "sourceHash": "f035670450248a5d813771521e9aa3f4ac8ef5bd85a1d90a5776db696a1e735c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q039",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a039",
+      "noteId": "guo-tuotuo-p84-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "甚者，爪其肤以验其生枯，摇其本以观其疏密，而木之性日以离矣。",
+      "target": {
+        "text": "离",
+        "start": 27,
+        "end": 28
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a039-o4",
+          "text": "离去",
+          "explanation": "“离去”与本句语境不符。背离。"
+        },
+        {
+          "id": "guo-tuotuo-a039-o1",
+          "text": "背离",
+          "explanation": "背离。"
+        },
+        {
+          "id": "guo-tuotuo-a039-o2",
+          "text": "遭受",
+          "explanation": "“遭受”与本句语境不符。背离。"
+        },
+        {
+          "id": "guo-tuotuo-a039-o3",
+          "text": "分开",
+          "explanation": "“分开”与本句语境不符。背离。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a039-o1",
+      "explanation": "背离。",
+      "definition": "背离。",
+      "sourceNoteTerm": "离",
+      "sourceNoteDefinition": "背离。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "d",
+      "sourceHash": "cbf3cae3fe87283eff61100db0bdaa795b6ca29e1cf68225d5a82440dbe16f80",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q040",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a040",
+      "noteId": "guo-tuotuo-p84-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "虽曰爱之，其实害之；虽曰忧之，其实仇之：故不我若也。",
+      "target": {
+        "text": "不我若",
+        "start": 21,
+        "end": 24
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a040-o1",
+          "text": "不如我，比不上我",
+          "explanation": "不如我，比不上我。"
+        },
+        {
+          "id": "guo-tuotuo-a040-o2",
+          "text": "不像我",
+          "explanation": "“不像我”与本句语境不符。不如我，比不上我。"
+        },
+        {
+          "id": "guo-tuotuo-a040-o3",
+          "text": "不听我的话",
+          "explanation": "“不听我的话”与本句语境不符。不如我，比不上我。"
+        },
+        {
+          "id": "guo-tuotuo-a040-o4",
+          "text": "不及我的树",
+          "explanation": "“不及我的树”与本句语境不符。不如我，比不上我。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a040-o1",
+      "explanation": "不如我，比不上我。",
+      "definition": "不如我，比不上我。",
+      "sourceNoteTerm": "不我若",
+      "sourceNoteDefinition": "不如我，比不上我。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "e",
+      "sourceHash": "ea266c28e4ac9d0e0e4d80b22179cdf9d812190f5df62d310f8e569ff6822777",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q041",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a041",
+      "noteId": "guo-tuotuo-p84-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "吾又何能为哉！",
+      "target": {
+        "text": "吾又何能为哉",
+        "start": 0,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a041-o2",
+          "text": "我还能替谁做事呢",
+          "explanation": "“我还能替谁做事呢”与本句语境不符。意思是，我又有什么特别的能耐呢？"
+        },
+        {
+          "id": "guo-tuotuo-a041-o3",
+          "text": "我为什么要这样做呢",
+          "explanation": "“我为什么要这样做呢”与本句语境不符。意思是，我又有什么特别的能耐呢？"
+        },
+        {
+          "id": "guo-tuotuo-a041-o4",
+          "text": "我又能把他怎么样呢",
+          "explanation": "“我又能把他怎么样呢”与本句语境不符。意思是，我又有什么特别的能耐呢？"
+        },
+        {
+          "id": "guo-tuotuo-a041-o1",
+          "text": "我又有什么特别的能耐呢",
+          "explanation": "意思是，我又有什么特别的能耐呢？"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a041-o1",
+      "explanation": "意思是，我又有什么特别的能耐呢？",
+      "definition": "意思是，我又有什么特别的能耐呢？",
+      "sourceNoteTerm": "吾又何能为哉",
+      "sourceNoteDefinition": "意思是，我又有什么特别的能耐呢？",
+      "textbookPage": 84,
+      "sourceNoteLabel": "f",
+      "sourceHash": "d62c516137a212c84775356aaf982553c625d0993f4b1cdbc09b7f9c37e531a5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q042",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a042",
+      "noteId": "guo-tuotuo-p84-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "问者曰：“以子之道，移之官理，可乎？”",
+      "target": {
+        "text": "理",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a042-o3",
+          "text": "纹理",
+          "explanation": "“纹理”与本句语境不符。治。"
+        },
+        {
+          "id": "guo-tuotuo-a042-o4",
+          "text": "整理",
+          "explanation": "“整理”与本句语境不符。治。"
+        },
+        {
+          "id": "guo-tuotuo-a042-o1",
+          "text": "治",
+          "explanation": "治。"
+        },
+        {
+          "id": "guo-tuotuo-a042-o2",
+          "text": "道理",
+          "explanation": "“道理”与本句语境不符。治。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a042-o1",
+      "explanation": "治。",
+      "definition": "治。",
+      "sourceNoteTerm": "官理",
+      "sourceNoteDefinition": "做官治民。理，治。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "g",
+      "sourceHash": "f4c1387928aef95aec56fe261a41b8e51c3237e046babfc0a2ca3c9b067004e8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q043",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a043",
+      "noteId": "guo-tuotuo-p84-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "然吾居乡，见长人者好烦其令，若甚怜焉，而卒以祸。",
+      "target": {
+        "text": "长",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a043-o4",
+          "text": "擅长",
+          "explanation": "“擅长”与本句语境不符。统治、治理。"
+        },
+        {
+          "id": "guo-tuotuo-a043-o1",
+          "text": "统治、治理",
+          "explanation": "统治、治理。"
+        },
+        {
+          "id": "guo-tuotuo-a043-o2",
+          "text": "年长",
+          "explanation": "“年长”与本句语境不符。统治、治理。"
+        },
+        {
+          "id": "guo-tuotuo-a043-o3",
+          "text": "生长",
+          "explanation": "“生长”与本句语境不符。统治、治理。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a043-o1",
+      "explanation": "统治、治理。",
+      "definition": "统治、治理。",
+      "sourceNoteTerm": "长人者",
+      "sourceNoteDefinition": "做官的。长，统治、治理。人，民。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "h",
+      "sourceHash": "33d475f2dad8836e1727304afa606659814d945edc1858f42f63bfbaf19253ea",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q044",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a044",
+      "noteId": "guo-tuotuo-p84-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "然吾居乡，见长人者好烦其令，若甚怜焉，而卒以祸。",
+      "target": {
+        "text": "人",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a044-o1",
+          "text": "民",
+          "explanation": "民。"
+        },
+        {
+          "id": "guo-tuotuo-a044-o2",
+          "text": "别人",
+          "explanation": "“别人”与本句语境不符。民。"
+        },
+        {
+          "id": "guo-tuotuo-a044-o3",
+          "text": "人才",
+          "explanation": "“人才”与本句语境不符。民。"
+        },
+        {
+          "id": "guo-tuotuo-a044-o4",
+          "text": "亲人",
+          "explanation": "“亲人”与本句语境不符。民。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a044-o1",
+      "explanation": "民。",
+      "definition": "民。",
+      "sourceNoteTerm": "长人者",
+      "sourceNoteDefinition": "做官的。长，统治、治理。人，民。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "h",
+      "sourceHash": "4d788deb11f498f0369902a183ad996b4bbc21ef0a8da57587e46c4580d8879a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q045",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a045",
+      "noteId": "guo-tuotuo-p84-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "然吾居乡，见长人者好烦其令，若甚怜焉，而卒以祸。",
+      "target": {
+        "text": "烦",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a045-o2",
+          "text": "烦恼",
+          "explanation": "“烦恼”与本句语境不符。繁多。"
+        },
+        {
+          "id": "guo-tuotuo-a045-o3",
+          "text": "厌烦",
+          "explanation": "“厌烦”与本句语境不符。繁多。"
+        },
+        {
+          "id": "guo-tuotuo-a045-o4",
+          "text": "麻烦别人",
+          "explanation": "“麻烦别人”与本句语境不符。繁多。"
+        },
+        {
+          "id": "guo-tuotuo-a045-o1",
+          "text": "繁多",
+          "explanation": "繁多。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a045-o1",
+      "explanation": "繁多。",
+      "definition": "繁多。",
+      "sourceNoteTerm": "好烦其令",
+      "sourceNoteDefinition": "喜好多发政令。烦，繁多。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "i",
+      "sourceHash": "47732e7cb6e3af05be2e267d4ffb91936cab880c1041ee01e927e5d7c1a041f6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q046",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a046",
+      "noteId": "guo-tuotuo-p84-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "然吾居乡，见长人者好烦其令，若甚怜焉，而卒以祸。",
+      "target": {
+        "text": "若甚怜焉",
+        "start": 14,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a046-o3",
+          "text": "好像很喜欢种树",
+          "explanation": "“好像很喜欢种树”与本句语境不符。好像很怜爱百姓的样子。"
+        },
+        {
+          "id": "guo-tuotuo-a046-o4",
+          "text": "你们很可怜啊",
+          "explanation": "“你们很可怜啊”与本句语境不符。好像很怜爱百姓的样子。"
+        },
+        {
+          "id": "guo-tuotuo-a046-o1",
+          "text": "好像很怜爱百姓",
+          "explanation": "好像很怜爱百姓的样子。"
+        },
+        {
+          "id": "guo-tuotuo-a046-o2",
+          "text": "如果很同情他们",
+          "explanation": "“如果很同情他们”与本句语境不符。好像很怜爱百姓的样子。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a046-o1",
+      "explanation": "好像很怜爱百姓的样子。",
+      "definition": "好像很怜爱百姓的样子。",
+      "sourceNoteTerm": "若甚怜焉",
+      "sourceNoteDefinition": "好像很怜爱百姓的样子。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "j",
+      "sourceHash": "acb3ae732659310807691986221c5820cd9490933967001a94662135674c8e26",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q047",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a047",
+      "noteId": "guo-tuotuo-p84-k",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "然吾居乡，见长人者好烦其令，若甚怜焉，而卒以祸。",
+      "target": {
+        "text": "卒以祸",
+        "start": 20,
+        "end": 23
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a047-o4",
+          "text": "终于因此受到惩罚",
+          "explanation": "“终于因此受到惩罚”与本句语境不符。到头来因此害了他们。"
+        },
+        {
+          "id": "guo-tuotuo-a047-o1",
+          "text": "最终因此害了百姓",
+          "explanation": "到头来因此害了他们。"
+        },
+        {
+          "id": "guo-tuotuo-a047-o2",
+          "text": "士卒因此遭遇灾祸",
+          "explanation": "“士卒因此遭遇灾祸”与本句语境不符。到头来因此害了他们。"
+        },
+        {
+          "id": "guo-tuotuo-a047-o3",
+          "text": "最终消除了灾祸",
+          "explanation": "“最终消除了灾祸”与本句语境不符。到头来因此害了他们。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a047-o1",
+      "explanation": "到头来因此害了他们。",
+      "definition": "到头来因此害了他们。",
+      "sourceNoteTerm": "卒以祸",
+      "sourceNoteDefinition": "到头来因此害了他们。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "k",
+      "sourceHash": "441835279486e2d3c1a0654a14538a897ce08a206ef45e7a3ccfc32142f54c31",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q048",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a048",
+      "noteId": "guo-tuotuo-p84-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "旦暮吏来而呼曰：‘官命促尔耕，勖尔植，督尔获，早缫而绪，早织而缕，字而幼孩，遂而鸡豚。’",
+      "target": {
+        "text": "勖",
+        "start": 15,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a048-o1",
+          "text": "勉励",
+          "explanation": "勉励。"
+        },
+        {
+          "id": "guo-tuotuo-a048-o2",
+          "text": "责备",
+          "explanation": "“责备”与本句语境不符。勉励。"
+        },
+        {
+          "id": "guo-tuotuo-a048-o3",
+          "text": "命令",
+          "explanation": "“命令”与本句语境不符。勉励。"
+        },
+        {
+          "id": "guo-tuotuo-a048-o4",
+          "text": "阻止",
+          "explanation": "“阻止”与本句语境不符。勉励。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a048-o1",
+      "explanation": "勉励。",
+      "definition": "勉励。",
+      "sourceNoteTerm": "勖尔植",
+      "sourceNoteDefinition": "勉励你们种植。勖，勉励。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "l",
+      "sourceHash": "d3963180742a0b70c3403d52065a74dfedc52e8b4668f708911b43ed9fc8c21d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q049",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a049",
+      "noteId": "guo-tuotuo-p84-m",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "旦暮吏来而呼曰：‘官命促尔耕，勖尔植，督尔获，早缫而绪，早织而缕，字而幼孩，遂而鸡豚。’",
+      "target": {
+        "text": "缫",
+        "start": 24,
+        "end": 25
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a049-o2",
+          "text": "养育幼蚕",
+          "explanation": "“养育幼蚕”与本句语境不符。把蚕茧浸在热水里抽出蚕丝。"
+        },
+        {
+          "id": "guo-tuotuo-a049-o3",
+          "text": "将丝织成布",
+          "explanation": "“将丝织成布”与本句语境不符。把蚕茧浸在热水里抽出蚕丝。"
+        },
+        {
+          "id": "guo-tuotuo-a049-o4",
+          "text": "采摘桑叶",
+          "explanation": "“采摘桑叶”与本句语境不符。把蚕茧浸在热水里抽出蚕丝。"
+        },
+        {
+          "id": "guo-tuotuo-a049-o1",
+          "text": "从蚕茧抽出蚕丝",
+          "explanation": "把蚕茧浸在热水里抽出蚕丝。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a049-o1",
+      "explanation": "把蚕茧浸在热水里抽出蚕丝。",
+      "definition": "把蚕茧浸在热水里抽出蚕丝。",
+      "sourceNoteTerm": "早缫而绪",
+      "sourceNoteDefinition": "早早地煮茧抽丝。缫，把蚕茧浸在热水里抽出蚕丝。而，你们的。绪，丝头。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "m",
+      "sourceHash": "f8806bdacf88c338ac23a21452873058c7cbffeeedbd84b5bdec9162a4fe239c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q050",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a050",
+      "noteId": "guo-tuotuo-p84-m",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "旦暮吏来而呼曰：‘官命促尔耕，勖尔植，督尔获，早缫而绪，早织而缕，字而幼孩，遂而鸡豚。’",
+      "target": {
+        "text": "而",
+        "start": 25,
+        "end": 26
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a050-o3",
+          "text": "并且",
+          "explanation": "“并且”与本句语境不符。“而绪”是“你们的丝头”，下文“而缕”“而幼孩”的用法相同。"
+        },
+        {
+          "id": "guo-tuotuo-a050-o4",
+          "text": "然而",
+          "explanation": "“然而”与本句语境不符。“而绪”是“你们的丝头”，下文“而缕”“而幼孩”的用法相同。"
+        },
+        {
+          "id": "guo-tuotuo-a050-o1",
+          "text": "你们的",
+          "explanation": "“而绪”是“你们的丝头”，下文“而缕”“而幼孩”的用法相同。"
+        },
+        {
+          "id": "guo-tuotuo-a050-o2",
+          "text": "我们的",
+          "explanation": "“我们的”与本句语境不符。“而绪”是“你们的丝头”，下文“而缕”“而幼孩”的用法相同。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a050-o1",
+      "explanation": "“而绪”是“你们的丝头”，下文“而缕”“而幼孩”的用法相同。",
+      "definition": "你们的。",
+      "sourceNoteTerm": "早缫而绪",
+      "sourceNoteDefinition": "早早地煮茧抽丝。缫，把蚕茧浸在热水里抽出蚕丝。而，你们的。绪，丝头。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "m",
+      "sourceHash": "514bfc26cc9eaa249c239e53db59f4b4f2ade84282ccf70233af1b2c186444cf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q051",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a051",
+      "noteId": "guo-tuotuo-p84-m",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "旦暮吏来而呼曰：‘官命促尔耕，勖尔植，督尔获，早缫而绪，早织而缕，字而幼孩，遂而鸡豚。’",
+      "target": {
+        "text": "绪",
+        "start": 26,
+        "end": 27
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a051-o4",
+          "text": "思绪",
+          "explanation": "“思绪”与本句语境不符。丝头。"
+        },
+        {
+          "id": "guo-tuotuo-a051-o1",
+          "text": "丝头",
+          "explanation": "丝头。"
+        },
+        {
+          "id": "guo-tuotuo-a051-o2",
+          "text": "开端",
+          "explanation": "“开端”与本句语境不符。丝头。"
+        },
+        {
+          "id": "guo-tuotuo-a051-o3",
+          "text": "事业",
+          "explanation": "“事业”与本句语境不符。丝头。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a051-o1",
+      "explanation": "丝头。",
+      "definition": "丝头。",
+      "sourceNoteTerm": "早缫而绪",
+      "sourceNoteDefinition": "早早地煮茧抽丝。缫，把蚕茧浸在热水里抽出蚕丝。而，你们的。绪，丝头。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "m",
+      "sourceHash": "a2e0e5e7d5479629ef83021c08b868dea727ca336fb80a9678c04584c898c6af",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q052",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a052",
+      "noteId": "guo-tuotuo-p84-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "旦暮吏来而呼曰：‘官命促尔耕，勖尔植，督尔获，早缫而绪，早织而缕，字而幼孩，遂而鸡豚。’",
+      "target": {
+        "text": "缕",
+        "start": 31,
+        "end": 32
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a052-o1",
+          "text": "线",
+          "explanation": "线。"
+        },
+        {
+          "id": "guo-tuotuo-a052-o2",
+          "text": "布匹",
+          "explanation": "“布匹”与本句语境不符。线。"
+        },
+        {
+          "id": "guo-tuotuo-a052-o3",
+          "text": "蚕茧",
+          "explanation": "“蚕茧”与本句语境不符。线。"
+        },
+        {
+          "id": "guo-tuotuo-a052-o4",
+          "text": "一丝丝",
+          "explanation": "“一丝丝”与本句语境不符。线。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a052-o1",
+      "explanation": "线。",
+      "definition": "线。",
+      "sourceNoteTerm": "缕",
+      "sourceNoteDefinition": "线。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "n",
+      "sourceHash": "0c47e1911613b354d149e6de91c6dea0bb96e0c4f29ca01aebb704014a3fa71b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q053",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a053",
+      "noteId": "guo-tuotuo-p84-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "旦暮吏来而呼曰：‘官命促尔耕，勖尔植，督尔获，早缫而绪，早织而缕，字而幼孩，遂而鸡豚。’",
+      "target": {
+        "text": "字",
+        "start": 33,
+        "end": 34
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a053-o2",
+          "text": "文字",
+          "explanation": "“文字”与本句语境不符。养育。"
+        },
+        {
+          "id": "guo-tuotuo-a053-o3",
+          "text": "取名",
+          "explanation": "“取名”与本句语境不符。养育。"
+        },
+        {
+          "id": "guo-tuotuo-a053-o4",
+          "text": "许嫁",
+          "explanation": "“许嫁”与本句语境不符。养育。"
+        },
+        {
+          "id": "guo-tuotuo-a053-o1",
+          "text": "养育",
+          "explanation": "养育。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a053-o1",
+      "explanation": "养育。",
+      "definition": "养育。",
+      "sourceNoteTerm": "字而幼孩",
+      "sourceNoteDefinition": "养育好你们的小孩。字，养育。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "o",
+      "sourceHash": "97c56d33e72f39ae7844b4c57d6d0175fdaf183e2876f87f5db094c8ab816f8e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q054",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a054",
+      "noteId": "guo-tuotuo-p84-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "旦暮吏来而呼曰：‘官命促尔耕，勖尔植，督尔获，早缫而绪，早织而缕，字而幼孩，遂而鸡豚。’",
+      "target": {
+        "text": "遂",
+        "start": 38,
+        "end": 39
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a054-o3",
+          "text": "顺从",
+          "explanation": "“顺从”与本句语境不符。成、养好。"
+        },
+        {
+          "id": "guo-tuotuo-a054-o4",
+          "text": "前往",
+          "explanation": "“前往”与本句语境不符。成、养好。"
+        },
+        {
+          "id": "guo-tuotuo-a054-o1",
+          "text": "成、养好",
+          "explanation": "成、养好。"
+        },
+        {
+          "id": "guo-tuotuo-a054-o2",
+          "text": "于是",
+          "explanation": "“于是”与本句语境不符。成、养好。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a054-o1",
+      "explanation": "成、养好。",
+      "definition": "成、养好。",
+      "sourceNoteTerm": "遂而鸡豚",
+      "sourceNoteDefinition": "喂养好你们的鸡和猪。遂，成、养好。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "p",
+      "sourceHash": "555bfb856ce956236415f7ddfe7965bb5841fdcfeb1753ee3a79dcc1b0ddada6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q055",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a055",
+      "noteId": "guo-tuotuo-p84-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "鸣鼓而聚之，击木而召之。",
+      "target": {
+        "text": "木",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a055-o4",
+          "text": "木门",
+          "explanation": "“木门”与本句语境不符。这里指木梆。"
+        },
+        {
+          "id": "guo-tuotuo-a055-o1",
+          "text": "这里指木梆",
+          "explanation": "这里指木梆。"
+        },
+        {
+          "id": "guo-tuotuo-a055-o2",
+          "text": "木料",
+          "explanation": "“木料”与本句语境不符。这里指木梆。"
+        },
+        {
+          "id": "guo-tuotuo-a055-o3",
+          "text": "树木",
+          "explanation": "“树木”与本句语境不符。这里指木梆。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a055-o1",
+      "explanation": "这里指木梆。",
+      "definition": "这里指木梆。",
+      "sourceNoteTerm": "木",
+      "sourceNoteDefinition": "这里指木梆。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "q",
+      "sourceHash": "a733c2672e765c178e2ca3d164804b6681a90a407accca07479fa26fe581cbe7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q056",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a056",
+      "noteId": "guo-tuotuo-p84-r",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "吾小人辍飧饔以劳吏者，且不得暇，又何以蕃吾生而安吾性耶？",
+      "target": {
+        "text": "吾小人",
+        "start": 0,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a056-o1",
+          "text": "我们小民",
+          "explanation": "我们小民。"
+        },
+        {
+          "id": "guo-tuotuo-a056-o2",
+          "text": "我们这些品行不好的人",
+          "explanation": "“我们这些品行不好的人”与本句语境不符。我们小民。"
+        },
+        {
+          "id": "guo-tuotuo-a056-o3",
+          "text": "我的仆人",
+          "explanation": "“我的仆人”与本句语境不符。我们小民。"
+        },
+        {
+          "id": "guo-tuotuo-a056-o4",
+          "text": "我的孩子",
+          "explanation": "“我的孩子”与本句语境不符。我们小民。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a056-o1",
+      "explanation": "我们小民。",
+      "definition": "我们小民。",
+      "sourceNoteTerm": "吾小人",
+      "sourceNoteDefinition": "我们小民。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "r",
+      "sourceHash": "8a22eed2c9a57d46219715bab2472b02a631f47c6b8848e325eccb7e5a2e5578",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q057",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a057",
+      "noteId": "guo-tuotuo-p84-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "吾小人辍飧饔以劳吏者，且不得暇，又何以蕃吾生而安吾性耶？",
+      "target": {
+        "text": "飧",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a057-o2",
+          "text": "早饭",
+          "explanation": "“早饭”与本句语境不符。晚饭。"
+        },
+        {
+          "id": "guo-tuotuo-a057-o3",
+          "text": "午饭",
+          "explanation": "“午饭”与本句语境不符。晚饭。"
+        },
+        {
+          "id": "guo-tuotuo-a057-o4",
+          "text": "干粮",
+          "explanation": "“干粮”与本句语境不符。晚饭。"
+        },
+        {
+          "id": "guo-tuotuo-a057-o1",
+          "text": "晚饭",
+          "explanation": "晚饭。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a057-o1",
+      "explanation": "晚饭。",
+      "definition": "晚饭。",
+      "sourceNoteTerm": "辍飧饔以劳吏",
+      "sourceNoteDefinition": "中断吃饭来慰劳官吏。飧，晚饭。饔，早饭。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "s",
+      "sourceHash": "fdd94ea944b832f6c4dd034e3596397e4ff4a891346de8752fa1024f9c53bd54",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q058",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a058",
+      "noteId": "guo-tuotuo-p84-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "吾小人辍飧饔以劳吏者，且不得暇，又何以蕃吾生而安吾性耶？",
+      "target": {
+        "text": "饔",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a058-o3",
+          "text": "午饭",
+          "explanation": "“午饭”与本句语境不符。早饭。"
+        },
+        {
+          "id": "guo-tuotuo-a058-o4",
+          "text": "熟食",
+          "explanation": "“熟食”与本句语境不符。早饭。"
+        },
+        {
+          "id": "guo-tuotuo-a058-o1",
+          "text": "早饭",
+          "explanation": "早饭。"
+        },
+        {
+          "id": "guo-tuotuo-a058-o2",
+          "text": "晚饭",
+          "explanation": "“晚饭”与本句语境不符。早饭。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a058-o1",
+      "explanation": "早饭。",
+      "definition": "早饭。",
+      "sourceNoteTerm": "辍飧饔以劳吏",
+      "sourceNoteDefinition": "中断吃饭来慰劳官吏。飧，晚饭。饔，早饭。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "s",
+      "sourceHash": "d25e9205031112dbf5a3f565dfe7346c85300c54b585e2fd81f499cb5de520cb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q059",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a059",
+      "noteId": "guo-tuotuo-p84-t",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "吾小人辍飧饔以劳吏者，且不得暇，又何以蕃吾生而安吾性耶？",
+      "target": {
+        "text": "蕃",
+        "start": 19,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a059-o4",
+          "text": "繁殖",
+          "explanation": "“繁殖”与本句语境不符。使繁盛。"
+        },
+        {
+          "id": "guo-tuotuo-a059-o1",
+          "text": "使繁盛",
+          "explanation": "使繁盛。"
+        },
+        {
+          "id": "guo-tuotuo-a059-o2",
+          "text": "众多",
+          "explanation": "“众多”与本句语境不符。使繁盛。"
+        },
+        {
+          "id": "guo-tuotuo-a059-o3",
+          "text": "结果",
+          "explanation": "“结果”与本句语境不符。使繁盛。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a059-o1",
+      "explanation": "使繁盛。",
+      "definition": "使繁盛。",
+      "sourceNoteTerm": "又何以蕃吾生而安吾性耶",
+      "sourceNoteDefinition": "又怎么能使我们人口增多、生活安定呢？蕃，使繁盛。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "t",
+      "sourceHash": "58dda15fdc32c1fa157a7c65747aeab25ef545e03d2f70070c34b1347990663a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q060",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a060",
+      "noteId": "guo-tuotuo-p84-u",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "故病且怠。",
+      "target": {
+        "text": "病",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a060-o1",
+          "text": "困苦",
+          "explanation": "困苦。"
+        },
+        {
+          "id": "guo-tuotuo-a060-o2",
+          "text": "生病",
+          "explanation": "“生病”与本句语境不符。困苦。"
+        },
+        {
+          "id": "guo-tuotuo-a060-o3",
+          "text": "担心",
+          "explanation": "“担心”与本句语境不符。困苦。"
+        },
+        {
+          "id": "guo-tuotuo-a060-o4",
+          "text": "指责",
+          "explanation": "“指责”与本句语境不符。困苦。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a060-o1",
+      "explanation": "困苦。",
+      "definition": "困苦。",
+      "sourceNoteTerm": "故病且怠",
+      "sourceNoteDefinition": "所以困苦并且疲倦。病，困苦。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "u",
+      "sourceHash": "3627c9d888512a1faeab7eb67fae7b2eab6ee4bacda5a25d63e5cd41e6cf009b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guo-tuotuo-q061",
+      "revision": 1,
+      "annotationId": "guo-tuotuo-a061",
+      "noteId": "guo-tuotuo-p83-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "guo-tuotuo",
+      "title": "种树郭橐驼传",
+      "sentence": "种树郭橐驼传",
+      "target": {
+        "text": "橐驼",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "guo-tuotuo-a061-o2",
+          "text": "树名，因善种树得名",
+          "explanation": "“树名，因善种树得名”与本句语境不符。即骆驼。郭橐驼因驼背而得名。"
+        },
+        {
+          "id": "guo-tuotuo-a061-o3",
+          "text": "地名，因家乡得名",
+          "explanation": "“地名，因家乡得名”与本句语境不符。即骆驼。郭橐驼因驼背而得名。"
+        },
+        {
+          "id": "guo-tuotuo-a061-o4",
+          "text": "官名，因管理驼队得名",
+          "explanation": "“官名，因管理驼队得名”与本句语境不符。即骆驼。郭橐驼因驼背而得名。"
+        },
+        {
+          "id": "guo-tuotuo-a061-o1",
+          "text": "骆驼，因驼背得名",
+          "explanation": "即骆驼。郭橐驼因驼背而得名。"
+        }
+      ],
+      "correctOptionId": "guo-tuotuo-a061-o1",
+      "explanation": "即骆驼。郭橐驼因驼背而得名。",
+      "definition": "即骆驼。郭橐驼因驼背而得名。",
+      "sourceNoteTerm": "橐驼",
+      "sourceNoteDefinition": "选自《柳宗元集》卷十七（中华书局1979年版）。橐（tuó）驼，即骆驼。郭橐驼因驼背而得名。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "a",
+      "sourceHash": "851f82836f6329652a620351decd42d14fcfb0ca144f62d9a3e400a71fcc77c4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2395 @@
+{
+  "schemaVersion": 1,
+  "id": "xiangjixu",
+  "version": 3,
+  "bookId": "selective-lower",
+  "book": "选必下",
+  "title": "项脊轩志",
+  "questions": [
+    {
+      "id": "xiangjixu-q001",
+      "revision": 1,
+      "annotationId": "xiangjixu-a001",
+      "noteId": "xiangjixu-p74-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "项脊轩，旧南阁子也。",
+      "target": {
+        "text": "旧",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a001-o2",
+          "text": "破败的",
+          "explanation": "“破败的”与本句语境不符。旧日的，原来的。"
+        },
+        {
+          "id": "xiangjixu-a001-o3",
+          "text": "年老的",
+          "explanation": "“年老的”与本句语境不符。旧日的，原来的。"
+        },
+        {
+          "id": "xiangjixu-a001-o4",
+          "text": "熟识的",
+          "explanation": "“熟识的”与本句语境不符。旧日的，原来的。"
+        },
+        {
+          "id": "xiangjixu-a001-o1",
+          "text": "原来的",
+          "explanation": "旧日的，原来的。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a001-o1",
+      "explanation": "旧日的，原来的。",
+      "definition": "旧日的，原来的。",
+      "sourceNoteTerm": "旧",
+      "sourceNoteDefinition": "旧日的，原来的。",
+      "textbookPage": 74,
+      "sourceNoteLabel": "g",
+      "sourceHash": "8cf1bec03bc48ffebc672d17d29346a2d751bc7eab03aa8b023cd93c50265dee",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第74页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q002",
+      "revision": 1,
+      "annotationId": "xiangjixu-a002",
+      "noteId": "xiangjixu-p74-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "室仅方丈，可容一人居。",
+      "target": {
+        "text": "方丈",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a002-o3",
+          "text": "两丈见方",
+          "explanation": "“两丈见方”不符合此处语境。“仅”“可容一人居”强调室内面积很小。"
+        },
+        {
+          "id": "xiangjixu-a002-o4",
+          "text": "一丈高、宽不限",
+          "explanation": "“一丈高、宽不限”不符合此处语境。“仅”“可容一人居”强调室内面积很小。"
+        },
+        {
+          "id": "xiangjixu-a002-o1",
+          "text": "一丈见方",
+          "explanation": "“仅”“可容一人居”强调室内面积很小。"
+        },
+        {
+          "id": "xiangjixu-a002-o2",
+          "text": "寺院住持",
+          "explanation": "“寺院住持”不符合此处语境。“仅”“可容一人居”强调室内面积很小。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a002-o1",
+      "explanation": "“仅”“可容一人居”强调室内面积很小。",
+      "definition": "一丈见方。",
+      "sourceNoteTerm": "方丈",
+      "sourceNoteDefinition": "一丈见方。",
+      "textbookPage": 74,
+      "sourceNoteLabel": "h",
+      "sourceHash": "042cd1eb2d2352d112414883ee208c4607273694ce589ee95f03da1d99cf384f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第74页（PDF第79页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q003",
+      "revision": 1,
+      "annotationId": "xiangjixu-a003",
+      "noteId": "xiangjixu-p74-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "百年老屋，尘泥渗漉，雨泽下注；每移案，顾视无可置者。",
+      "target": {
+        "text": "渗漉",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a003-o4",
+          "text": "流淌",
+          "explanation": "“流淌”与本句语境不符。渗漏。"
+        },
+        {
+          "id": "xiangjixu-a003-o1",
+          "text": "渗漏",
+          "explanation": "渗漏。"
+        },
+        {
+          "id": "xiangjixu-a003-o2",
+          "text": "浸泡",
+          "explanation": "“浸泡”与本句语境不符。渗漏。"
+        },
+        {
+          "id": "xiangjixu-a003-o3",
+          "text": "过滤",
+          "explanation": "“过滤”与本句语境不符。渗漏。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a003-o1",
+      "explanation": "渗漏。",
+      "definition": "渗漏。",
+      "sourceNoteTerm": "渗漉",
+      "sourceNoteDefinition": "渗漏。",
+      "textbookPage": 74,
+      "sourceNoteLabel": "i",
+      "sourceHash": "37941020998fd1a09cf1134ed9b97fc0993112f5d35bf7c72d459232ab08728a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第74页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q004",
+      "revision": 1,
+      "annotationId": "xiangjixu-a004",
+      "noteId": "xiangjixu-p74-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "百年老屋，尘泥渗漉，雨泽下注；每移案，顾视无可置者。",
+      "target": {
+        "text": "无可置者",
+        "start": 21,
+        "end": 25
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a004-o1",
+          "text": "没有可以挪放桌案的地方",
+          "explanation": "没有可以挪置（桌案）的地方。"
+        },
+        {
+          "id": "xiangjixu-a004-o2",
+          "text": "没有值得添置的物品",
+          "explanation": "“没有值得添置的物品”与本句语境不符。没有可以挪置（桌案）的地方。"
+        },
+        {
+          "id": "xiangjixu-a004-o3",
+          "text": "没有可以居住的人家",
+          "explanation": "“没有可以居住的人家”与本句语境不符。没有可以挪置（桌案）的地方。"
+        },
+        {
+          "id": "xiangjixu-a004-o4",
+          "text": "没有可以坐下的椅子",
+          "explanation": "“没有可以坐下的椅子”与本句语境不符。没有可以挪置（桌案）的地方。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a004-o1",
+      "explanation": "没有可以挪置（桌案）的地方。",
+      "definition": "没有可以挪置（桌案）的地方。",
+      "sourceNoteTerm": "无可置者",
+      "sourceNoteDefinition": "没有可以挪置（桌案）的地方。",
+      "textbookPage": 74,
+      "sourceNoteLabel": "j",
+      "sourceHash": "678e72d186ee44d1c24561fc14ff8588d210b51e62fa1ee9303ca0308fb34f35",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第74页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q005",
+      "revision": 1,
+      "annotationId": "xiangjixu-a005",
+      "noteId": "xiangjixu-p74-k",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "前辟四窗，垣墙周庭，以当南日，日影反照，室始洞然。",
+      "target": {
+        "text": "前",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a005-o2",
+          "text": "阁子的南面",
+          "explanation": "“阁子的南面”不符合此处语境。文本说明阁子朝北，所以前面指北。"
+        },
+        {
+          "id": "xiangjixu-a005-o3",
+          "text": "前一年的春天",
+          "explanation": "“前一年的春天”不符合此处语境。文本说明阁子朝北，所以前面指北。"
+        },
+        {
+          "id": "xiangjixu-a005-o4",
+          "text": "门外前方的庭院",
+          "explanation": "“门外前方的庭院”不符合此处语境。文本说明阁子朝北，所以前面指北。"
+        },
+        {
+          "id": "xiangjixu-a005-o1",
+          "text": "阁子的北面",
+          "explanation": "文本说明阁子朝北，所以前面指北。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a005-o1",
+      "explanation": "文本说明阁子朝北，所以前面指北。",
+      "definition": "指阁子北面，因这阁子是“北向”的。",
+      "sourceNoteTerm": "前",
+      "sourceNoteDefinition": "指阁子北面，因这阁子是“北向”的。",
+      "textbookPage": 74,
+      "sourceNoteLabel": "k",
+      "sourceHash": "ca829b84f96bba70dca086115ded858d0a56651bf652bebd7422f78bfbbe6467",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第74页（PDF第79页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q006",
+      "revision": 1,
+      "annotationId": "xiangjixu-a006",
+      "noteId": "xiangjixu-p74-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "前辟四窗，垣墙周庭，以当南日，日影反照，室始洞然。",
+      "target": {
+        "text": "垣",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a006-o3",
+          "text": "屋檐",
+          "explanation": "“屋檐”与本句语境不符。矮墙，也泛指墙。"
+        },
+        {
+          "id": "xiangjixu-a006-o4",
+          "text": "门窗",
+          "explanation": "“门窗”与本句语境不符。矮墙，也泛指墙。"
+        },
+        {
+          "id": "xiangjixu-a006-o1",
+          "text": "矮墙",
+          "explanation": "矮墙，也泛指墙。"
+        },
+        {
+          "id": "xiangjixu-a006-o2",
+          "text": "院子",
+          "explanation": "“院子”与本句语境不符。矮墙，也泛指墙。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a006-o1",
+      "explanation": "矮墙，也泛指墙。",
+      "definition": "矮墙，也泛指墙。",
+      "sourceNoteTerm": "垣墙周庭，以当南日",
+      "sourceNoteDefinition": "四周围绕院子砌上墙，用（北墙）对着南边射来的日光（使其反照室内）。垣墙，用作动词，砌上垣墙。垣，矮墙，也泛指墙。",
+      "textbookPage": 74,
+      "sourceNoteLabel": "l",
+      "sourceHash": "106aa02fc0ad3782e6ec235f1e8311598c2a161fe965497dfa2c3cb27d4672db",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第74页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q007",
+      "revision": 1,
+      "annotationId": "xiangjixu-a007",
+      "noteId": "xiangjixu-p74-m",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "前辟四窗，垣墙周庭，以当南日，日影反照，室始洞然。",
+      "target": {
+        "text": "洞然",
+        "start": 22,
+        "end": 24
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a007-o4",
+          "text": "破漏的样子",
+          "explanation": "“破漏的样子”不符合此处语境。修窗与墙后，日影反照使室内亮堂。"
+        },
+        {
+          "id": "xiangjixu-a007-o1",
+          "text": "明亮的样子",
+          "explanation": "修窗与墙后，日影反照使室内亮堂。"
+        },
+        {
+          "id": "xiangjixu-a007-o2",
+          "text": "阴冷的样子",
+          "explanation": "“阴冷的样子”不符合此处语境。修窗与墙后，日影反照使室内亮堂。"
+        },
+        {
+          "id": "xiangjixu-a007-o3",
+          "text": "宽阔的样子",
+          "explanation": "“宽阔的样子”不符合此处语境。修窗与墙后，日影反照使室内亮堂。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a007-o1",
+      "explanation": "修窗与墙后，日影反照使室内亮堂。",
+      "definition": "明亮的样子。",
+      "sourceNoteTerm": "洞然",
+      "sourceNoteDefinition": "明亮的样子。",
+      "textbookPage": 74,
+      "sourceNoteLabel": "m",
+      "sourceHash": "d452a0c78ca44e6ce43abbc7661900f1320612e13202550c94c812603d73d0cc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第74页（PDF第79页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q008",
+      "revision": 1,
+      "annotationId": "xiangjixu-a008",
+      "noteId": "xiangjixu-p74-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "又杂植兰桂竹木于庭，旧时栏楯，亦遂增胜。",
+      "target": {
+        "text": "栏楯",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a008-o1",
+          "text": "栏杆",
+          "explanation": "栏杆。"
+        },
+        {
+          "id": "xiangjixu-a008-o2",
+          "text": "窗格",
+          "explanation": "“窗格”与本句语境不符。栏杆。"
+        },
+        {
+          "id": "xiangjixu-a008-o3",
+          "text": "台阶",
+          "explanation": "“台阶”与本句语境不符。栏杆。"
+        },
+        {
+          "id": "xiangjixu-a008-o4",
+          "text": "屏风",
+          "explanation": "“屏风”与本句语境不符。栏杆。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a008-o1",
+      "explanation": "栏杆。",
+      "definition": "栏杆。",
+      "sourceNoteTerm": "栏楯",
+      "sourceNoteDefinition": "栏杆。",
+      "textbookPage": 74,
+      "sourceNoteLabel": "n",
+      "sourceHash": "3124e477ac3691d02f8f6bb32468f8b2dff72a7d88a99ef9ce6982b79f62b288",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第74页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q009",
+      "revision": 1,
+      "annotationId": "xiangjixu-a009",
+      "noteId": "xiangjixu-p74-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "又杂植兰桂竹木于庭，旧时栏楯，亦遂增胜。",
+      "target": {
+        "text": "胜",
+        "start": 18,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a009-o2",
+          "text": "超过",
+          "explanation": "“超过”与本句语境不符。美。"
+        },
+        {
+          "id": "xiangjixu-a009-o3",
+          "text": "能够承受",
+          "explanation": "“能够承受”与本句语境不符。美。"
+        },
+        {
+          "id": "xiangjixu-a009-o4",
+          "text": "尽",
+          "explanation": "“尽”与本句语境不符。美。"
+        },
+        {
+          "id": "xiangjixu-a009-o1",
+          "text": "美",
+          "explanation": "美。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a009-o1",
+      "explanation": "美。",
+      "definition": "美。",
+      "sourceNoteTerm": "增胜",
+      "sourceNoteDefinition": "增加光彩。胜，美。",
+      "textbookPage": 74,
+      "sourceNoteLabel": "o",
+      "sourceHash": "3b7e8bd263b408757b2639184104fe4797dcb3115f13975d558ac3f655843661",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第74页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q010",
+      "revision": 1,
+      "annotationId": "xiangjixu-a010",
+      "noteId": "xiangjixu-p74-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "借书满架，偃仰啸歌，冥然兀坐，万籁有声；而庭阶寂寂，小鸟时来啄食，人至不去。",
+      "target": {
+        "text": "偃仰",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a010-o3",
+          "text": "仰头观望",
+          "explanation": "“仰头观望”与本句语境不符。俯仰，这里指安居、休息。"
+        },
+        {
+          "id": "xiangjixu-a010-o4",
+          "text": "来回走动",
+          "explanation": "“来回走动”与本句语境不符。俯仰，这里指安居、休息。"
+        },
+        {
+          "id": "xiangjixu-a010-o1",
+          "text": "安居、休息",
+          "explanation": "俯仰，这里指安居、休息。"
+        },
+        {
+          "id": "xiangjixu-a010-o2",
+          "text": "俯身行礼",
+          "explanation": "“俯身行礼”与本句语境不符。俯仰，这里指安居、休息。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a010-o1",
+      "explanation": "俯仰，这里指安居、休息。",
+      "definition": "俯仰，这里指安居、休息。",
+      "sourceNoteTerm": "偃仰",
+      "sourceNoteDefinition": "俯仰，这里指安居、休息。",
+      "textbookPage": 74,
+      "sourceNoteLabel": "p",
+      "sourceHash": "4a3f365af8714426408f1c018e1ce4fda5f6c6589bb1a6e463bfd9b3a45002dd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第74页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q011",
+      "revision": 1,
+      "annotationId": "xiangjixu-a011",
+      "noteId": "xiangjixu-p74-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "借书满架，偃仰啸歌，冥然兀坐，万籁有声；而庭阶寂寂，小鸟时来啄食，人至不去。",
+      "target": {
+        "text": "啸歌",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a011-o4",
+          "text": "吟诗作赋",
+          "explanation": "“吟诗作赋”与本句语境不符。长啸歌吟。"
+        },
+        {
+          "id": "xiangjixu-a011-o1",
+          "text": "长啸歌吟",
+          "explanation": "长啸歌吟。"
+        },
+        {
+          "id": "xiangjixu-a011-o2",
+          "text": "低声吟诵",
+          "explanation": "“低声吟诵”与本句语境不符。长啸歌吟。"
+        },
+        {
+          "id": "xiangjixu-a011-o3",
+          "text": "大声呼叫",
+          "explanation": "“大声呼叫”与本句语境不符。长啸歌吟。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a011-o1",
+      "explanation": "长啸歌吟。",
+      "definition": "长啸歌吟。",
+      "sourceNoteTerm": "啸歌",
+      "sourceNoteDefinition": "长啸歌吟。",
+      "textbookPage": 74,
+      "sourceNoteLabel": "q",
+      "sourceHash": "bdfff706d826b785f6f9d1c75893065e792cb8b4387054a1ecbb82700fc5eb47",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第74页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q012",
+      "revision": 1,
+      "annotationId": "xiangjixu-a012",
+      "noteId": "xiangjixu-p74-r",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "借书满架，偃仰啸歌，冥然兀坐，万籁有声；而庭阶寂寂，小鸟时来啄食，人至不去。",
+      "target": {
+        "text": "冥然兀坐",
+        "start": 10,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a012-o1",
+          "text": "静静独自端坐",
+          "explanation": "静静地独自端坐。"
+        },
+        {
+          "id": "xiangjixu-a012-o2",
+          "text": "昏沉地靠坐着",
+          "explanation": "“昏沉地靠坐着”与本句语境不符。静静地独自端坐。"
+        },
+        {
+          "id": "xiangjixu-a012-o3",
+          "text": "独自坐着沉思往事",
+          "explanation": "“独自坐着沉思往事”与本句语境不符。静静地独自端坐。"
+        },
+        {
+          "id": "xiangjixu-a012-o4",
+          "text": "与朋友相对而坐",
+          "explanation": "“与朋友相对而坐”与本句语境不符。静静地独自端坐。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a012-o1",
+      "explanation": "静静地独自端坐。",
+      "definition": "静静地独自端坐。",
+      "sourceNoteTerm": "冥然兀坐",
+      "sourceNoteDefinition": "静静地独自端坐。",
+      "textbookPage": 74,
+      "sourceNoteLabel": "r",
+      "sourceHash": "c884c242243609a842000061ffd3d904cf975b2901d9666e78b2a9be47096a98",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第74页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q013",
+      "revision": 1,
+      "annotationId": "xiangjixu-a013",
+      "noteId": "xiangjixu-p74-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "三五之夜，明月半墙，桂影斑驳，风移影动，珊珊可爱。",
+      "target": {
+        "text": "三五之夜",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a013-o2",
+          "text": "农历三月初五的夜晚",
+          "explanation": "“农历三月初五的夜晚”与本句语境不符。农历每月十五的夜晚。"
+        },
+        {
+          "id": "xiangjixu-a013-o3",
+          "text": "连续三五个夜晚",
+          "explanation": "“连续三五个夜晚”与本句语境不符。农历每月十五的夜晚。"
+        },
+        {
+          "id": "xiangjixu-a013-o4",
+          "text": "农历每月初三或初五的夜晚",
+          "explanation": "“农历每月初三或初五的夜晚”与本句语境不符。农历每月十五的夜晚。"
+        },
+        {
+          "id": "xiangjixu-a013-o1",
+          "text": "农历每月十五的夜晚",
+          "explanation": "农历每月十五的夜晚。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a013-o1",
+      "explanation": "农历每月十五的夜晚。",
+      "definition": "农历每月十五的夜晚。",
+      "sourceNoteTerm": "三五之夜",
+      "sourceNoteDefinition": "农历每月十五的夜晚。",
+      "textbookPage": 74,
+      "sourceNoteLabel": "s",
+      "sourceHash": "c7c5c3945783d9812ab4ec4dfd1966303591140719aeccea070d9b43580e9ada",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第74页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q014",
+      "revision": 1,
+      "annotationId": "xiangjixu-a014",
+      "noteId": "xiangjixu-p74-t",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "三五之夜，明月半墙，桂影斑驳，风移影动，珊珊可爱。",
+      "target": {
+        "text": "珊珊",
+        "start": 20,
+        "end": 22
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a014-o3",
+          "text": "行人步履轻缓",
+          "explanation": "“行人步履轻缓”与本句语境不符。树影摇动的样子。"
+        },
+        {
+          "id": "xiangjixu-a014-o4",
+          "text": "月光明亮",
+          "explanation": "“月光明亮”与本句语境不符。树影摇动的样子。"
+        },
+        {
+          "id": "xiangjixu-a014-o1",
+          "text": "树影摇动的样子",
+          "explanation": "树影摇动的样子。"
+        },
+        {
+          "id": "xiangjixu-a014-o2",
+          "text": "玉佩碰撞的声音",
+          "explanation": "“玉佩碰撞的声音”与本句语境不符。树影摇动的样子。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a014-o1",
+      "explanation": "树影摇动的样子。",
+      "definition": "树影摇动的样子。",
+      "sourceNoteTerm": "珊珊",
+      "sourceNoteDefinition": "树影摇动的样子。",
+      "textbookPage": 74,
+      "sourceNoteLabel": "t",
+      "sourceHash": "2378c7b52bebf88721149c8365a12c0505599e5057b191d3e175bdae6c24bdf7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第74页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q015",
+      "revision": 1,
+      "annotationId": "xiangjixu-a015",
+      "noteId": "xiangjixu-p74-u",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "先是庭中通南北为一。",
+      "target": {
+        "text": "先是",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a015-o4",
+          "text": "先前正确",
+          "explanation": "“先前正确”与本句语境不符。在此以前。"
+        },
+        {
+          "id": "xiangjixu-a015-o1",
+          "text": "在此以前",
+          "explanation": "在此以前。"
+        },
+        {
+          "id": "xiangjixu-a015-o2",
+          "text": "此后",
+          "explanation": "“此后”与本句语境不符。在此以前。"
+        },
+        {
+          "id": "xiangjixu-a015-o3",
+          "text": "起初这样做",
+          "explanation": "“起初这样做”与本句语境不符。在此以前。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a015-o1",
+      "explanation": "在此以前。",
+      "definition": "在此以前。",
+      "sourceNoteTerm": "先是",
+      "sourceNoteDefinition": "在此以前。",
+      "textbookPage": 74,
+      "sourceNoteLabel": "u",
+      "sourceHash": "b585b03305bc54c1953835db9848cc9933789f841e9de2b6f46034646e7549e7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第74页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q016",
+      "revision": 1,
+      "annotationId": "xiangjixu-a016",
+      "noteId": "xiangjixu-p75-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "迨诸父异爨，内外多置小门墙，往往而是。",
+      "target": {
+        "text": "迨",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a016-o1",
+          "text": "等到",
+          "explanation": "等到。"
+        },
+        {
+          "id": "xiangjixu-a016-o2",
+          "text": "趁着",
+          "explanation": "“趁着”与本句语境不符。等到。"
+        },
+        {
+          "id": "xiangjixu-a016-o3",
+          "text": "懈怠",
+          "explanation": "“懈怠”与本句语境不符。等到。"
+        },
+        {
+          "id": "xiangjixu-a016-o4",
+          "text": "赶上",
+          "explanation": "“赶上”与本句语境不符。等到。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a016-o1",
+      "explanation": "等到。",
+      "definition": "等到。",
+      "sourceNoteTerm": "迨诸父异爨",
+      "sourceNoteDefinition": "等到伯、叔分家。迨，等到。诸父，伯父、叔父的统称。异爨，分灶做饭，意思是分家。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "a",
+      "sourceHash": "1620e42fb497f3992414be817beb82193dea0fc0bcdd805c983005d7ac786b72",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q017",
+      "revision": 1,
+      "annotationId": "xiangjixu-a017",
+      "noteId": "xiangjixu-p75-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "迨诸父异爨，内外多置小门墙，往往而是。",
+      "target": {
+        "text": "诸父",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a017-o2",
+          "text": "父亲与祖父",
+          "explanation": "“父亲与祖父”与本句语境不符。伯父、叔父的统称。"
+        },
+        {
+          "id": "xiangjixu-a017-o3",
+          "text": "岳父与父亲",
+          "explanation": "“岳父与父亲”与本句语境不符。伯父、叔父的统称。"
+        },
+        {
+          "id": "xiangjixu-a017-o4",
+          "text": "所有年长的男子",
+          "explanation": "“所有年长的男子”与本句语境不符。伯父、叔父的统称。"
+        },
+        {
+          "id": "xiangjixu-a017-o1",
+          "text": "伯父、叔父",
+          "explanation": "伯父、叔父的统称。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a017-o1",
+      "explanation": "伯父、叔父的统称。",
+      "definition": "伯父、叔父的统称。",
+      "sourceNoteTerm": "迨诸父异爨",
+      "sourceNoteDefinition": "等到伯、叔分家。迨，等到。诸父，伯父、叔父的统称。异爨，分灶做饭，意思是分家。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "a",
+      "sourceHash": "ee62d127fa84e367debae8003bfa2b0e70210dd9892d07149fea81d01871841d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q018",
+      "revision": 1,
+      "annotationId": "xiangjixu-a018",
+      "noteId": "xiangjixu-p75-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "迨诸父异爨，内外多置小门墙，往往而是。",
+      "target": {
+        "text": "异爨",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a018-o3",
+          "text": "分开招待客人",
+          "explanation": "“分开招待客人”与本句语境不符。分灶做饭，意思是分家。"
+        },
+        {
+          "id": "xiangjixu-a018-o4",
+          "text": "在外面做饭",
+          "explanation": "“在外面做饭”与本句语境不符。分灶做饭，意思是分家。"
+        },
+        {
+          "id": "xiangjixu-a018-o1",
+          "text": "分家",
+          "explanation": "分灶做饭，意思是分家。"
+        },
+        {
+          "id": "xiangjixu-a018-o2",
+          "text": "搬迁厨房",
+          "explanation": "“搬迁厨房”与本句语境不符。分灶做饭，意思是分家。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a018-o1",
+      "explanation": "分灶做饭，意思是分家。",
+      "definition": "分灶做饭，意思是分家。",
+      "sourceNoteTerm": "迨诸父异爨",
+      "sourceNoteDefinition": "等到伯、叔分家。迨，等到。诸父，伯父、叔父的统称。异爨，分灶做饭，意思是分家。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "a",
+      "sourceHash": "ee1c1d5805e427d80894b070522107e18f0506bbb652364fbc1293ee6e7a6612",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q019",
+      "revision": 1,
+      "annotationId": "xiangjixu-a019",
+      "noteId": "xiangjixu-p75-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "迨诸父异爨，内外多置小门墙，往往而是。",
+      "target": {
+        "text": "往往而是",
+        "start": 14,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a019-o4",
+          "text": "偶尔可见",
+          "explanation": "“偶尔可见”与本句语境不符。到处都是。"
+        },
+        {
+          "id": "xiangjixu-a019-o1",
+          "text": "到处都是",
+          "explanation": "到处都是。"
+        },
+        {
+          "id": "xiangjixu-a019-o2",
+          "text": "常常这样",
+          "explanation": "“常常这样”与本句语境不符。到处都是。"
+        },
+        {
+          "id": "xiangjixu-a019-o3",
+          "text": "大多如此",
+          "explanation": "“大多如此”与本句语境不符。到处都是。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a019-o1",
+      "explanation": "到处都是。",
+      "definition": "到处都是。",
+      "sourceNoteTerm": "往往而是",
+      "sourceNoteDefinition": "到处都是。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "b",
+      "sourceHash": "703f441f2b5180238d4d42b83fd4a81203f230c4ae6c039117f8c1bf8f5aa9e7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q020",
+      "revision": 1,
+      "annotationId": "xiangjixu-a020",
+      "noteId": "xiangjixu-p75-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "东犬西吠，客逾庖而宴，鸡栖于厅。",
+      "target": {
+        "text": "东犬西吠",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a020-o1",
+          "text": "东家的狗对着西家叫",
+          "explanation": "东家的狗（听到西家的声音）就对着西家叫。"
+        },
+        {
+          "id": "xiangjixu-a020-o2",
+          "text": "东家西家的狗互相追逐",
+          "explanation": "“东家西家的狗互相追逐”与本句语境不符。东家的狗（听到西家的声音）就对着西家叫。"
+        },
+        {
+          "id": "xiangjixu-a020-o3",
+          "text": "狗从东边跑到西边叫",
+          "explanation": "“狗从东边跑到西边叫”与本句语境不符。东家的狗（听到西家的声音）就对着西家叫。"
+        },
+        {
+          "id": "xiangjixu-a020-o4",
+          "text": "西家的狗冲东家叫",
+          "explanation": "“西家的狗冲东家叫”与本句语境不符。东家的狗（听到西家的声音）就对着西家叫。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a020-o1",
+      "explanation": "东家的狗（听到西家的声音）就对着西家叫。",
+      "definition": "东家的狗（听到西家的声音）就对着西家叫。",
+      "sourceNoteTerm": "东犬西吠",
+      "sourceNoteDefinition": "东家的狗（听到西家的声音）就对着西家叫。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "c",
+      "sourceHash": "e96b4c80c474b845e11bee5f3fc383902b52338ece319a27ad8628473627fc56",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q021",
+      "revision": 1,
+      "annotationId": "xiangjixu-a021",
+      "noteId": "xiangjixu-p75-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "东犬西吠，客逾庖而宴，鸡栖于厅。",
+      "target": {
+        "text": "逾庖而宴",
+        "start": 6,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a021-o2",
+          "text": "绕开厨房去赴宴",
+          "explanation": "“绕开厨房去赴宴”与本句语境不符。越过厨房去吃饭。因为多置小门墙，所以宴客的时候客人要经过厨房。"
+        },
+        {
+          "id": "xiangjixu-a021-o3",
+          "text": "在厨房里招待客人",
+          "explanation": "“在厨房里招待客人”与本句语境不符。越过厨房去吃饭。因为多置小门墙，所以宴客的时候客人要经过厨房。"
+        },
+        {
+          "id": "xiangjixu-a021-o4",
+          "text": "吃过饭再经过厨房",
+          "explanation": "“吃过饭再经过厨房”与本句语境不符。越过厨房去吃饭。因为多置小门墙，所以宴客的时候客人要经过厨房。"
+        },
+        {
+          "id": "xiangjixu-a021-o1",
+          "text": "越过厨房去吃饭",
+          "explanation": "越过厨房去吃饭。因为多置小门墙，所以宴客的时候客人要经过厨房。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a021-o1",
+      "explanation": "越过厨房去吃饭。因为多置小门墙，所以宴客的时候客人要经过厨房。",
+      "definition": "越过厨房去吃饭。因为多置小门墙，所以宴客的时候客人要经过厨房。",
+      "sourceNoteTerm": "逾庖而宴",
+      "sourceNoteDefinition": "越过厨房去吃饭。因为多置小门墙，所以宴客的时候客人要经过厨房。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "d",
+      "sourceHash": "1ab0cc197eec34fd89a194de1d13fb33e2f484193206f82805edbbc7b7e38578",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q022",
+      "revision": 1,
+      "annotationId": "xiangjixu-a022",
+      "noteId": "xiangjixu-p75-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "庭中始为篱，已为墙，凡再变矣。",
+      "target": {
+        "text": "已",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a022-o3",
+          "text": "停止",
+          "explanation": "“停止”与本句语境不符。不久后。"
+        },
+        {
+          "id": "xiangjixu-a022-o4",
+          "text": "罢了",
+          "explanation": "“罢了”与本句语境不符。不久后。"
+        },
+        {
+          "id": "xiangjixu-a022-o1",
+          "text": "不久后",
+          "explanation": "不久后。"
+        },
+        {
+          "id": "xiangjixu-a022-o2",
+          "text": "已经",
+          "explanation": "“已经”与本句语境不符。不久后。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a022-o1",
+      "explanation": "不久后。",
+      "definition": "不久后。",
+      "sourceNoteTerm": "已",
+      "sourceNoteDefinition": "不久后。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "e",
+      "sourceHash": "02ad4248bfaa645c05bf9f3ec89d4dd8af19c50bb1bf819a40f474d4d54ad293",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q023",
+      "revision": 1,
+      "annotationId": "xiangjixu-a023",
+      "noteId": "xiangjixu-p75-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "妪，先大母婢也，乳二世，先妣抚之甚厚。",
+      "target": {
+        "text": "先大母",
+        "start": 2,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a023-o4",
+          "text": "祖父的母亲",
+          "explanation": "“祖父的母亲”与本句语境不符。去世的祖母。下文的“先妣”，指去世的母亲。"
+        },
+        {
+          "id": "xiangjixu-a023-o1",
+          "text": "去世的祖母",
+          "explanation": "去世的祖母。下文的“先妣”，指去世的母亲。"
+        },
+        {
+          "id": "xiangjixu-a023-o2",
+          "text": "去世的母亲",
+          "explanation": "“去世的母亲”与本句语境不符。去世的祖母。下文的“先妣”，指去世的母亲。"
+        },
+        {
+          "id": "xiangjixu-a023-o3",
+          "text": "在世的伯母",
+          "explanation": "“在世的伯母”与本句语境不符。去世的祖母。下文的“先妣”，指去世的母亲。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a023-o1",
+      "explanation": "去世的祖母。下文的“先妣”，指去世的母亲。",
+      "definition": "去世的祖母。下文的“先妣”，指去世的母亲。",
+      "sourceNoteTerm": "先大母",
+      "sourceNoteDefinition": "去世的祖母。下文的“先妣”，指去世的母亲。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "f",
+      "sourceHash": "733b9b49ca1dc295035c4ccbeea98969102d051c42b20b3fa3ec4d1fadf30595",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q024",
+      "revision": 1,
+      "annotationId": "xiangjixu-a024",
+      "noteId": "xiangjixu-p75-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "妪，先大母婢也，乳二世，先妣抚之甚厚。",
+      "target": {
+        "text": "乳",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a024-o1",
+          "text": "喂奶、哺育",
+          "explanation": "喂奶、哺育。"
+        },
+        {
+          "id": "xiangjixu-a024-o2",
+          "text": "乳汁",
+          "explanation": "“乳汁”与本句语境不符。喂奶、哺育。"
+        },
+        {
+          "id": "xiangjixu-a024-o3",
+          "text": "出生",
+          "explanation": "“出生”与本句语境不符。喂奶、哺育。"
+        },
+        {
+          "id": "xiangjixu-a024-o4",
+          "text": "乳母",
+          "explanation": "“乳母”与本句语境不符。喂奶、哺育。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a024-o1",
+      "explanation": "喂奶、哺育。",
+      "definition": "喂奶、哺育。",
+      "sourceNoteTerm": "乳二世",
+      "sourceNoteDefinition": "给父亲和自己两代人喂过奶。乳，喂奶、哺育。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "g",
+      "sourceHash": "7d2147c9fcb078b0fa5b699458267a68559270d76cb7811a40e01e35d178cabb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q025",
+      "revision": 1,
+      "annotationId": "xiangjixu-a025",
+      "noteId": "xiangjixu-p75-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "妪，先大母婢也，乳二世，先妣抚之甚厚。",
+      "target": {
+        "text": "抚",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a025-o2",
+          "text": "抚摸",
+          "explanation": "“抚摸”与本句语境不符。爱护。这里是“对待”的意思。"
+        },
+        {
+          "id": "xiangjixu-a025-o3",
+          "text": "安慰",
+          "explanation": "“安慰”与本句语境不符。爱护。这里是“对待”的意思。"
+        },
+        {
+          "id": "xiangjixu-a025-o4",
+          "text": "抚养",
+          "explanation": "“抚养”与本句语境不符。爱护。这里是“对待”的意思。"
+        },
+        {
+          "id": "xiangjixu-a025-o1",
+          "text": "对待",
+          "explanation": "爱护。这里是“对待”的意思。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a025-o1",
+      "explanation": "爱护。这里是“对待”的意思。",
+      "definition": "爱护。这里是“对待”的意思。",
+      "sourceNoteTerm": "抚",
+      "sourceNoteDefinition": "爱护。这里是“对待”的意思。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "h",
+      "sourceHash": "e477b18df686bef5c5de2c3d3a37079ef35175efc32fbbfb3c8cdcc6ed91fe9b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q026",
+      "revision": 1,
+      "annotationId": "xiangjixu-a026",
+      "noteId": "xiangjixu-p75-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "室西连于中闺，先妣尝一至。",
+      "target": {
+        "text": "中闺",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a026-o3",
+          "text": "闺中女子",
+          "explanation": "“闺中女子”与本句语境不符。内室。"
+        },
+        {
+          "id": "xiangjixu-a026-o4",
+          "text": "外室",
+          "explanation": "“外室”与本句语境不符。内室。"
+        },
+        {
+          "id": "xiangjixu-a026-o1",
+          "text": "内室",
+          "explanation": "内室。"
+        },
+        {
+          "id": "xiangjixu-a026-o2",
+          "text": "庭院",
+          "explanation": "“庭院”与本句语境不符。内室。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a026-o1",
+      "explanation": "内室。",
+      "definition": "内室。",
+      "sourceNoteTerm": "中闺",
+      "sourceNoteDefinition": "内室。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "i",
+      "sourceHash": "24fe0d39232172dc13bffd2e7f516f38009e5f7695cba8d64b95894b02a312ce",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q027",
+      "revision": 1,
+      "annotationId": "xiangjixu-a027",
+      "noteId": "xiangjixu-p75-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "妪每谓余曰：“某所，而母立于兹。”",
+      "target": {
+        "text": "而",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a027-o4",
+          "text": "于是",
+          "explanation": "“于是”与本句语境不符。你的。"
+        },
+        {
+          "id": "xiangjixu-a027-o1",
+          "text": "你的",
+          "explanation": "你的。"
+        },
+        {
+          "id": "xiangjixu-a027-o2",
+          "text": "而且",
+          "explanation": "“而且”与本句语境不符。你的。"
+        },
+        {
+          "id": "xiangjixu-a027-o3",
+          "text": "我的",
+          "explanation": "“我的”与本句语境不符。你的。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a027-o1",
+      "explanation": "你的。",
+      "definition": "你的。",
+      "sourceNoteTerm": "而母立于兹",
+      "sourceNoteDefinition": "你的母亲（曾经）站在这儿。而，你的。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "j",
+      "sourceHash": "f09d7d954a92ec70fc70d4fd9036e654336ad1a13b5387fd4c1bb34967ec633d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q028",
+      "revision": 1,
+      "annotationId": "xiangjixu-a028",
+      "noteId": "xiangjixu-p75-k",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "余自束发读书轩中，一日，大母过余曰：“吾儿，久不见若影，何竟日默默在此，大类女郎也？”",
+      "target": {
+        "text": "过余",
+        "start": 14,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a028-o1",
+          "text": "来看我",
+          "explanation": "到我（这里来）。意思是来看我。"
+        },
+        {
+          "id": "xiangjixu-a028-o2",
+          "text": "责备我",
+          "explanation": "“责备我”与本句语境不符。到我（这里来）。意思是来看我。"
+        },
+        {
+          "id": "xiangjixu-a028-o3",
+          "text": "超过我",
+          "explanation": "“超过我”与本句语境不符。到我（这里来）。意思是来看我。"
+        },
+        {
+          "id": "xiangjixu-a028-o4",
+          "text": "从我身旁走过",
+          "explanation": "“从我身旁走过”与本句语境不符。到我（这里来）。意思是来看我。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a028-o1",
+      "explanation": "到我（这里来）。意思是来看我。",
+      "definition": "到我（这里来）。意思是来看我。",
+      "sourceNoteTerm": "过余",
+      "sourceNoteDefinition": "到我（这里来）。意思是来看我。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "k",
+      "sourceHash": "1560bc5f90a741409b18c0aaebf6716cfa28737c06c96185457d61b971518a94",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q029",
+      "revision": 1,
+      "annotationId": "xiangjixu-a029",
+      "noteId": "xiangjixu-p75-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "余自束发读书轩中，一日，大母过余曰：“吾儿，久不见若影，何竟日默默在此，大类女郎也？”",
+      "target": {
+        "text": "大类",
+        "start": 36,
+        "end": 38
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a029-o2",
+          "text": "大的类别",
+          "explanation": "“大的类别”与本句语境不符。很像。"
+        },
+        {
+          "id": "xiangjixu-a029-o3",
+          "text": "大致相同",
+          "explanation": "“大致相同”与本句语境不符。很像。"
+        },
+        {
+          "id": "xiangjixu-a029-o4",
+          "text": "非常喜欢",
+          "explanation": "“非常喜欢”与本句语境不符。很像。"
+        },
+        {
+          "id": "xiangjixu-a029-o1",
+          "text": "很像",
+          "explanation": "很像。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a029-o1",
+      "explanation": "很像。",
+      "definition": "很像。",
+      "sourceNoteTerm": "大类",
+      "sourceNoteDefinition": "很像。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "l",
+      "sourceHash": "96a7a3e8559619f945d1cb967dce9f48222cae30613910d883850bda031e8503",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q030",
+      "revision": 1,
+      "annotationId": "xiangjixu-a030",
+      "noteId": "xiangjixu-p75-m",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "比去，以手阖门，自语曰：“吾家读书久不效，儿之成，则可待乎！”",
+      "target": {
+        "text": "比去",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a030-o3",
+          "text": "比较过去",
+          "explanation": "“比较过去”与本句语境不符。等到离开的时候。"
+        },
+        {
+          "id": "xiangjixu-a030-o4",
+          "text": "刚刚离开",
+          "explanation": "“刚刚离开”与本句语境不符。等到离开的时候。"
+        },
+        {
+          "id": "xiangjixu-a030-o1",
+          "text": "等到离开时",
+          "explanation": "等到离开的时候。"
+        },
+        {
+          "id": "xiangjixu-a030-o2",
+          "text": "接连离去",
+          "explanation": "“接连离去”与本句语境不符。等到离开的时候。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a030-o1",
+      "explanation": "等到离开的时候。",
+      "definition": "等到离开的时候。",
+      "sourceNoteTerm": "比去",
+      "sourceNoteDefinition": "等到离开的时候。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "m",
+      "sourceHash": "12b5d9bf1b27124d26e742c20f65705201990a05224f5938f619593bd83e0502",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q031",
+      "revision": 1,
+      "annotationId": "xiangjixu-a031",
+      "noteId": "xiangjixu-p75-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "比去，以手阖门，自语曰：“吾家读书久不效，儿之成，则可待乎！”",
+      "target": {
+        "text": "阖",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a031-o4",
+          "text": "门扇",
+          "explanation": "“门扇”与本句语境不符。关闭。"
+        },
+        {
+          "id": "xiangjixu-a031-o1",
+          "text": "关闭",
+          "explanation": "关闭。"
+        },
+        {
+          "id": "xiangjixu-a031-o2",
+          "text": "打开",
+          "explanation": "“打开”与本句语境不符。关闭。"
+        },
+        {
+          "id": "xiangjixu-a031-o3",
+          "text": "全家",
+          "explanation": "“全家”与本句语境不符。关闭。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a031-o1",
+      "explanation": "关闭。",
+      "definition": "关闭。",
+      "sourceNoteTerm": "阖",
+      "sourceNoteDefinition": "关闭。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "n",
+      "sourceHash": "7e2bdeb7c6ac87124ef8a102096fd23509023172005a0d37df92fe13d0137ade",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q032",
+      "revision": 1,
+      "annotationId": "xiangjixu-a032",
+      "noteId": "xiangjixu-p75-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "比去，以手阖门，自语曰：“吾家读书久不效，儿之成，则可待乎！”",
+      "target": {
+        "text": "不效",
+        "start": 18,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a032-o1",
+          "text": "科举上无所成就",
+          "explanation": "没有效果。这里指科举上无所成就。"
+        },
+        {
+          "id": "xiangjixu-a032-o2",
+          "text": "不能效仿",
+          "explanation": "“不能效仿”与本句语境不符。没有效果。这里指科举上无所成就。"
+        },
+        {
+          "id": "xiangjixu-a032-o3",
+          "text": "不肯效力",
+          "explanation": "“不肯效力”与本句语境不符。没有效果。这里指科举上无所成就。"
+        },
+        {
+          "id": "xiangjixu-a032-o4",
+          "text": "不能胜任官职",
+          "explanation": "“不能胜任官职”与本句语境不符。没有效果。这里指科举上无所成就。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a032-o1",
+      "explanation": "没有效果。这里指科举上无所成就。",
+      "definition": "没有效果。这里指科举上无所成就。",
+      "sourceNoteTerm": "不效",
+      "sourceNoteDefinition": "没有效果。这里指科举上无所成就。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "o",
+      "sourceHash": "91fc72f221d3ad7ee33e4c4c74a37b2caae4d8580b28fc196532f4925c141625",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q033",
+      "revision": 1,
+      "annotationId": "xiangjixu-a033",
+      "noteId": "xiangjixu-p75-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "顷之，持一象笏至，曰：“此吾祖太常公宣德间执此以朝，他日汝当用之！”",
+      "target": {
+        "text": "象笏",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a033-o2",
+          "text": "象牙制的笔杆",
+          "explanation": "“象牙制的笔杆”与本句语境不符。象牙制的手板。古代品级较高的官员朝见君主时执笏，供指画和记事。笏多以象牙、玉制成。"
+        },
+        {
+          "id": "xiangjixu-a033-o3",
+          "text": "玉制的印章",
+          "explanation": "“玉制的印章”与本句语境不符。象牙制的手板。古代品级较高的官员朝见君主时执笏，供指画和记事。笏多以象牙、玉制成。"
+        },
+        {
+          "id": "xiangjixu-a033-o4",
+          "text": "木制的书案",
+          "explanation": "“木制的书案”与本句语境不符。象牙制的手板。古代品级较高的官员朝见君主时执笏，供指画和记事。笏多以象牙、玉制成。"
+        },
+        {
+          "id": "xiangjixu-a033-o1",
+          "text": "象牙制的手板",
+          "explanation": "象牙制的手板。古代品级较高的官员朝见君主时执笏，供指画和记事。笏多以象牙、玉制成。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a033-o1",
+      "explanation": "象牙制的手板。古代品级较高的官员朝见君主时执笏，供指画和记事。笏多以象牙、玉制成。",
+      "definition": "象牙制的手板。古代品级较高的官员朝见君主时执笏，供指画和记事。笏多以象牙、玉制成。",
+      "sourceNoteTerm": "象笏",
+      "sourceNoteDefinition": "象牙制的手板。古代品级较高的官员朝见君主时执笏，供指画和记事。笏多以象牙、玉制成。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "p",
+      "sourceHash": "32577d4e50fda0da2429f4f6e7f98a6201f5a9e33396142bd4e45032b5f99cd8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q034",
+      "revision": 1,
+      "annotationId": "xiangjixu-a034",
+      "noteId": "xiangjixu-p75-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "顷之，持一象笏至，曰：“此吾祖太常公宣德间执此以朝，他日汝当用之！”",
+      "target": {
+        "text": "太常公",
+        "start": 15,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a034-o3",
+          "text": "作者的父亲",
+          "explanation": "“作者的父亲”与本句语境不符。归有光祖母的祖父夏昶（chǎng）曾任太常寺卿。"
+        },
+        {
+          "id": "xiangjixu-a034-o4",
+          "text": "祖母的父亲",
+          "explanation": "“祖母的父亲”与本句语境不符。归有光祖母的祖父夏昶（chǎng）曾任太常寺卿。"
+        },
+        {
+          "id": "xiangjixu-a034-o1",
+          "text": "祖母的祖父夏昶",
+          "explanation": "归有光祖母的祖父夏昶（chǎng）曾任太常寺卿。"
+        },
+        {
+          "id": "xiangjixu-a034-o2",
+          "text": "作者的祖父",
+          "explanation": "“作者的祖父”与本句语境不符。归有光祖母的祖父夏昶（chǎng）曾任太常寺卿。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a034-o1",
+      "explanation": "归有光祖母的祖父夏昶（chǎng）曾任太常寺卿。",
+      "definition": "归有光祖母的祖父夏昶（chǎng）曾任太常寺卿。",
+      "sourceNoteTerm": "太常公",
+      "sourceNoteDefinition": "归有光祖母的祖父夏昶（chǎng）曾任太常寺卿。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "q",
+      "sourceHash": "ab4b073c6ca6bea74b88a0cdb5e100ce338e37314a4d33586499d360300b90c0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q035",
+      "revision": 1,
+      "annotationId": "xiangjixu-a035",
+      "noteId": "xiangjixu-p75-r",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "瞻顾遗迹，如在昨日，令人长号不自禁。",
+      "target": {
+        "text": "瞻顾遗迹",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a035-o4",
+          "text": "回忆自己写过的文章",
+          "explanation": "“回忆自己写过的文章”与本句语境不符。瞻视回顾先人留下的旧物。"
+        },
+        {
+          "id": "xiangjixu-a035-o1",
+          "text": "瞻视先人留下的旧物",
+          "explanation": "瞻视回顾先人留下的旧物。"
+        },
+        {
+          "id": "xiangjixu-a035-o2",
+          "text": "游览前人留下的古迹",
+          "explanation": "“游览前人留下的古迹”与本句语境不符。瞻视回顾先人留下的旧物。"
+        },
+        {
+          "id": "xiangjixu-a035-o3",
+          "text": "照看先人留下的房产",
+          "explanation": "“照看先人留下的房产”与本句语境不符。瞻视回顾先人留下的旧物。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a035-o1",
+      "explanation": "瞻视回顾先人留下的旧物。",
+      "definition": "瞻视回顾先人留下的旧物。",
+      "sourceNoteTerm": "瞻顾遗迹",
+      "sourceNoteDefinition": "瞻视回顾先人留下的旧物。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "r",
+      "sourceHash": "c470757b7b7fd3b772f5335d70f5f528c47f470e24ced4fa32e48858fda93ac7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q036",
+      "revision": 1,
+      "annotationId": "xiangjixu-a036",
+      "noteId": "xiangjixu-p75-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "余扃牖而居，久之，能以足音辨人。",
+      "target": {
+        "text": "扃",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a036-o1",
+          "text": "关闭",
+          "explanation": "关闭。"
+        },
+        {
+          "id": "xiangjixu-a036-o2",
+          "text": "开启",
+          "explanation": "“开启”与本句语境不符。关闭。"
+        },
+        {
+          "id": "xiangjixu-a036-o3",
+          "text": "修理",
+          "explanation": "“修理”与本句语境不符。关闭。"
+        },
+        {
+          "id": "xiangjixu-a036-o4",
+          "text": "看守",
+          "explanation": "“看守”与本句语境不符。关闭。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a036-o1",
+      "explanation": "关闭。",
+      "definition": "关闭。",
+      "sourceNoteTerm": "扃牖",
+      "sourceNoteDefinition": "关上窗户。扃，关闭。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "s",
+      "sourceHash": "b2ff940250433baa0369e6061d779e177a5d55197ca138ea6612564b5e23ae11",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q037",
+      "revision": 1,
+      "annotationId": "xiangjixu-a037",
+      "noteId": "xiangjixu-p75-t",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "轩凡四遭火，得不焚，殆有神护者。",
+      "target": {
+        "text": "殆",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a037-o2",
+          "text": "危险",
+          "explanation": "“危险”与本句语境不符。恐怕，可能。"
+        },
+        {
+          "id": "xiangjixu-a037-o3",
+          "text": "疲倦",
+          "explanation": "“疲倦”与本句语境不符。恐怕，可能。"
+        },
+        {
+          "id": "xiangjixu-a037-o4",
+          "text": "一定",
+          "explanation": "“一定”与本句语境不符。恐怕，可能。"
+        },
+        {
+          "id": "xiangjixu-a037-o1",
+          "text": "恐怕，可能",
+          "explanation": "恐怕，可能。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a037-o1",
+      "explanation": "恐怕，可能。",
+      "definition": "恐怕，可能。",
+      "sourceNoteTerm": "殆",
+      "sourceNoteDefinition": "恐怕，可能。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "t",
+      "sourceHash": "a83f1fbfc7de6858828525ab3889970a7fa429f44be3b37acc05a50796188a66",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q038",
+      "revision": 1,
+      "annotationId": "xiangjixu-a038",
+      "noteId": "xiangjixu-p75-u",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "…………余既为此志，后五年，吾妻来归，时至轩中，从余问古事，或凭几学书。",
+      "target": {
+        "text": "此志",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a038-o3",
+          "text": "自己读书的志向",
+          "explanation": "“自己读书的志向”与本句语境不符。指本篇中这一句之上的内容，从这一句以下是后来补写的。"
+        },
+        {
+          "id": "xiangjixu-a038-o4",
+          "text": "妻子留下的文字",
+          "explanation": "“妻子留下的文字”与本句语境不符。指本篇中这一句之上的内容，从这一句以下是后来补写的。"
+        },
+        {
+          "id": "xiangjixu-a038-o1",
+          "text": "本句以前写下的内容",
+          "explanation": "指本篇中这一句之上的内容，从这一句以下是后来补写的。"
+        },
+        {
+          "id": "xiangjixu-a038-o2",
+          "text": "后来补记的内容",
+          "explanation": "“后来补记的内容”与本句语境不符。指本篇中这一句之上的内容，从这一句以下是后来补写的。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a038-o1",
+      "explanation": "指本篇中这一句之上的内容，从这一句以下是后来补写的。",
+      "definition": "指本篇中这一句之上的内容，从这一句以下是后来补写的。",
+      "sourceNoteTerm": "余既为此志",
+      "sourceNoteDefinition": "我已经作了这篇志。此志，指本篇中这一句之上的内容，从这一句以下是后来补写的。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "u",
+      "sourceHash": "51d9fb95824c47664b333b39f33416993be0baf2fd4f21f24b375e0ecbf97024",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q039",
+      "revision": 1,
+      "annotationId": "xiangjixu-a039",
+      "noteId": "xiangjixu-p75-v",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "…………余既为此志，后五年，吾妻来归，时至轩中，从余问古事，或凭几学书。",
+      "target": {
+        "text": "来归",
+        "start": 16,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a039-o4",
+          "text": "回家探亲",
+          "explanation": "“回家探亲”与本句语境不符。指嫁到我家来。"
+        },
+        {
+          "id": "xiangjixu-a039-o1",
+          "text": "指嫁到我家来",
+          "explanation": "指嫁到我家来。"
+        },
+        {
+          "id": "xiangjixu-a039-o2",
+          "text": "回到娘家",
+          "explanation": "“回到娘家”与本句语境不符。指嫁到我家来。"
+        },
+        {
+          "id": "xiangjixu-a039-o3",
+          "text": "从外地回来",
+          "explanation": "“从外地回来”与本句语境不符。指嫁到我家来。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a039-o1",
+      "explanation": "指嫁到我家来。",
+      "definition": "指嫁到我家来。",
+      "sourceNoteTerm": "来归",
+      "sourceNoteDefinition": "指嫁到我家来。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "v",
+      "sourceHash": "b1112d3ea282ca1b2942b8b0d8d8ae0e7f4f39d018ae0af019309ed066a7edd0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q040",
+      "revision": 1,
+      "annotationId": "xiangjixu-a040",
+      "noteId": "xiangjixu-p75-w",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "…………余既为此志，后五年，吾妻来归，时至轩中，从余问古事，或凭几学书。",
+      "target": {
+        "text": "书",
+        "start": 34,
+        "end": 35
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a040-o1",
+          "text": "写字",
+          "explanation": "写字。"
+        },
+        {
+          "id": "xiangjixu-a040-o2",
+          "text": "书籍",
+          "explanation": "“书籍”与本句语境不符。写字。"
+        },
+        {
+          "id": "xiangjixu-a040-o3",
+          "text": "写信",
+          "explanation": "“写信”与本句语境不符。写字。"
+        },
+        {
+          "id": "xiangjixu-a040-o4",
+          "text": "读书",
+          "explanation": "“读书”与本句语境不符。写字。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a040-o1",
+      "explanation": "写字。",
+      "definition": "写字。",
+      "sourceNoteTerm": "书",
+      "sourceNoteDefinition": "写字。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "w",
+      "sourceHash": "35955a90c858d79f73e1288077e1d7ae2d401ee946f09bab049f7b07edcdfa55",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q041",
+      "revision": 1,
+      "annotationId": "xiangjixu-a041",
+      "noteId": "xiangjixu-p75-x",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "吾妻归宁，述诸小妹语曰：“闻姊家有阁子，且何谓阁子也？”",
+      "target": {
+        "text": "归宁",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a041-o2",
+          "text": "女子出嫁到夫家",
+          "explanation": "“女子出嫁到夫家”与本句语境不符。出嫁的女子回娘家省亲。"
+        },
+        {
+          "id": "xiangjixu-a041-o3",
+          "text": "返回家中安居",
+          "explanation": "“返回家中安居”与本句语境不符。出嫁的女子回娘家省亲。"
+        },
+        {
+          "id": "xiangjixu-a041-o4",
+          "text": "回乡守丧",
+          "explanation": "“回乡守丧”与本句语境不符。出嫁的女子回娘家省亲。"
+        },
+        {
+          "id": "xiangjixu-a041-o1",
+          "text": "出嫁女子回娘家省亲",
+          "explanation": "出嫁的女子回娘家省亲。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a041-o1",
+      "explanation": "出嫁的女子回娘家省亲。",
+      "definition": "出嫁的女子回娘家省亲。",
+      "sourceNoteTerm": "归宁",
+      "sourceNoteDefinition": "出嫁的女子回娘家省亲。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "x",
+      "sourceHash": "150268d0ddbafec2eb41b53ab4c086d9917374e4c684dd8436227c4387729d38",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q042",
+      "revision": 1,
+      "annotationId": "xiangjixu-a042",
+      "noteId": "xiangjixu-p75-y",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "吾妻归宁，述诸小妹语曰：“闻姊家有阁子，且何谓阁子也？”",
+      "target": {
+        "text": "述诸小妹语",
+        "start": 5,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a042-o3",
+          "text": "描述小妹们的样子",
+          "explanation": "“描述小妹们的样子”与本句语境不符。（回我家后）转述她小妹们的话。"
+        },
+        {
+          "id": "xiangjixu-a042-o4",
+          "text": "询问小妹们的意见",
+          "explanation": "“询问小妹们的意见”与本句语境不符。（回我家后）转述她小妹们的话。"
+        },
+        {
+          "id": "xiangjixu-a042-o1",
+          "text": "转述小妹们的话",
+          "explanation": "（回我家后）转述她小妹们的话。"
+        },
+        {
+          "id": "xiangjixu-a042-o2",
+          "text": "把自己的话告诉小妹",
+          "explanation": "“把自己的话告诉小妹”与本句语境不符。（回我家后）转述她小妹们的话。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a042-o1",
+      "explanation": "（回我家后）转述她小妹们的话。",
+      "definition": "（回我家后）转述她小妹们的话。",
+      "sourceNoteTerm": "述诸小妹语",
+      "sourceNoteDefinition": "（回我家后）转述她小妹们的话。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "y",
+      "sourceHash": "55c41be5aa677355233ddd057730f0a8ae9f6048a8a7fb658c2b5299398014b1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q043",
+      "revision": 1,
+      "annotationId": "xiangjixu-a043",
+      "noteId": "xiangjixu-p75-z",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "吾妻归宁，述诸小妹语曰：“闻姊家有阁子，且何谓阁子也？”",
+      "target": {
+        "text": "且",
+        "start": 20,
+        "end": 21
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a043-o4",
+          "text": "暂且",
+          "explanation": "“暂且”与本句语境不符。助词，用于句首。这里有“那么”的意思。"
+        },
+        {
+          "id": "xiangjixu-a043-o1",
+          "text": "那么",
+          "explanation": "助词，用于句首。这里有“那么”的意思。"
+        },
+        {
+          "id": "xiangjixu-a043-o2",
+          "text": "而且",
+          "explanation": "“而且”与本句语境不符。助词，用于句首。这里有“那么”的意思。"
+        },
+        {
+          "id": "xiangjixu-a043-o3",
+          "text": "将要",
+          "explanation": "“将要”与本句语境不符。助词，用于句首。这里有“那么”的意思。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a043-o1",
+      "explanation": "助词，用于句首。这里有“那么”的意思。",
+      "definition": "助词，用于句首。这里有“那么”的意思。",
+      "sourceNoteTerm": "且",
+      "sourceNoteDefinition": "助词，用于句首。这里有“那么”的意思。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "z",
+      "sourceHash": "f3f97390df2864080915004e31d440c2df45e3798050df768f09be60a1961fe2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q044",
+      "revision": 1,
+      "annotationId": "xiangjixu-a044",
+      "noteId": "xiangjixu-p75-@7",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "其后二年，余久卧病无聊，乃使人复葺南阁子，其制稍异于前。",
+      "target": {
+        "text": "制",
+        "start": 22,
+        "end": 23
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a044-o1",
+          "text": "形制，规制",
+          "explanation": "形制，规制。"
+        },
+        {
+          "id": "xiangjixu-a044-o2",
+          "text": "制造",
+          "explanation": "“制造”与本句语境不符。形制，规制。"
+        },
+        {
+          "id": "xiangjixu-a044-o3",
+          "text": "控制",
+          "explanation": "“控制”与本句语境不符。形制，规制。"
+        },
+        {
+          "id": "xiangjixu-a044-o4",
+          "text": "制度",
+          "explanation": "“制度”与本句语境不符。形制，规制。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a044-o1",
+      "explanation": "形制，规制。",
+      "definition": "形制，规制。",
+      "sourceNoteTerm": "制",
+      "sourceNoteDefinition": "形制，规制。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "9baaf10532a5401daf016c9e078535db04dc60db66d601616be1d387314a4850",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "xiangjixu-q045",
+      "revision": 1,
+      "annotationId": "xiangjixu-a045",
+      "noteId": "xiangjixu-p75-@8",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "xiangjixu",
+      "title": "项脊轩志",
+      "sentence": "庭有枇杷树，吾妻死之年所手植也，今已亭亭如盖矣。",
+      "target": {
+        "text": "盖",
+        "start": 21,
+        "end": 22
+      },
+      "options": [
+        {
+          "id": "xiangjixu-a045-o2",
+          "text": "大概",
+          "explanation": "“大概”与本句语境不符。伞盖。"
+        },
+        {
+          "id": "xiangjixu-a045-o3",
+          "text": "遮蔽",
+          "explanation": "“遮蔽”与本句语境不符。伞盖。"
+        },
+        {
+          "id": "xiangjixu-a045-o4",
+          "text": "盖子",
+          "explanation": "“盖子”与本句语境不符。伞盖。"
+        },
+        {
+          "id": "xiangjixu-a045-o1",
+          "text": "伞盖",
+          "explanation": "伞盖。"
+        }
+      ],
+      "correctOptionId": "xiangjixu-a045-o1",
+      "explanation": "伞盖。",
+      "definition": "伞盖。",
+      "sourceNoteTerm": "盖",
+      "sourceNoteDefinition": "伞盖。",
+      "textbookPage": 75,
+      "sourceNoteLabel": "@8",
+      "sourceHash": "e226eb69a61b7fc48b4ffc39733771d219b992b5605cc46723f565657a4994ac",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第75页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

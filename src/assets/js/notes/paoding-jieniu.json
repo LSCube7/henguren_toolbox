@@ -1,0 +1,2503 @@
+{
+  "schemaVersion": 1,
+  "id": "paoding-jieniu",
+  "version": 3,
+  "bookId": "required-lower",
+  "book": "必修下",
+  "title": "庖丁解牛",
+  "questions": [
+    {
+      "id": "paoding-jieniu-q001",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a001",
+      "noteId": "paoding-jieniu-p8-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "庖丁为文惠君解牛",
+      "target": {
+        "text": "庖丁",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a001-o2",
+          "text": "养牛人",
+          "explanation": "“养牛人”与本句语境不符。名为“丁”的厨师。一说即厨师，“丁”指从事专门劳动的人。"
+        },
+        {
+          "id": "paoding-jieniu-a001-o3",
+          "text": "乐师",
+          "explanation": "“乐师”与本句语境不符。名为“丁”的厨师。一说即厨师，“丁”指从事专门劳动的人。"
+        },
+        {
+          "id": "paoding-jieniu-a001-o4",
+          "text": "车夫",
+          "explanation": "“车夫”与本句语境不符。名为“丁”的厨师。一说即厨师，“丁”指从事专门劳动的人。"
+        },
+        {
+          "id": "paoding-jieniu-a001-o1",
+          "text": "厨师",
+          "explanation": "名为“丁”的厨师。一说即厨师，“丁”指从事专门劳动的人。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a001-o1",
+      "explanation": "名为“丁”的厨师。一说即厨师，“丁”指从事专门劳动的人。",
+      "definition": "名为“丁”的厨师。一说即厨师，“丁”指从事专门劳动的人。",
+      "sourceNoteTerm": "庖丁",
+      "sourceNoteDefinition": "选自《庄子·养生主》（《庄子集释》，中华书局2004年版）。题目是编者加的。庖丁，名为“丁”的厨师。一说即厨师，“丁”指从事专门劳动的人。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "a",
+      "sourceHash": "b01505c2aedb8bfe1ba7ab6b3cd0913f6830c1cbbeb54e40ee0ab5083ded175b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q002",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a002",
+      "noteId": "paoding-jieniu-p8-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "庖丁为文惠君解牛，手之所触",
+      "target": {
+        "text": "所触",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a002-o3",
+          "text": "接触的次数",
+          "explanation": "“接触的次数”与本句语境不符。接触的地方。"
+        },
+        {
+          "id": "paoding-jieniu-a002-o4",
+          "text": "触动的原因",
+          "explanation": "“触动的原因”与本句语境不符。接触的地方。"
+        },
+        {
+          "id": "paoding-jieniu-a002-o1",
+          "text": "接触的地方",
+          "explanation": "接触的地方。"
+        },
+        {
+          "id": "paoding-jieniu-a002-o2",
+          "text": "抓取的工具",
+          "explanation": "“抓取的工具”与本句语境不符。接触的地方。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a002-o1",
+      "explanation": "接触的地方。",
+      "definition": "接触的地方。",
+      "sourceNoteTerm": "所触",
+      "sourceNoteDefinition": "接触的地方。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "c",
+      "sourceHash": "f7f360e780998980b09c8288c28eb513558fd8fe383d551be1c36e3e7ff8d593",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q003",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a003",
+      "noteId": "paoding-jieniu-p8-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "足之所履，膝之所踦，砉然向然",
+      "target": {
+        "text": "履",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a003-o4",
+          "text": "脚步",
+          "explanation": "“脚步”与本句语境不符。踩。"
+        },
+        {
+          "id": "paoding-jieniu-a003-o1",
+          "text": "踩",
+          "explanation": "踩。"
+        },
+        {
+          "id": "paoding-jieniu-a003-o2",
+          "text": "鞋子",
+          "explanation": "“鞋子”与本句语境不符。踩。"
+        },
+        {
+          "id": "paoding-jieniu-a003-o3",
+          "text": "实行",
+          "explanation": "“实行”与本句语境不符。踩。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a003-o1",
+      "explanation": "踩。",
+      "definition": "踩。",
+      "sourceNoteTerm": "履",
+      "sourceNoteDefinition": "踩。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "d",
+      "sourceHash": "d9c0c2a32acb004c5a12acb11ebb9fbc656ca411e2b99379b40bc6fdac12b5cb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q004",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a004",
+      "noteId": "paoding-jieniu-p8-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "膝之所踦，砉然向然，奏刀然",
+      "target": {
+        "text": "踦",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a004-o1",
+          "text": "用膝盖抵住牛",
+          "explanation": "“膝之所踦”表明以膝部抵住。"
+        },
+        {
+          "id": "paoding-jieniu-a004-o2",
+          "text": "用脚踢牛",
+          "explanation": "“用脚踢牛”不符合此处语境。“膝之所踦”表明以膝部抵住。"
+        },
+        {
+          "id": "paoding-jieniu-a004-o3",
+          "text": "提起牛腿",
+          "explanation": "“提起牛腿”不符合此处语境。“膝之所踦”表明以膝部抵住。"
+        },
+        {
+          "id": "paoding-jieniu-a004-o4",
+          "text": "避开牛身",
+          "explanation": "“避开牛身”不符合此处语境。“膝之所踦”表明以膝部抵住。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a004-o1",
+      "explanation": "“膝之所踦”表明以膝部抵住。",
+      "definition": "抵住，指宰牛之时用膝盖抵住牛。",
+      "sourceNoteTerm": "踦",
+      "sourceNoteDefinition": "抵住，指宰牛之时用膝盖抵住牛。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "e",
+      "sourceHash": "4fbd9f060cc3984317dd48556d3f9aa6d3b17df6b52329176222a1520dde1f74",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页（PDF第15页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q005",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a005",
+      "noteId": "paoding-jieniu-p8-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "膝之所踦，砉然向然，奏刀然",
+      "target": {
+        "text": "砉",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a005-o2",
+          "text": "牛的叫声",
+          "explanation": "“牛的叫声”与本句语境不符。拟声词，皮肉筋骨分离的声音。"
+        },
+        {
+          "id": "paoding-jieniu-a005-o3",
+          "text": "刀碰骨头的响声",
+          "explanation": "“刀碰骨头的响声”与本句语境不符。拟声词，皮肉筋骨分离的声音。"
+        },
+        {
+          "id": "paoding-jieniu-a005-o4",
+          "text": "舞乐的节拍声",
+          "explanation": "“舞乐的节拍声”与本句语境不符。拟声词，皮肉筋骨分离的声音。"
+        },
+        {
+          "id": "paoding-jieniu-a005-o1",
+          "text": "皮肉筋骨分离的声音",
+          "explanation": "拟声词，皮肉筋骨分离的声音。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a005-o1",
+      "explanation": "拟声词，皮肉筋骨分离的声音。",
+      "definition": "拟声词，皮肉筋骨分离的声音。",
+      "sourceNoteTerm": "砉然向然",
+      "sourceNoteDefinition": "砉砉作响。砉，拟声词，皮肉筋骨分离的声音。向，同“响”。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "f",
+      "sourceHash": "306c58fb7b79e76c15520803d17dbda5903a357c70328eb394f3c09ea383daa8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q006",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a006",
+      "noteId": "paoding-jieniu-p8-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "膝之所踦，砉然向然，奏刀然",
+      "target": {
+        "text": "向",
+        "start": 7,
+        "end": 8
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "paoding-jieniu-a006-o3",
+          "text": "相",
+          "explanation": "“相”与本句语境不符。同“响”。"
+        },
+        {
+          "id": "paoding-jieniu-a006-o4",
+          "text": "象",
+          "explanation": "“象”与本句语境不符。同“响”。"
+        },
+        {
+          "id": "paoding-jieniu-a006-o1",
+          "text": "响",
+          "explanation": "同“响”。"
+        },
+        {
+          "id": "paoding-jieniu-a006-o2",
+          "text": "乡",
+          "explanation": "“乡”与本句语境不符。同“响”。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a006-o1",
+      "explanation": "同“响”。",
+      "definition": "同“响”。",
+      "sourceNoteTerm": "砉然向然",
+      "sourceNoteDefinition": "砉砉作响。砉，拟声词，皮肉筋骨分离的声音。向，同“响”。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "f",
+      "sourceHash": "bc31cec43b1b2de093604b3d8ef0abc39190ec66d416b29d3c199a6998cff02e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q007",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a007",
+      "noteId": "paoding-jieniu-p8-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "砉然向然，奏刀然，莫不中音。",
+      "target": {
+        "text": "奏",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a007-o4",
+          "text": "完成",
+          "explanation": "“完成”与本句语境不符。进。"
+        },
+        {
+          "id": "paoding-jieniu-a007-o1",
+          "text": "进",
+          "explanation": "进。"
+        },
+        {
+          "id": "paoding-jieniu-a007-o2",
+          "text": "演奏",
+          "explanation": "“演奏”与本句语境不符。进。"
+        },
+        {
+          "id": "paoding-jieniu-a007-o3",
+          "text": "报告",
+          "explanation": "“报告”与本句语境不符。进。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a007-o1",
+      "explanation": "进。",
+      "definition": "进。",
+      "sourceNoteTerm": "奏刀然",
+      "sourceNoteDefinition": "进刀时发出“ ”的声音。奏，进。 ，拟声词，插刀裂物的声音。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "g",
+      "sourceHash": "3a63079df53ba4d066a6448b09ae88dd3ccc9927334d3097535cd19e39a2aede",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q008",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a008",
+      "noteId": "paoding-jieniu-p8-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "砉然向然，奏刀然，莫不中音。",
+      "target": {
+        "text": "中音",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a008-o1",
+          "text": "合乎音律",
+          "explanation": "刀声、动作与音律相合，之后以舞乐相比。"
+        },
+        {
+          "id": "paoding-jieniu-a008-o2",
+          "text": "把声音截断",
+          "explanation": "“把声音截断”不符合此处语境。刀声、动作与音律相合，之后以舞乐相比。"
+        },
+        {
+          "id": "paoding-jieniu-a008-o3",
+          "text": "发出很低的声音",
+          "explanation": "“发出很低的声音”不符合此处语境。刀声、动作与音律相合，之后以舞乐相比。"
+        },
+        {
+          "id": "paoding-jieniu-a008-o4",
+          "text": "正好听见乐声",
+          "explanation": "“正好听见乐声”不符合此处语境。刀声、动作与音律相合，之后以舞乐相比。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a008-o1",
+      "explanation": "刀声、动作与音律相合，之后以舞乐相比。",
+      "definition": "合乎音律。",
+      "sourceNoteTerm": "中音",
+      "sourceNoteDefinition": "合乎音律。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "h",
+      "sourceHash": "906b277d38297080de873177a8acc45d4811f5e0e209945e52b801e5eac1cf42",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页（PDF第15页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q009",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a009",
+      "noteId": "paoding-jieniu-p8-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "合于《桑林》之舞，乃中《经首》之会。",
+      "target": {
+        "text": "合于《桑林》之舞",
+        "start": 0,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a009-o2",
+          "text": "在桑林中跳舞",
+          "explanation": "“在桑林中跳舞”与本句语境不符。合乎《桑林》舞乐的节拍。《桑林》，传说中商汤时的乐曲名。"
+        },
+        {
+          "id": "paoding-jieniu-a009-o3",
+          "text": "与舞者共同排演",
+          "explanation": "“与舞者共同排演”与本句语境不符。合乎《桑林》舞乐的节拍。《桑林》，传说中商汤时的乐曲名。"
+        },
+        {
+          "id": "paoding-jieniu-a009-o4",
+          "text": "奏响《桑林》舞曲",
+          "explanation": "“奏响《桑林》舞曲”与本句语境不符。合乎《桑林》舞乐的节拍。《桑林》，传说中商汤时的乐曲名。"
+        },
+        {
+          "id": "paoding-jieniu-a009-o1",
+          "text": "合乎《桑林》舞乐的节拍",
+          "explanation": "合乎《桑林》舞乐的节拍。《桑林》，传说中商汤时的乐曲名。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a009-o1",
+      "explanation": "合乎《桑林》舞乐的节拍。《桑林》，传说中商汤时的乐曲名。",
+      "definition": "合乎《桑林》舞乐的节拍。《桑林》，传说中商汤时的乐曲名。",
+      "sourceNoteTerm": "合于桑林之舞",
+      "sourceNoteDefinition": "合乎《桑林》舞乐的节拍。《桑林》，传说中商汤时的乐曲名。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "i",
+      "sourceHash": "e259822502e7d2ff71e23b2f79cbd9ed42c9d152ae36dfbf235cd0faaf6ec8f8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。教材第8页用书名号标记乐曲名《桑林》。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q010",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a010",
+      "noteId": "paoding-jieniu-p8-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "合于《桑林》之舞，乃中《经首》之会。",
+      "target": {
+        "text": "乃",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a010-o3",
+          "text": "才",
+          "explanation": "“才”与本句语境不符。又。"
+        },
+        {
+          "id": "paoding-jieniu-a010-o4",
+          "text": "就是",
+          "explanation": "“就是”与本句语境不符。又。"
+        },
+        {
+          "id": "paoding-jieniu-a010-o1",
+          "text": "又",
+          "explanation": "又。"
+        },
+        {
+          "id": "paoding-jieniu-a010-o2",
+          "text": "于是",
+          "explanation": "“于是”与本句语境不符。又。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a010-o1",
+      "explanation": "又。",
+      "definition": "又。",
+      "sourceNoteTerm": "乃中经首之会",
+      "sourceNoteDefinition": "又合乎《经首》乐曲的节奏。《经首》，传说中尧时的乐曲名。乃，又。会，节奏。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "j",
+      "sourceHash": "8447daae49052882a69d3c3ef76da89bf82fc5672c7585fd0a754e6db2570ddb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q011",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a011",
+      "noteId": "paoding-jieniu-p8-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "合于《桑林》之舞，乃中《经首》之会。",
+      "target": {
+        "text": "会",
+        "start": 16,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a011-o4",
+          "text": "机会",
+          "explanation": "“机会”与本句语境不符。节奏。"
+        },
+        {
+          "id": "paoding-jieniu-a011-o1",
+          "text": "节奏",
+          "explanation": "节奏。"
+        },
+        {
+          "id": "paoding-jieniu-a011-o2",
+          "text": "领会",
+          "explanation": "“领会”与本句语境不符。节奏。"
+        },
+        {
+          "id": "paoding-jieniu-a011-o3",
+          "text": "会合",
+          "explanation": "“会合”与本句语境不符。节奏。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a011-o1",
+      "explanation": "节奏。",
+      "definition": "节奏。",
+      "sourceNoteTerm": "乃中经首之会",
+      "sourceNoteDefinition": "又合乎《经首》乐曲的节奏。《经首》，传说中尧时的乐曲名。乃，又。会，节奏。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "j",
+      "sourceHash": "f79b72c1c2b0766aa46cbfe4be7b37ec68e0f9081c03abbb16749e6488c815f5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q012",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a012",
+      "noteId": "paoding-jieniu-p8-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "文惠君曰：“嘻，善哉！技盖至此乎？”",
+      "target": {
+        "text": "盖",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a012-o1",
+          "text": "何、怎么",
+          "explanation": "“盖至此乎”是君主惊叹技艺如何达到这等地步。"
+        },
+        {
+          "id": "paoding-jieniu-a012-o2",
+          "text": "遮盖",
+          "explanation": "“遮盖”不符合此处语境。“盖至此乎”是君主惊叹技艺如何达到这等地步。"
+        },
+        {
+          "id": "paoding-jieniu-a012-o3",
+          "text": "大概",
+          "explanation": "“大概”不符合此处语境。“盖至此乎”是君主惊叹技艺如何达到这等地步。"
+        },
+        {
+          "id": "paoding-jieniu-a012-o4",
+          "text": "原来",
+          "explanation": "“原来”不符合此处语境。“盖至此乎”是君主惊叹技艺如何达到这等地步。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a012-o1",
+      "explanation": "“盖至此乎”是君主惊叹技艺如何达到这等地步。",
+      "definition": "同“盍”，何、怎么。",
+      "sourceNoteTerm": "盖",
+      "sourceNoteDefinition": "同“盍”，何、怎么。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "k",
+      "sourceHash": "712a195c97657c9358708d87241eae3539f32c371b83f7fdeb583a57c250c43b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页（PDF第15页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q013",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a013",
+      "noteId": "paoding-jieniu-p8-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "“臣之所好者道也，进乎技矣。",
+      "target": {
+        "text": "道",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a013-o2",
+          "text": "行走的道路",
+          "explanation": "“行走的道路”与本句语境不符。天道，自然的规律。"
+        },
+        {
+          "id": "paoding-jieniu-a013-o3",
+          "text": "具体的技法",
+          "explanation": "“具体的技法”与本句语境不符。天道，自然的规律。"
+        },
+        {
+          "id": "paoding-jieniu-a013-o4",
+          "text": "讲述的道理",
+          "explanation": "“讲述的道理”与本句语境不符。天道，自然的规律。"
+        },
+        {
+          "id": "paoding-jieniu-a013-o1",
+          "text": "自然规律",
+          "explanation": "天道，自然的规律。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a013-o1",
+      "explanation": "天道，自然的规律。",
+      "definition": "天道，自然的规律。",
+      "sourceNoteTerm": "道",
+      "sourceNoteDefinition": "天道，自然的规律。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "l",
+      "sourceHash": "587c8adfac319f7773ca49514a35d8b5d6099a6318daa8a7b5287c5c93c21bce",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q014",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a014",
+      "noteId": "paoding-jieniu-p8-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "“臣之所好者道也，进乎技矣。",
+      "target": {
+        "text": "进",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a014-o3",
+          "text": "献上",
+          "explanation": "“献上”与本句语境不符。超过。"
+        },
+        {
+          "id": "paoding-jieniu-a014-o4",
+          "text": "进入",
+          "explanation": "“进入”与本句语境不符。超过。"
+        },
+        {
+          "id": "paoding-jieniu-a014-o1",
+          "text": "超过",
+          "explanation": "超过。"
+        },
+        {
+          "id": "paoding-jieniu-a014-o2",
+          "text": "前进",
+          "explanation": "“前进”与本句语境不符。超过。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a014-o1",
+      "explanation": "超过。",
+      "definition": "超过。",
+      "sourceNoteTerm": "进乎技矣",
+      "sourceNoteDefinition": "超过技术了。进，超过。技，具体的操作技术。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "m",
+      "sourceHash": "eb7e24b47e4f7bdc51868d8ff46571217d900ae370c5f8a801a301f0a50bac51",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q015",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a015",
+      "noteId": "paoding-jieniu-p8-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "“臣之所好者道也，进乎技矣。",
+      "target": {
+        "text": "技",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a015-o4",
+          "text": "牛的支脉",
+          "explanation": "“牛的支脉”与本句语境不符。具体的操作技术。"
+        },
+        {
+          "id": "paoding-jieniu-a015-o1",
+          "text": "具体操作技术",
+          "explanation": "具体的操作技术。"
+        },
+        {
+          "id": "paoding-jieniu-a015-o2",
+          "text": "自然规律",
+          "explanation": "“自然规律”与本句语境不符。具体的操作技术。"
+        },
+        {
+          "id": "paoding-jieniu-a015-o3",
+          "text": "天生的本领",
+          "explanation": "“天生的本领”与本句语境不符。具体的操作技术。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a015-o1",
+      "explanation": "具体的操作技术。",
+      "definition": "具体的操作技术。",
+      "sourceNoteTerm": "进乎技矣",
+      "sourceNoteDefinition": "超过技术了。进，超过。技，具体的操作技术。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "m",
+      "sourceHash": "0d2455390e296eb750ed24a45f78d57ffbd4434c21b0e9181bc2802b88c95229",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q016",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a016",
+      "noteId": "paoding-jieniu-p8-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "始臣之解牛之时，所见无非牛者",
+      "target": {
+        "text": "无非牛者",
+        "start": 10,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a016-o1",
+          "text": "眼中所见都是完整的牛",
+          "explanation": "没有不是（完整的）牛的。意思是跟一般人所见的一样。"
+        },
+        {
+          "id": "paoding-jieniu-a016-o2",
+          "text": "除了牛什么都没见过",
+          "explanation": "“除了牛什么都没见过”与本句语境不符。没有不是（完整的）牛的。意思是跟一般人所见的一样。"
+        },
+        {
+          "id": "paoding-jieniu-a016-o3",
+          "text": "从未见过完整的牛",
+          "explanation": "“从未见过完整的牛”与本句语境不符。没有不是（完整的）牛的。意思是跟一般人所见的一样。"
+        },
+        {
+          "id": "paoding-jieniu-a016-o4",
+          "text": "只能看到牛的局部",
+          "explanation": "“只能看到牛的局部”与本句语境不符。没有不是（完整的）牛的。意思是跟一般人所见的一样。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a016-o1",
+      "explanation": "没有不是（完整的）牛的。意思是跟一般人所见的一样。",
+      "definition": "没有不是（完整的）牛的。意思是跟一般人所见的一样。",
+      "sourceNoteTerm": "无非牛者",
+      "sourceNoteDefinition": "没有不是（完整的）牛的。意思是跟一般人所见的一样。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "n",
+      "sourceHash": "f80b3418a7542f79a54301d3dfb19a766b22cc781fce99ae3677d1f3f039f970",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q017",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a017",
+      "noteId": "paoding-jieniu-p8-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "三年之后，未尝见全牛也。",
+      "target": {
+        "text": "未尝见全牛也",
+        "start": 5,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a017-o2",
+          "text": "因技艺退步而看不清牛",
+          "explanation": "“因技艺退步而看不清牛”与本句语境不符。未曾看到完整的牛了。这是说对牛的全身结构完全摸清了，不再把一头牛看成全牛，而是把它看成可以拆解的东西。"
+        },
+        {
+          "id": "paoding-jieniu-a017-o3",
+          "text": "接触的牛从来就不完整",
+          "explanation": "“接触的牛从来就不完整”与本句语境不符。未曾看到完整的牛了。这是说对牛的全身结构完全摸清了，不再把一头牛看成全牛，而是把它看成可以拆解的东西。"
+        },
+        {
+          "id": "paoding-jieniu-a017-o4",
+          "text": "只凭想象而没有观察过牛",
+          "explanation": "“只凭想象而没有观察过牛”与本句语境不符。未曾看到完整的牛了。这是说对牛的全身结构完全摸清了，不再把一头牛看成全牛，而是把它看成可以拆解的东西。"
+        },
+        {
+          "id": "paoding-jieniu-a017-o1",
+          "text": "看清可拆解的结构，不再只见整牛",
+          "explanation": "未曾看到完整的牛了。这是说对牛的全身结构完全摸清了，不再把一头牛看成全牛，而是把它看成可以拆解的东西。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a017-o1",
+      "explanation": "未曾看到完整的牛了。这是说对牛的全身结构完全摸清了，不再把一头牛看成全牛，而是把它看成可以拆解的东西。",
+      "definition": "未曾看到完整的牛了。这是说对牛的全身结构完全摸清了，不再把一头牛看成全牛，而是把它看成可以拆解的东西。",
+      "sourceNoteTerm": "未尝见全牛也",
+      "sourceNoteDefinition": "未曾看到完整的牛了。这是说对牛的全身结构完全摸清了，不再把一头牛看成全牛，而是把它看成可以拆解的东西。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "o",
+      "sourceHash": "9913dc7601dcfa35fb7601e4aa7e2e2c5d321341aceb2c3d49033817bb6f3272",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q018",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a018",
+      "noteId": "paoding-jieniu-p8-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "臣以神遇而不以目视",
+      "target": {
+        "text": "遇",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a018-o3",
+          "text": "对待",
+          "explanation": "“对待”与本句语境不符。接触。"
+        },
+        {
+          "id": "paoding-jieniu-a018-o4",
+          "text": "机会",
+          "explanation": "“机会”与本句语境不符。接触。"
+        },
+        {
+          "id": "paoding-jieniu-a018-o1",
+          "text": "接触",
+          "explanation": "接触。"
+        },
+        {
+          "id": "paoding-jieniu-a018-o2",
+          "text": "遭遇",
+          "explanation": "“遭遇”与本句语境不符。接触。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a018-o1",
+      "explanation": "接触。",
+      "definition": "接触。",
+      "sourceNoteTerm": "臣以神遇而不以目视",
+      "sourceNoteDefinition": "我只用精神去和牛接触，而不用眼睛去看。遇，接触。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "p",
+      "sourceHash": "5eb08d486dcb69a06fcdf51f624ecc3f07d3e362f74f167bfbff0ff9384c1f80",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q019",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a019",
+      "noteId": "paoding-jieniu-p8-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "臣以神遇而不以目视，官知止而神欲行。",
+      "target": {
+        "text": "神欲",
+        "start": 14,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a019-o4",
+          "text": "神灵意志",
+          "explanation": "“神灵意志”与本句语境不符。精神活动。"
+        },
+        {
+          "id": "paoding-jieniu-a019-o1",
+          "text": "精神活动",
+          "explanation": "精神活动。"
+        },
+        {
+          "id": "paoding-jieniu-a019-o2",
+          "text": "感官作用",
+          "explanation": "“感官作用”与本句语境不符。精神活动。"
+        },
+        {
+          "id": "paoding-jieniu-a019-o3",
+          "text": "物质欲望",
+          "explanation": "“物质欲望”与本句语境不符。精神活动。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a019-o1",
+      "explanation": "精神活动。",
+      "definition": "精神活动。",
+      "sourceNoteTerm": "官知止而神欲行",
+      "sourceNoteDefinition": "感觉器官的作用停止了，而精神在活动。意思是，解牛时可以不用感觉器官，而只靠精神活动来行事。神欲，精神活动。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "q",
+      "sourceHash": "fd88e654d3b3d97685805de13105a40cb3462e9b0557b6848e05e9b44d367c69",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q020",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a020",
+      "noteId": "paoding-jieniu-p8-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "依乎天理，批大郤，导大窾",
+      "target": {
+        "text": "天理",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a020-o1",
+          "text": "牛体的自然结构",
+          "explanation": "这里指牛体的自然结构。"
+        },
+        {
+          "id": "paoding-jieniu-a020-o2",
+          "text": "人间的伦理道德",
+          "explanation": "“人间的伦理道德”与本句语境不符。这里指牛体的自然结构。"
+        },
+        {
+          "id": "paoding-jieniu-a020-o3",
+          "text": "天地运行的法则",
+          "explanation": "“天地运行的法则”与本句语境不符。这里指牛体的自然结构。"
+        },
+        {
+          "id": "paoding-jieniu-a020-o4",
+          "text": "厨师的操作习惯",
+          "explanation": "“厨师的操作习惯”与本句语境不符。这里指牛体的自然结构。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a020-o1",
+      "explanation": "这里指牛体的自然结构。",
+      "definition": "这里指牛体的自然结构。",
+      "sourceNoteTerm": "天理",
+      "sourceNoteDefinition": "这里指牛体的自然结构。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "r",
+      "sourceHash": "eaf886ee7d063d17465d1ff64011486fa1ab429ef0371cba06f45a8559626c32",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q021",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a021",
+      "noteId": "paoding-jieniu-p8-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "依乎天理，批大郤，导大窾",
+      "target": {
+        "text": "批",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a021-o2",
+          "text": "批评",
+          "explanation": "“批评”与本句语境不符。击。"
+        },
+        {
+          "id": "paoding-jieniu-a021-o3",
+          "text": "一批",
+          "explanation": "“一批”与本句语境不符。击。"
+        },
+        {
+          "id": "paoding-jieniu-a021-o4",
+          "text": "分辨",
+          "explanation": "“分辨”与本句语境不符。击。"
+        },
+        {
+          "id": "paoding-jieniu-a021-o1",
+          "text": "击",
+          "explanation": "击。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a021-o1",
+      "explanation": "击。",
+      "definition": "击。",
+      "sourceNoteTerm": "批大郤",
+      "sourceNoteDefinition": "击入大的（筋骨连接处的）缝隙。批，击。郤，同“隙”，空隙。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "s",
+      "sourceHash": "d9d32e0bdd840f9d8f6e556b518d870fa24f52ab0dc89fdac9d51fa372ef06cc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q022",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a022",
+      "noteId": "paoding-jieniu-p8-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "依乎天理，批大郤，导大窾",
+      "target": {
+        "text": "郤",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a022-o3",
+          "text": "嫌隙",
+          "explanation": "“嫌隙”与本句语境不符。同“隙”，空隙。"
+        },
+        {
+          "id": "paoding-jieniu-a022-o4",
+          "text": "筋腱",
+          "explanation": "“筋腱”与本句语境不符。同“隙”，空隙。"
+        },
+        {
+          "id": "paoding-jieniu-a022-o1",
+          "text": "空隙",
+          "explanation": "同“隙”，空隙。"
+        },
+        {
+          "id": "paoding-jieniu-a022-o2",
+          "text": "后退",
+          "explanation": "“后退”与本句语境不符。同“隙”，空隙。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a022-o1",
+      "explanation": "同“隙”，空隙。",
+      "definition": "同“隙”，空隙。",
+      "sourceNoteTerm": "批大郤",
+      "sourceNoteDefinition": "击入大的（筋骨连接处的）缝隙。批，击。郤，同“隙”，空隙。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "s",
+      "sourceHash": "c212c0420887b9184cc7a3546298ddecf97387ede4c1df19364e7cd7104ad066",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q023",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a023",
+      "noteId": "paoding-jieniu-p8-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "批大郤，导大窾，因其固然",
+      "target": {
+        "text": "导",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a023-o4",
+          "text": "标明方向",
+          "explanation": "“标明方向”与本句语境不符。引导，这里指引刀进入。"
+        },
+        {
+          "id": "paoding-jieniu-a023-o1",
+          "text": "引刀进入",
+          "explanation": "引导，这里指引刀进入。"
+        },
+        {
+          "id": "paoding-jieniu-a023-o2",
+          "text": "教导他人",
+          "explanation": "“教导他人”与本句语境不符。引导，这里指引刀进入。"
+        },
+        {
+          "id": "paoding-jieniu-a023-o3",
+          "text": "疏通经脉",
+          "explanation": "“疏通经脉”与本句语境不符。引导，这里指引刀进入。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a023-o1",
+      "explanation": "引导，这里指引刀进入。",
+      "definition": "引导，这里指引刀进入。",
+      "sourceNoteTerm": "导大窾",
+      "sourceNoteDefinition": "引刀进入（骨节之间的）空处。导，引导，这里指引刀进入。窾，空隙。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "t",
+      "sourceHash": "f4b46afafa115ccd390d47aeccbf8c3aaad55fbb41320af89ffa57d7e099fdca",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q024",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a024",
+      "noteId": "paoding-jieniu-p8-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "批大郤，导大窾，因其固然",
+      "target": {
+        "text": "窾",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a024-o1",
+          "text": "空隙",
+          "explanation": "空隙。"
+        },
+        {
+          "id": "paoding-jieniu-a024-o2",
+          "text": "骨头",
+          "explanation": "“骨头”与本句语境不符。空隙。"
+        },
+        {
+          "id": "paoding-jieniu-a024-o3",
+          "text": "关节",
+          "explanation": "“关节”与本句语境不符。空隙。"
+        },
+        {
+          "id": "paoding-jieniu-a024-o4",
+          "text": "经脉",
+          "explanation": "“经脉”与本句语境不符。空隙。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a024-o1",
+      "explanation": "空隙。",
+      "definition": "空隙。",
+      "sourceNoteTerm": "导大窾",
+      "sourceNoteDefinition": "引刀进入（骨节之间的）空处。导，引导，这里指引刀进入。窾，空隙。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "t",
+      "sourceHash": "466fd9d251f9312a40c03a27610a06af7e4b783e7d07a32cc9526b77c51fd149",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q025",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a025",
+      "noteId": "paoding-jieniu-p8-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "因其固然，技经肯綮之未尝",
+      "target": {
+        "text": "因其固然",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a025-o2",
+          "text": "依照自己固有的习惯",
+          "explanation": "“依照自己固有的习惯”与本句语境不符。顺着牛体本来的结构。"
+        },
+        {
+          "id": "paoding-jieniu-a025-o3",
+          "text": "因为牛本来就是这样",
+          "explanation": "“因为牛本来就是这样”与本句语境不符。顺着牛体本来的结构。"
+        },
+        {
+          "id": "paoding-jieniu-a025-o4",
+          "text": "改变筋骨本来的位置",
+          "explanation": "“改变筋骨本来的位置”与本句语境不符。顺着牛体本来的结构。"
+        },
+        {
+          "id": "paoding-jieniu-a025-o1",
+          "text": "顺着牛体原有的结构",
+          "explanation": "顺着牛体本来的结构。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a025-o1",
+      "explanation": "顺着牛体本来的结构。",
+      "definition": "顺着牛体本来的结构。",
+      "sourceNoteTerm": "因其固然",
+      "sourceNoteDefinition": "顺着牛体本来的结构。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "u",
+      "sourceHash": "c82411b8a25e8cf414e3cd8c0cdad537507db64c0a24d80741b1b43b42eb86ff",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q026",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a026",
+      "noteId": "paoding-jieniu-p8-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "技经肯綮之未尝，而况大乎！",
+      "target": {
+        "text": "技",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a026-o3",
+          "text": "树枝",
+          "explanation": "“树枝”与本句语境不符。应是“枝”字，指支脉。"
+        },
+        {
+          "id": "paoding-jieniu-a026-o4",
+          "text": "主干",
+          "explanation": "“主干”与本句语境不符。应是“枝”字，指支脉。"
+        },
+        {
+          "id": "paoding-jieniu-a026-o1",
+          "text": "支脉",
+          "explanation": "应是“枝”字，指支脉。"
+        },
+        {
+          "id": "paoding-jieniu-a026-o2",
+          "text": "技艺",
+          "explanation": "“技艺”与本句语境不符。应是“枝”字，指支脉。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a026-o1",
+      "explanation": "应是“枝”字，指支脉。",
+      "definition": "应是“枝”字，指支脉。",
+      "sourceNoteTerm": "技经肯綮之未尝",
+      "sourceNoteDefinition": "脉络相连和筋骨相结合的地方，不曾拿刀去尝试。意思是，用刀的技术高超，从不经过容易使刀口钝折的地方。技，应是“枝”字，指支脉。经，指经脉。肯，附在骨上的肉。綮，筋骨结合处。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "v",
+      "sourceHash": "b5cc771359d8b018ede94b76c172d3eb91a722a1fbb45a3b53865f68b8509a1c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q027",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a027",
+      "noteId": "paoding-jieniu-p8-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "技经肯綮之未尝，而况大乎！",
+      "target": {
+        "text": "经",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a027-o4",
+          "text": "经典",
+          "explanation": "“经典”与本句语境不符。指经脉。"
+        },
+        {
+          "id": "paoding-jieniu-a027-o1",
+          "text": "经脉",
+          "explanation": "指经脉。"
+        },
+        {
+          "id": "paoding-jieniu-a027-o2",
+          "text": "经过",
+          "explanation": "“经过”与本句语境不符。指经脉。"
+        },
+        {
+          "id": "paoding-jieniu-a027-o3",
+          "text": "常规",
+          "explanation": "“常规”与本句语境不符。指经脉。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a027-o1",
+      "explanation": "指经脉。",
+      "definition": "指经脉。",
+      "sourceNoteTerm": "技经肯綮之未尝",
+      "sourceNoteDefinition": "脉络相连和筋骨相结合的地方，不曾拿刀去尝试。意思是，用刀的技术高超，从不经过容易使刀口钝折的地方。技，应是“枝”字，指支脉。经，指经脉。肯，附在骨上的肉。綮，筋骨结合处。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "v",
+      "sourceHash": "995aebde37f740e8d215f3e3b1a841d50fcb9c167bba7d4e7cf9cff183083866",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q028",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a028",
+      "noteId": "paoding-jieniu-p8-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "技经肯綮之未尝，而况大乎！",
+      "target": {
+        "text": "肯",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a028-o1",
+          "text": "附在骨上的肉",
+          "explanation": "附在骨上的肉。"
+        },
+        {
+          "id": "paoding-jieniu-a028-o2",
+          "text": "骨头里的髓",
+          "explanation": "“骨头里的髓”与本句语境不符。附在骨上的肉。"
+        },
+        {
+          "id": "paoding-jieniu-a028-o3",
+          "text": "筋骨连接处",
+          "explanation": "“筋骨连接处”与本句语境不符。附在骨上的肉。"
+        },
+        {
+          "id": "paoding-jieniu-a028-o4",
+          "text": "骨头间的空隙",
+          "explanation": "“骨头间的空隙”与本句语境不符。附在骨上的肉。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a028-o1",
+      "explanation": "附在骨上的肉。",
+      "definition": "附在骨上的肉。",
+      "sourceNoteTerm": "技经肯綮之未尝",
+      "sourceNoteDefinition": "脉络相连和筋骨相结合的地方，不曾拿刀去尝试。意思是，用刀的技术高超，从不经过容易使刀口钝折的地方。技，应是“枝”字，指支脉。经，指经脉。肯，附在骨上的肉。綮，筋骨结合处。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "v",
+      "sourceHash": "661bc402e9e1bd7b23e4ad1a8ee1350329226ba52039ef14a53509cc5fcce52c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q029",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a029",
+      "noteId": "paoding-jieniu-p8-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "技经肯綮之未尝，而况大乎！",
+      "target": {
+        "text": "綮",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a029-o2",
+          "text": "附在骨上的肉",
+          "explanation": "“附在骨上的肉”与本句语境不符。筋骨结合处。"
+        },
+        {
+          "id": "paoding-jieniu-a029-o3",
+          "text": "骨头之间的缝隙",
+          "explanation": "“骨头之间的缝隙”与本句语境不符。筋骨结合处。"
+        },
+        {
+          "id": "paoding-jieniu-a029-o4",
+          "text": "包在外面的皮",
+          "explanation": "“包在外面的皮”与本句语境不符。筋骨结合处。"
+        },
+        {
+          "id": "paoding-jieniu-a029-o1",
+          "text": "筋骨结合处",
+          "explanation": "筋骨结合处。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a029-o1",
+      "explanation": "筋骨结合处。",
+      "definition": "筋骨结合处。",
+      "sourceNoteTerm": "技经肯綮之未尝",
+      "sourceNoteDefinition": "脉络相连和筋骨相结合的地方，不曾拿刀去尝试。意思是，用刀的技术高超，从不经过容易使刀口钝折的地方。技，应是“枝”字，指支脉。经，指经脉。肯，附在骨上的肉。綮，筋骨结合处。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "v",
+      "sourceHash": "214738eededbcefcdf4221ed3ef890a98974fb5d7b459ed3460d11359ceab388",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q030",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a030",
+      "noteId": "paoding-jieniu-p8-w",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "技经肯綮之未尝，而况大軱乎！",
+      "target": {
+        "text": "軱",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a030-o3",
+          "text": "血管",
+          "explanation": "“血管”与本句语境不符。“大軱”指大骨。庖丁用它来说明自己运刀避开阻力。"
+        },
+        {
+          "id": "paoding-jieniu-a030-o4",
+          "text": "皮毛",
+          "explanation": "“皮毛”与本句语境不符。“大軱”指大骨。庖丁用它来说明自己运刀避开阻力。"
+        },
+        {
+          "id": "paoding-jieniu-a030-o1",
+          "text": "大骨",
+          "explanation": "“大軱”指大骨。庖丁用它来说明自己运刀避开阻力。"
+        },
+        {
+          "id": "paoding-jieniu-a030-o2",
+          "text": "筋膜",
+          "explanation": "“筋膜”与本句语境不符。“大軱”指大骨。庖丁用它来说明自己运刀避开阻力。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a030-o1",
+      "explanation": "“大軱”指大骨。庖丁用它来说明自己运刀避开阻力。",
+      "definition": "大骨。",
+      "sourceNoteTerm": "軱",
+      "sourceNoteDefinition": "大骨。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "w",
+      "sourceHash": "aa97702e1a9b2f538b43b8a450c089bf803f49b9d5ff639c62a663c45efe0e6e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q031",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a031",
+      "noteId": "paoding-jieniu-p8-x",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "良庖岁更刀，割也",
+      "target": {
+        "text": "更",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a031-o4",
+          "text": "再次",
+          "explanation": "“再次”与本句语境不符。更换。"
+        },
+        {
+          "id": "paoding-jieniu-a031-o1",
+          "text": "更换",
+          "explanation": "更换。"
+        },
+        {
+          "id": "paoding-jieniu-a031-o2",
+          "text": "更加",
+          "explanation": "“更加”与本句语境不符。更换。"
+        },
+        {
+          "id": "paoding-jieniu-a031-o3",
+          "text": "轮流",
+          "explanation": "“轮流”与本句语境不符。更换。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a031-o1",
+      "explanation": "更换。",
+      "definition": "更换。",
+      "sourceNoteTerm": "更",
+      "sourceNoteDefinition": "更换。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "x",
+      "sourceHash": "a9ba68049e600a38c0a3a1962aa29e03ef4649299a23c2a3ad18bfe2d1c4acba",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q032",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a032",
+      "noteId": "paoding-jieniu-p8-y",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "良庖岁更刀，割也",
+      "target": {
+        "text": "割",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a032-o1",
+          "text": "割肉",
+          "explanation": "割肉。"
+        },
+        {
+          "id": "paoding-jieniu-a032-o2",
+          "text": "砍骨",
+          "explanation": "“砍骨”与本句语境不符。割肉。"
+        },
+        {
+          "id": "paoding-jieniu-a032-o3",
+          "text": "磨刀",
+          "explanation": "“磨刀”与本句语境不符。割肉。"
+        },
+        {
+          "id": "paoding-jieniu-a032-o4",
+          "text": "剥皮",
+          "explanation": "“剥皮”与本句语境不符。割肉。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a032-o1",
+      "explanation": "割肉。",
+      "definition": "割肉。",
+      "sourceNoteTerm": "割",
+      "sourceNoteDefinition": "割肉。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "y",
+      "sourceHash": "b831432945072f0263fcda85b551137f87b0ac6d0d16943ee710a2cf80ece212",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q033",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a033",
+      "noteId": "paoding-jieniu-p8-z",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "族庖月更刀，折也。",
+      "target": {
+        "text": "族",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a033-o2",
+          "text": "家族",
+          "explanation": "“家族”与本句语境不符。众。"
+        },
+        {
+          "id": "paoding-jieniu-a033-o3",
+          "text": "种类",
+          "explanation": "“种类”与本句语境不符。众。"
+        },
+        {
+          "id": "paoding-jieniu-a033-o4",
+          "text": "聚结处",
+          "explanation": "“聚结处”与本句语境不符。众。"
+        },
+        {
+          "id": "paoding-jieniu-a033-o1",
+          "text": "众",
+          "explanation": "众。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a033-o1",
+      "explanation": "众。",
+      "definition": "众。",
+      "sourceNoteTerm": "族庖",
+      "sourceNoteDefinition": "一般的厨师。族，众。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "z",
+      "sourceHash": "4b35d73a0a75f7b794ba0596e2602060b0d7962aa87f3f89de717130b4db2673",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q034",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a034",
+      "noteId": "paoding-jieniu-p8-@7",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "族庖月更刀，折也。",
+      "target": {
+        "text": "折",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a034-o3",
+          "text": "弯曲筋骨",
+          "explanation": "“弯曲筋骨”与本句语境不符。断，指用刀砍断骨头。"
+        },
+        {
+          "id": "paoding-jieniu-a034-o4",
+          "text": "割开肌肉",
+          "explanation": "“割开肌肉”与本句语境不符。断，指用刀砍断骨头。"
+        },
+        {
+          "id": "paoding-jieniu-a034-o1",
+          "text": "砍断骨头",
+          "explanation": "断，指用刀砍断骨头。"
+        },
+        {
+          "id": "paoding-jieniu-a034-o2",
+          "text": "折断刀刃",
+          "explanation": "“折断刀刃”与本句语境不符。断，指用刀砍断骨头。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a034-o1",
+      "explanation": "断，指用刀砍断骨头。",
+      "definition": "断，指用刀砍断骨头。",
+      "sourceNoteTerm": "折",
+      "sourceNoteDefinition": "断，指用刀砍断骨头。",
+      "textbookPage": 8,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "45662e7476ac8bb0b2305b30d41f40cc4731dd193b0fd0cae020a31c6575ccbf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第8页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q035",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a035",
+      "noteId": "paoding-jieniu-p9-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "牛矣，而刀刃若新发于硎。",
+      "target": {
+        "text": "硎",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a035-o4",
+          "text": "砧板",
+          "explanation": "“砧板”与本句语境不符。磨刀石。"
+        },
+        {
+          "id": "paoding-jieniu-a035-o1",
+          "text": "磨刀石",
+          "explanation": "磨刀石。"
+        },
+        {
+          "id": "paoding-jieniu-a035-o2",
+          "text": "刀背",
+          "explanation": "“刀背”与本句语境不符。磨刀石。"
+        },
+        {
+          "id": "paoding-jieniu-a035-o3",
+          "text": "刀鞘",
+          "explanation": "“刀鞘”与本句语境不符。磨刀石。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a035-o1",
+      "explanation": "磨刀石。",
+      "definition": "磨刀石。",
+      "sourceNoteTerm": "新发于硎",
+      "sourceNoteDefinition": "刚从磨刀石上磨出来。硎，磨刀石。",
+      "textbookPage": 9,
+      "sourceNoteLabel": "a",
+      "sourceHash": "eab36273327cc8a5548d0c9d3be5690a29726da274e2916ec33b0f0d0a5fa6fa",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第9页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q036",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a036",
+      "noteId": "paoding-jieniu-p9-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "彼节者有间，而刀刃者无厚",
+      "target": {
+        "text": "间",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a036-o1",
+          "text": "空隙",
+          "explanation": "空隙。"
+        },
+        {
+          "id": "paoding-jieniu-a036-o2",
+          "text": "一会儿",
+          "explanation": "“一会儿”与本句语境不符。空隙。"
+        },
+        {
+          "id": "paoding-jieniu-a036-o3",
+          "text": "暗中",
+          "explanation": "“暗中”与本句语境不符。空隙。"
+        },
+        {
+          "id": "paoding-jieniu-a036-o4",
+          "text": "间隔时间",
+          "explanation": "“间隔时间”与本句语境不符。空隙。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a036-o1",
+      "explanation": "空隙。",
+      "definition": "空隙。",
+      "sourceNoteTerm": "彼节者有间",
+      "sourceNoteDefinition": "那牛骨节间有空隙。间，空隙。",
+      "textbookPage": 9,
+      "sourceNoteLabel": "b",
+      "sourceHash": "e976e6422dd374ab512dbb9b241715556ed06a4005fa559ef3c715cade25ab73",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第9页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q037",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a037",
+      "noteId": "paoding-jieniu-p9-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "彼节者有间，而刀刃者无厚",
+      "target": {
+        "text": "无厚",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a037-o2",
+          "text": "刀身很短",
+          "explanation": "“刀身很短”与本句语境不符。没有厚度。这里形容刀口薄。"
+        },
+        {
+          "id": "paoding-jieniu-a037-o3",
+          "text": "刀口不锋利",
+          "explanation": "“刀口不锋利”与本句语境不符。没有厚度。这里形容刀口薄。"
+        },
+        {
+          "id": "paoding-jieniu-a037-o4",
+          "text": "刀背很厚",
+          "explanation": "“刀背很厚”与本句语境不符。没有厚度。这里形容刀口薄。"
+        },
+        {
+          "id": "paoding-jieniu-a037-o1",
+          "text": "刀刃极薄",
+          "explanation": "没有厚度。这里形容刀口薄。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a037-o1",
+      "explanation": "没有厚度。这里形容刀口薄。",
+      "definition": "没有厚度。这里形容刀口薄。",
+      "sourceNoteTerm": "无厚",
+      "sourceNoteDefinition": "没有厚度。这里形容刀口薄。",
+      "textbookPage": 9,
+      "sourceNoteLabel": "c",
+      "sourceHash": "eab27cfeb035333ee27bc5f16ec8a2fc472f30854364927c179431d65b6bf753",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第9页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q038",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a038",
+      "noteId": "paoding-jieniu-p9-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "恢恢乎其于游刃必有余地矣！",
+      "target": {
+        "text": "恢恢乎",
+        "start": 0,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a038-o3",
+          "text": "明亮的样子",
+          "explanation": "“明亮的样子”与本句语境不符。宽绰的样子。"
+        },
+        {
+          "id": "paoding-jieniu-a038-o4",
+          "text": "巨大的样子",
+          "explanation": "“巨大的样子”与本句语境不符。宽绰的样子。"
+        },
+        {
+          "id": "paoding-jieniu-a038-o1",
+          "text": "宽绰的样子",
+          "explanation": "宽绰的样子。"
+        },
+        {
+          "id": "paoding-jieniu-a038-o2",
+          "text": "紧张的样子",
+          "explanation": "“紧张的样子”与本句语境不符。宽绰的样子。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a038-o1",
+      "explanation": "宽绰的样子。",
+      "definition": "宽绰的样子。",
+      "sourceNoteTerm": "恢恢乎",
+      "sourceNoteDefinition": "宽绰的样子。",
+      "textbookPage": 9,
+      "sourceNoteLabel": "d",
+      "sourceHash": "5cf2011297e87020dd8ae2ea5fa5aa1e887e7cc1d9fd992a6c226d134c53b179",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第9页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q039",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a039",
+      "noteId": "paoding-jieniu-p9-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "每至于族，吾见其难为",
+      "target": {
+        "text": "族",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a039-o4",
+          "text": "宽大的空隙",
+          "explanation": "“宽大的空隙”与本句语境不符。（筋骨）交错聚结的地方。"
+        },
+        {
+          "id": "paoding-jieniu-a039-o1",
+          "text": "筋骨交错聚结处",
+          "explanation": "（筋骨）交错聚结的地方。"
+        },
+        {
+          "id": "paoding-jieniu-a039-o2",
+          "text": "众多的厨师",
+          "explanation": "“众多的厨师”与本句语境不符。（筋骨）交错聚结的地方。"
+        },
+        {
+          "id": "paoding-jieniu-a039-o3",
+          "text": "同类的牛",
+          "explanation": "“同类的牛”与本句语境不符。（筋骨）交错聚结的地方。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a039-o1",
+      "explanation": "（筋骨）交错聚结的地方。",
+      "definition": "（筋骨）交错聚结的地方。",
+      "sourceNoteTerm": "族",
+      "sourceNoteDefinition": "（筋骨）交错聚结的地方。",
+      "textbookPage": 9,
+      "sourceNoteLabel": "e",
+      "sourceHash": "f0210bf7e5c12111e5c6881493e225140dc6bf7cb2ae69237f471d465e858863",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第9页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q040",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a040",
+      "noteId": "paoding-jieniu-p9-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "吾见其难为，怵然为戒",
+      "target": {
+        "text": "怵然",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a040-o1",
+          "text": "戒惧的样子",
+          "explanation": "戒惧的样子。"
+        },
+        {
+          "id": "paoding-jieniu-a040-o2",
+          "text": "喜悦的样子",
+          "explanation": "“喜悦的样子”与本句语境不符。戒惧的样子。"
+        },
+        {
+          "id": "paoding-jieniu-a040-o3",
+          "text": "满足的样子",
+          "explanation": "“满足的样子”与本句语境不符。戒惧的样子。"
+        },
+        {
+          "id": "paoding-jieniu-a040-o4",
+          "text": "迟疑不决的样子",
+          "explanation": "“迟疑不决的样子”与本句语境不符。戒惧的样子。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a040-o1",
+      "explanation": "戒惧的样子。",
+      "definition": "戒惧的样子。",
+      "sourceNoteTerm": "怵然",
+      "sourceNoteDefinition": "戒惧的样子。",
+      "textbookPage": 9,
+      "sourceNoteLabel": "f",
+      "sourceHash": "d698380bb447904165f4ececa68aa57a80ab7c0265936a4705f09b04a389e181",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第9页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q041",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a041",
+      "noteId": "paoding-jieniu-p9-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "虽然，每至于族，吾见其难为，怵然为戒，视为止，行为迟，动刀甚微。",
+      "target": {
+        "text": "视为止，行为迟",
+        "start": 19,
+        "end": 26
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "paoding-jieniu-a041-o2",
+          "text": "停止观察，快速下刀",
+          "explanation": "“停止观察，快速下刀”与本句语境不符。眼睛因为（筋骨交错聚结的地方）而凝视不动，动作也因此慢下来。"
+        },
+        {
+          "id": "paoding-jieniu-a041-o3",
+          "text": "眼睛闭上，脚步放缓",
+          "explanation": "“眼睛闭上，脚步放缓”与本句语境不符。眼睛因为（筋骨交错聚结的地方）而凝视不动，动作也因此慢下来。"
+        },
+        {
+          "id": "paoding-jieniu-a041-o4",
+          "text": "目光移开，动作停止",
+          "explanation": "“目光移开，动作停止”与本句语境不符。眼睛因为（筋骨交错聚结的地方）而凝视不动，动作也因此慢下来。"
+        },
+        {
+          "id": "paoding-jieniu-a041-o1",
+          "text": "目光集中，动作慢下来",
+          "explanation": "眼睛因为（筋骨交错聚结的地方）而凝视不动，动作也因此慢下来。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a041-o1",
+      "explanation": "眼睛因为（筋骨交错聚结的地方）而凝视不动，动作也因此慢下来。",
+      "definition": "眼睛因为（筋骨交错聚结的地方）而凝视不动，动作也因此慢下来。",
+      "sourceNoteTerm": "视为止，行为迟",
+      "sourceNoteDefinition": "眼睛因为（筋骨交错聚结的地方）而凝视不动，动作也因此慢下来。",
+      "textbookPage": 9,
+      "sourceNoteLabel": "g",
+      "sourceHash": "3864a852b1ec2fda89d0be93b80c12f7836812dc2efcab155176ea14b0c4a7ea",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第9页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q042",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a042",
+      "noteId": "paoding-jieniu-p9-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "视为止，行为迟，动刀甚微。",
+      "target": {
+        "text": "微",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a042-o3",
+          "text": "细小的地方",
+          "explanation": "“细小的地方”与本句语境不符。轻。"
+        },
+        {
+          "id": "paoding-jieniu-a042-o4",
+          "text": "稍微有点",
+          "explanation": "“稍微有点”与本句语境不符。轻。"
+        },
+        {
+          "id": "paoding-jieniu-a042-o1",
+          "text": "轻",
+          "explanation": "轻。"
+        },
+        {
+          "id": "paoding-jieniu-a042-o2",
+          "text": "隐约",
+          "explanation": "“隐约”与本句语境不符。轻。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a042-o1",
+      "explanation": "轻。",
+      "definition": "轻。",
+      "sourceNoteTerm": "微",
+      "sourceNoteDefinition": "轻。",
+      "textbookPage": 9,
+      "sourceNoteLabel": "h",
+      "sourceHash": "c91f14858abb5c076393177b063506be739f0e4083ca782c7ac5cdb2b482a877",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第9页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q043",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a043",
+      "noteId": "paoding-jieniu-p9-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "謋然已解，如土委地。",
+      "target": {
+        "text": "謋",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a043-o4",
+          "text": "磨刀声",
+          "explanation": "“磨刀声”与本句语境不符。拟声词，迅速裂开的声音。这里形容骨与肉分开的声音。"
+        },
+        {
+          "id": "paoding-jieniu-a043-o1",
+          "text": "骨肉分开的声音",
+          "explanation": "拟声词，迅速裂开的声音。这里形容骨与肉分开的声音。"
+        },
+        {
+          "id": "paoding-jieniu-a043-o2",
+          "text": "刀刃折断声",
+          "explanation": "“刀刃折断声”与本句语境不符。拟声词，迅速裂开的声音。这里形容骨与肉分开的声音。"
+        },
+        {
+          "id": "paoding-jieniu-a043-o3",
+          "text": "牛的鸣叫声",
+          "explanation": "“牛的鸣叫声”与本句语境不符。拟声词，迅速裂开的声音。这里形容骨与肉分开的声音。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a043-o1",
+      "explanation": "拟声词，迅速裂开的声音。这里形容骨与肉分开的声音。",
+      "definition": "拟声词，迅速裂开的声音。这里形容骨与肉分开的声音。",
+      "sourceNoteTerm": "謋",
+      "sourceNoteDefinition": "拟声词，迅速裂开的声音。这里形容骨与肉分开的声音。",
+      "textbookPage": 9,
+      "sourceNoteLabel": "i",
+      "sourceHash": "616e1a6509a6dcf02b5076a9a1dc3b86f8245fb8154142bfeed4a28df82e7572",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第9页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q044",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a044",
+      "noteId": "paoding-jieniu-p9-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "謋然已解，如土委地。",
+      "target": {
+        "text": "委",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a044-o1",
+          "text": "堆积",
+          "explanation": "堆积。"
+        },
+        {
+          "id": "paoding-jieniu-a044-o2",
+          "text": "委托",
+          "explanation": "“委托”与本句语境不符。堆积。"
+        },
+        {
+          "id": "paoding-jieniu-a044-o3",
+          "text": "放弃",
+          "explanation": "“放弃”与本句语境不符。堆积。"
+        },
+        {
+          "id": "paoding-jieniu-a044-o4",
+          "text": "弯曲",
+          "explanation": "“弯曲”与本句语境不符。堆积。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a044-o1",
+      "explanation": "堆积。",
+      "definition": "堆积。",
+      "sourceNoteTerm": "委",
+      "sourceNoteDefinition": "堆积。",
+      "textbookPage": 9,
+      "sourceNoteLabel": "j",
+      "sourceHash": "b4b6a5392714c99807404a61b7f4fdc3fbdce555a0f0ec2576bc8af1f30c61ff",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第9页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q045",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a045",
+      "noteId": "paoding-jieniu-p9-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "为之四顾，为之踌躇满志",
+      "target": {
+        "text": "踌躇满志",
+        "start": 7,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a045-o2",
+          "text": "犹豫不决",
+          "explanation": "“犹豫不决”与本句语境不符。悠然自得，心满意足。"
+        },
+        {
+          "id": "paoding-jieniu-a045-o3",
+          "text": "骄傲自夸",
+          "explanation": "“骄傲自夸”与本句语境不符。悠然自得，心满意足。"
+        },
+        {
+          "id": "paoding-jieniu-a045-o4",
+          "text": "忧心忡忡",
+          "explanation": "“忧心忡忡”与本句语境不符。悠然自得，心满意足。"
+        },
+        {
+          "id": "paoding-jieniu-a045-o1",
+          "text": "心满意足",
+          "explanation": "悠然自得，心满意足。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a045-o1",
+      "explanation": "悠然自得，心满意足。",
+      "definition": "悠然自得，心满意足。",
+      "sourceNoteTerm": "踌躇满志",
+      "sourceNoteDefinition": "悠然自得，心满意足。",
+      "textbookPage": 9,
+      "sourceNoteLabel": "k",
+      "sourceHash": "0ec92021dc16ede69ad632ab8bea7728475f8301f7dfb9563026f072a7f62780",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第9页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q046",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a046",
+      "noteId": "paoding-jieniu-p9-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "为之踌躇满志，善刀而藏之。”",
+      "target": {
+        "text": "善",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a046-o3",
+          "text": "爱惜",
+          "explanation": "“爱惜”与本句语境不符。这里指揩拭。"
+        },
+        {
+          "id": "paoding-jieniu-a046-o4",
+          "text": "修理",
+          "explanation": "“修理”与本句语境不符。这里指揩拭。"
+        },
+        {
+          "id": "paoding-jieniu-a046-o1",
+          "text": "揩拭",
+          "explanation": "这里指揩拭。"
+        },
+        {
+          "id": "paoding-jieniu-a046-o2",
+          "text": "善于",
+          "explanation": "“善于”与本句语境不符。这里指揩拭。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a046-o1",
+      "explanation": "这里指揩拭。",
+      "definition": "这里指揩拭。",
+      "sourceNoteTerm": "善",
+      "sourceNoteDefinition": "这里指揩拭。",
+      "textbookPage": 9,
+      "sourceNoteLabel": "l",
+      "sourceHash": "5b7cea0d8302782b564e159c8ad161044d420f895f5b05e25a40852e229fa059",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第9页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "paoding-jieniu-q047",
+      "revision": 1,
+      "annotationId": "paoding-jieniu-a047",
+      "noteId": "paoding-jieniu-p9-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "paoding-jieniu",
+      "title": "庖丁解牛",
+      "sentence": "文惠君曰：“善哉！吾闻庖丁之言，得养生焉。”",
+      "target": {
+        "text": "养生",
+        "start": 17,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "paoding-jieniu-a047-o4",
+          "text": "奉养老人的规矩",
+          "explanation": "“奉养老人的规矩”与本句语境不符。指养生之道。"
+        },
+        {
+          "id": "paoding-jieniu-a047-o1",
+          "text": "养护生命的道理",
+          "explanation": "指养生之道。"
+        },
+        {
+          "id": "paoding-jieniu-a047-o2",
+          "text": "饲养牲畜的方法",
+          "explanation": "“饲养牲畜的方法”与本句语境不符。指养生之道。"
+        },
+        {
+          "id": "paoding-jieniu-a047-o3",
+          "text": "烹调食物的技巧",
+          "explanation": "“烹调食物的技巧”与本句语境不符。指养生之道。"
+        }
+      ],
+      "correctOptionId": "paoding-jieniu-a047-o1",
+      "explanation": "指养生之道。",
+      "definition": "指养生之道。",
+      "sourceNoteTerm": "养生",
+      "sourceNoteDefinition": "指养生之道。",
+      "textbookPage": 9,
+      "sourceNoteLabel": "m",
+      "sourceHash": "c08e8f94d2e8cc5ab844cc62754838a16467a79e68c0519da35e9ea0e40bfab8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第9页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

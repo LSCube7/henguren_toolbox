@@ -1,0 +1,1230 @@
+{
+  "schemaVersion": 1,
+  "id": "lingguan-zhuanxu",
+  "version": 3,
+  "bookId": "selective-middle",
+  "book": "选必中",
+  "title": "五代史伶官传序",
+  "questions": [
+    {
+      "id": "lingguan-zhuanxu-q001",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a001",
+      "noteId": "lingguan-zhuanxu-p96-h",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "盛衰之理，虽曰天命，岂非人事哉！",
+      "target": {
+        "text": "人事",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a001-o2",
+          "text": "官吏人事任免",
+          "explanation": "“官吏人事任免”不符合此处语境。文章以人力行为与“天命”对照。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a001-o3",
+          "text": "日常礼俗往来",
+          "explanation": "“日常礼俗往来”不符合此处语境。文章以人力行为与“天命”对照。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a001-o4",
+          "text": "各地民间传闻",
+          "explanation": "“各地民间传闻”不符合此处语境。文章以人力行为与“天命”对照。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a001-o1",
+          "text": "人的作为",
+          "explanation": "文章以人力行为与“天命”对照。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a001-o1",
+      "explanation": "文章以人力行为与“天命”对照。",
+      "definition": "人的作为。",
+      "sourceNoteTerm": "人事",
+      "sourceNoteDefinition": "人的作为。",
+      "textbookPage": 96,
+      "sourceNoteLabel": "h",
+      "sourceHash": "46fb25d175974a19ff1ad5bebd0a94e8036dd2ef2eb1e35c84fc8e5d32b53ea8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第96页（PDF第101页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q002",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a002",
+      "noteId": "lingguan-zhuanxu-p96-i",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "原庄宗之所以得天下，与其所以失之者，可以知之矣。",
+      "target": {
+        "text": "原",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a002-o3",
+          "text": "绘出原貌",
+          "explanation": "“绘出原貌”不符合此处语境。作者要从庄宗的得失追究兴亡根由。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a002-o4",
+          "text": "还给原主",
+          "explanation": "“还给原主”不符合此处语境。作者要从庄宗的得失追究兴亡根由。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a002-o1",
+          "text": "推究根本",
+          "explanation": "作者要从庄宗的得失追究兴亡根由。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a002-o2",
+          "text": "谅解",
+          "explanation": "“谅解”不符合此处语境。作者要从庄宗的得失追究兴亡根由。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a002-o1",
+      "explanation": "作者要从庄宗的得失追究兴亡根由。",
+      "definition": "推其根本。",
+      "sourceNoteTerm": "原",
+      "sourceNoteDefinition": "推其根本。",
+      "textbookPage": 96,
+      "sourceNoteLabel": "i",
+      "sourceHash": "1b8eaa3d610834c24317a321fb1e39e83ef1e5f1bed95533800f90c9c8d203ea",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第96页（PDF第101页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q003",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a003",
+      "noteId": "lingguan-zhuanxu-p96-n",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "世言晋王之将终也，以三矢赐庄宗而告之曰：梁，吾仇也；燕王吾所立，契丹与吾约为兄弟，而皆背晋以归梁。",
+      "target": {
+        "text": "契丹与吾约为兄弟",
+        "start": 32,
+        "end": 40
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a003-o4",
+          "text": "契丹首领与李存勖本是亲兄弟",
+          "explanation": "“契丹首领与李存勖本是亲兄弟”与本句语境不符。李克用和契丹首领耶律阿保机订立盟约，结为兄弟，希望共同举兵攻打朱温。后来阿保机背盟，派人和朱温通好。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a003-o1",
+          "text": "李克用与契丹首领结盟为兄弟",
+          "explanation": "李克用和契丹首领耶律阿保机订立盟约，结为兄弟，希望共同举兵攻打朱温。后来阿保机背盟，派人和朱温通好。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a003-o2",
+          "text": "李存勖与朱温结盟为兄弟",
+          "explanation": "“李存勖与朱温结盟为兄弟”与本句语境不符。李克用和契丹首领耶律阿保机订立盟约，结为兄弟，希望共同举兵攻打朱温。后来阿保机背盟，派人和朱温通好。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a003-o3",
+          "text": "李克用与朱温约定共抗契丹",
+          "explanation": "“李克用与朱温约定共抗契丹”与本句语境不符。李克用和契丹首领耶律阿保机订立盟约，结为兄弟，希望共同举兵攻打朱温。后来阿保机背盟，派人和朱温通好。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a003-o1",
+      "explanation": "李克用和契丹首领耶律阿保机订立盟约，结为兄弟，希望共同举兵攻打朱温。后来阿保机背盟，派人和朱温通好。",
+      "definition": "李克用和契丹首领耶律阿保机订立盟约，结为兄弟，希望共同举兵攻打朱温。后来阿保机背盟，派人和朱温通好。",
+      "sourceNoteTerm": "契丹与吾约为兄弟",
+      "sourceNoteDefinition": "李克用和契丹首领耶律阿保机订立盟约，结为兄弟，希望共同举兵攻打朱温。后来阿保机背盟，派人和朱温通好。",
+      "textbookPage": 96,
+      "sourceNoteLabel": "n",
+      "sourceHash": "5e45ac8157fb8abcda876b65f1e8c82006a62d443a8cd054b64d9346cd91d1af",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第96页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q004",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a004",
+      "noteId": "lingguan-zhuanxu-p96-o",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "与尔三矢，尔其无忘乃父之志！",
+      "target": {
+        "text": "其",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a004-o1",
+          "text": "表示祈使语气",
+          "explanation": "“尔其无忘”是对儿子提出叮嘱。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a004-o2",
+          "text": "代指别人",
+          "explanation": "“代指别人”不符合此处语境。“尔其无忘”是对儿子提出叮嘱。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a004-o3",
+          "text": "表示猜测语气",
+          "explanation": "“表示猜测语气”不符合此处语境。“尔其无忘”是对儿子提出叮嘱。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a004-o4",
+          "text": "表因果连接",
+          "explanation": "“表因果连接”不符合此处语境。“尔其无忘”是对儿子提出叮嘱。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a004-o1",
+      "explanation": "“尔其无忘”是对儿子提出叮嘱。",
+      "definition": "副词，表示祈使语气。",
+      "sourceNoteTerm": "其",
+      "sourceNoteDefinition": "副词，表示祈使语气。",
+      "textbookPage": 96,
+      "sourceNoteLabel": "o",
+      "sourceHash": "6a1223e2bedb66ed13830a2f5a74979f8078f24ac56a45f128c613abf1fa7c2c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第96页（PDF第101页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q005",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a005",
+      "noteId": "lingguan-zhuanxu-p96-q",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "其后用兵，则遣从事以一少牢告庙，请其矢，盛以锦囊，负而前驱，及凯旋而纳之。",
+      "target": {
+        "text": "牢",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a005-o2",
+          "text": "监狱",
+          "explanation": "“监狱”与本句语境不符。祭祀用的牲畜。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a005-o3",
+          "text": "坚固",
+          "explanation": "“坚固”与本句语境不符。祭祀用的牲畜。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a005-o4",
+          "text": "畜栏",
+          "explanation": "“畜栏”与本句语境不符。祭祀用的牲畜。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a005-o1",
+          "text": "祭祀用的牲畜",
+          "explanation": "祭祀用的牲畜。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a005-o1",
+      "explanation": "祭祀用的牲畜。",
+      "definition": "祭祀用的牲畜。",
+      "sourceNoteTerm": "一少牢",
+      "sourceNoteDefinition": "羊、猪各一头。古代祭祀用牛、羊、猪各一头叫“太牢”，用羊、猪各一头叫“少牢”。牢，祭祀用的牲畜。",
+      "textbookPage": 96,
+      "sourceNoteLabel": "q",
+      "sourceHash": "852e0a8c09471e8cc681c7be7c5c969f5045396d159a336462e66293e9424774",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第96页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q006",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a006",
+      "noteId": "lingguan-zhuanxu-p96-r",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "其后用兵，则遣从事以一少牢告庙，请其矢，盛以锦囊，负而前驱，及凯旋而纳之。",
+      "target": {
+        "text": "告庙",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a006-o3",
+          "text": "向朝廷呈递奏章",
+          "explanation": "“向朝廷呈递奏章”与本句语境不符。天子或诸侯遇出巡、战争等重大事件而祭告祖庙。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a006-o4",
+          "text": "在军营中宣布命令",
+          "explanation": "“在军营中宣布命令”与本句语境不符。天子或诸侯遇出巡、战争等重大事件而祭告祖庙。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a006-o1",
+          "text": "遇大事祭告祖庙",
+          "explanation": "天子或诸侯遇出巡、战争等重大事件而祭告祖庙。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a006-o2",
+          "text": "到寺庙中拜师",
+          "explanation": "“到寺庙中拜师”与本句语境不符。天子或诸侯遇出巡、战争等重大事件而祭告祖庙。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a006-o1",
+      "explanation": "天子或诸侯遇出巡、战争等重大事件而祭告祖庙。",
+      "definition": "天子或诸侯遇出巡、战争等重大事件而祭告祖庙。",
+      "sourceNoteTerm": "告庙",
+      "sourceNoteDefinition": "天子或诸侯遇出巡、战争等重大事件而祭告祖庙。",
+      "textbookPage": 96,
+      "sourceNoteLabel": "r",
+      "sourceHash": "4ad4415108e6f2acc2b384b20e2f41762e78cb80076f30650004028823e72be5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第96页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q007",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a007",
+      "noteId": "lingguan-zhuanxu-p96-s",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "其后用兵，则遣从事以一少牢告庙，请其矢，盛以锦囊，负而前驱，及凯旋而纳之。",
+      "target": {
+        "text": "请",
+        "start": 16,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a007-o4",
+          "text": "请教问题",
+          "explanation": "“请教问题”与本句语境不符。敬辞，用以代替某些动词，表示恭敬、慎重。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a007-o1",
+          "text": "表示恭敬慎重的敬辞",
+          "explanation": "敬辞，用以代替某些动词，表示恭敬、慎重。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a007-o2",
+          "text": "邀请赴宴",
+          "explanation": "“邀请赴宴”与本句语境不符。敬辞，用以代替某些动词，表示恭敬、慎重。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a007-o3",
+          "text": "请求准许出兵",
+          "explanation": "“请求准许出兵”与本句语境不符。敬辞，用以代替某些动词，表示恭敬、慎重。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a007-o1",
+      "explanation": "敬辞，用以代替某些动词，表示恭敬、慎重。",
+      "definition": "敬辞，用以代替某些动词，表示恭敬、慎重。",
+      "sourceNoteTerm": "请其矢",
+      "sourceNoteDefinition": "恭敬地取出他父亲（留下）的箭。请，敬辞，用以代替某些动词，表示恭敬、慎重。",
+      "textbookPage": 96,
+      "sourceNoteLabel": "s",
+      "sourceHash": "af1de71e000702f3ea4f5bc49bfb165898d7d3202e05f2590f7d616b229eb27e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第96页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q008",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a008",
+      "noteId": "lingguan-zhuanxu-p97-a",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "其后用兵，则遣从事以一少牢告庙，请其矢，盛以锦囊，负而前驱，及凯旋而纳之。",
+      "target": {
+        "text": "纳之",
+        "start": 34,
+        "end": 36
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a008-o1",
+          "text": "把箭收藏在祖庙里",
+          "explanation": "把箭收藏（在祖庙里）。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a008-o2",
+          "text": "把敌军收编入伍",
+          "explanation": "“把敌军收编入伍”与本句语境不符。把箭收藏（在祖庙里）。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a008-o3",
+          "text": "把贡品送入宫中",
+          "explanation": "“把贡品送入宫中”与本句语境不符。把箭收藏（在祖庙里）。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a008-o4",
+          "text": "把将领迎进城里",
+          "explanation": "“把将领迎进城里”与本句语境不符。把箭收藏（在祖庙里）。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a008-o1",
+      "explanation": "把箭收藏（在祖庙里）。",
+      "definition": "把箭收藏（在祖庙里）。",
+      "sourceNoteTerm": "纳之",
+      "sourceNoteDefinition": "把箭收藏（在祖庙里）。",
+      "textbookPage": 97,
+      "sourceNoteLabel": "a",
+      "sourceHash": "2cd7ab1eb27d7715ec2a83b761506f550fce64dbeb23b9fe93a9f596c6cab800",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第97页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q009",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a009",
+      "noteId": "lingguan-zhuanxu-p97-b",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "方其系燕父子以组，函梁君臣之首，入于太庙，还矢先王，而告以成功，其意气之盛，可谓壮哉！",
+      "target": {
+        "text": "系",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a009-o2",
+          "text": "联系",
+          "explanation": "“联系”与本句语境不符。缚。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a009-o3",
+          "text": "属于",
+          "explanation": "“属于”与本句语境不符。缚。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a009-o4",
+          "text": "悬念",
+          "explanation": "“悬念”与本句语境不符。缚。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a009-o1",
+          "text": "缚",
+          "explanation": "缚。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a009-o1",
+      "explanation": "缚。",
+      "definition": "缚。",
+      "sourceNoteTerm": "系燕父子以组",
+      "sourceNoteDefinition": "用绳索捆绑着刘仁恭、刘守光父子。911年，刘守光自称大燕皇帝。913年，李存勖派兵攻破幽州，俘获刘仁恭及其族人；刘守光逃到沧州，仍被捕获。父子都被处死。系，缚。组，丝带、丝绳，这里泛指绳索。",
+      "textbookPage": 97,
+      "sourceNoteLabel": "b",
+      "sourceHash": "968f8d5f19e9c0260eb9adb53e54443ec7ce1747d197841e4040ffe07f8a1599",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第97页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q010",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a010",
+      "noteId": "lingguan-zhuanxu-p97-b",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "方其系燕父子以组，函梁君臣之首，入于太庙，还矢先王，而告以成功，其意气之盛，可谓壮哉！",
+      "target": {
+        "text": "组",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a010-o3",
+          "text": "成套衣物",
+          "explanation": "“成套衣物”与本句语境不符。丝带、丝绳，这里泛指绳索。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a010-o4",
+          "text": "队伍",
+          "explanation": "“队伍”与本句语境不符。丝带、丝绳，这里泛指绳索。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a010-o1",
+          "text": "绳索",
+          "explanation": "丝带、丝绳，这里泛指绳索。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a010-o2",
+          "text": "军队编制",
+          "explanation": "“军队编制”与本句语境不符。丝带、丝绳，这里泛指绳索。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a010-o1",
+      "explanation": "丝带、丝绳，这里泛指绳索。",
+      "definition": "丝带、丝绳，这里泛指绳索。",
+      "sourceNoteTerm": "系燕父子以组",
+      "sourceNoteDefinition": "用绳索捆绑着刘仁恭、刘守光父子。911年，刘守光自称大燕皇帝。913年，李存勖派兵攻破幽州，俘获刘仁恭及其族人；刘守光逃到沧州，仍被捕获。父子都被处死。系，缚。组，丝带、丝绳，这里泛指绳索。",
+      "textbookPage": 97,
+      "sourceNoteLabel": "b",
+      "sourceHash": "f5a56887aab20274078e4f1f25b3dc6bd2fe175d8d5e5100c49d2b6a2ff438eb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第97页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q011",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a011",
+      "noteId": "lingguan-zhuanxu-p97-c",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "方其系燕父子以组，函梁君臣之首，入于太庙，还矢先王，而告以成功，其意气之盛，可谓壮哉！",
+      "target": {
+        "text": "函",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a011-o4",
+          "text": "传送",
+          "explanation": "“传送”与本句语境不符。匣子，这里用作动词，用匣子装。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a011-o1",
+          "text": "用匣子装",
+          "explanation": "匣子，这里用作动词，用匣子装。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a011-o2",
+          "text": "写信",
+          "explanation": "“写信”与本句语境不符。匣子，这里用作动词，用匣子装。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a011-o3",
+          "text": "包围",
+          "explanation": "“包围”与本句语境不符。匣子，这里用作动词，用匣子装。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a011-o1",
+      "explanation": "匣子，这里用作动词，用匣子装。",
+      "definition": "匣子，这里用作动词，用匣子装。",
+      "sourceNoteTerm": "函梁君臣之首",
+      "sourceNoteDefinition": "用木匣子装着后梁皇帝、大臣的头。923年，后唐军队攻入开封。后梁末帝朱友贞命令部将皇甫麟杀死自己。皇甫麟杀了末帝，随后自杀。函，匣子，这里用作动词，用匣子装。",
+      "textbookPage": 97,
+      "sourceNoteLabel": "c",
+      "sourceHash": "298d1759fb2b0357dec6e764b8d38537e2f4f6fc0310222e24c1ce8d20594d90",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第97页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q012",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a012",
+      "noteId": "lingguan-zhuanxu-p97-d",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "及仇雠已灭，天下已定，一夫夜呼，乱者四应，仓皇东出，未及见贼而士卒离散，君臣相顾，不知所归，至于誓天断发，泣下沾襟，何其衰也！",
+      "target": {
+        "text": "雠",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a012-o1",
+          "text": "仇恨",
+          "explanation": "与“仇”同义。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a012-o2",
+          "text": "酬谢",
+          "explanation": "“酬谢”与本句语境不符。与“仇”同义。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a012-o3",
+          "text": "应答",
+          "explanation": "“应答”与本句语境不符。与“仇”同义。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a012-o4",
+          "text": "校勘",
+          "explanation": "“校勘”与本句语境不符。与“仇”同义。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a012-o1",
+      "explanation": "与“仇”同义。",
+      "definition": "与“仇”同义。",
+      "sourceNoteTerm": "仇雠",
+      "sourceNoteDefinition": "仇人。雠，与“仇”同义。",
+      "textbookPage": 97,
+      "sourceNoteLabel": "d",
+      "sourceHash": "429ca079752d41c334272bb74dcf654298b1edd131eec8e541d8ecb0c63c5088",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第97页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q013",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a013",
+      "noteId": "lingguan-zhuanxu-p97-e",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "及仇雠已灭，天下已定，一夫夜呼，乱者四应，仓皇东出，未及见贼而士卒离散，君臣相顾，不知所归，至于誓天断发，泣下沾襟，何其衰也！",
+      "target": {
+        "text": "一夫夜呼，乱者四应",
+        "start": 11,
+        "end": 20
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a013-o2",
+          "text": "四方将领夜间共同平乱",
+          "explanation": "“四方将领夜间共同平乱”与本句语境不符。一个人夜里呼喊，作乱的人四方响应。926年，屯驻在贝州（今河北清河）的后唐军士皇甫晖勾结党羽作乱，拥立指挥使赵在礼为帅，攻入邺都（今河南安阳）。邢州（今河北邢台）、沧州（今属河北）驻军相继叛乱。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a013-o3",
+          "text": "一人发令，四方百姓逃散",
+          "explanation": "“一人发令，四方百姓逃散”与本句语境不符。一个人夜里呼喊，作乱的人四方响应。926年，屯驻在贝州（今河北清河）的后唐军士皇甫晖勾结党羽作乱，拥立指挥使赵在礼为帅，攻入邺都（今河南安阳）。邢州（今河北邢台）、沧州（今属河北）驻军相继叛乱。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a013-o4",
+          "text": "四人同时起兵，众军无人响应",
+          "explanation": "“四人同时起兵，众军无人响应”与本句语境不符。一个人夜里呼喊，作乱的人四方响应。926年，屯驻在贝州（今河北清河）的后唐军士皇甫晖勾结党羽作乱，拥立指挥使赵在礼为帅，攻入邺都（今河南安阳）。邢州（今河北邢台）、沧州（今属河北）驻军相继叛乱。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a013-o1",
+          "text": "一人夜里呼喊，四方叛乱响应",
+          "explanation": "一个人夜里呼喊，作乱的人四方响应。926年，屯驻在贝州（今河北清河）的后唐军士皇甫晖勾结党羽作乱，拥立指挥使赵在礼为帅，攻入邺都（今河南安阳）。邢州（今河北邢台）、沧州（今属河北）驻军相继叛乱。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a013-o1",
+      "explanation": "一个人夜里呼喊，作乱的人四方响应。926年，屯驻在贝州（今河北清河）的后唐军士皇甫晖勾结党羽作乱，拥立指挥使赵在礼为帅，攻入邺都（今河南安阳）。邢州（今河北邢台）、沧州（今属河北）驻军相继叛乱。",
+      "definition": "一个人夜里呼喊，作乱的人四方响应。926年，屯驻在贝州（今河北清河）的后唐军士皇甫晖勾结党羽作乱，拥立指挥使赵在礼为帅，攻入邺都（今河南安阳）。邢州（今河北邢台）、沧州（今属河北）驻军相继叛乱。",
+      "sourceNoteTerm": "一夫夜呼，乱者四应",
+      "sourceNoteDefinition": "一个人夜里呼喊，作乱的人四方响应。926年，屯驻在贝州（今河北清河）的后唐军士皇甫晖勾结党羽作乱，拥立指挥使赵在礼为帅，攻入邺都（今河南安阳）。邢州（今河北邢台）、沧州（今属河北）驻军相继叛乱。",
+      "textbookPage": 97,
+      "sourceNoteLabel": "e",
+      "sourceHash": "af5607344fe4522a50bcff0023246e152c7a0620ae868112e67853ff208b9c3c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第97页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q014",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a014",
+      "noteId": "lingguan-zhuanxu-p97-g",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "岂得之难而失之易欤？抑本其成败之迹，而皆自于人欤？",
+      "target": {
+        "text": "抑",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a014-o3",
+          "text": "然而",
+          "explanation": "“然而”与本句语境不符。或者，还是。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a014-o4",
+          "text": "难道",
+          "explanation": "“难道”与本句语境不符。或者，还是。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a014-o1",
+          "text": "或者，还是",
+          "explanation": "或者，还是。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a014-o2",
+          "text": "压制",
+          "explanation": "“压制”与本句语境不符。或者，还是。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a014-o1",
+      "explanation": "或者，还是。",
+      "definition": "或者，还是。",
+      "sourceNoteTerm": "抑",
+      "sourceNoteDefinition": "或者，还是。",
+      "textbookPage": 97,
+      "sourceNoteLabel": "g",
+      "sourceHash": "3e4858a68bb198deb19c03c38db51d1c53a2f97621ef0e6352c4ffaab1cb8c3c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第97页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q015",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a015",
+      "noteId": "lingguan-zhuanxu-p97-h",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "岂得之难而失之易欤？抑本其成败之迹，而皆自于人欤？",
+      "target": {
+        "text": "本",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a015-o4",
+          "text": "依据书本",
+          "explanation": "“依据书本”与本句语境不符。考察，探究。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a015-o1",
+          "text": "考察，探究",
+          "explanation": "考察，探究。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a015-o2",
+          "text": "根本",
+          "explanation": "“根本”与本句语境不符。考察，探究。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a015-o3",
+          "text": "原来",
+          "explanation": "“原来”与本句语境不符。考察，探究。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a015-o1",
+      "explanation": "考察，探究。",
+      "definition": "考察，探究。",
+      "sourceNoteTerm": "本",
+      "sourceNoteDefinition": "考察，探究。",
+      "textbookPage": 97,
+      "sourceNoteLabel": "h",
+      "sourceHash": "9c2f6b51184e7d541d0e6db3717f028c3491231accd4061fa97cb882554c61b5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第97页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q016",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a016",
+      "noteId": "lingguan-zhuanxu-p97-i",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "岂得之难而失之易欤？抑本其成败之迹，而皆自于人欤？",
+      "target": {
+        "text": "皆自于人欤",
+        "start": 19,
+        "end": 24
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a016-o1",
+          "text": "都出于人的原因吗",
+          "explanation": "都出自人的原因吗？"
+        },
+        {
+          "id": "lingguan-zhuanxu-a016-o2",
+          "text": "全都由天意决定吗",
+          "explanation": "“全都由天意决定吗”与本句语境不符。都出自人的原因吗？"
+        },
+        {
+          "id": "lingguan-zhuanxu-a016-o3",
+          "text": "人人都能自己做主吗",
+          "explanation": "“人人都能自己做主吗”与本句语境不符。都出自人的原因吗？"
+        },
+        {
+          "id": "lingguan-zhuanxu-a016-o4",
+          "text": "都是为了别人吗",
+          "explanation": "“都是为了别人吗”与本句语境不符。都出自人的原因吗？"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a016-o1",
+      "explanation": "都出自人的原因吗？",
+      "definition": "都出自人的原因吗？",
+      "sourceNoteTerm": "皆自于人欤",
+      "sourceNoteDefinition": "都出自人的原因吗？",
+      "textbookPage": 97,
+      "sourceNoteLabel": "i",
+      "sourceHash": "6379c0acc28e95354f49424f6a397e7268195de0d97e7559849c93bb850e874f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第97页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q017",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a017",
+      "noteId": "lingguan-zhuanxu-p97-k",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "忧劳可以兴国，逸豫可以亡身，自然之理也。",
+      "target": {
+        "text": "逸豫",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a017-o2",
+          "text": "预先安排",
+          "explanation": "“预先安排”与本句语境不符。安乐。指李存勖喜好音律，宠用伶人，以至自傅粉墨，与伶人共戏于庭。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a017-o3",
+          "text": "逃亡避祸",
+          "explanation": "“逃亡避祸”与本句语境不符。安乐。指李存勖喜好音律，宠用伶人，以至自傅粉墨，与伶人共戏于庭。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a017-o4",
+          "text": "忧虑不安",
+          "explanation": "“忧虑不安”与本句语境不符。安乐。指李存勖喜好音律，宠用伶人，以至自傅粉墨，与伶人共戏于庭。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a017-o1",
+          "text": "安乐享受",
+          "explanation": "安乐。指李存勖喜好音律，宠用伶人，以至自傅粉墨，与伶人共戏于庭。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a017-o1",
+      "explanation": "安乐。指李存勖喜好音律，宠用伶人，以至自傅粉墨，与伶人共戏于庭。",
+      "definition": "安乐。指李存勖喜好音律，宠用伶人，以至自傅粉墨，与伶人共戏于庭。",
+      "sourceNoteTerm": "逸豫",
+      "sourceNoteDefinition": "安乐。指李存勖喜好音律，宠用伶人，以至自傅粉墨，与伶人共戏于庭。",
+      "textbookPage": 97,
+      "sourceNoteLabel": "k",
+      "sourceHash": "56a1a0f59abb87e8eff49e44e33b11fde72e50395f31d03ec0bf1d8c7b901e8a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第97页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q018",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a018",
+      "noteId": "lingguan-zhuanxu-p97-l",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "故方其盛也，举天下之豪杰，莫能与之争；及其衰也，数十伶人困之，而身死国灭，为天下笑。",
+      "target": {
+        "text": "举",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a018-o3",
+          "text": "发动",
+          "explanation": "“发动”与本句语境不符。全，整个。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a018-o4",
+          "text": "推举",
+          "explanation": "“推举”与本句语境不符。全，整个。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a018-o1",
+          "text": "全，整个",
+          "explanation": "全，整个。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a018-o2",
+          "text": "举起",
+          "explanation": "“举起”与本句语境不符。全，整个。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a018-o1",
+      "explanation": "全，整个。",
+      "definition": "全，整个。",
+      "sourceNoteTerm": "举",
+      "sourceNoteDefinition": "全，整个。",
+      "textbookPage": 97,
+      "sourceNoteLabel": "l",
+      "sourceHash": "6d8f36f624292a0e507de23d3a58ad8945f13e82d52fb1219cec18c57b21ad1f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第97页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q019",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a019",
+      "noteId": "lingguan-zhuanxu-p97-m",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "故方其盛也，举天下之豪杰，莫能与之争；及其衰也，数十伶人困之，而身死国灭，为天下笑。",
+      "target": {
+        "text": "数十伶人困之",
+        "start": 24,
+        "end": 30
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a019-o4",
+          "text": "伶人帮助庄宗平定叛乱",
+          "explanation": "“伶人帮助庄宗平定叛乱”与本句语境不符。伶人郭从谦趁李嗣源攻占大梁，李存勖众叛亲离之际，起兵作乱。李存勖率兵抵御，被乱箭射死。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a019-o1",
+          "text": "伶人起兵使庄宗陷入困境",
+          "explanation": "伶人郭从谦趁李嗣源攻占大梁，李存勖众叛亲离之际，起兵作乱。李存勖率兵抵御，被乱箭射死。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a019-o2",
+          "text": "庄宗围困了数十名伶人",
+          "explanation": "“庄宗围困了数十名伶人”与本句语境不符。伶人郭从谦趁李嗣源攻占大梁，李存勖众叛亲离之际，起兵作乱。李存勖率兵抵御，被乱箭射死。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a019-o3",
+          "text": "庄宗招募伶人保卫宫廷",
+          "explanation": "“庄宗招募伶人保卫宫廷”与本句语境不符。伶人郭从谦趁李嗣源攻占大梁，李存勖众叛亲离之际，起兵作乱。李存勖率兵抵御，被乱箭射死。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a019-o1",
+      "explanation": "伶人郭从谦趁李嗣源攻占大梁，李存勖众叛亲离之际，起兵作乱。李存勖率兵抵御，被乱箭射死。",
+      "definition": "伶人郭从谦趁李嗣源攻占大梁，李存勖众叛亲离之际，起兵作乱。李存勖率兵抵御，被乱箭射死。",
+      "sourceNoteTerm": "数十伶人困之",
+      "sourceNoteDefinition": "伶人郭从谦趁李嗣源攻占大梁，李存勖众叛亲离之际，起兵作乱。李存勖率兵抵御，被乱箭射死。",
+      "textbookPage": 97,
+      "sourceNoteLabel": "m",
+      "sourceHash": "1f06e817bbecaf6b6c2bb64eb42cf240738d9800b3b5eb5862ae41052ca0595c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第97页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q020",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a020",
+      "noteId": "lingguan-zhuanxu-p97-o",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "夫祸患常积于忽微，而智勇多困于所溺，岂独伶人也哉？",
+      "target": {
+        "text": "忽",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a020-o1",
+          "text": "一寸的十万分之一",
+          "explanation": "一寸的十万分之一。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a020-o2",
+          "text": "一寸的十分之一",
+          "explanation": "“一寸的十分之一”与本句语境不符。一寸的十万分之一。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a020-o3",
+          "text": "一寸的千分之一",
+          "explanation": "“一寸的千分之一”与本句语境不符。一寸的十万分之一。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a020-o4",
+          "text": "一寸的百万分之一",
+          "explanation": "“一寸的百万分之一”与本句语境不符。一寸的十万分之一。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a020-o1",
+      "explanation": "一寸的十万分之一。",
+      "definition": "一寸的十万分之一。",
+      "sourceNoteTerm": "忽微",
+      "sourceNoteDefinition": "极小的事。忽，一寸的十万分之一。微，一寸的百万分之一。",
+      "textbookPage": 97,
+      "sourceNoteLabel": "o",
+      "sourceHash": "9b28d385b91ef6c5bad9574bfcb28a29423a3d3df82d12ddb2c930f735c8025e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第97页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q021",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a021",
+      "noteId": "lingguan-zhuanxu-p97-o",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "夫祸患常积于忽微，而智勇多困于所溺，岂独伶人也哉？",
+      "target": {
+        "text": "微",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a021-o2",
+          "text": "一寸的百分之一",
+          "explanation": "“一寸的百分之一”与本句语境不符。一寸的百万分之一。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a021-o3",
+          "text": "一寸的万分之一",
+          "explanation": "“一寸的万分之一”与本句语境不符。一寸的百万分之一。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a021-o4",
+          "text": "一寸的十万分之一",
+          "explanation": "“一寸的十万分之一”与本句语境不符。一寸的百万分之一。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a021-o1",
+          "text": "一寸的百万分之一",
+          "explanation": "一寸的百万分之一。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a021-o1",
+      "explanation": "一寸的百万分之一。",
+      "definition": "一寸的百万分之一。",
+      "sourceNoteTerm": "忽微",
+      "sourceNoteDefinition": "极小的事。忽，一寸的十万分之一。微，一寸的百万分之一。",
+      "textbookPage": 97,
+      "sourceNoteLabel": "o",
+      "sourceHash": "cc4242379f318b1fddb43c333a50df410b07a9165c808ba8bf76ef68669717fe",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第97页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q022",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a022",
+      "noteId": "lingguan-zhuanxu-p97-p",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "夫祸患常积于忽微，而智勇多困于所溺，岂独伶人也哉？",
+      "target": {
+        "text": "溺",
+        "start": 16,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a022-o3",
+          "text": "衰弱",
+          "explanation": "“衰弱”与本句语境不符。沉湎、无节制。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a022-o4",
+          "text": "丢失",
+          "explanation": "“丢失”与本句语境不符。沉湎、无节制。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a022-o1",
+          "text": "沉湎、无节制",
+          "explanation": "沉湎、无节制。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a022-o2",
+          "text": "落水",
+          "explanation": "“落水”与本句语境不符。沉湎、无节制。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a022-o1",
+      "explanation": "沉湎、无节制。",
+      "definition": "沉湎、无节制。",
+      "sourceNoteTerm": "所溺",
+      "sourceNoteDefinition": "所溺爱的人或物。溺，沉湎、无节制。",
+      "textbookPage": 97,
+      "sourceNoteLabel": "p",
+      "sourceHash": "f9aba7ee212f41dbf3aa570a26365469df175658c06a9a99ac8e7c84a9b4ed9c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第97页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lingguan-zhuanxu-q023",
+      "revision": 1,
+      "annotationId": "lingguan-zhuanxu-a023",
+      "noteId": "lingguan-zhuanxu-p96-g",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "lingguan-zhuanxu",
+      "title": "五代史伶官传序",
+      "sentence": "五代史伶官传序",
+      "target": {
+        "text": "伶官",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "lingguan-zhuanxu-a023-o4",
+          "text": "教习礼仪的官员",
+          "explanation": "“教习礼仪的官员”与本句语境不符。古称演戏的人为伶，在宫廷中授有官职的伶人叫作伶官。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a023-o1",
+          "text": "在宫廷授有官职的伶人",
+          "explanation": "古称演戏的人为伶，在宫廷中授有官职的伶人叫作伶官。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a023-o2",
+          "text": "管理百官的长官",
+          "explanation": "“管理百官的长官”与本句语境不符。古称演戏的人为伶，在宫廷中授有官职的伶人叫作伶官。"
+        },
+        {
+          "id": "lingguan-zhuanxu-a023-o3",
+          "text": "记录起居的史官",
+          "explanation": "“记录起居的史官”与本句语境不符。古称演戏的人为伶，在宫廷中授有官职的伶人叫作伶官。"
+        }
+      ],
+      "correctOptionId": "lingguan-zhuanxu-a023-o1",
+      "explanation": "古称演戏的人为伶，在宫廷中授有官职的伶人叫作伶官。",
+      "definition": "古称演戏的人为伶，在宫廷中授有官职的伶人叫作伶官。",
+      "sourceNoteTerm": "伶官",
+      "sourceNoteDefinition": "选自《新五代史·伶官传》（中华书局2000年版）。《新五代史》是二十四史之一，记载907年至960年间后梁、后唐、后晋、后汉、后周五代的历史。本文是《新五代史·伶官传》开头的短序。古称演戏的人为伶，在宫廷中授有官职的伶人叫作伶官。",
+      "textbookPage": 96,
+      "sourceNoteLabel": "g",
+      "sourceHash": "3b95758571b59e17b5e1c07caac491d7c8582618eb613053fc78446ec23c9d40",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第96页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

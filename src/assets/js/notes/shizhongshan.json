@@ -1,0 +1,1442 @@
+{
+  "schemaVersion": 1,
+  "id": "shizhongshan",
+  "version": 3,
+  "bookId": "selective-lower",
+  "book": "选必下",
+  "title": "石钟山记",
+  "questions": [
+    {
+      "id": "shizhongshan-q001",
+      "revision": 1,
+      "annotationId": "shizhongshan-a001",
+      "noteId": "shizhongshan-p86-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "《水经》云：“彭蠡之口有石钟山焉。”",
+      "target": {
+        "text": "彭蠡",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a001-o2",
+          "text": "洞庭湖的别称",
+          "explanation": "“洞庭湖的别称”不符合此处语境。《水经》说石钟山临彭蠡之口，此处彭蠡指湖。"
+        },
+        {
+          "id": "shizhongshan-a001-o3",
+          "text": "石钟山的别称",
+          "explanation": "“石钟山的别称”不符合此处语境。《水经》说石钟山临彭蠡之口，此处彭蠡指湖。"
+        },
+        {
+          "id": "shizhongshan-a001-o4",
+          "text": "长江入海口的别称",
+          "explanation": "“长江入海口的别称”不符合此处语境。《水经》说石钟山临彭蠡之口，此处彭蠡指湖。"
+        },
+        {
+          "id": "shizhongshan-a001-o1",
+          "text": "鄱阳湖的别称",
+          "explanation": "《水经》说石钟山临彭蠡之口，此处彭蠡指湖。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a001-o1",
+      "explanation": "《水经》说石钟山临彭蠡之口，此处彭蠡指湖。",
+      "definition": "鄱阳湖的别称。",
+      "sourceNoteTerm": "彭蠡",
+      "sourceNoteDefinition": "鄱阳湖的别称。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "b",
+      "sourceHash": "ef88d5039f6d564147610273dd4bd7c5260dfeedae1497cb525dfe7f2b9cc833",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第86页（PDF第91页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q002",
+      "revision": 1,
+      "annotationId": "shizhongshan-a002",
+      "noteId": "shizhongshan-p86-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "郦元以为下临深潭，微风鼓浪，水石相搏，声如洪钟。",
+      "target": {
+        "text": "郦元",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a002-o3",
+          "text": "郦食其",
+          "explanation": "“郦食其”与本句语境不符。即郦道元。"
+        },
+        {
+          "id": "shizhongshan-a002-o4",
+          "text": "苏迈",
+          "explanation": "“苏迈”与本句语境不符。即郦道元。"
+        },
+        {
+          "id": "shizhongshan-a002-o1",
+          "text": "即郦道元",
+          "explanation": "即郦道元。"
+        },
+        {
+          "id": "shizhongshan-a002-o2",
+          "text": "李渤",
+          "explanation": "“李渤”与本句语境不符。即郦道元。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a002-o1",
+      "explanation": "即郦道元。",
+      "definition": "即郦道元。",
+      "sourceNoteTerm": "郦元",
+      "sourceNoteDefinition": "即郦道元。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "c",
+      "sourceHash": "44248d74ab05654bbb403825aed0386db72839f587a9da29dec8d557e8104cfd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q003",
+      "revision": 1,
+      "annotationId": "shizhongshan-a003",
+      "noteId": "shizhongshan-p86-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "郦元以为下临深潭，微风鼓浪，水石相搏，声如洪钟。",
+      "target": {
+        "text": "鼓",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a003-o4",
+          "text": "压下波涛",
+          "explanation": "“压下波涛”不符合此处语境。郦道元说微风激起波浪，水石撞击发声。"
+        },
+        {
+          "id": "shizhongshan-a003-o1",
+          "text": "激荡、掀动",
+          "explanation": "郦道元说微风激起波浪，水石撞击发声。"
+        },
+        {
+          "id": "shizhongshan-a003-o2",
+          "text": "敲击战鼓",
+          "explanation": "“敲击战鼓”不符合此处语境。郦道元说微风激起波浪，水石撞击发声。"
+        },
+        {
+          "id": "shizhongshan-a003-o3",
+          "text": "拍打石钟",
+          "explanation": "“拍打石钟”不符合此处语境。郦道元说微风激起波浪，水石撞击发声。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a003-o1",
+      "explanation": "郦道元说微风激起波浪，水石撞击发声。",
+      "definition": "激荡，掀动。",
+      "sourceNoteTerm": "鼓",
+      "sourceNoteDefinition": "激荡，掀动。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "d",
+      "sourceHash": "55d23d039154bec90126833cf9c412bb6d0a970ecbbde28f918b965acebea786",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第86页（PDF第91页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q004",
+      "revision": 1,
+      "annotationId": "shizhongshan-a004",
+      "noteId": "shizhongshan-p86-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "今以钟磬置水中，虽大风浪不能鸣也，而况石乎！",
+      "target": {
+        "text": "磬",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a004-o1",
+          "text": "古代用玉或石制成的打击乐器",
+          "explanation": "作者拿钟与磬这两类发声器物作比。"
+        },
+        {
+          "id": "shizhongshan-a004-o2",
+          "text": "古代用丝弦制成的弹拨乐器",
+          "explanation": "“古代用丝弦制成的弹拨乐器”不符合此处语境。作者拿钟与磬这两类发声器物作比。"
+        },
+        {
+          "id": "shizhongshan-a004-o3",
+          "text": "古代用竹制成的吹奏乐器",
+          "explanation": "“古代用竹制成的吹奏乐器”不符合此处语境。作者拿钟与磬这两类发声器物作比。"
+        },
+        {
+          "id": "shizhongshan-a004-o4",
+          "text": "古代用皮蒙面的战鼓",
+          "explanation": "“古代用皮蒙面的战鼓”不符合此处语境。作者拿钟与磬这两类发声器物作比。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a004-o1",
+      "explanation": "作者拿钟与磬这两类发声器物作比。",
+      "definition": "古代打击乐器，形状像曲尺，用玉或石制成。",
+      "sourceNoteTerm": "磬",
+      "sourceNoteDefinition": "古代打击乐器，形状像曲尺，用玉或石制成。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "e",
+      "sourceHash": "7709f95ac89cda208796321717a5a5ff095840092d4068423f5365a6a48911c2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第86页（PDF第91页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q005",
+      "revision": 1,
+      "annotationId": "shizhongshan-a005",
+      "noteId": "shizhongshan-p86-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "至唐李渤始访其遗踪，得双石于潭上，扣而聆之，南声函胡，北音清越，桴止响腾，余韵徐歇。",
+      "target": {
+        "text": "遗踪",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a005-o2",
+          "text": "前人留下的脚印",
+          "explanation": "“前人留下的脚印”与本句语境不符。旧址，陈迹。这里指所在地。"
+        },
+        {
+          "id": "shizhongshan-a005-o3",
+          "text": "旧时的文章",
+          "explanation": "“旧时的文章”与本句语境不符。旧址，陈迹。这里指所在地。"
+        },
+        {
+          "id": "shizhongshan-a005-o4",
+          "text": "游览的路线",
+          "explanation": "“游览的路线”与本句语境不符。旧址，陈迹。这里指所在地。"
+        },
+        {
+          "id": "shizhongshan-a005-o1",
+          "text": "所在地",
+          "explanation": "旧址，陈迹。这里指所在地。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a005-o1",
+      "explanation": "旧址，陈迹。这里指所在地。",
+      "definition": "旧址，陈迹。这里指所在地。",
+      "sourceNoteTerm": "遗踪",
+      "sourceNoteDefinition": "旧址，陈迹。这里指所在地。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "g",
+      "sourceHash": "caf4fc8bc3a36065f2cba9e1dc1bf28e50f8507fd09b9af6f3736a5e9750f0da",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q006",
+      "revision": 1,
+      "annotationId": "shizhongshan-a006",
+      "noteId": "shizhongshan-p86-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "至唐李渤始访其遗踪，得双石于潭上，扣而聆之，南声函胡，北音清越，桴止响腾，余韵徐歇。",
+      "target": {
+        "text": "函胡",
+        "start": 24,
+        "end": 26
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "shizhongshan-a006-o3",
+          "text": "含恨",
+          "explanation": "“含恨”与本句语境不符。同“含糊”。"
+        },
+        {
+          "id": "shizhongshan-a006-o4",
+          "text": "欢呼",
+          "explanation": "“欢呼”与本句语境不符。同“含糊”。"
+        },
+        {
+          "id": "shizhongshan-a006-o1",
+          "text": "含糊",
+          "explanation": "同“含糊”。"
+        },
+        {
+          "id": "shizhongshan-a006-o2",
+          "text": "含蓄",
+          "explanation": "“含蓄”与本句语境不符。同“含糊”。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a006-o1",
+      "explanation": "同“含糊”。",
+      "definition": "同“含糊”。",
+      "sourceNoteTerm": "南声函胡",
+      "sourceNoteDefinition": "南边那块山石的声音重浊模糊。函胡，同“含糊”。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "h",
+      "sourceHash": "db7fcd4aa81e60cf11f11dd8a6cc8e8d3c6ba9e2c8dc71df81c2fe31e42f70c4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q007",
+      "revision": 1,
+      "annotationId": "shizhongshan-a007",
+      "noteId": "shizhongshan-p86-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "至唐李渤始访其遗踪，得双石于潭上，扣而聆之，南声函胡，北音清越，桴止响腾，余韵徐歇。",
+      "target": {
+        "text": "清越",
+        "start": 29,
+        "end": 31
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a007-o4",
+          "text": "杂乱尖厉",
+          "explanation": "“杂乱尖厉”与本句语境不符。清脆悠扬。"
+        },
+        {
+          "id": "shizhongshan-a007-o1",
+          "text": "清脆悠扬",
+          "explanation": "清脆悠扬。"
+        },
+        {
+          "id": "shizhongshan-a007-o2",
+          "text": "低沉浑厚",
+          "explanation": "“低沉浑厚”与本句语境不符。清脆悠扬。"
+        },
+        {
+          "id": "shizhongshan-a007-o3",
+          "text": "急促短暂",
+          "explanation": "“急促短暂”与本句语境不符。清脆悠扬。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a007-o1",
+      "explanation": "清脆悠扬。",
+      "definition": "清脆悠扬。",
+      "sourceNoteTerm": "北音清越",
+      "sourceNoteDefinition": "北边那块山石的声音清脆悠扬。清越，清脆悠扬。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "i",
+      "sourceHash": "1b71efb8b7eca5b889fcf748bbdc02e0b5bc728821522a998fd192b913f8d5f6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q008",
+      "revision": 1,
+      "annotationId": "shizhongshan-a008",
+      "noteId": "shizhongshan-p86-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "至唐李渤始访其遗踪，得双石于潭上，扣而聆之，南声函胡，北音清越，桴止响腾，余韵徐歇。",
+      "target": {
+        "text": "腾",
+        "start": 35,
+        "end": 36
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a008-o1",
+          "text": "传播",
+          "explanation": "传播。"
+        },
+        {
+          "id": "shizhongshan-a008-o2",
+          "text": "飞升",
+          "explanation": "“飞升”与本句语境不符。传播。"
+        },
+        {
+          "id": "shizhongshan-a008-o3",
+          "text": "奔腾",
+          "explanation": "“奔腾”与本句语境不符。传播。"
+        },
+        {
+          "id": "shizhongshan-a008-o4",
+          "text": "腾空",
+          "explanation": "“腾空”与本句语境不符。传播。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a008-o1",
+      "explanation": "传播。",
+      "definition": "传播。",
+      "sourceNoteTerm": "桴止响腾",
+      "sourceNoteDefinition": "鼓槌停止了（敲击），声音还在传播。腾，传播。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "j",
+      "sourceHash": "42b81a242cc9868b51247e946db76f4892e48d6139c9dc2c5420cac0dd4d9367",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q009",
+      "revision": 1,
+      "annotationId": "shizhongshan-a009",
+      "noteId": "shizhongshan-p86-k",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "至唐李渤始访其遗踪，得双石于潭上，扣而聆之，南声函胡，北音清越，桴止响腾，余韵徐歇。",
+      "target": {
+        "text": "韵",
+        "start": 38,
+        "end": 39
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a009-o2",
+          "text": "韵律",
+          "explanation": "“韵律”与本句语境不符。声音。"
+        },
+        {
+          "id": "shizhongshan-a009-o3",
+          "text": "韵味",
+          "explanation": "“韵味”与本句语境不符。声音。"
+        },
+        {
+          "id": "shizhongshan-a009-o4",
+          "text": "押韵",
+          "explanation": "“押韵”与本句语境不符。声音。"
+        },
+        {
+          "id": "shizhongshan-a009-o1",
+          "text": "声音",
+          "explanation": "声音。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a009-o1",
+      "explanation": "声音。",
+      "definition": "声音。",
+      "sourceNoteTerm": "余韵徐歇",
+      "sourceNoteDefinition": "余音慢慢消失。韵，声音。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "k",
+      "sourceHash": "66c5ae3ab066685255e9f3241021f06cc008735de1fa8647441f3db82e2825a8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q010",
+      "revision": 1,
+      "annotationId": "shizhongshan-a010",
+      "noteId": "shizhongshan-p86-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "石之铿然有声者，所在皆是也，而此独以钟名，何哉？",
+      "target": {
+        "text": "铿然",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a010-o3",
+          "text": "群鸟惊飞的鸣声",
+          "explanation": "“群鸟惊飞的鸣声”与本句语境不符。形容敲击金石发出的响亮的声音。"
+        },
+        {
+          "id": "shizhongshan-a010-o4",
+          "text": "夜风呼啸的声音",
+          "explanation": "“夜风呼啸的声音”与本句语境不符。形容敲击金石发出的响亮的声音。"
+        },
+        {
+          "id": "shizhongshan-a010-o1",
+          "text": "敲击金石的响声",
+          "explanation": "形容敲击金石发出的响亮的声音。"
+        },
+        {
+          "id": "shizhongshan-a010-o2",
+          "text": "水流拍岸的响声",
+          "explanation": "“水流拍岸的响声”与本句语境不符。形容敲击金石发出的响亮的声音。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a010-o1",
+      "explanation": "形容敲击金石发出的响亮的声音。",
+      "definition": "形容敲击金石发出的响亮的声音。",
+      "sourceNoteTerm": "铿然",
+      "sourceNoteDefinition": "形容敲击金石发出的响亮的声音。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "l",
+      "sourceHash": "eb798d5bca93e173702bf99b43431a9c7f184367f464981d708e1af2c155288a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q011",
+      "revision": 1,
+      "annotationId": "shizhongshan-a011",
+      "noteId": "shizhongshan-p86-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "寺僧使小童持斧，于乱石间择其一二扣之，硿硿焉。",
+      "target": {
+        "text": "硿硿焉",
+        "start": 19,
+        "end": 22
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a011-o4",
+          "text": "水波荡漾",
+          "explanation": "“水波荡漾”与本句语境不符。硿硿地响。"
+        },
+        {
+          "id": "shizhongshan-a011-o1",
+          "text": "硿硿地响",
+          "explanation": "硿硿地响。"
+        },
+        {
+          "id": "shizhongshan-a011-o2",
+          "text": "静默无声",
+          "explanation": "“静默无声”与本句语境不符。硿硿地响。"
+        },
+        {
+          "id": "shizhongshan-a011-o3",
+          "text": "空阔的样子",
+          "explanation": "“空阔的样子”与本句语境不符。硿硿地响。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a011-o1",
+      "explanation": "硿硿地响。",
+      "definition": "硿硿地响。",
+      "sourceNoteTerm": "硿硿焉",
+      "sourceNoteDefinition": "硿硿地响。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "q",
+      "sourceHash": "d5fe89dec3736590efc8bdb36b40aaa917c8c01c9fdd332b05dd8f7d14ef5369",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q012",
+      "revision": 1,
+      "annotationId": "shizhongshan-a012",
+      "noteId": "shizhongshan-p86-r",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "大石侧立千尺，如猛兽奇鬼，森然欲搏人；而山上栖鹘，闻人声亦惊起，磔磔云霄间；又有若老人咳且笑于山谷中者，或曰此鹳鹤也。",
+      "target": {
+        "text": "森然",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a012-o1",
+          "text": "阴森的样子",
+          "explanation": "阴森的样子。"
+        },
+        {
+          "id": "shizhongshan-a012-o2",
+          "text": "树木茂密",
+          "explanation": "“树木茂密”与本句语境不符。阴森的样子。"
+        },
+        {
+          "id": "shizhongshan-a012-o3",
+          "text": "排列整齐",
+          "explanation": "“排列整齐”与本句语境不符。阴森的样子。"
+        },
+        {
+          "id": "shizhongshan-a012-o4",
+          "text": "高耸入云",
+          "explanation": "“高耸入云”与本句语境不符。阴森的样子。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a012-o1",
+      "explanation": "阴森的样子。",
+      "definition": "阴森的样子。",
+      "sourceNoteTerm": "森然",
+      "sourceNoteDefinition": "阴森的样子。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "r",
+      "sourceHash": "7250d81ab61edf2b880d77d12fbfa24bd00fbd2b14f42313240ee661f5c112dd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q013",
+      "revision": 1,
+      "annotationId": "shizhongshan-a013",
+      "noteId": "shizhongshan-p86-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "大石侧立千尺，如猛兽奇鬼，森然欲搏人；而山上栖鹘，闻人声亦惊起，磔磔云霄间；又有若老人咳且笑于山谷中者，或曰此鹳鹤也。",
+      "target": {
+        "text": "鹘",
+        "start": 23,
+        "end": 24
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a013-o2",
+          "text": "鹤的旧称",
+          "explanation": "“鹤的旧称”与本句语境不符。隼的旧称。"
+        },
+        {
+          "id": "shizhongshan-a013-o3",
+          "text": "鹰的幼鸟",
+          "explanation": "“鹰的幼鸟”与本句语境不符。隼的旧称。"
+        },
+        {
+          "id": "shizhongshan-a013-o4",
+          "text": "一种水鸟",
+          "explanation": "“一种水鸟”与本句语境不符。隼的旧称。"
+        },
+        {
+          "id": "shizhongshan-a013-o1",
+          "text": "隼的旧称",
+          "explanation": "隼的旧称。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a013-o1",
+      "explanation": "隼的旧称。",
+      "definition": "隼的旧称。",
+      "sourceNoteTerm": "栖鹘",
+      "sourceNoteDefinition": "宿巢的隼。鹘，隼的旧称。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "s",
+      "sourceHash": "f85f6e56e0704788129780953644c6266de4219419a6a95265185ffeb9ec28ce",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q014",
+      "revision": 1,
+      "annotationId": "shizhongshan-a014",
+      "noteId": "shizhongshan-p86-t",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "大石侧立千尺，如猛兽奇鬼，森然欲搏人；而山上栖鹘，闻人声亦惊起，磔磔云霄间；又有若老人咳且笑于山谷中者，或曰此鹳鹤也。",
+      "target": {
+        "text": "磔磔",
+        "start": 32,
+        "end": 34
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a014-o3",
+          "text": "水流声",
+          "explanation": "“水流声”与本句语境不符。鸟鸣声。"
+        },
+        {
+          "id": "shizhongshan-a014-o4",
+          "text": "钟鼓声",
+          "explanation": "“钟鼓声”与本句语境不符。鸟鸣声。"
+        },
+        {
+          "id": "shizhongshan-a014-o1",
+          "text": "鸟鸣声",
+          "explanation": "鸟鸣声。"
+        },
+        {
+          "id": "shizhongshan-a014-o2",
+          "text": "石裂声",
+          "explanation": "“石裂声”与本句语境不符。鸟鸣声。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a014-o1",
+      "explanation": "鸟鸣声。",
+      "definition": "鸟鸣声。",
+      "sourceNoteTerm": "磔磔",
+      "sourceNoteDefinition": "鸟鸣声。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "t",
+      "sourceHash": "83cc444075b70e106e3a05203b30808eaf5035f48ef1ef29579557e4ec418916",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q015",
+      "revision": 1,
+      "annotationId": "shizhongshan-a015",
+      "noteId": "shizhongshan-p86-u",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "大石侧立千尺，如猛兽奇鬼，森然欲搏人；而山上栖鹘，闻人声亦惊起，磔磔云霄间；又有若老人咳且笑于山谷中者，或曰此鹳鹤也。",
+      "target": {
+        "text": "鹳鹤",
+        "start": 55,
+        "end": 57
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a015-o4",
+          "text": "颈短嘴小的山鸟",
+          "explanation": "“颈短嘴小的山鸟”与本句语境不符。水鸟，似鹤而顶不红，颈和嘴都比鹤长，夜宿高树。"
+        },
+        {
+          "id": "shizhongshan-a015-o1",
+          "text": "似鹤而顶不红的水鸟",
+          "explanation": "水鸟，似鹤而顶不红，颈和嘴都比鹤长，夜宿高树。"
+        },
+        {
+          "id": "shizhongshan-a015-o2",
+          "text": "昼伏夜出的猛禽",
+          "explanation": "“昼伏夜出的猛禽”与本句语境不符。水鸟，似鹤而顶不红，颈和嘴都比鹤长，夜宿高树。"
+        },
+        {
+          "id": "shizhongshan-a015-o3",
+          "text": "头顶红色的仙鹤",
+          "explanation": "“头顶红色的仙鹤”与本句语境不符。水鸟，似鹤而顶不红，颈和嘴都比鹤长，夜宿高树。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a015-o1",
+      "explanation": "水鸟，似鹤而顶不红，颈和嘴都比鹤长，夜宿高树。",
+      "definition": "水鸟，似鹤而顶不红，颈和嘴都比鹤长，夜宿高树。",
+      "sourceNoteTerm": "鹳鹤",
+      "sourceNoteDefinition": "水鸟，似鹤而顶不红，颈和嘴都比鹤长，夜宿高树。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "u",
+      "sourceHash": "ad2b46a9653a69cd93ee774c1f7e9c4bbb46c297a566ff53cca73b046be241b7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q016",
+      "revision": 1,
+      "annotationId": "shizhongshan-a016",
+      "noteId": "shizhongshan-p86-v",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "余方心动欲还，而大声发于水上，噌吰如钟鼓不绝。",
+      "target": {
+        "text": "心动",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a016-o1",
+          "text": "内心惊恐",
+          "explanation": "内心惊恐。"
+        },
+        {
+          "id": "shizhongshan-a016-o2",
+          "text": "内心感动",
+          "explanation": "“内心感动”与本句语境不符。内心惊恐。"
+        },
+        {
+          "id": "shizhongshan-a016-o3",
+          "text": "动了游兴",
+          "explanation": "“动了游兴”与本句语境不符。内心惊恐。"
+        },
+        {
+          "id": "shizhongshan-a016-o4",
+          "text": "心意改变",
+          "explanation": "“心意改变”与本句语境不符。内心惊恐。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a016-o1",
+      "explanation": "内心惊恐。",
+      "definition": "内心惊恐。",
+      "sourceNoteTerm": "心动",
+      "sourceNoteDefinition": "内心惊恐。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "v",
+      "sourceHash": "9f63d067a71d21f5e300e73b1d665a2c44c3276d301e153babb96779abe58663",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第86页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q017",
+      "revision": 1,
+      "annotationId": "shizhongshan-a017",
+      "noteId": "shizhongshan-p86-w",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "余方心动欲还，而大声发于水上，噌吰如钟鼓不绝。",
+      "target": {
+        "text": "噌吰",
+        "start": 15,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a017-o2",
+          "text": "鸟兽的叫声",
+          "explanation": "“鸟兽的叫声”与本句语境不符。形容钟鼓的声音。"
+        },
+        {
+          "id": "shizhongshan-a017-o3",
+          "text": "风吹林木声",
+          "explanation": "“风吹林木声”与本句语境不符。形容钟鼓的声音。"
+        },
+        {
+          "id": "shizhongshan-a017-o4",
+          "text": "人群喧闹声",
+          "explanation": "“人群喧闹声”与本句语境不符。形容钟鼓的声音。"
+        },
+        {
+          "id": "shizhongshan-a017-o1",
+          "text": "形容钟鼓的声音",
+          "explanation": "形容钟鼓的声音。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a017-o1",
+      "explanation": "形容钟鼓的声音。",
+      "definition": "形容钟鼓的声音。",
+      "sourceNoteTerm": "噌吰",
+      "sourceNoteDefinition": "形容钟鼓的声音。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "w",
+      "sourceHash": "92118e9e8f1fbbe1291437e1141938e6026471bb41ff84bda0bf3269f5b58885",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第86页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q018",
+      "revision": 1,
+      "annotationId": "shizhongshan-a018",
+      "noteId": "shizhongshan-p88-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "徐而察之，则山下皆石穴罅，不知其浅深，微波入焉，涵澹澎湃而为此也。",
+      "target": {
+        "text": "罅",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a018-o3",
+          "text": "石壁",
+          "explanation": "“石壁”与本句语境不符。裂缝。"
+        },
+        {
+          "id": "shizhongshan-a018-o4",
+          "text": "水面",
+          "explanation": "“水面”与本句语境不符。裂缝。"
+        },
+        {
+          "id": "shizhongshan-a018-o1",
+          "text": "裂缝",
+          "explanation": "裂缝。"
+        },
+        {
+          "id": "shizhongshan-a018-o2",
+          "text": "洞穴",
+          "explanation": "“洞穴”与本句语境不符。裂缝。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a018-o1",
+      "explanation": "裂缝。",
+      "definition": "裂缝。",
+      "sourceNoteTerm": "罅",
+      "sourceNoteDefinition": "裂缝。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "a",
+      "sourceHash": "cebadcbab1272a3eb9bd259634b9ba5e3d453e8d3a026825fcf431ff921bf447",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q019",
+      "revision": 1,
+      "annotationId": "shizhongshan-a019",
+      "noteId": "shizhongshan-p88-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "徐而察之，则山下皆石穴罅，不知其浅深，微波入焉，涵澹澎湃而为此也。",
+      "target": {
+        "text": "涵澹",
+        "start": 24,
+        "end": 26
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a019-o4",
+          "text": "水色暗淡",
+          "explanation": "“水色暗淡”与本句语境不符。水波动荡。"
+        },
+        {
+          "id": "shizhongshan-a019-o1",
+          "text": "水波动荡",
+          "explanation": "水波动荡。"
+        },
+        {
+          "id": "shizhongshan-a019-o2",
+          "text": "水波静止",
+          "explanation": "“水波静止”与本句语境不符。水波动荡。"
+        },
+        {
+          "id": "shizhongshan-a019-o3",
+          "text": "水流清澈",
+          "explanation": "“水流清澈”与本句语境不符。水波动荡。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a019-o1",
+      "explanation": "水波动荡。",
+      "definition": "水波动荡。",
+      "sourceNoteTerm": "涵澹澎湃",
+      "sourceNoteDefinition": "（波浪）激荡冲击。涵澹，水波动荡。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "b",
+      "sourceHash": "9bc079653d62e16986c2f1dd367925d071c5647157d371f532b15f906f6d56fb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q020",
+      "revision": 1,
+      "annotationId": "shizhongshan-a020",
+      "noteId": "shizhongshan-p88-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "舟回至两山间，将入港口，有大石当中流，可坐百人，空中而多窍，与风水相吞吐，有窾坎镗鞳之声，与向之噌吰者相应，如乐作焉。",
+      "target": {
+        "text": "中流",
+        "start": 16,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a020-o1",
+          "text": "江河水流中央",
+          "explanation": "江河水流中央。"
+        },
+        {
+          "id": "shizhongshan-a020-o2",
+          "text": "中等流速",
+          "explanation": "“中等流速”与本句语境不符。江河水流中央。"
+        },
+        {
+          "id": "shizhongshan-a020-o3",
+          "text": "河流中段",
+          "explanation": "“河流中段”与本句语境不符。江河水流中央。"
+        },
+        {
+          "id": "shizhongshan-a020-o4",
+          "text": "河流下游",
+          "explanation": "“河流下游”与本句语境不符。江河水流中央。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a020-o1",
+      "explanation": "江河水流中央。",
+      "definition": "江河水流中央。",
+      "sourceNoteTerm": "中流",
+      "sourceNoteDefinition": "江河水流中央。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "c",
+      "sourceHash": "d0fdf1685d9f7a9978e5eb0871ce07b4dccddae9bc79e1d0d0febbc1f97b6921",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q021",
+      "revision": 1,
+      "annotationId": "shizhongshan-a021",
+      "noteId": "shizhongshan-p88-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "舟回至两山间，将入港口，有大石当中流，可坐百人，空中而多窍，与风水相吞吐，有窾坎镗鞳之声，与向之噌吰者相应，如乐作焉。",
+      "target": {
+        "text": "空中",
+        "start": 24,
+        "end": 26
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a021-o2",
+          "text": "天空中",
+          "explanation": "“天空中”与本句语境不符。中间是空的。"
+        },
+        {
+          "id": "shizhongshan-a021-o3",
+          "text": "水面上",
+          "explanation": "“水面上”与本句语境不符。中间是空的。"
+        },
+        {
+          "id": "shizhongshan-a021-o4",
+          "text": "空旷之处",
+          "explanation": "“空旷之处”与本句语境不符。中间是空的。"
+        },
+        {
+          "id": "shizhongshan-a021-o1",
+          "text": "中间是空的",
+          "explanation": "中间是空的。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a021-o1",
+      "explanation": "中间是空的。",
+      "definition": "中间是空的。",
+      "sourceNoteTerm": "空中",
+      "sourceNoteDefinition": "中间是空的。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "d",
+      "sourceHash": "5f0de0a1138d83636f2efd5b1917cc36464f516142cf71c4439f9b1b356d0a95",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q022",
+      "revision": 1,
+      "annotationId": "shizhongshan-a022",
+      "noteId": "shizhongshan-p88-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "舟回至两山间，将入港口，有大石当中流，可坐百人，空中而多窍，与风水相吞吐，有窾坎镗鞳之声，与向之噌吰者相应，如乐作焉。",
+      "target": {
+        "text": "窾坎",
+        "start": 38,
+        "end": 40
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a022-o3",
+          "text": "风声",
+          "explanation": "“风声”与本句语境不符。击物声。"
+        },
+        {
+          "id": "shizhongshan-a022-o4",
+          "text": "鸟鸣",
+          "explanation": "“鸟鸣”与本句语境不符。击物声。"
+        },
+        {
+          "id": "shizhongshan-a022-o1",
+          "text": "击物声",
+          "explanation": "击物声。"
+        },
+        {
+          "id": "shizhongshan-a022-o2",
+          "text": "钟鼓声",
+          "explanation": "“钟鼓声”与本句语境不符。击物声。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a022-o1",
+      "explanation": "击物声。",
+      "definition": "击物声。",
+      "sourceNoteTerm": "窾坎镗鞳",
+      "sourceNoteDefinition": "窾坎，击物声。镗鞳，钟鼓声。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "e",
+      "sourceHash": "c6ddc48829749ff62824c0923a5e0875027b6bdba7cb1fc979c229e788c73090",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q023",
+      "revision": 1,
+      "annotationId": "shizhongshan-a023",
+      "noteId": "shizhongshan-p88-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "舟回至两山间，将入港口，有大石当中流，可坐百人，空中而多窍，与风水相吞吐，有窾坎镗鞳之声，与向之噌吰者相应，如乐作焉。",
+      "target": {
+        "text": "镗鞳",
+        "start": 40,
+        "end": 42
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a023-o4",
+          "text": "雷声",
+          "explanation": "“雷声”与本句语境不符。钟鼓声。"
+        },
+        {
+          "id": "shizhongshan-a023-o1",
+          "text": "钟鼓声",
+          "explanation": "钟鼓声。"
+        },
+        {
+          "id": "shizhongshan-a023-o2",
+          "text": "击木声",
+          "explanation": "“击木声”与本句语境不符。钟鼓声。"
+        },
+        {
+          "id": "shizhongshan-a023-o3",
+          "text": "流水声",
+          "explanation": "“流水声”与本句语境不符。钟鼓声。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a023-o1",
+      "explanation": "钟鼓声。",
+      "definition": "钟鼓声。",
+      "sourceNoteTerm": "窾坎镗鞳",
+      "sourceNoteDefinition": "窾坎，击物声。镗鞳，钟鼓声。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "e",
+      "sourceHash": "2e090bf181616629fbcc635b2e02ae03f708f5cee957d82686a75910413475d8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q024",
+      "revision": 1,
+      "annotationId": "shizhongshan-a024",
+      "noteId": "shizhongshan-p88-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "因笑谓迈曰：“汝识之乎？噌吰者，周景王之无射也；窾坎镗鞳者，魏庄子之歌钟也。古之人不余欺也！”",
+      "target": {
+        "text": "汝识之乎",
+        "start": 7,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a024-o1",
+          "text": "你知道吗？",
+          "explanation": "你知道吗？"
+        },
+        {
+          "id": "shizhongshan-a024-o2",
+          "text": "你记下了吗",
+          "explanation": "“你记下了吗”与本句语境不符。你知道吗？"
+        },
+        {
+          "id": "shizhongshan-a024-o3",
+          "text": "你见过它吗",
+          "explanation": "“你见过它吗”与本句语境不符。你知道吗？"
+        },
+        {
+          "id": "shizhongshan-a024-o4",
+          "text": "你能认出我吗",
+          "explanation": "“你能认出我吗”与本句语境不符。你知道吗？"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a024-o1",
+      "explanation": "你知道吗？",
+      "definition": "你知道吗？",
+      "sourceNoteTerm": "汝识之乎",
+      "sourceNoteDefinition": "你知道吗？",
+      "textbookPage": 88,
+      "sourceNoteLabel": "f",
+      "sourceHash": "41942e3a676525a47186ac7b0acd3c6829697322496032fbfeffb616f0aceb26",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q025",
+      "revision": 1,
+      "annotationId": "shizhongshan-a025",
+      "noteId": "shizhongshan-p88-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "噌吰者，周景王之无射也；窾坎镗鞳者，魏庄子之歌钟也。",
+      "target": {
+        "text": "歌钟",
+        "start": 22,
+        "end": 24
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a025-o2",
+          "text": "报时的钟",
+          "explanation": "“报时的钟”与本句语境不符。古乐器。"
+        },
+        {
+          "id": "shizhongshan-a025-o3",
+          "text": "歌声与钟声",
+          "explanation": "“歌声与钟声”与本句语境不符。古乐器。"
+        },
+        {
+          "id": "shizhongshan-a025-o4",
+          "text": "寺院的钟",
+          "explanation": "“寺院的钟”与本句语境不符。古乐器。"
+        },
+        {
+          "id": "shizhongshan-a025-o1",
+          "text": "古乐器",
+          "explanation": "古乐器。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a025-o1",
+      "explanation": "古乐器。",
+      "definition": "古乐器。",
+      "sourceNoteTerm": "魏庄子之歌钟",
+      "sourceNoteDefinition": "《左传·襄公十一年》记载，鲁襄公十一年（前562），郑人以歌钟和其他乐器献给晋侯，晋侯分一半赐给晋大夫魏绛。魏庄子，魏绛谥“庄”，故名。歌钟，古乐器。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "h",
+      "sourceHash": "9bc82dbca87c5b5b628dad46a9bde032a14737f630e877af49fa296cf6585972",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q026",
+      "revision": 1,
+      "annotationId": "shizhongshan-a026",
+      "noteId": "shizhongshan-p88-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "因笑谓迈曰：“汝识之乎？噌吰者，周景王之无射也；窾坎镗鞳者，魏庄子之歌钟也。古之人不余欺也！”",
+      "target": {
+        "text": "不余欺",
+        "start": 41,
+        "end": 44
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a026-o3",
+          "text": "没有人相信我",
+          "explanation": "“没有人相信我”与本句语境不符。即“不欺余”。"
+        },
+        {
+          "id": "shizhongshan-a026-o4",
+          "text": "我没有欺骗你",
+          "explanation": "“我没有欺骗你”与本句语境不符。即“不欺余”。"
+        },
+        {
+          "id": "shizhongshan-a026-o1",
+          "text": "即“不欺余”",
+          "explanation": "即“不欺余”。"
+        },
+        {
+          "id": "shizhongshan-a026-o2",
+          "text": "我没有欺骗别人",
+          "explanation": "“我没有欺骗别人”与本句语境不符。即“不欺余”。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a026-o1",
+      "explanation": "即“不欺余”。",
+      "definition": "即“不欺余”。",
+      "sourceNoteTerm": "古之人不余欺也",
+      "sourceNoteDefinition": "古代的人（称这山为“石钟山”）没有欺骗我啊！不余欺，即“不欺余”。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "i",
+      "sourceHash": "344dd67271da9598ca00233ce6cc7302cf18e52e7c9ba970f762f7a982af87d9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shizhongshan-q027",
+      "revision": 1,
+      "annotationId": "shizhongshan-a027",
+      "noteId": "shizhongshan-p88-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "shizhongshan",
+      "title": "石钟山记",
+      "sentence": "士大夫终不肯以小舟夜泊绝壁之下，故莫能知；而渔工水师虽知而不能言。此世所以不传也。",
+      "target": {
+        "text": "此世所以不传也",
+        "start": 33,
+        "end": 40
+      },
+      "options": [
+        {
+          "id": "shizhongshan-a027-o4",
+          "text": "石钟山的传说广为流传的原因",
+          "explanation": "“石钟山的传说广为流传的原因”与本句语境不符。这就是世上没有流传（石钟山得名由来）的缘故。"
+        },
+        {
+          "id": "shizhongshan-a027-o1",
+          "text": "石钟山得名的由来未能流传的原因",
+          "explanation": "这就是世上没有流传（石钟山得名由来）的缘故。"
+        },
+        {
+          "id": "shizhongshan-a027-o2",
+          "text": "世人没有为石钟山作传的原因",
+          "explanation": "“世人没有为石钟山作传的原因”与本句语境不符。这就是世上没有流传（石钟山得名由来）的缘故。"
+        },
+        {
+          "id": "shizhongshan-a027-o3",
+          "text": "世人不愿去石钟山的原因",
+          "explanation": "“世人不愿去石钟山的原因”与本句语境不符。这就是世上没有流传（石钟山得名由来）的缘故。"
+        }
+      ],
+      "correctOptionId": "shizhongshan-a027-o1",
+      "explanation": "这就是世上没有流传（石钟山得名由来）的缘故。",
+      "definition": "这就是世上没有流传（石钟山得名由来）的缘故。",
+      "sourceNoteTerm": "此世所以不传也",
+      "sourceNoteDefinition": "这就是世上没有流传（石钟山得名由来）的缘故。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "j",
+      "sourceHash": "d0ead93e006248acf6b10fb345490a8612a8ede5d1a7c9bbdf11e0b6b50aaea1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

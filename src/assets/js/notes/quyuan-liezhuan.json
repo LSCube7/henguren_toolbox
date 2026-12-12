@@ -1,0 +1,5524 @@
+{
+  "schemaVersion": 1,
+  "id": "quyuan-liezhuan",
+  "version": 3,
+  "bookId": "selective-middle",
+  "book": "选必中",
+  "title": "屈原列传",
+  "questions": [
+    {
+      "id": "quyuan-liezhuan-q001",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a001",
+      "noteId": "quyuan-liezhuan-p82-c",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "博闻强志，明于治乱，娴于辞令。",
+      "target": {
+        "text": "闻",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a001-o2",
+          "text": "声望",
+          "explanation": "“声望”与本句语境不符。学识。"
+        },
+        {
+          "id": "quyuan-liezhuan-a001-o3",
+          "text": "传闻",
+          "explanation": "“传闻”与本句语境不符。学识。"
+        },
+        {
+          "id": "quyuan-liezhuan-a001-o4",
+          "text": "听说",
+          "explanation": "“听说”与本句语境不符。学识。"
+        },
+        {
+          "id": "quyuan-liezhuan-a001-o1",
+          "text": "学识",
+          "explanation": "学识。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a001-o1",
+      "explanation": "学识。",
+      "definition": "学识。",
+      "sourceNoteTerm": "博闻强志",
+      "sourceNoteDefinition": "知识广博，长于记忆。闻，学识。志，记。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "c",
+      "sourceHash": "69d6b52361c330f106b06c6f9830ba4b017ba4a5ad57edfc4b20571d8a936a9a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q002",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a002",
+      "noteId": "quyuan-liezhuan-p82-c",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "博闻强志，明于治乱，娴于辞令。",
+      "target": {
+        "text": "志",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a002-o3",
+          "text": "意愿",
+          "explanation": "“意愿”与本句语境不符。记。"
+        },
+        {
+          "id": "quyuan-liezhuan-a002-o4",
+          "text": "标记",
+          "explanation": "“标记”与本句语境不符。记。"
+        },
+        {
+          "id": "quyuan-liezhuan-a002-o1",
+          "text": "记忆",
+          "explanation": "记。"
+        },
+        {
+          "id": "quyuan-liezhuan-a002-o2",
+          "text": "志向",
+          "explanation": "“志向”与本句语境不符。记。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a002-o1",
+      "explanation": "记。",
+      "definition": "记。",
+      "sourceNoteTerm": "博闻强志",
+      "sourceNoteDefinition": "知识广博，长于记忆。闻，学识。志，记。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "c",
+      "sourceHash": "589bf90773f64229b1028470195acc46f1f2f816875f9e5bd2ddaeb3661ab2b2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q003",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a003",
+      "noteId": "quyuan-liezhuan-p82-d",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "博闻强志，明于治乱，娴于辞令。",
+      "target": {
+        "text": "治",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a003-o4",
+          "text": "修整道路",
+          "explanation": "“修整道路”与本句语境不符。指国家安定。"
+        },
+        {
+          "id": "quyuan-liezhuan-a003-o1",
+          "text": "国家安定",
+          "explanation": "指国家安定。"
+        },
+        {
+          "id": "quyuan-liezhuan-a003-o2",
+          "text": "治理国家",
+          "explanation": "“治理国家”与本句语境不符。指国家安定。"
+        },
+        {
+          "id": "quyuan-liezhuan-a003-o3",
+          "text": "惩治罪犯",
+          "explanation": "“惩治罪犯”与本句语境不符。指国家安定。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a003-o1",
+      "explanation": "指国家安定。",
+      "definition": "指国家安定。",
+      "sourceNoteTerm": "明于治乱",
+      "sourceNoteDefinition": "明晓国家治乱（的道理）。治，指国家安定。乱，指国家动荡。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "d",
+      "sourceHash": "9d1b4ac6b7e128b026f55e822de7fb6173a52074fa48f04e1495b68ce534566b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q004",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a004",
+      "noteId": "quyuan-liezhuan-p82-d",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "博闻强志，明于治乱，娴于辞令。",
+      "target": {
+        "text": "乱",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a004-o1",
+          "text": "国家动荡",
+          "explanation": "指国家动荡。"
+        },
+        {
+          "id": "quyuan-liezhuan-a004-o2",
+          "text": "扰乱人心",
+          "explanation": "“扰乱人心”与本句语境不符。指国家动荡。"
+        },
+        {
+          "id": "quyuan-liezhuan-a004-o3",
+          "text": "整治国家",
+          "explanation": "“整治国家”与本句语境不符。指国家动荡。"
+        },
+        {
+          "id": "quyuan-liezhuan-a004-o4",
+          "text": "混杂无序",
+          "explanation": "“混杂无序”与本句语境不符。指国家动荡。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a004-o1",
+      "explanation": "指国家动荡。",
+      "definition": "指国家动荡。",
+      "sourceNoteTerm": "明于治乱",
+      "sourceNoteDefinition": "明晓国家治乱（的道理）。治，指国家安定。乱，指国家动荡。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "d",
+      "sourceHash": "8060c47a97b6944ff9d4f421cde940b493d87361d0b037516e8b0b0b4aec85c6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q005",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a005",
+      "noteId": "quyuan-liezhuan-p82-e",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "博闻强志，明于治乱，娴于辞令。",
+      "target": {
+        "text": "娴",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a005-o2",
+          "text": "文静",
+          "explanation": "“文静”与本句语境不符。熟练、熟悉。"
+        },
+        {
+          "id": "quyuan-liezhuan-a005-o3",
+          "text": "空闲",
+          "explanation": "“空闲”与本句语境不符。熟练、熟悉。"
+        },
+        {
+          "id": "quyuan-liezhuan-a005-o4",
+          "text": "美丽",
+          "explanation": "“美丽”与本句语境不符。熟练、熟悉。"
+        },
+        {
+          "id": "quyuan-liezhuan-a005-o1",
+          "text": "熟练、熟悉",
+          "explanation": "熟练、熟悉。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a005-o1",
+      "explanation": "熟练、熟悉。",
+      "definition": "熟练、熟悉。",
+      "sourceNoteTerm": "娴于辞令",
+      "sourceNoteDefinition": "擅长外交辞令。娴，熟练、熟悉。辞令，应对的言辞。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "e",
+      "sourceHash": "4c2981c948efd74fefd138fd7ce4916b61e4bb71ee4067f85c0b96fe871b2c4d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q006",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a006",
+      "noteId": "quyuan-liezhuan-p82-e",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "博闻强志，明于治乱，娴于辞令。",
+      "target": {
+        "text": "辞令",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a006-o3",
+          "text": "国家的法令",
+          "explanation": "“国家的法令”与本句语境不符。应对的言辞。"
+        },
+        {
+          "id": "quyuan-liezhuan-a006-o4",
+          "text": "优美的诗文",
+          "explanation": "“优美的诗文”与本句语境不符。应对的言辞。"
+        },
+        {
+          "id": "quyuan-liezhuan-a006-o1",
+          "text": "应对的言辞",
+          "explanation": "应对的言辞。"
+        },
+        {
+          "id": "quyuan-liezhuan-a006-o2",
+          "text": "辞职的命令",
+          "explanation": "“辞职的命令”与本句语境不符。应对的言辞。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a006-o1",
+      "explanation": "应对的言辞。",
+      "definition": "应对的言辞。",
+      "sourceNoteTerm": "娴于辞令",
+      "sourceNoteDefinition": "擅长外交辞令。娴，熟练、熟悉。辞令，应对的言辞。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "e",
+      "sourceHash": "17cf4e3381162d7e5ee7be3cbecf5d1d36478bebc210f22d38781579014a3dc7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q007",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a007",
+      "noteId": "quyuan-liezhuan-p82-f",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "入则与王图议国事，以出号令；出则接遇宾客，应对诸侯。",
+      "target": {
+        "text": "图议",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a007-o4",
+          "text": "下达号令",
+          "explanation": "“下达号令”不符合此处语境。屈原先与楚王商议国事，之后才发号令。"
+        },
+        {
+          "id": "quyuan-liezhuan-a007-o1",
+          "text": "谋划计议",
+          "explanation": "屈原先与楚王商议国事，之后才发号令。"
+        },
+        {
+          "id": "quyuan-liezhuan-a007-o2",
+          "text": "绘图记述",
+          "explanation": "“绘图记述”不符合此处语境。屈原先与楚王商议国事，之后才发号令。"
+        },
+        {
+          "id": "quyuan-liezhuan-a007-o3",
+          "text": "公开争辩",
+          "explanation": "“公开争辩”不符合此处语境。屈原先与楚王商议国事，之后才发号令。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a007-o1",
+      "explanation": "屈原先与楚王商议国事，之后才发号令。",
+      "definition": "谋划计议。",
+      "sourceNoteTerm": "图议",
+      "sourceNoteDefinition": "谋划计议。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "f",
+      "sourceHash": "c7985634f288f50496322d558853b9d16fce37cca3d977114ec06834ec307a34",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页（PDF第87页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q008",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a008",
+      "noteId": "quyuan-liezhuan-p82-g",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "王甚任之。",
+      "target": {
+        "text": "任",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a008-o1",
+          "text": "信任",
+          "explanation": "信任。"
+        },
+        {
+          "id": "quyuan-liezhuan-a008-o2",
+          "text": "任命",
+          "explanation": "“任命”与本句语境不符。信任。"
+        },
+        {
+          "id": "quyuan-liezhuan-a008-o3",
+          "text": "责任",
+          "explanation": "“责任”与本句语境不符。信任。"
+        },
+        {
+          "id": "quyuan-liezhuan-a008-o4",
+          "text": "担任",
+          "explanation": "“担任”与本句语境不符。信任。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a008-o1",
+      "explanation": "信任。",
+      "definition": "信任。",
+      "sourceNoteTerm": "任",
+      "sourceNoteDefinition": "信任。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "g",
+      "sourceHash": "d83c1253e1d6ebaed9f61c6cf4aae86b39c30d4a7966b674781b7e3875a354c8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q009",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a009",
+      "noteId": "quyuan-liezhuan-p82-h",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "上官大夫与之同列，争宠而心害其能。",
+      "target": {
+        "text": "列",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a009-o2",
+          "text": "排列",
+          "explanation": "“排列”与本句语境不符。朝列、班列。"
+        },
+        {
+          "id": "quyuan-liezhuan-a009-o3",
+          "text": "军队的行列",
+          "explanation": "“军队的行列”与本句语境不符。朝列、班列。"
+        },
+        {
+          "id": "quyuan-liezhuan-a009-o4",
+          "text": "列国",
+          "explanation": "“列国”与本句语境不符。朝列、班列。"
+        },
+        {
+          "id": "quyuan-liezhuan-a009-o1",
+          "text": "朝列",
+          "explanation": "朝列、班列。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a009-o1",
+      "explanation": "朝列、班列。",
+      "definition": "朝列、班列。",
+      "sourceNoteTerm": "上官大夫与之同列",
+      "sourceNoteDefinition": "上官大夫和屈原地位相同。上官，复姓。大夫，官名。列，朝列、班列。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "h",
+      "sourceHash": "f10ec04d87dce69f94ad92a7633fd71cb45c24f70fefe0c1375c1ee866bbfe40",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q010",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a010",
+      "noteId": "quyuan-liezhuan-p82-i",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "上官大夫与之同列，争宠而心害其能。",
+      "target": {
+        "text": "害",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a010-o3",
+          "text": "损害能力",
+          "explanation": "“损害能力”不符合此处语境。“争宠”引发上官大夫对屈原才能的妒忌。"
+        },
+        {
+          "id": "quyuan-liezhuan-a010-o4",
+          "text": "畏惧",
+          "explanation": "“畏惧”不符合此处语境。“争宠”引发上官大夫对屈原才能的妒忌。"
+        },
+        {
+          "id": "quyuan-liezhuan-a010-o1",
+          "text": "嫉妒",
+          "explanation": "“争宠”引发上官大夫对屈原才能的妒忌。"
+        },
+        {
+          "id": "quyuan-liezhuan-a010-o2",
+          "text": "谋杀",
+          "explanation": "“谋杀”不符合此处语境。“争宠”引发上官大夫对屈原才能的妒忌。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a010-o1",
+      "explanation": "“争宠”引发上官大夫对屈原才能的妒忌。",
+      "definition": "嫉妒。",
+      "sourceNoteTerm": "害其能",
+      "sourceNoteDefinition": "嫉妒屈原的才能。害，嫉妒。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "i",
+      "sourceHash": "c68bba3f1764a8f7413bd5f5ad694ae4c879a6628fe6b0fac8e9eec80569132f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页（PDF第87页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q011",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a011",
+      "noteId": "quyuan-liezhuan-p82-j",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "怀王使屈原造为宪令，屈平属草稿未定，上官大夫见而欲夺之，屈平不与。",
+      "target": {
+        "text": "宪令",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a011-o4",
+          "text": "私人约定",
+          "explanation": "“私人约定”与本句语境不符。国家法令。"
+        },
+        {
+          "id": "quyuan-liezhuan-a011-o1",
+          "text": "国家法令",
+          "explanation": "国家法令。"
+        },
+        {
+          "id": "quyuan-liezhuan-a011-o2",
+          "text": "宪法条文",
+          "explanation": "“宪法条文”与本句语境不符。国家法令。"
+        },
+        {
+          "id": "quyuan-liezhuan-a011-o3",
+          "text": "外交辞令",
+          "explanation": "“外交辞令”与本句语境不符。国家法令。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a011-o1",
+      "explanation": "国家法令。",
+      "definition": "国家法令。",
+      "sourceNoteTerm": "宪令",
+      "sourceNoteDefinition": "国家法令。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "j",
+      "sourceHash": "479e0f7c371d7858b88ab41e5cd072fd998364018b42c630c57f986545c9b5f1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q012",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a012",
+      "noteId": "quyuan-liezhuan-p82-k",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "怀王使屈原造为宪令，屈平属草稿未定，上官大夫见而欲夺之，屈平不与。",
+      "target": {
+        "text": "属",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a012-o1",
+          "text": "撰写",
+          "explanation": "撰写。"
+        },
+        {
+          "id": "quyuan-liezhuan-a012-o2",
+          "text": "归属",
+          "explanation": "“归属”与本句语境不符。撰写。"
+        },
+        {
+          "id": "quyuan-liezhuan-a012-o3",
+          "text": "亲属",
+          "explanation": "“亲属”与本句语境不符。撰写。"
+        },
+        {
+          "id": "quyuan-liezhuan-a012-o4",
+          "text": "嘱托",
+          "explanation": "“嘱托”与本句语境不符。撰写。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a012-o1",
+      "explanation": "撰写。",
+      "definition": "撰写。",
+      "sourceNoteTerm": "属",
+      "sourceNoteDefinition": "撰写。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "k",
+      "sourceHash": "13fff3f436c5acc3c359c4b76f8c68f73087bc5b27710c775470b36c8b1e149f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q013",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a013",
+      "noteId": "quyuan-liezhuan-p82-l",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "怀王使屈原造为宪令，屈平属草稿未定，上官大夫见而欲夺之，屈平不与。",
+      "target": {
+        "text": "夺",
+        "start": 25,
+        "end": 26
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a013-o2",
+          "text": "失去",
+          "explanation": "“失去”与本句语境不符。强取。"
+        },
+        {
+          "id": "quyuan-liezhuan-a013-o3",
+          "text": "改变",
+          "explanation": "“改变”与本句语境不符。强取。"
+        },
+        {
+          "id": "quyuan-liezhuan-a013-o4",
+          "text": "耽误",
+          "explanation": "“耽误”与本句语境不符。强取。"
+        },
+        {
+          "id": "quyuan-liezhuan-a013-o1",
+          "text": "强取",
+          "explanation": "强取。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a013-o1",
+      "explanation": "强取。",
+      "definition": "强取。",
+      "sourceNoteTerm": "夺",
+      "sourceNoteDefinition": "强取。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "l",
+      "sourceHash": "968a622aae3261603542f7f24f145f5de1921ffd1274f07adaeef544748015f1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q014",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a014",
+      "noteId": "quyuan-liezhuan-p82-m",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "每一令出，平伐其功，曰以为‘非我莫能为’也。",
+      "target": {
+        "text": "伐",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a014-o3",
+          "text": "砍伐树木",
+          "explanation": "“砍伐树木”不符合此处语境。下文的“非我莫能为”是自夸。"
+        },
+        {
+          "id": "quyuan-liezhuan-a014-o4",
+          "text": "贬低功劳",
+          "explanation": "“贬低功劳”不符合此处语境。下文的“非我莫能为”是自夸。"
+        },
+        {
+          "id": "quyuan-liezhuan-a014-o1",
+          "text": "自夸、炫耀",
+          "explanation": "下文的“非我莫能为”是自夸。"
+        },
+        {
+          "id": "quyuan-liezhuan-a014-o2",
+          "text": "出兵讨伐",
+          "explanation": "“出兵讨伐”不符合此处语境。下文的“非我莫能为”是自夸。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a014-o1",
+      "explanation": "下文的“非我莫能为”是自夸。",
+      "definition": "自夸，炫耀。",
+      "sourceNoteTerm": "伐",
+      "sourceNoteDefinition": "自夸，炫耀。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "m",
+      "sourceHash": "1f723c9ba562f08181083e002603304d6ebd5ca8b37bbd0e66a35080b4fa17b8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页（PDF第87页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q015",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a015",
+      "noteId": "quyuan-liezhuan-p82-n",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "每一令出，平伐其功，曰以为‘非我莫能为’也。",
+      "target": {
+        "text": "曰以为",
+        "start": 10,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a015-o4",
+          "text": "“曰”是询问，“以为”是回答",
+          "explanation": "““曰”是询问，“以为”是回答”与本句语境不符。“曰”和“以为”是同义连用。一说，“曰”为衍文。"
+        },
+        {
+          "id": "quyuan-liezhuan-a015-o1",
+          "text": "“曰”和“以为”同义连用",
+          "explanation": "“曰”和“以为”是同义连用。一说，“曰”为衍文。"
+        },
+        {
+          "id": "quyuan-liezhuan-a015-o2",
+          "text": "“曰”指日子，“以为”表示目的",
+          "explanation": "““曰”指日子，“以为”表示目的”与本句语境不符。“曰”和“以为”是同义连用。一说，“曰”为衍文。"
+        },
+        {
+          "id": "quyuan-liezhuan-a015-o3",
+          "text": "“曰”是命名，“以为”是任命",
+          "explanation": "““曰”是命名，“以为”是任命”与本句语境不符。“曰”和“以为”是同义连用。一说，“曰”为衍文。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a015-o1",
+      "explanation": "“曰”和“以为”是同义连用。一说，“曰”为衍文。",
+      "definition": "“曰”和“以为”是同义连用。一说，“曰”为衍文。",
+      "sourceNoteTerm": "曰以为",
+      "sourceNoteDefinition": "“曰”和“以为”是同义连用。一说，“曰”为衍文。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "n",
+      "sourceHash": "5e0499cda3112b56c8f076702647105cdf5afb419c91af90d18f3470d63de4d2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q016",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a016",
+      "noteId": "quyuan-liezhuan-p82-o",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "屈平疾王听之不聪也，谗谄之蔽明也，邪曲之害公也，方正之不容也，故忧愁幽思而作《离骚》。",
+      "target": {
+        "text": "疾",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a016-o1",
+          "text": "痛心",
+          "explanation": "痛心。"
+        },
+        {
+          "id": "quyuan-liezhuan-a016-o2",
+          "text": "疾病",
+          "explanation": "“疾病”与本句语境不符。痛心。"
+        },
+        {
+          "id": "quyuan-liezhuan-a016-o3",
+          "text": "迅速",
+          "explanation": "“迅速”与本句语境不符。痛心。"
+        },
+        {
+          "id": "quyuan-liezhuan-a016-o4",
+          "text": "嫉妒",
+          "explanation": "“嫉妒”与本句语境不符。痛心。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a016-o1",
+      "explanation": "痛心。",
+      "definition": "痛心。",
+      "sourceNoteTerm": "疾王听之不聪",
+      "sourceNoteDefinition": "痛心于楚怀王惑于小人之言，不能明辨是非。疾，痛心。聪，明察。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "o",
+      "sourceHash": "20e9813f8afe40736ba2a1a45490e5a696eec6fa8d44349e6b90e56c0af5a3b8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q017",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a017",
+      "noteId": "quyuan-liezhuan-p82-o",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "屈平疾王听之不聪也，谗谄之蔽明也，邪曲之害公也，方正之不容也，故忧愁幽思而作《离骚》。",
+      "target": {
+        "text": "聪",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a017-o2",
+          "text": "听力",
+          "explanation": "“听力”与本句语境不符。明察。"
+        },
+        {
+          "id": "quyuan-liezhuan-a017-o3",
+          "text": "机巧",
+          "explanation": "“机巧”与本句语境不符。明察。"
+        },
+        {
+          "id": "quyuan-liezhuan-a017-o4",
+          "text": "敏捷",
+          "explanation": "“敏捷”与本句语境不符。明察。"
+        },
+        {
+          "id": "quyuan-liezhuan-a017-o1",
+          "text": "明察",
+          "explanation": "明察。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a017-o1",
+      "explanation": "明察。",
+      "definition": "明察。",
+      "sourceNoteTerm": "疾王听之不聪",
+      "sourceNoteDefinition": "痛心于楚怀王惑于小人之言，不能明辨是非。疾，痛心。聪，明察。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "o",
+      "sourceHash": "3fe6621f898c16474a911d38b9fcd00284a4e809309127926d8c996cd14d66af",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q018",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a018",
+      "noteId": "quyuan-liezhuan-p82-p",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "屈平疾王听之不聪也，谗谄之蔽明也，邪曲之害公也，方正之不容也，故忧愁幽思而作《离骚》。",
+      "target": {
+        "text": "谗谄之蔽明",
+        "start": 10,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a018-o3",
+          "text": "谗臣受到蒙蔽，不能明察",
+          "explanation": "“谗臣受到蒙蔽，不能明察”与本句语境不符。说人坏话、奉承献媚的小人混淆黑白，蒙蔽怀王。"
+        },
+        {
+          "id": "quyuan-liezhuan-a018-o4",
+          "text": "正直的人被谄媚者驱逐",
+          "explanation": "“正直的人被谄媚者驱逐”与本句语境不符。说人坏话、奉承献媚的小人混淆黑白，蒙蔽怀王。"
+        },
+        {
+          "id": "quyuan-liezhuan-a018-o1",
+          "text": "谗谄小人混淆黑白，蒙蔽怀王",
+          "explanation": "说人坏话、奉承献媚的小人混淆黑白，蒙蔽怀王。"
+        },
+        {
+          "id": "quyuan-liezhuan-a018-o2",
+          "text": "怀王蒙蔽臣子，不听谗言",
+          "explanation": "“怀王蒙蔽臣子，不听谗言”与本句语境不符。说人坏话、奉承献媚的小人混淆黑白，蒙蔽怀王。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a018-o1",
+      "explanation": "说人坏话、奉承献媚的小人混淆黑白，蒙蔽怀王。",
+      "definition": "说人坏话、奉承献媚的小人混淆黑白，蒙蔽怀王。",
+      "sourceNoteTerm": "谗谄之蔽明",
+      "sourceNoteDefinition": "说人坏话、奉承献媚的小人混淆黑白，蒙蔽怀王。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "p",
+      "sourceHash": "eb4513a2eb86c6059399b6ffef75f8dc407b8a3e90271133b31217c8eeed8aee",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q019",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a019",
+      "noteId": "quyuan-liezhuan-p82-q",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "屈平疾王听之不聪也，谗谄之蔽明也，邪曲之害公也，方正之不容也，故忧愁幽思而作《离骚》。",
+      "target": {
+        "text": "邪曲之害公",
+        "start": 17,
+        "end": 22
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a019-o4",
+          "text": "国家惩治邪恶之人",
+          "explanation": "“国家惩治邪恶之人”与本句语境不符。品行不正的小人损害国家。"
+        },
+        {
+          "id": "quyuan-liezhuan-a019-o1",
+          "text": "小人损害国家",
+          "explanation": "品行不正的小人损害国家。"
+        },
+        {
+          "id": "quyuan-liezhuan-a019-o2",
+          "text": "公正的人受到保护",
+          "explanation": "“公正的人受到保护”与本句语境不符。品行不正的小人损害国家。"
+        },
+        {
+          "id": "quyuan-liezhuan-a019-o3",
+          "text": "邪恶的人伤害自己",
+          "explanation": "“邪恶的人伤害自己”与本句语境不符。品行不正的小人损害国家。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a019-o1",
+      "explanation": "品行不正的小人损害国家。",
+      "definition": "品行不正的小人损害国家。",
+      "sourceNoteTerm": "邪曲之害公",
+      "sourceNoteDefinition": "品行不正的小人损害国家。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "q",
+      "sourceHash": "c42b27bcd51468778d1c5b947888dadbf53d07e6f8cc1058e2bd003c9299d115",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q020",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a020",
+      "noteId": "quyuan-liezhuan-p82-r",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "屈平疾王听之不聪也，谗谄之蔽明也，邪曲之害公也，方正之不容也，故忧愁幽思而作《离骚》。",
+      "target": {
+        "text": "方正之不容",
+        "start": 24,
+        "end": 29
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a020-o1",
+          "text": "正直的人不被容纳",
+          "explanation": "端方正直的人不为（昏君谗臣）所容。"
+        },
+        {
+          "id": "quyuan-liezhuan-a020-o2",
+          "text": "方正的人不能容忍他人",
+          "explanation": "“方正的人不能容忍他人”与本句语境不符。端方正直的人不为（昏君谗臣）所容。"
+        },
+        {
+          "id": "quyuan-liezhuan-a020-o3",
+          "text": "正直之人不愿留在国中",
+          "explanation": "“正直之人不愿留在国中”与本句语境不符。端方正直的人不为（昏君谗臣）所容。"
+        },
+        {
+          "id": "quyuan-liezhuan-a020-o4",
+          "text": "国君不准臣子歪曲道理",
+          "explanation": "“国君不准臣子歪曲道理”与本句语境不符。端方正直的人不为（昏君谗臣）所容。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a020-o1",
+      "explanation": "端方正直的人不为（昏君谗臣）所容。",
+      "definition": "端方正直的人不为（昏君谗臣）所容。",
+      "sourceNoteTerm": "方正之不容",
+      "sourceNoteDefinition": "端方正直的人不为（昏君谗臣）所容。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "r",
+      "sourceHash": "d7ca9f0b1f0368a2594b5562c49da646996f13dea6eea566a3a209ce03c5a676",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q021",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a021",
+      "noteId": "quyuan-liezhuan-p82-s",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "“离骚”者，犹离忧也。",
+      "target": {
+        "text": "离",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a021-o2",
+          "text": "离开",
+          "explanation": "“离开”与本句语境不符。“离忧”是遭受忧愁，“离”同“罹”。"
+        },
+        {
+          "id": "quyuan-liezhuan-a021-o3",
+          "text": "分隔",
+          "explanation": "“分隔”与本句语境不符。“离忧”是遭受忧愁，“离”同“罹”。"
+        },
+        {
+          "id": "quyuan-liezhuan-a021-o4",
+          "text": "丧失",
+          "explanation": "“丧失”与本句语境不符。“离忧”是遭受忧愁，“离”同“罹”。"
+        },
+        {
+          "id": "quyuan-liezhuan-a021-o1",
+          "text": "遭受",
+          "explanation": "“离忧”是遭受忧愁，“离”同“罹”。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a021-o1",
+      "explanation": "“离忧”是遭受忧愁，“离”同“罹”。",
+      "definition": "同“罹”，遭受。",
+      "sourceNoteTerm": "离忧",
+      "sourceNoteDefinition": "遭遇忧患。离，同“罹”，遭受。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "s",
+      "sourceHash": "9e6733ad912fe1bb0b315d988db2fa6935560ca54e1bd63fd7463860800e90c3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q022",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a022",
+      "noteId": "quyuan-liezhuan-p82-t",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "人穷则反本，故劳苦倦极，未尝不呼天也；疾痛惨怛，未尝不呼父母也。",
+      "target": {
+        "text": "人穷则反本",
+        "start": 0,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a022-o3",
+          "text": "人走到尽头便会改行",
+          "explanation": "“人走到尽头便会改行”与本句语境不符。人困窘没有出路，就会追念根本。"
+        },
+        {
+          "id": "quyuan-liezhuan-a022-o4",
+          "text": "人穷时就会忘记本心",
+          "explanation": "“人穷时就会忘记本心”与本句语境不符。人困窘没有出路，就会追念根本。"
+        },
+        {
+          "id": "quyuan-liezhuan-a022-o1",
+          "text": "人困窘时会追念根本",
+          "explanation": "人困窘没有出路，就会追念根本。"
+        },
+        {
+          "id": "quyuan-liezhuan-a022-o2",
+          "text": "人贫困时总会返回故乡",
+          "explanation": "“人贫困时总会返回故乡”与本句语境不符。人困窘没有出路，就会追念根本。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a022-o1",
+      "explanation": "人困窘没有出路，就会追念根本。",
+      "definition": "人困窘没有出路，就会追念根本。",
+      "sourceNoteTerm": "人穷则反本",
+      "sourceNoteDefinition": "人困窘没有出路，就会追念根本。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "t",
+      "sourceHash": "f907b431443c2dff0bddfd5646a3257a2468d787eb615fc55abe6bb220f98664",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q023",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a023",
+      "noteId": "quyuan-liezhuan-p82-u",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "人穷则反本，故劳苦倦极，未尝不呼天也；疾痛惨怛，未尝不呼父母也。",
+      "target": {
+        "text": "极",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a023-o4",
+          "text": "穷尽",
+          "explanation": "“穷尽”与本句语境不符。疲困。"
+        },
+        {
+          "id": "quyuan-liezhuan-a023-o1",
+          "text": "疲困",
+          "explanation": "疲困。"
+        },
+        {
+          "id": "quyuan-liezhuan-a023-o2",
+          "text": "极点",
+          "explanation": "“极点”与本句语境不符。疲困。"
+        },
+        {
+          "id": "quyuan-liezhuan-a023-o3",
+          "text": "十分",
+          "explanation": "“十分”与本句语境不符。疲困。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a023-o1",
+      "explanation": "疲困。",
+      "definition": "疲困。",
+      "sourceNoteTerm": "倦极",
+      "sourceNoteDefinition": "疲倦困苦。极，疲困。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "u",
+      "sourceHash": "81fd60109e5e62bdbc1d17e0336635041f949a5fb0bda1952d80fb3c9b554d83",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q024",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a024",
+      "noteId": "quyuan-liezhuan-p82-v",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "人穷则反本，故劳苦倦极，未尝不呼天也；疾痛惨怛，未尝不呼父母也。",
+      "target": {
+        "text": "惨怛",
+        "start": 21,
+        "end": 23
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a024-o1",
+          "text": "忧伤，悲痛",
+          "explanation": "忧伤，悲痛。"
+        },
+        {
+          "id": "quyuan-liezhuan-a024-o2",
+          "text": "恐惧",
+          "explanation": "“恐惧”与本句语境不符。忧伤，悲痛。"
+        },
+        {
+          "id": "quyuan-liezhuan-a024-o3",
+          "text": "愤怒",
+          "explanation": "“愤怒”与本句语境不符。忧伤，悲痛。"
+        },
+        {
+          "id": "quyuan-liezhuan-a024-o4",
+          "text": "困惑",
+          "explanation": "“困惑”与本句语境不符。忧伤，悲痛。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a024-o1",
+      "explanation": "忧伤，悲痛。",
+      "definition": "忧伤，悲痛。",
+      "sourceNoteTerm": "惨怛",
+      "sourceNoteDefinition": "忧伤，悲痛。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "v",
+      "sourceHash": "93231500247d46cc888c73db6df12ab0608d1cbea58d0aa5ba0f07c7c89113e8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q025",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a025",
+      "noteId": "quyuan-liezhuan-p82-w",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "信而见疑，忠而被谤，能无怨乎？",
+      "target": {
+        "text": "见",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a025-o2",
+          "text": "看见",
+          "explanation": "“看见”与本句语境不符。被。"
+        },
+        {
+          "id": "quyuan-liezhuan-a025-o3",
+          "text": "拜见",
+          "explanation": "“拜见”与本句语境不符。被。"
+        },
+        {
+          "id": "quyuan-liezhuan-a025-o4",
+          "text": "显现",
+          "explanation": "“显现”与本句语境不符。被。"
+        },
+        {
+          "id": "quyuan-liezhuan-a025-o1",
+          "text": "被",
+          "explanation": "被。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a025-o1",
+      "explanation": "被。",
+      "definition": "被。",
+      "sourceNoteTerm": "信而见疑",
+      "sourceNoteDefinition": "诚实不欺却被怀疑。见，被。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "w",
+      "sourceHash": "c322ddd3774a2d89c66c9406bb1df5b72c542d72a12f6222e99794e8feb8cf78",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q026",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a026",
+      "noteId": "quyuan-liezhuan-p82-x",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "屈平之作《离骚》，盖自怨生也。",
+      "target": {
+        "text": "盖自怨生也",
+        "start": 9,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a026-o3",
+          "text": "大概产生了新的怨恨",
+          "explanation": "“大概产生了新的怨恨”与本句语境不符。大概是由怨愤引起的。"
+        },
+        {
+          "id": "quyuan-liezhuan-a026-o4",
+          "text": "一定是别人埋怨他",
+          "explanation": "“一定是别人埋怨他”与本句语境不符。大概是由怨愤引起的。"
+        },
+        {
+          "id": "quyuan-liezhuan-a026-o1",
+          "text": "大概由怨愤而产生",
+          "explanation": "大概是由怨愤引起的。"
+        },
+        {
+          "id": "quyuan-liezhuan-a026-o2",
+          "text": "因为怨恨生存而写成",
+          "explanation": "“因为怨恨生存而写成”与本句语境不符。大概是由怨愤引起的。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a026-o1",
+      "explanation": "大概是由怨愤引起的。",
+      "definition": "大概是由怨愤引起的。",
+      "sourceNoteTerm": "盖自怨生也",
+      "sourceNoteDefinition": "大概是由怨愤引起的。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "x",
+      "sourceHash": "e4463964e4b88cc45e7f6ec7d263b66622f7cedd208c45af1ae5b74452054248",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q027",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a027",
+      "noteId": "quyuan-liezhuan-p82-y",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "《国风》好色而不淫，《小雅》怨诽而不乱。",
+      "target": {
+        "text": "淫",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a027-o4",
+          "text": "邪恶的行为",
+          "explanation": "“邪恶的行为”与本句语境不符。过度、无节制。"
+        },
+        {
+          "id": "quyuan-liezhuan-a027-o1",
+          "text": "过度而无节制",
+          "explanation": "过度、无节制。"
+        },
+        {
+          "id": "quyuan-liezhuan-a027-o2",
+          "text": "放纵于男女之事",
+          "explanation": "“放纵于男女之事”与本句语境不符。过度、无节制。"
+        },
+        {
+          "id": "quyuan-liezhuan-a027-o3",
+          "text": "雨下个不停",
+          "explanation": "“雨下个不停”与本句语境不符。过度、无节制。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a027-o1",
+      "explanation": "过度、无节制。",
+      "definition": "过度、无节制。",
+      "sourceNoteTerm": "国风好色而不淫，小雅怨诽而不乱",
+      "sourceNoteDefinition": "《国风》好描写男女恋情但不失分寸，《小雅》怨愤发牢骚但不坏乱礼法。淫，过度、无节制。",
+      "textbookPage": 82,
+      "sourceNoteLabel": "y",
+      "sourceHash": "d3fc9e2f095205bc7871c97bf645d8e5b50d069cbfc6203376c375ea605da66f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第82页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q028",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a028",
+      "noteId": "quyuan-liezhuan-p83-a",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "上称帝喾，下道齐桓，中述汤、武，以刺世事。",
+      "target": {
+        "text": "上称帝喾",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a028-o1",
+          "text": "往远古说提到帝喾",
+          "explanation": "往远处说提到帝喾（传说中的五帝之一）。"
+        },
+        {
+          "id": "quyuan-liezhuan-a028-o2",
+          "text": "上奏时自称帝喾",
+          "explanation": "“上奏时自称帝喾”与本句语境不符。往远处说提到帝喾（传说中的五帝之一）。"
+        },
+        {
+          "id": "quyuan-liezhuan-a028-o3",
+          "text": "向帝喾进献赞辞",
+          "explanation": "“向帝喾进献赞辞”与本句语境不符。往远处说提到帝喾（传说中的五帝之一）。"
+        },
+        {
+          "id": "quyuan-liezhuan-a028-o4",
+          "text": "称帝喾为君主",
+          "explanation": "“称帝喾为君主”与本句语境不符。往远处说提到帝喾（传说中的五帝之一）。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a028-o1",
+      "explanation": "往远处说提到帝喾（传说中的五帝之一）。",
+      "definition": "往远处说提到帝喾（传说中的五帝之一）。",
+      "sourceNoteTerm": "上称帝喾",
+      "sourceNoteDefinition": "往远处说提到帝喾（传说中的五帝之一）。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "a",
+      "sourceHash": "b261f70a9816dcd264dfacffd2c028af16aa4a55ff64fddef6ba15c9986408e8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q029",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a029",
+      "noteId": "quyuan-liezhuan-p83-b",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "上称帝喾，下道齐桓，中述汤、武，以刺世事。",
+      "target": {
+        "text": "下道齐桓",
+        "start": 5,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a029-o2",
+          "text": "向齐桓公陈说往事",
+          "explanation": "“向齐桓公陈说往事”与本句语境不符。往近处说提到齐桓公。"
+        },
+        {
+          "id": "quyuan-liezhuan-a029-o3",
+          "text": "沿路拜访齐桓公",
+          "explanation": "“沿路拜访齐桓公”与本句语境不符。往近处说提到齐桓公。"
+        },
+        {
+          "id": "quyuan-liezhuan-a029-o4",
+          "text": "贬低齐桓公的主张",
+          "explanation": "“贬低齐桓公的主张”与本句语境不符。往近处说提到齐桓公。"
+        },
+        {
+          "id": "quyuan-liezhuan-a029-o1",
+          "text": "往近世说提到齐桓公",
+          "explanation": "往近处说提到齐桓公。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a029-o1",
+      "explanation": "往近处说提到齐桓公。",
+      "definition": "往近处说提到齐桓公。",
+      "sourceNoteTerm": "下道齐桓",
+      "sourceNoteDefinition": "往近处说提到齐桓公。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "b",
+      "sourceHash": "e75f41075eab499fc994dbeed4e3107d03e9f6497aa7d99933ba59cf8fa5b484",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q030",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a030",
+      "noteId": "quyuan-liezhuan-p83-d",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "上称帝喾，下道齐桓，中述汤、武，以刺世事。",
+      "target": {
+        "text": "以刺世事",
+        "start": 16,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a030-o3",
+          "text": "用以歌颂当世政治",
+          "explanation": "“用以歌颂当世政治”与本句语境不符。（称引古代帝王）以此讥刺当世的事。"
+        },
+        {
+          "id": "quyuan-liezhuan-a030-o4",
+          "text": "因此受到世人讥刺",
+          "explanation": "“因此受到世人讥刺”与本句语境不符。（称引古代帝王）以此讥刺当世的事。"
+        },
+        {
+          "id": "quyuan-liezhuan-a030-o1",
+          "text": "借此讥刺当世之事",
+          "explanation": "（称引古代帝王）以此讥刺当世的事。"
+        },
+        {
+          "id": "quyuan-liezhuan-a030-o2",
+          "text": "借此探听世间消息",
+          "explanation": "“借此探听世间消息”与本句语境不符。（称引古代帝王）以此讥刺当世的事。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a030-o1",
+      "explanation": "（称引古代帝王）以此讥刺当世的事。",
+      "definition": "（称引古代帝王）以此讥刺当世的事。",
+      "sourceNoteTerm": "以刺世事",
+      "sourceNoteDefinition": "（称引古代帝王）以此讥刺当世的事。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "d",
+      "sourceHash": "ecc7a375eaa6781840dfdff6196e13e29487c27dfa59de3feb13ccd8c9274fe3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q031",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a031",
+      "noteId": "quyuan-liezhuan-p83-e",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "明道德之广崇，治乱之条贯，靡不毕见。",
+      "target": {
+        "text": "广崇",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a031-o4",
+          "text": "崇拜",
+          "explanation": "“崇拜”与本句语境不符。广大崇高。"
+        },
+        {
+          "id": "quyuan-liezhuan-a031-o1",
+          "text": "广大崇高",
+          "explanation": "广大崇高。"
+        },
+        {
+          "id": "quyuan-liezhuan-a031-o2",
+          "text": "宽容",
+          "explanation": "“宽容”与本句语境不符。广大崇高。"
+        },
+        {
+          "id": "quyuan-liezhuan-a031-o3",
+          "text": "广泛流传",
+          "explanation": "“广泛流传”与本句语境不符。广大崇高。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a031-o1",
+      "explanation": "广大崇高。",
+      "definition": "广大崇高。",
+      "sourceNoteTerm": "广崇",
+      "sourceNoteDefinition": "广大崇高。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "e",
+      "sourceHash": "930af882246ef16ac5d5c858e950d786713c4391ebb791e96f75b96d4c5baf47",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q032",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a032",
+      "noteId": "quyuan-liezhuan-p83-f",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "明道德之广崇，治乱之条贯，靡不毕见。",
+      "target": {
+        "text": "条贯",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a032-o1",
+          "text": "条理",
+          "explanation": "条理。"
+        },
+        {
+          "id": "quyuan-liezhuan-a032-o2",
+          "text": "法令",
+          "explanation": "“法令”与本句语境不符。条理。"
+        },
+        {
+          "id": "quyuan-liezhuan-a032-o3",
+          "text": "贯穿",
+          "explanation": "“贯穿”与本句语境不符。条理。"
+        },
+        {
+          "id": "quyuan-liezhuan-a032-o4",
+          "text": "条文",
+          "explanation": "“条文”与本句语境不符。条理。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a032-o1",
+      "explanation": "条理。",
+      "definition": "条理。",
+      "sourceNoteTerm": "条贯",
+      "sourceNoteDefinition": "条理。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "f",
+      "sourceHash": "fb291b2e3e798a4d00700051e4ce9c3924e146fa27868024ddb7ddb98271eba3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q033",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a033",
+      "noteId": "quyuan-liezhuan-p83-g",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "明道德之广崇，治乱之条贯，靡不毕见。",
+      "target": {
+        "text": "靡",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a033-o2",
+          "text": "倒下",
+          "explanation": "“倒下”与本句语境不符。无，没有。"
+        },
+        {
+          "id": "quyuan-liezhuan-a033-o3",
+          "text": "浪费",
+          "explanation": "“浪费”与本句语境不符。无，没有。"
+        },
+        {
+          "id": "quyuan-liezhuan-a033-o4",
+          "text": "华丽",
+          "explanation": "“华丽”与本句语境不符。无，没有。"
+        },
+        {
+          "id": "quyuan-liezhuan-a033-o1",
+          "text": "无，没有",
+          "explanation": "无，没有。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a033-o1",
+      "explanation": "无，没有。",
+      "definition": "无，没有。",
+      "sourceNoteTerm": "靡",
+      "sourceNoteDefinition": "无，没有。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "g",
+      "sourceHash": "fa44e4d241005557a595065305943a47936de649efe6ab78708eda70433b6d3d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q034",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a034",
+      "noteId": "quyuan-liezhuan-p83-h",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "其文约，其辞微，其志洁，其行廉。",
+      "target": {
+        "text": "约",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a034-o3",
+          "text": "大约",
+          "explanation": "“大约”与本句语境不符。简约。"
+        },
+        {
+          "id": "quyuan-liezhuan-a034-o4",
+          "text": "约束",
+          "explanation": "“约束”与本句语境不符。简约。"
+        },
+        {
+          "id": "quyuan-liezhuan-a034-o1",
+          "text": "简约",
+          "explanation": "简约。"
+        },
+        {
+          "id": "quyuan-liezhuan-a034-o2",
+          "text": "约定",
+          "explanation": "“约定”与本句语境不符。简约。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a034-o1",
+      "explanation": "简约。",
+      "definition": "简约。",
+      "sourceNoteTerm": "约",
+      "sourceNoteDefinition": "简约。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "h",
+      "sourceHash": "5231aaf890782f74d0bab04b86bfa26bf05c455b86df32bbd8d72437905ee401",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q035",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a035",
+      "noteId": "quyuan-liezhuan-p83-i",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "其文约，其辞微，其志洁，其行廉。",
+      "target": {
+        "text": "微",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a035-o4",
+          "text": "衰弱",
+          "explanation": "“衰弱”与本句语境不符。含蓄隐晦。"
+        },
+        {
+          "id": "quyuan-liezhuan-a035-o1",
+          "text": "含蓄隐晦",
+          "explanation": "含蓄隐晦。"
+        },
+        {
+          "id": "quyuan-liezhuan-a035-o2",
+          "text": "细小",
+          "explanation": "“细小”与本句语境不符。含蓄隐晦。"
+        },
+        {
+          "id": "quyuan-liezhuan-a035-o3",
+          "text": "低微",
+          "explanation": "“低微”与本句语境不符。含蓄隐晦。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a035-o1",
+      "explanation": "含蓄隐晦。",
+      "definition": "含蓄隐晦。",
+      "sourceNoteTerm": "微",
+      "sourceNoteDefinition": "含蓄隐晦。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "i",
+      "sourceHash": "8836cff05623578e087e1db42d9f538da41bf18e0d28e87b55991db6416bb87d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q036",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a036",
+      "noteId": "quyuan-liezhuan-p83-j",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "其称文小而其指极大，举类迩而见义远。",
+      "target": {
+        "text": "指",
+        "start": 6,
+        "end": 7
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a036-o1",
+          "text": "旨",
+          "explanation": "同“旨”。"
+        },
+        {
+          "id": "quyuan-liezhuan-a036-o2",
+          "text": "止",
+          "explanation": "“止”与本句语境不符。同“旨”。"
+        },
+        {
+          "id": "quyuan-liezhuan-a036-o3",
+          "text": "纸",
+          "explanation": "“纸”与本句语境不符。同“旨”。"
+        },
+        {
+          "id": "quyuan-liezhuan-a036-o4",
+          "text": "支",
+          "explanation": "“支”与本句语境不符。同“旨”。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a036-o1",
+      "explanation": "同“旨”。",
+      "definition": "同“旨”。",
+      "sourceNoteTerm": "其称文小而其指极大",
+      "sourceNoteDefinition": "其文辞描写的是寻常事物，但是它的意旨却极为博大（因为关系到国家的治乱）。指，同“旨”。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "j",
+      "sourceHash": "0592307e9ae0eccce74fb7661684c644ef6cc0539335921f37d7e982c2003e55",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q037",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a037",
+      "noteId": "quyuan-liezhuan-p83-k",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "其称文小而其指极大，举类迩而见义远。",
+      "target": {
+        "text": "类",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a037-o2",
+          "text": "类似",
+          "explanation": "“类似”与本句语境不符。事物。"
+        },
+        {
+          "id": "quyuan-liezhuan-a037-o3",
+          "text": "种类",
+          "explanation": "“种类”与本句语境不符。事物。"
+        },
+        {
+          "id": "quyuan-liezhuan-a037-o4",
+          "text": "同辈",
+          "explanation": "“同辈”与本句语境不符。事物。"
+        },
+        {
+          "id": "quyuan-liezhuan-a037-o1",
+          "text": "事物",
+          "explanation": "事物。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a037-o1",
+      "explanation": "事物。",
+      "definition": "事物。",
+      "sourceNoteTerm": "举类迩而见义远",
+      "sourceNoteDefinition": "列举的事例浅近，而表达的意思很深远。类，事物。迩，近。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "k",
+      "sourceHash": "1fc1e6eb4edacb733b82a4009d3b161d468d6fad89a100f97ab45f8ab16a65ea",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q038",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a038",
+      "noteId": "quyuan-liezhuan-p83-k",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "其称文小而其指极大，举类迩而见义远。",
+      "target": {
+        "text": "迩",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a038-o3",
+          "text": "浅",
+          "explanation": "“浅”与本句语境不符。近。"
+        },
+        {
+          "id": "quyuan-liezhuan-a038-o4",
+          "text": "大",
+          "explanation": "“大”与本句语境不符。近。"
+        },
+        {
+          "id": "quyuan-liezhuan-a038-o1",
+          "text": "近",
+          "explanation": "近。"
+        },
+        {
+          "id": "quyuan-liezhuan-a038-o2",
+          "text": "远",
+          "explanation": "“远”与本句语境不符。近。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a038-o1",
+      "explanation": "近。",
+      "definition": "近。",
+      "sourceNoteTerm": "举类迩而见义远",
+      "sourceNoteDefinition": "列举的事例浅近，而表达的意思很深远。类，事物。迩，近。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "k",
+      "sourceHash": "7cccb19cf5121fe08b9dc75dbbc70ad630be912d04be22bda1c81c4df0988cc7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q039",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a039",
+      "noteId": "quyuan-liezhuan-p83-l",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "其志洁，故其称物芳；其行廉，故死而不容。",
+      "target": {
+        "text": "称物芳",
+        "start": 6,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a039-o4",
+          "text": "用善恶对照描写时事",
+          "explanation": "“用善恶对照描写时事”与本句语境不符。指《离骚》里面多用美人香草来比喻。"
+        },
+        {
+          "id": "quyuan-liezhuan-a039-o1",
+          "text": "多以美人香草作比喻",
+          "explanation": "指《离骚》里面多用美人香草来比喻。"
+        },
+        {
+          "id": "quyuan-liezhuan-a039-o2",
+          "text": "只赞美花草的香气",
+          "explanation": "“只赞美花草的香气”与本句语境不符。指《离骚》里面多用美人香草来比喻。"
+        },
+        {
+          "id": "quyuan-liezhuan-a039-o3",
+          "text": "称赞世间万物的美好",
+          "explanation": "“称赞世间万物的美好”与本句语境不符。指《离骚》里面多用美人香草来比喻。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a039-o1",
+      "explanation": "指《离骚》里面多用美人香草来比喻。",
+      "definition": "指《离骚》里面多用美人香草来比喻。",
+      "sourceNoteTerm": "称物芳",
+      "sourceNoteDefinition": "指《离骚》里面多用美人香草来比喻。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "l",
+      "sourceHash": "8a4f9b29188579727b6c22c4573710d2214831ce501c8837600d633fbbcc65eb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q040",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a040",
+      "noteId": "quyuan-liezhuan-p83-m",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "其志洁，故其称物芳；其行廉，故死而不容。",
+      "target": {
+        "text": "故死而不容",
+        "start": 14,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a040-o1",
+          "text": "所以至死不被世人接纳",
+          "explanation": "所以至死不容于世。"
+        },
+        {
+          "id": "quyuan-liezhuan-a040-o2",
+          "text": "所以宁死也不肯容忍别人",
+          "explanation": "“所以宁死也不肯容忍别人”与本句语境不符。所以至死不容于世。"
+        },
+        {
+          "id": "quyuan-liezhuan-a040-o3",
+          "text": "因此死后无人收葬",
+          "explanation": "“因此死后无人收葬”与本句语境不符。所以至死不容于世。"
+        },
+        {
+          "id": "quyuan-liezhuan-a040-o4",
+          "text": "从前因宽容他人而死",
+          "explanation": "“从前因宽容他人而死”与本句语境不符。所以至死不容于世。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a040-o1",
+      "explanation": "所以至死不容于世。",
+      "definition": "所以至死不容于世。",
+      "sourceNoteTerm": "故死而不容",
+      "sourceNoteDefinition": "所以至死不容于世。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "m",
+      "sourceHash": "4780ac52cb1f16251290b4147d48583f8a14c032fb345ca97540d81950a8c1b1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q041",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a041",
+      "noteId": "quyuan-liezhuan-p83-n",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "自疏濯淖污泥之中，蝉蜕于浊秽，以浮游尘埃之外，不获世之滋垢，皭然泥而不滓者也。",
+      "target": {
+        "text": "濯",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a041-o2",
+          "text": "洗净",
+          "explanation": "“洗净”与本句语境不符。都是“污浊”的意思。"
+        },
+        {
+          "id": "quyuan-liezhuan-a041-o3",
+          "text": "清澈",
+          "explanation": "“清澈”与本句语境不符。都是“污浊”的意思。"
+        },
+        {
+          "id": "quyuan-liezhuan-a041-o4",
+          "text": "流动",
+          "explanation": "“流动”与本句语境不符。都是“污浊”的意思。"
+        },
+        {
+          "id": "quyuan-liezhuan-a041-o1",
+          "text": "污浊",
+          "explanation": "都是“污浊”的意思。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a041-o1",
+      "explanation": "都是“污浊”的意思。",
+      "definition": "都是“污浊”的意思。",
+      "sourceNoteTerm": "自疏濯淖污泥之中",
+      "sourceNoteDefinition": "自动地远离污浊。濯、淖、污、泥，都是“污浊”的意思。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "n",
+      "sourceHash": "69a0796dc3d3d0783706a91fd163aae277214cc5f9ff5279f010282ac63d804f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q042",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a042",
+      "noteId": "quyuan-liezhuan-p83-n",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "自疏濯淖污泥之中，蝉蜕于浊秽，以浮游尘埃之外，不获世之滋垢，皭然泥而不滓者也。",
+      "target": {
+        "text": "淖",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a042-o3",
+          "text": "平静",
+          "explanation": "“平静”与本句语境不符。都是“污浊”的意思。"
+        },
+        {
+          "id": "quyuan-liezhuan-a042-o4",
+          "text": "潮湿",
+          "explanation": "“潮湿”与本句语境不符。都是“污浊”的意思。"
+        },
+        {
+          "id": "quyuan-liezhuan-a042-o1",
+          "text": "污浊",
+          "explanation": "都是“污浊”的意思。"
+        },
+        {
+          "id": "quyuan-liezhuan-a042-o2",
+          "text": "柔软",
+          "explanation": "“柔软”与本句语境不符。都是“污浊”的意思。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a042-o1",
+      "explanation": "都是“污浊”的意思。",
+      "definition": "都是“污浊”的意思。",
+      "sourceNoteTerm": "自疏濯淖污泥之中",
+      "sourceNoteDefinition": "自动地远离污浊。濯、淖、污、泥，都是“污浊”的意思。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "n",
+      "sourceHash": "641061fdc2d2b610c6d96e100d442b1233fdbf8d68253a8cd0f0901c83f302a4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q043",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a043",
+      "noteId": "quyuan-liezhuan-p83-n",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "自疏濯淖污泥之中，蝉蜕于浊秽，以浮游尘埃之外，不获世之滋垢，皭然泥而不滓者也。",
+      "target": {
+        "text": "污",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a043-o4",
+          "text": "染黑",
+          "explanation": "“染黑”与本句语境不符。都是“污浊”的意思。"
+        },
+        {
+          "id": "quyuan-liezhuan-a043-o1",
+          "text": "污浊",
+          "explanation": "都是“污浊”的意思。"
+        },
+        {
+          "id": "quyuan-liezhuan-a043-o2",
+          "text": "低洼",
+          "explanation": "“低洼”与本句语境不符。都是“污浊”的意思。"
+        },
+        {
+          "id": "quyuan-liezhuan-a043-o3",
+          "text": "毁谤",
+          "explanation": "“毁谤”与本句语境不符。都是“污浊”的意思。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a043-o1",
+      "explanation": "都是“污浊”的意思。",
+      "definition": "都是“污浊”的意思。",
+      "sourceNoteTerm": "自疏濯淖污泥之中",
+      "sourceNoteDefinition": "自动地远离污浊。濯、淖、污、泥，都是“污浊”的意思。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "n",
+      "sourceHash": "320938d10fe4fed2ee95277a92cdf8f4b7bc1675260c9dfdbe0a0c986ea89ddb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q044",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a044",
+      "noteId": "quyuan-liezhuan-p83-n",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "自疏濯淖污泥之中，蝉蜕于浊秽，以浮游尘埃之外，不获世之滋垢，皭然泥而不滓者也。",
+      "target": {
+        "text": "泥",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a044-o1",
+          "text": "污浊",
+          "explanation": "都是“污浊”的意思。"
+        },
+        {
+          "id": "quyuan-liezhuan-a044-o2",
+          "text": "拘泥",
+          "explanation": "“拘泥”与本句语境不符。都是“污浊”的意思。"
+        },
+        {
+          "id": "quyuan-liezhuan-a044-o3",
+          "text": "染黑",
+          "explanation": "“染黑”与本句语境不符。都是“污浊”的意思。"
+        },
+        {
+          "id": "quyuan-liezhuan-a044-o4",
+          "text": "阻塞",
+          "explanation": "“阻塞”与本句语境不符。都是“污浊”的意思。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a044-o1",
+      "explanation": "都是“污浊”的意思。",
+      "definition": "都是“污浊”的意思。",
+      "sourceNoteTerm": "自疏濯淖污泥之中",
+      "sourceNoteDefinition": "自动地远离污浊。濯、淖、污、泥，都是“污浊”的意思。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "n",
+      "sourceHash": "8de2d68b315d89504679a814f912b625e0a9df1974697cb18638e84c3bee4bfc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。按教材脚注定位“污泥”中的“泥”；这里的释义与同句“皭然泥而不滓”不同。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q045",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a045",
+      "noteId": "quyuan-liezhuan-p83-o",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "自疏濯淖污泥之中，蝉蜕于浊秽，以浮游尘埃之外，不获世之滋垢，皭然泥而不滓者也。",
+      "target": {
+        "text": "蝉蜕于浊秽",
+        "start": 9,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a045-o2",
+          "text": "像蝉一样在泥中生长",
+          "explanation": "“像蝉一样在泥中生长”与本句语境不符。像蝉脱壳那样摆脱污秽的境地。"
+        },
+        {
+          "id": "quyuan-liezhuan-a045-o3",
+          "text": "如蝉蜕皮又回到污泥中",
+          "explanation": "“如蝉蜕皮又回到污泥中”与本句语境不符。像蝉脱壳那样摆脱污秽的境地。"
+        },
+        {
+          "id": "quyuan-liezhuan-a045-o4",
+          "text": "蝉蜕使周围变得污浊",
+          "explanation": "“蝉蜕使周围变得污浊”与本句语境不符。像蝉脱壳那样摆脱污秽的境地。"
+        },
+        {
+          "id": "quyuan-liezhuan-a045-o1",
+          "text": "像蝉脱壳一样摆脱污浊环境",
+          "explanation": "像蝉脱壳那样摆脱污秽的境地。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a045-o1",
+      "explanation": "像蝉脱壳那样摆脱污秽的境地。",
+      "definition": "像蝉脱壳那样摆脱污秽的境地。",
+      "sourceNoteTerm": "蝉蜕于浊秽",
+      "sourceNoteDefinition": "像蝉脱壳那样摆脱污秽的境地。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "o",
+      "sourceHash": "b657cb3b5951bad2553d622636837e36bc941676b8ed56c80733f010e064bc5c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q046",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a046",
+      "noteId": "quyuan-liezhuan-p83-p",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "自疏濯淖污泥之中，蝉蜕于浊秽，以浮游尘埃之外，不获世之滋垢，皭然泥而不滓者也。",
+      "target": {
+        "text": "获",
+        "start": 24,
+        "end": 25
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a046-o3",
+          "text": "收获",
+          "explanation": "“收获”与本句语境不符。辱、被辱。"
+        },
+        {
+          "id": "quyuan-liezhuan-a046-o4",
+          "text": "捕捉",
+          "explanation": "“捕捉”与本句语境不符。辱、被辱。"
+        },
+        {
+          "id": "quyuan-liezhuan-a046-o1",
+          "text": "被辱",
+          "explanation": "辱、被辱。"
+        },
+        {
+          "id": "quyuan-liezhuan-a046-o2",
+          "text": "取得",
+          "explanation": "“取得”与本句语境不符。辱、被辱。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a046-o1",
+      "explanation": "辱、被辱。",
+      "definition": "辱、被辱。",
+      "sourceNoteTerm": "不获世之滋垢",
+      "sourceNoteDefinition": "不为尘世的污垢所辱。获，辱、被辱。滋，黑。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "p",
+      "sourceHash": "c95d13c3a4a28165fc75a53ee66ad9931f93b67fab958896e2b28844a8d9a9f5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q047",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a047",
+      "noteId": "quyuan-liezhuan-p83-p",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "自疏濯淖污泥之中，蝉蜕于浊秽，以浮游尘埃之外，不获世之滋垢，皭然泥而不滓者也。",
+      "target": {
+        "text": "滋",
+        "start": 27,
+        "end": 28
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a047-o4",
+          "text": "滋润",
+          "explanation": "“滋润”与本句语境不符。黑。"
+        },
+        {
+          "id": "quyuan-liezhuan-a047-o1",
+          "text": "黑",
+          "explanation": "黑。"
+        },
+        {
+          "id": "quyuan-liezhuan-a047-o2",
+          "text": "增加",
+          "explanation": "“增加”与本句语境不符。黑。"
+        },
+        {
+          "id": "quyuan-liezhuan-a047-o3",
+          "text": "滋生",
+          "explanation": "“滋生”与本句语境不符。黑。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a047-o1",
+      "explanation": "黑。",
+      "definition": "黑。",
+      "sourceNoteTerm": "不获世之滋垢",
+      "sourceNoteDefinition": "不为尘世的污垢所辱。获，辱、被辱。滋，黑。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "p",
+      "sourceHash": "1429f8dfd5123a1e2a81bb7d6622b13ada9afe8324175341ebe873ad390ce9f2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q048",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a048",
+      "noteId": "quyuan-liezhuan-p83-q",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "自疏濯淖污泥之中，蝉蜕于浊秽，以浮游尘埃之外，不获世之滋垢，皭然泥而不滓者也。",
+      "target": {
+        "text": "皭",
+        "start": 30,
+        "end": 31
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a048-o1",
+          "text": "清白、洁净",
+          "explanation": "清白、洁净。"
+        },
+        {
+          "id": "quyuan-liezhuan-a048-o2",
+          "text": "明亮耀眼",
+          "explanation": "“明亮耀眼”与本句语境不符。清白、洁净。"
+        },
+        {
+          "id": "quyuan-liezhuan-a048-o3",
+          "text": "昏暗不清",
+          "explanation": "“昏暗不清”与本句语境不符。清白、洁净。"
+        },
+        {
+          "id": "quyuan-liezhuan-a048-o4",
+          "text": "浑浊肮脏",
+          "explanation": "“浑浊肮脏”与本句语境不符。清白、洁净。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a048-o1",
+      "explanation": "清白、洁净。",
+      "definition": "清白、洁净。",
+      "sourceNoteTerm": "皭然泥而不滓者也",
+      "sourceNoteDefinition": "意思是，屈原是出淤泥而不染、保持高洁品德的人。皭，清白、洁净。泥，同“涅”，染黑。滓，污染。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "q",
+      "sourceHash": "6d3651711338233b60079274c74ce8b72e56d634e0ce032dde0e1ce1f53f5f2c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q049",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a049",
+      "noteId": "quyuan-liezhuan-p83-q",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "自疏濯淖污泥之中，蝉蜕于浊秽，以浮游尘埃之外，不获世之滋垢，皭然泥而不滓者也。",
+      "target": {
+        "text": "泥",
+        "start": 32,
+        "end": 33
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a049-o2",
+          "text": "沾满泥土",
+          "explanation": "“沾满泥土”与本句语境不符。“泥”同“涅”，这里指染黑。"
+        },
+        {
+          "id": "quyuan-liezhuan-a049-o3",
+          "text": "凝结",
+          "explanation": "“凝结”与本句语境不符。“泥”同“涅”，这里指染黑。"
+        },
+        {
+          "id": "quyuan-liezhuan-a049-o4",
+          "text": "陷入泥潭",
+          "explanation": "“陷入泥潭”与本句语境不符。“泥”同“涅”，这里指染黑。"
+        },
+        {
+          "id": "quyuan-liezhuan-a049-o1",
+          "text": "染黑",
+          "explanation": "“泥”同“涅”，这里指染黑。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a049-o1",
+      "explanation": "“泥”同“涅”，这里指染黑。",
+      "definition": "同“涅”，染黑。",
+      "sourceNoteTerm": "皭然泥而不滓者也",
+      "sourceNoteDefinition": "意思是，屈原是出淤泥而不染、保持高洁品德的人。皭，清白、洁净。泥，同“涅”，染黑。滓，污染。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "q",
+      "sourceHash": "dd57488cb3193310be93c46f3be70a5ffae12990a526b5a3706f7a0983d9737a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q050",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a050",
+      "noteId": "quyuan-liezhuan-p83-q",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "自疏濯淖污泥之中，蝉蜕于浊秽，以浮游尘埃之外，不获世之滋垢，皭然泥而不滓者也。",
+      "target": {
+        "text": "滓",
+        "start": 35,
+        "end": 36
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a050-o3",
+          "text": "过滤",
+          "explanation": "“过滤”与本句语境不符。污染。"
+        },
+        {
+          "id": "quyuan-liezhuan-a050-o4",
+          "text": "清洗",
+          "explanation": "“清洗”与本句语境不符。污染。"
+        },
+        {
+          "id": "quyuan-liezhuan-a050-o1",
+          "text": "污染",
+          "explanation": "污染。"
+        },
+        {
+          "id": "quyuan-liezhuan-a050-o2",
+          "text": "沉淀",
+          "explanation": "“沉淀”与本句语境不符。污染。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a050-o1",
+      "explanation": "污染。",
+      "definition": "污染。",
+      "sourceNoteTerm": "皭然泥而不滓者也",
+      "sourceNoteDefinition": "意思是，屈原是出淤泥而不染、保持高洁品德的人。皭，清白、洁净。泥，同“涅”，染黑。滓，污染。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "q",
+      "sourceHash": "7d65d23581dd47600c48c58395ff56b6e6b474ba1e6c1f22aa6bcd7ca4cbba24",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q051",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a051",
+      "noteId": "quyuan-liezhuan-p83-r",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "推此志也，虽与日月争光可也。",
+      "target": {
+        "text": "推",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a051-o4",
+          "text": "推测",
+          "explanation": "“推测”与本句语境不符。推赞，推许。"
+        },
+        {
+          "id": "quyuan-liezhuan-a051-o1",
+          "text": "推赞，推许",
+          "explanation": "推赞，推许。"
+        },
+        {
+          "id": "quyuan-liezhuan-a051-o2",
+          "text": "推举任职",
+          "explanation": "“推举任职”与本句语境不符。推赞，推许。"
+        },
+        {
+          "id": "quyuan-liezhuan-a051-o3",
+          "text": "推辞",
+          "explanation": "“推辞”与本句语境不符。推赞，推许。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a051-o1",
+      "explanation": "推赞，推许。",
+      "definition": "推赞，推许。",
+      "sourceNoteTerm": "推",
+      "sourceNoteDefinition": "推赞，推许。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "r",
+      "sourceHash": "297b226b9b182b40bc8c674194f49e0cadcf763b58f193ace0c8981be97eb7ec",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q052",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a052",
+      "noteId": "quyuan-liezhuan-p83-s",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "屈平既绌，其后秦欲伐齐，齐与楚从亲。",
+      "target": {
+        "text": "绌",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a052-o1",
+          "text": "被罢免官职",
+          "explanation": "同“黜”，指被罢免官职。"
+        },
+        {
+          "id": "quyuan-liezhuan-a052-o2",
+          "text": "才力不足",
+          "explanation": "“才力不足”与本句语境不符。同“黜”，指被罢免官职。"
+        },
+        {
+          "id": "quyuan-liezhuan-a052-o3",
+          "text": "辞官归隐",
+          "explanation": "“辞官归隐”与本句语境不符。同“黜”，指被罢免官职。"
+        },
+        {
+          "id": "quyuan-liezhuan-a052-o4",
+          "text": "降职调任",
+          "explanation": "“降职调任”与本句语境不符。同“黜”，指被罢免官职。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a052-o1",
+      "explanation": "同“黜”，指被罢免官职。",
+      "definition": "同“黜”，指被罢免官职。",
+      "sourceNoteTerm": "绌",
+      "sourceNoteDefinition": "同“黜”，指被罢免官职。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "s",
+      "sourceHash": "e965dda99f97f52a6a4e7f881eeab6cb45129b9fbc9f95ea2da084e7fefb9b85",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q053",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a053",
+      "noteId": "quyuan-liezhuan-p83-t",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "屈平既绌，其后秦欲伐齐，齐与楚从亲。",
+      "target": {
+        "text": "从",
+        "start": 15,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a053-o2",
+          "text": "跟从秦国",
+          "explanation": "“跟从秦国”与本句语境不符。同“纵”，合纵，联合抗秦。"
+        },
+        {
+          "id": "quyuan-liezhuan-a053-o3",
+          "text": "听从命令",
+          "explanation": "“听从命令”与本句语境不符。同“纵”，合纵，联合抗秦。"
+        },
+        {
+          "id": "quyuan-liezhuan-a053-o4",
+          "text": "随从人员",
+          "explanation": "“随从人员”与本句语境不符。同“纵”，合纵，联合抗秦。"
+        },
+        {
+          "id": "quyuan-liezhuan-a053-o1",
+          "text": "合纵抗秦",
+          "explanation": "同“纵”，合纵，联合抗秦。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a053-o1",
+      "explanation": "同“纵”，合纵，联合抗秦。",
+      "definition": "同“纵”，合纵，联合抗秦。",
+      "sourceNoteTerm": "齐与楚从亲",
+      "sourceNoteDefinition": "齐国和楚国合纵相亲。从，同“纵”，合纵，联合抗秦。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "t",
+      "sourceHash": "0f0ca0140b950048cc00f26f944c8c044566851483c39ae489cff3dd5abd8734",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q054",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a054",
+      "noteId": "quyuan-liezhuan-p83-v",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "惠王患之，乃令张仪详去秦，厚币委质事楚，曰：“秦甚憎齐，齐与楚从亲，楚诚能绝齐，秦愿献商於之地六百里。”",
+      "target": {
+        "text": "详",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a054-o3",
+          "text": "安详",
+          "explanation": "“安详”与本句语境不符。同“佯”，假装。"
+        },
+        {
+          "id": "quyuan-liezhuan-a054-o4",
+          "text": "仔细",
+          "explanation": "“仔细”与本句语境不符。同“佯”，假装。"
+        },
+        {
+          "id": "quyuan-liezhuan-a054-o1",
+          "text": "假装",
+          "explanation": "同“佯”，假装。"
+        },
+        {
+          "id": "quyuan-liezhuan-a054-o2",
+          "text": "详细",
+          "explanation": "“详细”与本句语境不符。同“佯”，假装。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a054-o1",
+      "explanation": "同“佯”，假装。",
+      "definition": "同“佯”，假装。",
+      "sourceNoteTerm": "乃令张仪详去秦，厚币委质事楚",
+      "sourceNoteDefinition": "就令张仪假装离开秦国，拿着丰厚的礼物进献给楚国，表示愿意侍奉楚王。张仪，魏国人。他后来为秦惠王游说六国，主张“连横”。详，同“佯”，假装。厚币，丰厚的礼物。委，呈献。质，同“贽”，见面礼。张仪入楚在楚怀王十六年（前313）。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "v",
+      "sourceHash": "6ef1601dda88833249fa5350fb1f5ce468788b0f444aa7f7b683825d976aef8d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q055",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a055",
+      "noteId": "quyuan-liezhuan-p83-v",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "惠王患之，乃令张仪详去秦，厚币委质事楚，曰：“秦甚憎齐，齐与楚从亲，楚诚能绝齐，秦愿献商於之地六百里。”",
+      "target": {
+        "text": "厚币",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a055-o4",
+          "text": "贵重的布匹",
+          "explanation": "“贵重的布匹”与本句语境不符。丰厚的礼物。"
+        },
+        {
+          "id": "quyuan-liezhuan-a055-o1",
+          "text": "丰厚的礼物",
+          "explanation": "丰厚的礼物。"
+        },
+        {
+          "id": "quyuan-liezhuan-a055-o2",
+          "text": "厚重的钱币",
+          "explanation": "“厚重的钱币”与本句语境不符。丰厚的礼物。"
+        },
+        {
+          "id": "quyuan-liezhuan-a055-o3",
+          "text": "大量的赋税",
+          "explanation": "“大量的赋税”与本句语境不符。丰厚的礼物。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a055-o1",
+      "explanation": "丰厚的礼物。",
+      "definition": "丰厚的礼物。",
+      "sourceNoteTerm": "乃令张仪详去秦，厚币委质事楚",
+      "sourceNoteDefinition": "就令张仪假装离开秦国，拿着丰厚的礼物进献给楚国，表示愿意侍奉楚王。张仪，魏国人。他后来为秦惠王游说六国，主张“连横”。详，同“佯”，假装。厚币，丰厚的礼物。委，呈献。质，同“贽”，见面礼。张仪入楚在楚怀王十六年（前313）。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "v",
+      "sourceHash": "baa060f4aa034fabd0a971de167cd0ede80a0d43b82afa53dda9983fa13d4d2a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q056",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a056",
+      "noteId": "quyuan-liezhuan-p83-v",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "惠王患之，乃令张仪详去秦，厚币委质事楚，曰：“秦甚憎齐，齐与楚从亲，楚诚能绝齐，秦愿献商於之地六百里。”",
+      "target": {
+        "text": "委",
+        "start": 15,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a056-o1",
+          "text": "呈献",
+          "explanation": "呈献。"
+        },
+        {
+          "id": "quyuan-liezhuan-a056-o2",
+          "text": "委托",
+          "explanation": "“委托”与本句语境不符。呈献。"
+        },
+        {
+          "id": "quyuan-liezhuan-a056-o3",
+          "text": "丢弃",
+          "explanation": "“丢弃”与本句语境不符。呈献。"
+        },
+        {
+          "id": "quyuan-liezhuan-a056-o4",
+          "text": "堆积",
+          "explanation": "“堆积”与本句语境不符。呈献。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a056-o1",
+      "explanation": "呈献。",
+      "definition": "呈献。",
+      "sourceNoteTerm": "乃令张仪详去秦，厚币委质事楚",
+      "sourceNoteDefinition": "就令张仪假装离开秦国，拿着丰厚的礼物进献给楚国，表示愿意侍奉楚王。张仪，魏国人。他后来为秦惠王游说六国，主张“连横”。详，同“佯”，假装。厚币，丰厚的礼物。委，呈献。质，同“贽”，见面礼。张仪入楚在楚怀王十六年（前313）。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "v",
+      "sourceHash": "c99a1a89748580f53b2fba9d596fcfa62fe2093e245af46a168f8130b1eea0f8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q057",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a057",
+      "noteId": "quyuan-liezhuan-p83-v",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "惠王患之，乃令张仪详去秦，厚币委质事楚，曰：“秦甚憎齐，齐与楚从亲，楚诚能绝齐，秦愿献商於之地六百里。”",
+      "target": {
+        "text": "质",
+        "start": 16,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a057-o2",
+          "text": "人质",
+          "explanation": "“人质”与本句语境不符。同“贽”，见面礼。"
+        },
+        {
+          "id": "quyuan-liezhuan-a057-o3",
+          "text": "本质",
+          "explanation": "“本质”与本句语境不符。同“贽”，见面礼。"
+        },
+        {
+          "id": "quyuan-liezhuan-a057-o4",
+          "text": "质问",
+          "explanation": "“质问”与本句语境不符。同“贽”，见面礼。"
+        },
+        {
+          "id": "quyuan-liezhuan-a057-o1",
+          "text": "见面礼",
+          "explanation": "同“贽”，见面礼。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a057-o1",
+      "explanation": "同“贽”，见面礼。",
+      "definition": "同“贽”，见面礼。",
+      "sourceNoteTerm": "乃令张仪详去秦，厚币委质事楚",
+      "sourceNoteDefinition": "就令张仪假装离开秦国，拿着丰厚的礼物进献给楚国，表示愿意侍奉楚王。张仪，魏国人。他后来为秦惠王游说六国，主张“连横”。详，同“佯”，假装。厚币，丰厚的礼物。委，呈献。质，同“贽”，见面礼。张仪入楚在楚怀王十六年（前313）。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "v",
+      "sourceHash": "63d8ed19c74ee984b52fc7103059dbbcbc5c9f85983f9506ce5686a147ca14b1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q058",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a058",
+      "noteId": "quyuan-liezhuan-p83-w",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "惠王患之，乃令张仪详去秦，厚币委质事楚，曰：“秦甚憎齐，齐与楚从亲，楚诚能绝齐，秦愿献商於之地六百里。”",
+      "target": {
+        "text": "绝齐",
+        "start": 37,
+        "end": 39
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a058-o3",
+          "text": "远离齐国",
+          "explanation": "“远离齐国”与本句语境不符。与齐国断绝外交关系。"
+        },
+        {
+          "id": "quyuan-liezhuan-a058-o4",
+          "text": "使齐国灭亡",
+          "explanation": "“使齐国灭亡”与本句语境不符。与齐国断绝外交关系。"
+        },
+        {
+          "id": "quyuan-liezhuan-a058-o1",
+          "text": "与齐国断交",
+          "explanation": "与齐国断绝外交关系。"
+        },
+        {
+          "id": "quyuan-liezhuan-a058-o2",
+          "text": "阻挡齐军",
+          "explanation": "“阻挡齐军”与本句语境不符。与齐国断绝外交关系。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a058-o1",
+      "explanation": "与齐国断绝外交关系。",
+      "definition": "与齐国断绝外交关系。",
+      "sourceNoteTerm": "绝齐",
+      "sourceNoteDefinition": "与齐国断绝外交关系。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "w",
+      "sourceHash": "0d96f78eb73776bf73709e648ffa2767e4b4bedc16d6892fe85f3aabdf7734fe",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q059",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a059",
+      "noteId": "quyuan-liezhuan-p83-y",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "楚怀王贪而信张仪，遂绝齐，使使如秦受地。",
+      "target": {
+        "text": "使使如秦受地",
+        "start": 13,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a059-o4",
+          "text": "派秦使前往齐国割地",
+          "explanation": "“派秦使前往齐国割地”与本句语境不符。派使者到秦国接受秦国答应割让的土地。"
+        },
+        {
+          "id": "quyuan-liezhuan-a059-o1",
+          "text": "派使者赴秦接收土地",
+          "explanation": "派使者到秦国接受秦国答应割让的土地。"
+        },
+        {
+          "id": "quyuan-liezhuan-a059-o2",
+          "text": "让秦使来楚接收土地",
+          "explanation": "“让秦使来楚接收土地”与本句语境不符。派使者到秦国接受秦国答应割让的土地。"
+        },
+        {
+          "id": "quyuan-liezhuan-a059-o3",
+          "text": "让使者到秦国献地",
+          "explanation": "“让使者到秦国献地”与本句语境不符。派使者到秦国接受秦国答应割让的土地。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a059-o1",
+      "explanation": "派使者到秦国接受秦国答应割让的土地。",
+      "definition": "派使者到秦国接受秦国答应割让的土地。",
+      "sourceNoteTerm": "使使如秦受地",
+      "sourceNoteDefinition": "派使者到秦国接受秦国答应割让的土地。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "y",
+      "sourceHash": "088f14f745166b83c54a69f6c727299234f94ed75ae16d521e6bd6ee46776361",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q060",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a060",
+      "noteId": "quyuan-liezhuan-p83-#0",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "明年，秦割汉中地与楚以和。",
+      "target": {
+        "text": "明年",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a060-o1",
+          "text": "第二年",
+          "explanation": "第二年。指楚怀王十八年（前311）。"
+        },
+        {
+          "id": "quyuan-liezhuan-a060-o2",
+          "text": "同一年",
+          "explanation": "“同一年”与本句语境不符。第二年。指楚怀王十八年（前311）。"
+        },
+        {
+          "id": "quyuan-liezhuan-a060-o3",
+          "text": "前一年",
+          "explanation": "“前一年”与本句语境不符。第二年。指楚怀王十八年（前311）。"
+        },
+        {
+          "id": "quyuan-liezhuan-a060-o4",
+          "text": "多年以后",
+          "explanation": "“多年以后”与本句语境不符。第二年。指楚怀王十八年（前311）。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a060-o1",
+      "explanation": "第二年。指楚怀王十八年（前311）。",
+      "definition": "第二年。指楚怀王十八年（前311）。",
+      "sourceNoteTerm": "明年",
+      "sourceNoteDefinition": "第二年。指楚怀王十八年（前311）。",
+      "textbookPage": 83,
+      "sourceNoteLabel": "#0",
+      "sourceHash": "ed96470bbc1d02d4c1ae3bcccd5d81fc9b80d4f45036d14f4f033dc0485f1e54",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第83页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q061",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a061",
+      "noteId": "quyuan-liezhuan-p84-a",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "如楚，又因厚币用事者臣靳尚，而设诡辩于怀王之宠姬郑袖。",
+      "target": {
+        "text": "因",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a061-o2",
+          "text": "依靠",
+          "explanation": "“依靠”与本句语境不符。趁机。"
+        },
+        {
+          "id": "quyuan-liezhuan-a061-o3",
+          "text": "由于",
+          "explanation": "“由于”与本句语境不符。趁机。"
+        },
+        {
+          "id": "quyuan-liezhuan-a061-o4",
+          "text": "沿袭",
+          "explanation": "“沿袭”与本句语境不符。趁机。"
+        },
+        {
+          "id": "quyuan-liezhuan-a061-o1",
+          "text": "趁机",
+          "explanation": "趁机。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a061-o1",
+      "explanation": "趁机。",
+      "definition": "趁机。",
+      "sourceNoteTerm": "又因厚币用事者臣靳尚",
+      "sourceNoteDefinition": "又趁机送厚礼给楚国当权的臣子靳尚。因，趁机。用事，当权。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "a",
+      "sourceHash": "2f147ac0a2e501c2aed8b16518021916d95ad13519e078eb4c0952d60da8307f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q062",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a062",
+      "noteId": "quyuan-liezhuan-p84-a",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "如楚，又因厚币用事者臣靳尚，而设诡辩于怀王之宠姬郑袖。",
+      "target": {
+        "text": "用事",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a062-o3",
+          "text": "任用",
+          "explanation": "“任用”与本句语境不符。当权。"
+        },
+        {
+          "id": "quyuan-liezhuan-a062-o4",
+          "text": "发生事情",
+          "explanation": "“发生事情”与本句语境不符。当权。"
+        },
+        {
+          "id": "quyuan-liezhuan-a062-o1",
+          "text": "当权",
+          "explanation": "当权。"
+        },
+        {
+          "id": "quyuan-liezhuan-a062-o2",
+          "text": "办事",
+          "explanation": "“办事”与本句语境不符。当权。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a062-o1",
+      "explanation": "当权。",
+      "definition": "当权。",
+      "sourceNoteTerm": "又因厚币用事者臣靳尚",
+      "sourceNoteDefinition": "又趁机送厚礼给楚国当权的臣子靳尚。因，趁机。用事，当权。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "a",
+      "sourceHash": "86a700fb40f2656d344530f805562a5971d8b741aa67c02882f55bf986c264e5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q063",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a063",
+      "noteId": "quyuan-liezhuan-p84-b",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "如楚，又因厚币用事者臣靳尚，而设诡辩于怀王之宠姬郑袖。",
+      "target": {
+        "text": "设诡辩",
+        "start": 15,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a063-o4",
+          "text": "提出疑问",
+          "explanation": "“提出疑问”与本句语境不符。说假话。"
+        },
+        {
+          "id": "quyuan-liezhuan-a063-o1",
+          "text": "说假话",
+          "explanation": "说假话。"
+        },
+        {
+          "id": "quyuan-liezhuan-a063-o2",
+          "text": "设法讲道理",
+          "explanation": "“设法讲道理”与本句语境不符。说假话。"
+        },
+        {
+          "id": "quyuan-liezhuan-a063-o3",
+          "text": "安排辩论",
+          "explanation": "“安排辩论”与本句语境不符。说假话。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a063-o1",
+      "explanation": "说假话。",
+      "definition": "说假话。",
+      "sourceNoteTerm": "设诡辩",
+      "sourceNoteDefinition": "说假话。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "b",
+      "sourceHash": "6fc01a3d2377042900b3ea302bdc716b4f10b516b326362e3949b56b5cbf4e35",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q064",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a064",
+      "noteId": "quyuan-liezhuan-p84-c",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "是时屈平既疏，不复在位，使于齐，顾反，谏怀王曰：“何不杀张仪？”",
+      "target": {
+        "text": "顾反",
+        "start": 16,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a064-o1",
+          "text": "回来",
+          "explanation": "回来。"
+        },
+        {
+          "id": "quyuan-liezhuan-a064-o2",
+          "text": "回头张望",
+          "explanation": "“回头张望”与本句语境不符。回来。"
+        },
+        {
+          "id": "quyuan-liezhuan-a064-o3",
+          "text": "反复考虑",
+          "explanation": "“反复考虑”与本句语境不符。回来。"
+        },
+        {
+          "id": "quyuan-liezhuan-a064-o4",
+          "text": "反而照顾",
+          "explanation": "“反而照顾”与本句语境不符。回来。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a064-o1",
+      "explanation": "回来。",
+      "definition": "回来。",
+      "sourceNoteTerm": "顾反",
+      "sourceNoteDefinition": "回来。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "c",
+      "sourceHash": "7b34729b97d97279a171e032d5c59b2ed5527b21d56a8f8cdcd7968859ad53f4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q065",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a065",
+      "noteId": "quyuan-liezhuan-p84-d",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "其后诸侯共击楚，大破之，杀其将唐眜。",
+      "target": {
+        "text": "眜",
+        "start": 16,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a065-o2",
+          "text": "读mèi",
+          "explanation": "“读mèi”与本句语境不符。读mò。"
+        },
+        {
+          "id": "quyuan-liezhuan-a065-o3",
+          "text": "读mù",
+          "explanation": "“读mù”与本句语境不符。读mò。"
+        },
+        {
+          "id": "quyuan-liezhuan-a065-o4",
+          "text": "读mǒ",
+          "explanation": "“读mǒ”与本句语境不符。读mò。"
+        },
+        {
+          "id": "quyuan-liezhuan-a065-o1",
+          "text": "读mò",
+          "explanation": "读mò。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a065-o1",
+      "explanation": "读mò。",
+      "definition": "读mò。",
+      "sourceNoteTerm": "眜",
+      "sourceNoteDefinition": "读mò。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "d",
+      "sourceHash": "c49fbc6eb77a8bff1d115ecdd095047de40aab94c4f8dc7ae31f1b1a9b9a83d8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q066",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a066",
+      "noteId": "quyuan-liezhuan-p84-f",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "楚人既咎子兰以劝怀王入秦而不反也。",
+      "target": {
+        "text": "咎",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a066-o3",
+          "text": "过失",
+          "explanation": "“过失”与本句语境不符。怪罪，责怪。"
+        },
+        {
+          "id": "quyuan-liezhuan-a066-o4",
+          "text": "后悔",
+          "explanation": "“后悔”与本句语境不符。怪罪，责怪。"
+        },
+        {
+          "id": "quyuan-liezhuan-a066-o1",
+          "text": "怪罪，责怪",
+          "explanation": "怪罪，责怪。"
+        },
+        {
+          "id": "quyuan-liezhuan-a066-o2",
+          "text": "灾祸",
+          "explanation": "“灾祸”与本句语境不符。怪罪，责怪。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a066-o1",
+      "explanation": "怪罪，责怪。",
+      "definition": "怪罪，责怪。",
+      "sourceNoteTerm": "咎",
+      "sourceNoteDefinition": "怪罪，责怪。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "f",
+      "sourceHash": "ba9d3e271fb0e8948e860d9be3fb7af6be91c4643d29d8285a5de791cba63633",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q067",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a067",
+      "noteId": "quyuan-liezhuan-p84-g",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "屈平既嫉之，虽放流，眷顾楚国，系心怀王，不忘欲反，冀幸君之一悟，俗之一改也。",
+      "target": {
+        "text": "嫉",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a067-o4",
+          "text": "畏惧",
+          "explanation": "“畏惧”与本句语境不符。恨。"
+        },
+        {
+          "id": "quyuan-liezhuan-a067-o1",
+          "text": "恨",
+          "explanation": "恨。"
+        },
+        {
+          "id": "quyuan-liezhuan-a067-o2",
+          "text": "妒忌",
+          "explanation": "“妒忌”与本句语境不符。恨。"
+        },
+        {
+          "id": "quyuan-liezhuan-a067-o3",
+          "text": "疾病",
+          "explanation": "“疾病”与本句语境不符。恨。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a067-o1",
+      "explanation": "恨。",
+      "definition": "恨。",
+      "sourceNoteTerm": "嫉",
+      "sourceNoteDefinition": "恨。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "g",
+      "sourceHash": "9037d17610bddad74b88316dd7c8141026349cf5b6bd9875dff401031245be6d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q068",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a068",
+      "noteId": "quyuan-liezhuan-p84-h",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "其存君兴国而欲反覆之，一篇之中三致志焉。",
+      "target": {
+        "text": "存",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a068-o1",
+          "text": "思念",
+          "explanation": "思念。一说，保全。"
+        },
+        {
+          "id": "quyuan-liezhuan-a068-o2",
+          "text": "生存",
+          "explanation": "“生存”与本句语境不符。思念。一说，保全。"
+        },
+        {
+          "id": "quyuan-liezhuan-a068-o3",
+          "text": "探望",
+          "explanation": "“探望”与本句语境不符。思念。一说，保全。"
+        },
+        {
+          "id": "quyuan-liezhuan-a068-o4",
+          "text": "储存",
+          "explanation": "“储存”与本句语境不符。思念。一说，保全。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a068-o1",
+      "explanation": "思念。一说，保全。",
+      "definition": "思念。一说，保全。",
+      "sourceNoteTerm": "存",
+      "sourceNoteDefinition": "思念。一说，保全。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "h",
+      "sourceHash": "01f2b2a0a8285fffed1d03a13aeaffaed1741a54af2cb7b989caf3f3f0609387",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q069",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a069",
+      "noteId": "quyuan-liezhuan-p84-i",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "其存君兴国而欲反覆之，一篇之中三致志焉。",
+      "target": {
+        "text": "反覆",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a069-o2",
+          "text": "反复无常",
+          "explanation": "“反复无常”与本句语境不符。回归。"
+        },
+        {
+          "id": "quyuan-liezhuan-a069-o3",
+          "text": "颠倒",
+          "explanation": "“颠倒”与本句语境不符。回归。"
+        },
+        {
+          "id": "quyuan-liezhuan-a069-o4",
+          "text": "翻转",
+          "explanation": "“翻转”与本句语境不符。回归。"
+        },
+        {
+          "id": "quyuan-liezhuan-a069-o1",
+          "text": "回归",
+          "explanation": "回归。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a069-o1",
+      "explanation": "回归。",
+      "definition": "回归。",
+      "sourceNoteTerm": "反覆",
+      "sourceNoteDefinition": "回归。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "i",
+      "sourceHash": "21043b0231eda9dfcf54d5dea7b4186aa8036e5dea5156aa98c3e9a9623ae8b5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q070",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a070",
+      "noteId": "quyuan-liezhuan-p84-j",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "其存君兴国而欲反覆之，一篇之中三致志焉。",
+      "target": {
+        "text": "三致志",
+        "start": 15,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a070-o3",
+          "text": "三次改变心意",
+          "explanation": "“三次改变心意”与本句语境不符。再三表达（这种）意愿。"
+        },
+        {
+          "id": "quyuan-liezhuan-a070-o4",
+          "text": "多次使别人立志",
+          "explanation": "“多次使别人立志”与本句语境不符。再三表达（这种）意愿。"
+        },
+        {
+          "id": "quyuan-liezhuan-a070-o1",
+          "text": "再三表达意愿",
+          "explanation": "再三表达（这种）意愿。"
+        },
+        {
+          "id": "quyuan-liezhuan-a070-o2",
+          "text": "完成三个志愿",
+          "explanation": "“完成三个志愿”与本句语境不符。再三表达（这种）意愿。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a070-o1",
+      "explanation": "再三表达（这种）意愿。",
+      "definition": "再三表达（这种）意愿。",
+      "sourceNoteTerm": "三致志",
+      "sourceNoteDefinition": "再三表达（这种）意愿。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "j",
+      "sourceHash": "45e53c6795e96e716b1e8540b8f8f243131d1704609084747ea3764c55c6f8f4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q071",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a071",
+      "noteId": "quyuan-liezhuan-p84-k",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "人君无愚、智、贤、不肖，莫不欲求忠以自为，举贤以自佐；然亡国破家相随属，而圣君治国累世而不见者，其所谓忠者不忠，而所谓贤者不贤也。",
+      "target": {
+        "text": "自为",
+        "start": 18,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a071-o4",
+          "text": "自以为是",
+          "explanation": "“自以为是”与本句语境不符。帮助自己。"
+        },
+        {
+          "id": "quyuan-liezhuan-a071-o1",
+          "text": "帮助自己",
+          "explanation": "帮助自己。"
+        },
+        {
+          "id": "quyuan-liezhuan-a071-o2",
+          "text": "自己行动",
+          "explanation": "“自己行动”与本句语境不符。帮助自己。"
+        },
+        {
+          "id": "quyuan-liezhuan-a071-o3",
+          "text": "为了别人",
+          "explanation": "“为了别人”与本句语境不符。帮助自己。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a071-o1",
+      "explanation": "帮助自己。",
+      "definition": "帮助自己。",
+      "sourceNoteTerm": "自为",
+      "sourceNoteDefinition": "帮助自己。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "k",
+      "sourceHash": "afb7494db1830932c99b205751bdb69b94c9087b14dac75c53810aa5c3520763",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q072",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a072",
+      "noteId": "quyuan-liezhuan-p84-l",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "人君无愚、智、贤、不肖，莫不欲求忠以自为，举贤以自佐；然亡国破家相随属，而圣君治国累世而不见者，其所谓忠者不忠，而所谓贤者不贤也。",
+      "target": {
+        "text": "相随属",
+        "start": 32,
+        "end": 35
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a072-o1",
+          "text": "接连出现",
+          "explanation": "接连出现。"
+        },
+        {
+          "id": "quyuan-liezhuan-a072-o2",
+          "text": "彼此隶属",
+          "explanation": "“彼此隶属”与本句语境不符。接连出现。"
+        },
+        {
+          "id": "quyuan-liezhuan-a072-o3",
+          "text": "互相跟随离开",
+          "explanation": "“互相跟随离开”与本句语境不符。接连出现。"
+        },
+        {
+          "id": "quyuan-liezhuan-a072-o4",
+          "text": "相互嘱托",
+          "explanation": "“相互嘱托”与本句语境不符。接连出现。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a072-o1",
+      "explanation": "接连出现。",
+      "definition": "接连出现。",
+      "sourceNoteTerm": "相随属",
+      "sourceNoteDefinition": "接连出现。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "l",
+      "sourceHash": "25a90eba924203b572a3891bf91c03d89148063eb8fed296204aa764b72d93d8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q073",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a073",
+      "noteId": "quyuan-liezhuan-p84-m",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "人君无愚、智、贤、不肖，莫不欲求忠以自为，举贤以自佐；然亡国破家相随属，而圣君治国累世而不见者，其所谓忠者不忠，而所谓贤者不贤也。",
+      "target": {
+        "text": "治国",
+        "start": 39,
+        "end": 41
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a073-o2",
+          "text": "治理国家",
+          "explanation": "“治理国家”与本句语境不符。安定太平的国家。"
+        },
+        {
+          "id": "quyuan-liezhuan-a073-o3",
+          "text": "强大的国家",
+          "explanation": "“强大的国家”与本句语境不符。安定太平的国家。"
+        },
+        {
+          "id": "quyuan-liezhuan-a073-o4",
+          "text": "拥有封地",
+          "explanation": "“拥有封地”与本句语境不符。安定太平的国家。"
+        },
+        {
+          "id": "quyuan-liezhuan-a073-o1",
+          "text": "太平的国家",
+          "explanation": "安定太平的国家。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a073-o1",
+      "explanation": "安定太平的国家。",
+      "definition": "安定太平的国家。",
+      "sourceNoteTerm": "治国",
+      "sourceNoteDefinition": "安定太平的国家。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "m",
+      "sourceHash": "e3af5ab8cbe97a2b486f3e643ba6a9ef64de8fccbbb42e821758952f3aa5d052",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q074",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a074",
+      "noteId": "quyuan-liezhuan-p84-n",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "怀王以不知忠臣之分，故内惑于郑袖，外欺于张仪，疏屈平而信上官大夫、令尹子兰，兵挫地削，亡其六郡，身客死于秦，为天下笑。",
+      "target": {
+        "text": "六郡",
+        "start": 45,
+        "end": 47
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a074-o3",
+          "text": "关中一带",
+          "explanation": "“关中一带”与本句语境不符。指汉中一带。"
+        },
+        {
+          "id": "quyuan-liezhuan-a074-o4",
+          "text": "赵国北部",
+          "explanation": "“赵国北部”与本句语境不符。指汉中一带。"
+        },
+        {
+          "id": "quyuan-liezhuan-a074-o1",
+          "text": "汉中一带",
+          "explanation": "指汉中一带。"
+        },
+        {
+          "id": "quyuan-liezhuan-a074-o2",
+          "text": "齐国东部",
+          "explanation": "“齐国东部”与本句语境不符。指汉中一带。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a074-o1",
+      "explanation": "指汉中一带。",
+      "definition": "指汉中一带。",
+      "sourceNoteTerm": "六郡",
+      "sourceNoteDefinition": "指汉中一带。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "n",
+      "sourceHash": "844345fa38baf4bc74b3c31704fc577d4af2d3402607683cef7f76ab4eefa51d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q075",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a075",
+      "noteId": "quyuan-liezhuan-p84-o",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "……令尹子兰闻之，大怒，卒使上官大夫短屈原于顷襄王，顷襄王怒而迁之。",
+      "target": {
+        "text": "短",
+        "start": 18,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a075-o4",
+          "text": "轻视",
+          "explanation": "“轻视”与本句语境不符。诋毁。"
+        },
+        {
+          "id": "quyuan-liezhuan-a075-o1",
+          "text": "诋毁",
+          "explanation": "诋毁。"
+        },
+        {
+          "id": "quyuan-liezhuan-a075-o2",
+          "text": "不足",
+          "explanation": "“不足”与本句语境不符。诋毁。"
+        },
+        {
+          "id": "quyuan-liezhuan-a075-o3",
+          "text": "缩短",
+          "explanation": "“缩短”与本句语境不符。诋毁。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a075-o1",
+      "explanation": "诋毁。",
+      "definition": "诋毁。",
+      "sourceNoteTerm": "短",
+      "sourceNoteDefinition": "诋毁。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "o",
+      "sourceHash": "b4f0407c2409e2e8106fb36210a707bb8ea59ce372abea971836efb73abb2a43",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q076",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a076",
+      "noteId": "quyuan-liezhuan-p84-p",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "……令尹子兰闻之，大怒，卒使上官大夫短屈原于顷襄王，顷襄王怒而迁之。",
+      "target": {
+        "text": "迁",
+        "start": 31,
+        "end": 32
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a076-o1",
+          "text": "放逐",
+          "explanation": "放逐。"
+        },
+        {
+          "id": "quyuan-liezhuan-a076-o2",
+          "text": "迁都",
+          "explanation": "“迁都”与本句语境不符。放逐。"
+        },
+        {
+          "id": "quyuan-liezhuan-a076-o3",
+          "text": "升官",
+          "explanation": "“升官”与本句语境不符。放逐。"
+        },
+        {
+          "id": "quyuan-liezhuan-a076-o4",
+          "text": "转变",
+          "explanation": "“转变”与本句语境不符。放逐。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a076-o1",
+      "explanation": "放逐。",
+      "definition": "放逐。",
+      "sourceNoteTerm": "迁",
+      "sourceNoteDefinition": "放逐。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "p",
+      "sourceHash": "5e8f133c1573df220f9488496e5655d40b05730a81d722f1cf686132a4851239",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q077",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a077",
+      "noteId": "quyuan-liezhuan-p84-q",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "屈原至于江滨，被发行吟泽畔，颜色憔悴，形容枯槁。",
+      "target": {
+        "text": "形",
+        "start": 19,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a077-o2",
+          "text": "表现",
+          "explanation": "“表现”与本句语境不符。身形。"
+        },
+        {
+          "id": "quyuan-liezhuan-a077-o3",
+          "text": "情势",
+          "explanation": "“情势”与本句语境不符。身形。"
+        },
+        {
+          "id": "quyuan-liezhuan-a077-o4",
+          "text": "外貌的神色",
+          "explanation": "“外貌的神色”与本句语境不符。身形。"
+        },
+        {
+          "id": "quyuan-liezhuan-a077-o1",
+          "text": "身形",
+          "explanation": "身形。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a077-o1",
+      "explanation": "身形。",
+      "definition": "身形。",
+      "sourceNoteTerm": "形容",
+      "sourceNoteDefinition": "外貌，模样。形，身形。容，面容。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "q",
+      "sourceHash": "3fafc2a679f31078b8a3a2b0594cba31e9d4560289f02bae4fdd2dc3d1bedac2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q078",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a078",
+      "noteId": "quyuan-liezhuan-p84-q",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "屈原至于江滨，被发行吟泽畔，颜色憔悴，形容枯槁。",
+      "target": {
+        "text": "容",
+        "start": 20,
+        "end": 21
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a078-o3",
+          "text": "宽容",
+          "explanation": "“宽容”与本句语境不符。面容。"
+        },
+        {
+          "id": "quyuan-liezhuan-a078-o4",
+          "text": "允许",
+          "explanation": "“允许”与本句语境不符。面容。"
+        },
+        {
+          "id": "quyuan-liezhuan-a078-o1",
+          "text": "面容",
+          "explanation": "面容。"
+        },
+        {
+          "id": "quyuan-liezhuan-a078-o2",
+          "text": "容纳",
+          "explanation": "“容纳”与本句语境不符。面容。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a078-o1",
+      "explanation": "面容。",
+      "definition": "面容。",
+      "sourceNoteTerm": "形容",
+      "sourceNoteDefinition": "外貌，模样。形，身形。容，面容。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "q",
+      "sourceHash": "09599cb99a6427364705042b61e4ef56e8e361c204348509de06e506cc85dcc9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q079",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a079",
+      "noteId": "quyuan-liezhuan-p84-s",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "屈原曰：“举世混浊而我独清，众人皆醉而我独醒，是以见放。”",
+      "target": {
+        "text": "是以见放",
+        "start": 23,
+        "end": 27
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a079-o4",
+          "text": "所以主动离去",
+          "explanation": "“所以主动离去”与本句语境不符。因此被放逐。"
+        },
+        {
+          "id": "quyuan-liezhuan-a079-o1",
+          "text": "因此被放逐",
+          "explanation": "因此被放逐。"
+        },
+        {
+          "id": "quyuan-liezhuan-a079-o2",
+          "text": "由此看见流放的人",
+          "explanation": "“由此看见流放的人”与本句语境不符。因此被放逐。"
+        },
+        {
+          "id": "quyuan-liezhuan-a079-o3",
+          "text": "因此释放了他",
+          "explanation": "“因此释放了他”与本句语境不符。因此被放逐。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a079-o1",
+      "explanation": "因此被放逐。",
+      "definition": "因此被放逐。",
+      "sourceNoteTerm": "是以见放",
+      "sourceNoteDefinition": "因此被放逐。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "s",
+      "sourceHash": "fa51d66d7413b932f2edff7f38e3014c8744b8688a88fbf792543c5b627d4b16",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q080",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a080",
+      "noteId": "quyuan-liezhuan-p84-t",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "渔父曰：夫圣人者，不凝滞于物，而能与世推移。",
+      "target": {
+        "text": "圣人",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a080-o1",
+          "text": "聪明通达的人",
+          "explanation": "这里指聪明通达的人。"
+        },
+        {
+          "id": "quyuan-liezhuan-a080-o2",
+          "text": "当朝的君王",
+          "explanation": "“当朝的君王”与本句语境不符。这里指聪明通达的人。"
+        },
+        {
+          "id": "quyuan-liezhuan-a080-o3",
+          "text": "隐居的渔夫",
+          "explanation": "“隐居的渔夫”与本句语境不符。这里指聪明通达的人。"
+        },
+        {
+          "id": "quyuan-liezhuan-a080-o4",
+          "text": "传说中的仙人",
+          "explanation": "“传说中的仙人”与本句语境不符。这里指聪明通达的人。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a080-o1",
+      "explanation": "这里指聪明通达的人。",
+      "definition": "这里指聪明通达的人。",
+      "sourceNoteTerm": "圣人",
+      "sourceNoteDefinition": "这里指聪明通达的人。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "t",
+      "sourceHash": "00ab6c0ca919583ba464743b4f7801348ebc54370a9d4d1ca2112f8be7fba39f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q081",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a081",
+      "noteId": "quyuan-liezhuan-p84-u",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "渔父曰：夫圣人者，不凝滞于物，而能与世推移。",
+      "target": {
+        "text": "凝滞",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a081-o2",
+          "text": "凝结",
+          "explanation": "“凝结”与本句语境不符。拘泥、执着。"
+        },
+        {
+          "id": "quyuan-liezhuan-a081-o3",
+          "text": "停留不前",
+          "explanation": "“停留不前”与本句语境不符。拘泥、执着。"
+        },
+        {
+          "id": "quyuan-liezhuan-a081-o4",
+          "text": "沉默不语",
+          "explanation": "“沉默不语”与本句语境不符。拘泥、执着。"
+        },
+        {
+          "id": "quyuan-liezhuan-a081-o1",
+          "text": "拘泥、执着",
+          "explanation": "拘泥、执着。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a081-o1",
+      "explanation": "拘泥、执着。",
+      "definition": "拘泥、执着。",
+      "sourceNoteTerm": "不凝滞于物",
+      "sourceNoteDefinition": "不为外物所拘束。凝滞，拘泥、执着。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "u",
+      "sourceHash": "2ed3dd2105b5ebddf452cbb43202a9b09d6acded552d5a395e67dc7b092d15d1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q082",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a082",
+      "noteId": "quyuan-liezhuan-p84-v",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "渔父曰：夫圣人者，不凝滞于物，而能与世推移。",
+      "target": {
+        "text": "与世推移",
+        "start": 17,
+        "end": 21
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a082-o3",
+          "text": "同世人一起迁居",
+          "explanation": "“同世人一起迁居”与本句语境不符。随世道变化而变化。"
+        },
+        {
+          "id": "quyuan-liezhuan-a082-o4",
+          "text": "不理会世道改变",
+          "explanation": "“不理会世道改变”与本句语境不符。随世道变化而变化。"
+        },
+        {
+          "id": "quyuan-liezhuan-a082-o1",
+          "text": "顺应世道的变化",
+          "explanation": "随世道变化而变化。"
+        },
+        {
+          "id": "quyuan-liezhuan-a082-o2",
+          "text": "推动世道改变",
+          "explanation": "“推动世道改变”与本句语境不符。随世道变化而变化。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a082-o1",
+      "explanation": "随世道变化而变化。",
+      "definition": "随世道变化而变化。",
+      "sourceNoteTerm": "与世推移",
+      "sourceNoteDefinition": "随世道变化而变化。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "v",
+      "sourceHash": "f51fb2d6da4a9043969c331589ccfcbf8db49f5a8cbbd42040db447506bdaabe",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q083",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a083",
+      "noteId": "quyuan-liezhuan-p84-w",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "举世混浊，何不随其流而扬其波？",
+      "target": {
+        "text": "随其流而扬其波",
+        "start": 7,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a083-o4",
+          "text": "引导人们改变风俗",
+          "explanation": "“引导人们改变风俗”与本句语境不符。指随从世俗，与之同流。"
+        },
+        {
+          "id": "quyuan-liezhuan-a083-o1",
+          "text": "随从世俗，同流合污",
+          "explanation": "指随从世俗，与之同流。"
+        },
+        {
+          "id": "quyuan-liezhuan-a083-o2",
+          "text": "乘船顺流游览",
+          "explanation": "“乘船顺流游览”与本句语境不符。指随从世俗，与之同流。"
+        },
+        {
+          "id": "quyuan-liezhuan-a083-o3",
+          "text": "逆流而上冲开波浪",
+          "explanation": "“逆流而上冲开波浪”与本句语境不符。指随从世俗，与之同流。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a083-o1",
+      "explanation": "指随从世俗，与之同流。",
+      "definition": "指随从世俗，与之同流。",
+      "sourceNoteTerm": "随其流而扬其波",
+      "sourceNoteDefinition": "指随从世俗，与之同流。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "w",
+      "sourceHash": "5abdb90eac55792dbac0eae634eaf2261982827f6ce1014b15cd2addc2a2be53",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q084",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a084",
+      "noteId": "quyuan-liezhuan-p85-a",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "众人皆醉，何不餔其糟而啜其醨？",
+      "target": {
+        "text": "餔",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a084-o1",
+          "text": "吃",
+          "explanation": "吃。"
+        },
+        {
+          "id": "quyuan-liezhuan-a084-o2",
+          "text": "喝",
+          "explanation": "“喝”与本句语境不符。吃。"
+        },
+        {
+          "id": "quyuan-liezhuan-a084-o3",
+          "text": "给予",
+          "explanation": "“给予”与本句语境不符。吃。"
+        },
+        {
+          "id": "quyuan-liezhuan-a084-o4",
+          "text": "吞下整块食物",
+          "explanation": "“吞下整块食物”与本句语境不符。吃。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a084-o1",
+      "explanation": "吃。",
+      "definition": "吃。",
+      "sourceNoteTerm": "餔其糟而啜其醨",
+      "sourceNoteDefinition": "吃众人的酒糟，喝众人的薄酒。意思是与众人同醉。餔，吃。啜，喝。醨，薄酒。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "a",
+      "sourceHash": "ec4e7eab5f282dbcf4d303a93c5cdb7772c75dc12700b411904768ee028b3563",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q085",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a085",
+      "noteId": "quyuan-liezhuan-p85-a",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "众人皆醉，何不餔其糟而啜其醨？",
+      "target": {
+        "text": "啜",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a085-o2",
+          "text": "吃",
+          "explanation": "“吃”与本句语境不符。喝。"
+        },
+        {
+          "id": "quyuan-liezhuan-a085-o3",
+          "text": "咀嚼",
+          "explanation": "“咀嚼”与本句语境不符。喝。"
+        },
+        {
+          "id": "quyuan-liezhuan-a085-o4",
+          "text": "丢弃",
+          "explanation": "“丢弃”与本句语境不符。喝。"
+        },
+        {
+          "id": "quyuan-liezhuan-a085-o1",
+          "text": "喝",
+          "explanation": "喝。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a085-o1",
+      "explanation": "喝。",
+      "definition": "喝。",
+      "sourceNoteTerm": "餔其糟而啜其醨",
+      "sourceNoteDefinition": "吃众人的酒糟，喝众人的薄酒。意思是与众人同醉。餔，吃。啜，喝。醨，薄酒。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "a",
+      "sourceHash": "15c2459686b4fd41da63f105d6d14bd910847281f082a57bdf0681b46dafec1a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q086",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a086",
+      "noteId": "quyuan-liezhuan-p85-a",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "众人皆醉，何不餔其糟而啜其醨？",
+      "target": {
+        "text": "醨",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a086-o3",
+          "text": "甜汤",
+          "explanation": "“甜汤”与本句语境不符。“啜其醨”与“餔其糟”相对，指喝淡薄的酒。"
+        },
+        {
+          "id": "quyuan-liezhuan-a086-o4",
+          "text": "清水",
+          "explanation": "“清水”与本句语境不符。“啜其醨”与“餔其糟”相对，指喝淡薄的酒。"
+        },
+        {
+          "id": "quyuan-liezhuan-a086-o1",
+          "text": "薄酒",
+          "explanation": "“啜其醨”与“餔其糟”相对，指喝淡薄的酒。"
+        },
+        {
+          "id": "quyuan-liezhuan-a086-o2",
+          "text": "浓茶",
+          "explanation": "“浓茶”与本句语境不符。“啜其醨”与“餔其糟”相对，指喝淡薄的酒。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a086-o1",
+      "explanation": "“啜其醨”与“餔其糟”相对，指喝淡薄的酒。",
+      "definition": "薄酒。",
+      "sourceNoteTerm": "餔其糟而啜其醨",
+      "sourceNoteDefinition": "吃众人的酒糟，喝众人的薄酒。意思是与众人同醉。餔，吃。啜，喝。醨，薄酒。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "a",
+      "sourceHash": "e1fe5369554d3dc30c7cf6874878a417b6e180fd9ba356281199b26f93a7583d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q087",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a087",
+      "noteId": "quyuan-liezhuan-p85-b",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "何故怀瑾握瑜，而自令见放为？",
+      "target": {
+        "text": "瑾",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a087-o4",
+          "text": "玉匣",
+          "explanation": "“玉匣”与本句语境不符。都是美玉。"
+        },
+        {
+          "id": "quyuan-liezhuan-a087-o1",
+          "text": "美玉",
+          "explanation": "都是美玉。"
+        },
+        {
+          "id": "quyuan-liezhuan-a087-o2",
+          "text": "香草",
+          "explanation": "“香草”与本句语境不符。都是美玉。"
+        },
+        {
+          "id": "quyuan-liezhuan-a087-o3",
+          "text": "珠子",
+          "explanation": "“珠子”与本句语境不符。都是美玉。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a087-o1",
+      "explanation": "都是美玉。",
+      "definition": "都是美玉。",
+      "sourceNoteTerm": "怀瑾握瑜",
+      "sourceNoteDefinition": "比喻保持高洁美好的节操志向。瑾、瑜，都是美玉。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "b",
+      "sourceHash": "157b2a8efd6e7140f9645ea861ee32b47e64aac57e6a7c750b16701d311bb5bf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q088",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a088",
+      "noteId": "quyuan-liezhuan-p85-b",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "何故怀瑾握瑜，而自令见放为？",
+      "target": {
+        "text": "瑜",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a088-o1",
+          "text": "美玉",
+          "explanation": "都是美玉。"
+        },
+        {
+          "id": "quyuan-liezhuan-a088-o2",
+          "text": "丝绸",
+          "explanation": "“丝绸”与本句语境不符。都是美玉。"
+        },
+        {
+          "id": "quyuan-liezhuan-a088-o3",
+          "text": "贝壳",
+          "explanation": "“贝壳”与本句语境不符。都是美玉。"
+        },
+        {
+          "id": "quyuan-liezhuan-a088-o4",
+          "text": "花饰",
+          "explanation": "“花饰”与本句语境不符。都是美玉。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a088-o1",
+      "explanation": "都是美玉。",
+      "definition": "都是美玉。",
+      "sourceNoteTerm": "怀瑾握瑜",
+      "sourceNoteDefinition": "比喻保持高洁美好的节操志向。瑾、瑜，都是美玉。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "b",
+      "sourceHash": "9d87056e863b0879fbe959fed39c6491096f5090c663c1da4ec010645336d543",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q089",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a089",
+      "noteId": "quyuan-liezhuan-p85-c",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "屈原曰：吾闻之，新沐者必弹冠，新浴者必振衣。",
+      "target": {
+        "text": "弹冠",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a089-o2",
+          "text": "戴上新帽",
+          "explanation": "“戴上新帽”与本句语境不符。弹去帽子上的灰尘。"
+        },
+        {
+          "id": "quyuan-liezhuan-a089-o3",
+          "text": "脱帽行礼",
+          "explanation": "“脱帽行礼”与本句语境不符。弹去帽子上的灰尘。"
+        },
+        {
+          "id": "quyuan-liezhuan-a089-o4",
+          "text": "整理衣袖",
+          "explanation": "“整理衣袖”与本句语境不符。弹去帽子上的灰尘。"
+        },
+        {
+          "id": "quyuan-liezhuan-a089-o1",
+          "text": "弹去帽上的灰尘",
+          "explanation": "弹去帽子上的灰尘。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a089-o1",
+      "explanation": "弹去帽子上的灰尘。",
+      "definition": "弹去帽子上的灰尘。",
+      "sourceNoteTerm": "弹冠",
+      "sourceNoteDefinition": "弹去帽子上的灰尘。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "c",
+      "sourceHash": "0b7d5f06d817985cc5750181739058b7cf4cc174578ded192116dc8f89767d01",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q090",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a090",
+      "noteId": "quyuan-liezhuan-p85-d",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "人又谁能以身之察察，受物之汶汶者乎？",
+      "target": {
+        "text": "察察",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a090-o3",
+          "text": "谨慎的样子",
+          "explanation": "“谨慎的样子”与本句语境不符。洁净的样子。"
+        },
+        {
+          "id": "quyuan-liezhuan-a090-o4",
+          "text": "急切的样子",
+          "explanation": "“急切的样子”与本句语境不符。洁净的样子。"
+        },
+        {
+          "id": "quyuan-liezhuan-a090-o1",
+          "text": "洁净的样子",
+          "explanation": "洁净的样子。"
+        },
+        {
+          "id": "quyuan-liezhuan-a090-o2",
+          "text": "明察的样子",
+          "explanation": "“明察的样子”与本句语境不符。洁净的样子。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a090-o1",
+      "explanation": "洁净的样子。",
+      "definition": "洁净的样子。",
+      "sourceNoteTerm": "察察",
+      "sourceNoteDefinition": "洁净的样子。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "d",
+      "sourceHash": "4a35ffc8f2afb4e8f5822289790a5a9093ccfbeef8fd4155b6a903fef3735b2d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q091",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a091",
+      "noteId": "quyuan-liezhuan-p85-e",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "人又谁能以身之察察，受物之汶汶者乎？",
+      "target": {
+        "text": "汶汶",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a091-o4",
+          "text": "忧郁不安",
+          "explanation": "“忧郁不安”与本句语境不符。浑浊的样子。"
+        },
+        {
+          "id": "quyuan-liezhuan-a091-o1",
+          "text": "浑浊的样子",
+          "explanation": "浑浊的样子。"
+        },
+        {
+          "id": "quyuan-liezhuan-a091-o2",
+          "text": "水流急速",
+          "explanation": "“水流急速”与本句语境不符。浑浊的样子。"
+        },
+        {
+          "id": "quyuan-liezhuan-a091-o3",
+          "text": "洁白明亮",
+          "explanation": "“洁白明亮”与本句语境不符。浑浊的样子。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a091-o1",
+      "explanation": "浑浊的样子。",
+      "definition": "浑浊的样子。",
+      "sourceNoteTerm": "汶汶",
+      "sourceNoteDefinition": "浑浊的样子。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "e",
+      "sourceHash": "691551917a4e9f482b19a55a3869be51dd711e39100aad5fc7e44e64dbf9b85d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q092",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a092",
+      "noteId": "quyuan-liezhuan-p85-f",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "宁赴常流而葬乎江鱼腹中耳，又安能以晧晧之白，而蒙世俗之温蠖乎？",
+      "target": {
+        "text": "常流",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a092-o1",
+          "text": "江水",
+          "explanation": "即“长流”，指江水。"
+        },
+        {
+          "id": "quyuan-liezhuan-a092-o2",
+          "text": "世俗",
+          "explanation": "“世俗”与本句语境不符。即“长流”，指江水。"
+        },
+        {
+          "id": "quyuan-liezhuan-a092-o3",
+          "text": "普通人",
+          "explanation": "“普通人”与本句语境不符。即“长流”，指江水。"
+        },
+        {
+          "id": "quyuan-liezhuan-a092-o4",
+          "text": "潮流",
+          "explanation": "“潮流”与本句语境不符。即“长流”，指江水。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a092-o1",
+      "explanation": "即“长流”，指江水。",
+      "definition": "即“长流”，指江水。",
+      "sourceNoteTerm": "常流",
+      "sourceNoteDefinition": "即“长流”，指江水。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "f",
+      "sourceHash": "4662f6c4018f5919de1e715d4802466bd1e880e91dfac0b431e063fda8a887cf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q093",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a093",
+      "noteId": "quyuan-liezhuan-p85-g",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "宁赴常流而葬乎江鱼腹中耳，又安能以晧晧之白，而蒙世俗之温蠖乎？",
+      "target": {
+        "text": "晧",
+        "start": 17,
+        "end": 18
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a093-o2",
+          "text": "浩",
+          "explanation": "“浩”与本句语境不符。同“皓”。"
+        },
+        {
+          "id": "quyuan-liezhuan-a093-o3",
+          "text": "昊",
+          "explanation": "“昊”与本句语境不符。同“皓”。"
+        },
+        {
+          "id": "quyuan-liezhuan-a093-o4",
+          "text": "号",
+          "explanation": "“号”与本句语境不符。同“皓”。"
+        },
+        {
+          "id": "quyuan-liezhuan-a093-o1",
+          "text": "皓",
+          "explanation": "同“皓”。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a093-o1",
+      "explanation": "同“皓”。",
+      "definition": "同“皓”。",
+      "sourceNoteTerm": "晧晧之白",
+      "sourceNoteDefinition": "比喻品德的高尚纯洁。晧，同“皓”。晧晧，皎洁的样子。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "g",
+      "sourceHash": "23f20eebc2adede6246304fcf4c1ab075ff688dd8360dc10987575653f52e3cc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q094",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a094",
+      "noteId": "quyuan-liezhuan-p85-h",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "宁赴常流而葬乎江鱼腹中耳，又安能以晧晧之白，而蒙世俗之温蠖乎？",
+      "target": {
+        "text": "温蠖",
+        "start": 27,
+        "end": 29
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a094-o3",
+          "text": "虫蚁",
+          "explanation": "“虫蚁”与本句语境不符。尘垢。"
+        },
+        {
+          "id": "quyuan-liezhuan-a094-o4",
+          "text": "昏暗",
+          "explanation": "“昏暗”与本句语境不符。尘垢。"
+        },
+        {
+          "id": "quyuan-liezhuan-a094-o1",
+          "text": "尘垢",
+          "explanation": "尘垢。"
+        },
+        {
+          "id": "quyuan-liezhuan-a094-o2",
+          "text": "温暖",
+          "explanation": "“温暖”与本句语境不符。尘垢。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a094-o1",
+      "explanation": "尘垢。",
+      "definition": "尘垢。",
+      "sourceNoteTerm": "温蠖",
+      "sourceNoteDefinition": "尘垢。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "h",
+      "sourceHash": "650f9a9aa264f2734b3c0111cfc086d539b0c581da838053af1357ad60199124",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q095",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a095",
+      "noteId": "quyuan-liezhuan-p85-j",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "屈原既死之后，楚有宋玉、唐勒、景差之徒者，皆好辞而以赋见称；然皆祖屈原之从容辞令，终莫敢直谏。",
+      "target": {
+        "text": "辞",
+        "start": 23,
+        "end": 24
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a095-o4",
+          "text": "告别",
+          "explanation": "“告别”与本句语境不符。文辞，这里指文学。"
+        },
+        {
+          "id": "quyuan-liezhuan-a095-o1",
+          "text": "文学",
+          "explanation": "文辞，这里指文学。"
+        },
+        {
+          "id": "quyuan-liezhuan-a095-o2",
+          "text": "推辞",
+          "explanation": "“推辞”与本句语境不符。文辞，这里指文学。"
+        },
+        {
+          "id": "quyuan-liezhuan-a095-o3",
+          "text": "外交辞令",
+          "explanation": "“外交辞令”与本句语境不符。文辞，这里指文学。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a095-o1",
+      "explanation": "文辞，这里指文学。",
+      "definition": "文辞，这里指文学。",
+      "sourceNoteTerm": "辞",
+      "sourceNoteDefinition": "文辞，这里指文学。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "j",
+      "sourceHash": "f063076411381dfed8e269ac40cd895f1b6ad1f2a59d73387f73980f0bc8d2fa",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q096",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a096",
+      "noteId": "quyuan-liezhuan-p85-k",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "屈原既死之后，楚有宋玉、唐勒、景差之徒者，皆好辞而以赋见称；然皆祖屈原之从容辞令，终莫敢直谏。",
+      "target": {
+        "text": "祖",
+        "start": 32,
+        "end": 33
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a096-o1",
+          "text": "效法继承",
+          "explanation": "效法，继承。"
+        },
+        {
+          "id": "quyuan-liezhuan-a096-o2",
+          "text": "祭祀祖先",
+          "explanation": "“祭祀祖先”与本句语境不符。效法，继承。"
+        },
+        {
+          "id": "quyuan-liezhuan-a096-o3",
+          "text": "起源于",
+          "explanation": "“起源于”与本句语境不符。效法，继承。"
+        },
+        {
+          "id": "quyuan-liezhuan-a096-o4",
+          "text": "开创某事",
+          "explanation": "“开创某事”与本句语境不符。效法，继承。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a096-o1",
+      "explanation": "效法，继承。",
+      "definition": "效法，继承。",
+      "sourceNoteTerm": "祖",
+      "sourceNoteDefinition": "效法，继承。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "k",
+      "sourceHash": "d0881903ba8d826bcf2a05387858a318e388e4d2f6d15be8a3e639ec174d6f5f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q097",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a097",
+      "noteId": "quyuan-liezhuan-p85-l",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "屈原既死之后，楚有宋玉、唐勒、景差之徒者，皆好辞而以赋见称；然皆祖屈原之从容辞令，终莫敢直谏。",
+      "target": {
+        "text": "从容",
+        "start": 36,
+        "end": 38
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a097-o2",
+          "text": "悠闲自在",
+          "explanation": "“悠闲自在”与本句语境不符。委婉得体。"
+        },
+        {
+          "id": "quyuan-liezhuan-a097-o3",
+          "text": "行动迟缓",
+          "explanation": "“行动迟缓”与本句语境不符。委婉得体。"
+        },
+        {
+          "id": "quyuan-liezhuan-a097-o4",
+          "text": "神情镇定",
+          "explanation": "“神情镇定”与本句语境不符。委婉得体。"
+        },
+        {
+          "id": "quyuan-liezhuan-a097-o1",
+          "text": "委婉得体",
+          "explanation": "委婉得体。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a097-o1",
+      "explanation": "委婉得体。",
+      "definition": "委婉得体。",
+      "sourceNoteTerm": "从容",
+      "sourceNoteDefinition": "委婉得体。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "l",
+      "sourceHash": "902d0ca4bb6774eaeb139d6cdf9d96d4e4e22a62a4607e30a87ece307a8a4538",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q098",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a098",
+      "noteId": "quyuan-liezhuan-p85-m",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "……太史公曰：余读《离骚》《天问》《招魂》《哀郢》，悲其志。",
+      "target": {
+        "text": "太史公曰",
+        "start": 2,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a098-o3",
+          "text": "楚王发布命令",
+          "explanation": "“楚王发布命令”与本句语境不符。太史公是司马迁的自称。后面的文字是司马迁对历史人物和历史事件的评论、总结。"
+        },
+        {
+          "id": "quyuan-liezhuan-a098-o4",
+          "text": "贾谊引述史书",
+          "explanation": "“贾谊引述史书”与本句语境不符。太史公是司马迁的自称。后面的文字是司马迁对历史人物和历史事件的评论、总结。"
+        },
+        {
+          "id": "quyuan-liezhuan-a098-o1",
+          "text": "司马迁发表评论",
+          "explanation": "太史公是司马迁的自称。后面的文字是司马迁对历史人物和历史事件的评论、总结。"
+        },
+        {
+          "id": "quyuan-liezhuan-a098-o2",
+          "text": "屈原自述身世",
+          "explanation": "“屈原自述身世”与本句语境不符。太史公是司马迁的自称。后面的文字是司马迁对历史人物和历史事件的评论、总结。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a098-o1",
+      "explanation": "太史公是司马迁的自称。后面的文字是司马迁对历史人物和历史事件的评论、总结。",
+      "definition": "太史公是司马迁的自称。后面的文字是司马迁对历史人物和历史事件的评论、总结。",
+      "sourceNoteTerm": "太史公曰",
+      "sourceNoteDefinition": "太史公是司马迁的自称。后面的文字是司马迁对历史人物和历史事件的评论、总结。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "m",
+      "sourceHash": "50b58a80463f6f04f129c7c77b0cfb8b0e644a3cf5efe9b478500330defb2ffa",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q099",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a099",
+      "noteId": "quyuan-liezhuan-p85-o",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "适长沙，观屈原所自沉渊，未尝不垂涕，想见其为人。",
+      "target": {
+        "text": "适",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a099-o4",
+          "text": "舒适",
+          "explanation": "“舒适”与本句语境不符。到某地去。"
+        },
+        {
+          "id": "quyuan-liezhuan-a099-o1",
+          "text": "到某地去",
+          "explanation": "到某地去。"
+        },
+        {
+          "id": "quyuan-liezhuan-a099-o2",
+          "text": "适合",
+          "explanation": "“适合”与本句语境不符。到某地去。"
+        },
+        {
+          "id": "quyuan-liezhuan-a099-o3",
+          "text": "恰好",
+          "explanation": "“恰好”与本句语境不符。到某地去。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a099-o1",
+      "explanation": "到某地去。",
+      "definition": "到某地去。",
+      "sourceNoteTerm": "适",
+      "sourceNoteDefinition": "到某地去。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "o",
+      "sourceHash": "351aeed9a9ce87aad0131124abc80d9689f6c75749b0d4f89eb98162ac3d08b8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q100",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a100",
+      "noteId": "quyuan-liezhuan-p85-q",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "及见贾生吊之，又怪屈原以彼其材，游诸侯，何国不容，而自令若是！",
+      "target": {
+        "text": "彼其材",
+        "start": 12,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a100-o1",
+          "text": "他那样的才能",
+          "explanation": "他那样的才能。"
+        },
+        {
+          "id": "quyuan-liezhuan-a100-o2",
+          "text": "那种材料",
+          "explanation": "“那种材料”与本句语境不符。他那样的才能。"
+        },
+        {
+          "id": "quyuan-liezhuan-a100-o3",
+          "text": "别人的才能",
+          "explanation": "“别人的才能”与本句语境不符。他那样的才能。"
+        },
+        {
+          "id": "quyuan-liezhuan-a100-o4",
+          "text": "他的家世",
+          "explanation": "“他的家世”与本句语境不符。他那样的才能。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a100-o1",
+      "explanation": "他那样的才能。",
+      "definition": "他那样的才能。",
+      "sourceNoteTerm": "彼其材",
+      "sourceNoteDefinition": "他那样的才能。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "q",
+      "sourceHash": "7e12a2f08fd6b44a8dc1484a5625d0e1ac07596a9f296d01dc552d052efeea8a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q101",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a101",
+      "noteId": "quyuan-liezhuan-p85-r",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "读《服鸟赋》，同死生，轻去就，又爽然自失矣。",
+      "target": {
+        "text": "服鸟赋",
+        "start": 2,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a101-o2",
+          "text": "屈原借香草寄托志向的赋",
+          "explanation": "“屈原借香草寄托志向的赋”与本句语境不符。贾谊的赋作，借与服鸟问答抒发自己忧愤不平的情感。"
+        },
+        {
+          "id": "quyuan-liezhuan-a101-o3",
+          "text": "宋玉描写秋景的赋",
+          "explanation": "“宋玉描写秋景的赋”与本句语境不符。贾谊的赋作，借与服鸟问答抒发自己忧愤不平的情感。"
+        },
+        {
+          "id": "quyuan-liezhuan-a101-o4",
+          "text": "司马迁悼念屈原的文章",
+          "explanation": "“司马迁悼念屈原的文章”与本句语境不符。贾谊的赋作，借与服鸟问答抒发自己忧愤不平的情感。"
+        },
+        {
+          "id": "quyuan-liezhuan-a101-o1",
+          "text": "贾谊借问答抒发忧愤的赋",
+          "explanation": "贾谊的赋作，借与服鸟问答抒发自己忧愤不平的情感。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a101-o1",
+      "explanation": "贾谊的赋作，借与服鸟问答抒发自己忧愤不平的情感。",
+      "definition": "贾谊的赋作，借与服鸟问答抒发自己忧愤不平的情感。",
+      "sourceNoteTerm": "服鸟赋",
+      "sourceNoteDefinition": "贾谊的赋作，借与服鸟问答抒发自己忧愤不平的情感。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "r",
+      "sourceHash": "a77e832d49d3e28f54ad109793862bf410c076b581769bef45ff5b03d394fcd0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q102",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a102",
+      "noteId": "quyuan-liezhuan-p85-s",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "读《服鸟赋》，同死生，轻去就，又爽然自失矣。",
+      "target": {
+        "text": "同死生",
+        "start": 7,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a102-o3",
+          "text": "使生者死去",
+          "explanation": "“使生者死去”与本句语境不符。将生死同等看待。"
+        },
+        {
+          "id": "quyuan-liezhuan-a102-o4",
+          "text": "与人一同生活",
+          "explanation": "“与人一同生活”与本句语境不符。将生死同等看待。"
+        },
+        {
+          "id": "quyuan-liezhuan-a102-o1",
+          "text": "将生死同等看待",
+          "explanation": "将生死同等看待。"
+        },
+        {
+          "id": "quyuan-liezhuan-a102-o2",
+          "text": "同生共死",
+          "explanation": "“同生共死”与本句语境不符。将生死同等看待。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a102-o1",
+      "explanation": "将生死同等看待。",
+      "definition": "将生死同等看待。",
+      "sourceNoteTerm": "同死生",
+      "sourceNoteDefinition": "将生死同等看待。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "s",
+      "sourceHash": "b535d450febc50e7490c7f9e86324b664154846c6d206fe428ae22f868b37efd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q103",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a103",
+      "noteId": "quyuan-liezhuan-p85-t",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "读《服鸟赋》，同死生，轻去就，又爽然自失矣。",
+      "target": {
+        "text": "去就",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a103-o4",
+          "text": "离开或接近某地",
+          "explanation": "“离开或接近某地”与本句语境不符。指离官去职或在朝任职。"
+        },
+        {
+          "id": "quyuan-liezhuan-a103-o1",
+          "text": "离职或任职",
+          "explanation": "指离官去职或在朝任职。"
+        },
+        {
+          "id": "quyuan-liezhuan-a103-o2",
+          "text": "去世或出生",
+          "explanation": "“去世或出生”与本句语境不符。指离官去职或在朝任职。"
+        },
+        {
+          "id": "quyuan-liezhuan-a103-o3",
+          "text": "远行或归来",
+          "explanation": "“远行或归来”与本句语境不符。指离官去职或在朝任职。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a103-o1",
+      "explanation": "指离官去职或在朝任职。",
+      "definition": "指离官去职或在朝任职。",
+      "sourceNoteTerm": "去就",
+      "sourceNoteDefinition": "指离官去职或在朝任职。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "t",
+      "sourceHash": "9aacd49b2c9b57fe3c0673894198dd7fe3a71c4ea3986303c65eeff4a3619790",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quyuan-liezhuan-q104",
+      "revision": 1,
+      "annotationId": "quyuan-liezhuan-a104",
+      "noteId": "quyuan-liezhuan-p85-u",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "quyuan-liezhuan",
+      "title": "屈原列传",
+      "sentence": "读《服鸟赋》，同死生，轻去就，又爽然自失矣。",
+      "target": {
+        "text": "爽然自失",
+        "start": 16,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "quyuan-liezhuan-a104-o1",
+          "text": "茫然若有所失",
+          "explanation": "茫然若有所失。"
+        },
+        {
+          "id": "quyuan-liezhuan-a104-o2",
+          "text": "十分痛快",
+          "explanation": "“十分痛快”与本句语境不符。茫然若有所失。"
+        },
+        {
+          "id": "quyuan-liezhuan-a104-o3",
+          "text": "后悔自己的过失",
+          "explanation": "“后悔自己的过失”与本句语境不符。茫然若有所失。"
+        },
+        {
+          "id": "quyuan-liezhuan-a104-o4",
+          "text": "突然忘我",
+          "explanation": "“突然忘我”与本句语境不符。茫然若有所失。"
+        }
+      ],
+      "correctOptionId": "quyuan-liezhuan-a104-o1",
+      "explanation": "茫然若有所失。",
+      "definition": "茫然若有所失。",
+      "sourceNoteTerm": "爽然自失",
+      "sourceNoteDefinition": "茫然若有所失。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "u",
+      "sourceHash": "01b3f06d0b9536f5dd4876634261a6e51e7afec1bb5da3a6074835f73284c75d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

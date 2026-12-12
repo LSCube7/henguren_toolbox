@@ -1,0 +1,4303 @@
+{
+  "schemaVersion": 1,
+  "id": "chenqing-biao",
+  "version": 3,
+  "bookId": "selective-lower",
+  "book": "选必下",
+  "title": "陈情表",
+  "questions": [
+    {
+      "id": "chenqing-biao-q001",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a001",
+      "noteId": "chenqing-biao-p72-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "臣密言：臣以险衅，夙遭闵凶。",
+      "target": {
+        "text": "险",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a001-o2",
+          "text": "险恶",
+          "explanation": "“险恶”与本句语境不符。坎坷。"
+        },
+        {
+          "id": "chenqing-biao-a001-o3",
+          "text": "险要",
+          "explanation": "“险要”与本句语境不符。坎坷。"
+        },
+        {
+          "id": "chenqing-biao-a001-o4",
+          "text": "冒险",
+          "explanation": "“冒险”与本句语境不符。坎坷。"
+        },
+        {
+          "id": "chenqing-biao-a001-o1",
+          "text": "坎坷",
+          "explanation": "坎坷。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a001-o1",
+      "explanation": "坎坷。",
+      "definition": "坎坷。",
+      "sourceNoteTerm": "险衅",
+      "sourceNoteDefinition": "艰难祸患，指命运不好。险，坎坷。衅，祸患。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "b",
+      "sourceHash": "089e63198192f86f411a2c6f20cdf99739ab552001c7924c50813c7da5940446",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q002",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a002",
+      "noteId": "chenqing-biao-p72-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "臣密言：臣以险衅，夙遭闵凶。",
+      "target": {
+        "text": "衅",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a002-o3",
+          "text": "争执",
+          "explanation": "“争执”与本句语境不符。祸患。"
+        },
+        {
+          "id": "chenqing-biao-a002-o4",
+          "text": "缝隙",
+          "explanation": "“缝隙”与本句语境不符。祸患。"
+        },
+        {
+          "id": "chenqing-biao-a002-o1",
+          "text": "祸患",
+          "explanation": "祸患。"
+        },
+        {
+          "id": "chenqing-biao-a002-o2",
+          "text": "挑衅",
+          "explanation": "“挑衅”与本句语境不符。祸患。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a002-o1",
+      "explanation": "祸患。",
+      "definition": "祸患。",
+      "sourceNoteTerm": "险衅",
+      "sourceNoteDefinition": "艰难祸患，指命运不好。险，坎坷。衅，祸患。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "b",
+      "sourceHash": "bfd34ec6d6261acf82e690a66d1ae0b596fe44ff88308ba3cb40d4842ad82867",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q003",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a003",
+      "noteId": "chenqing-biao-p72-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "臣密言：臣以险衅，夙遭闵凶。",
+      "target": {
+        "text": "夙",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a003-o4",
+          "text": "旧有的",
+          "explanation": "“旧有的”与本句语境不符。早年。"
+        },
+        {
+          "id": "chenqing-biao-a003-o1",
+          "text": "早年",
+          "explanation": "早年。"
+        },
+        {
+          "id": "chenqing-biao-a003-o2",
+          "text": "早晨",
+          "explanation": "“早晨”与本句语境不符。早年。"
+        },
+        {
+          "id": "chenqing-biao-a003-o3",
+          "text": "平日",
+          "explanation": "“平日”与本句语境不符。早年。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a003-o1",
+      "explanation": "早年。",
+      "definition": "早年。",
+      "sourceNoteTerm": "夙遭闵凶",
+      "sourceNoteDefinition": "小时候就遭遇不幸之事，指自己幼年父死母嫁。夙，早年。闵凶，忧患凶丧之事。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "c",
+      "sourceHash": "3228ae7e4ebe7cf295b0d56dbdae436d94a1abd6be4e903b2f21bda2e78aef0b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q004",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a004",
+      "noteId": "chenqing-biao-p72-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "臣密言：臣以险衅，夙遭闵凶。",
+      "target": {
+        "text": "闵凶",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a004-o1",
+          "text": "忧患凶丧之事",
+          "explanation": "忧患凶丧之事。"
+        },
+        {
+          "id": "chenqing-biao-a004-o2",
+          "text": "凶恶之人",
+          "explanation": "“凶恶之人”与本句语境不符。忧患凶丧之事。"
+        },
+        {
+          "id": "chenqing-biao-a004-o3",
+          "text": "暴乱之事",
+          "explanation": "“暴乱之事”与本句语境不符。忧患凶丧之事。"
+        },
+        {
+          "id": "chenqing-biao-a004-o4",
+          "text": "险恶的预兆",
+          "explanation": "“险恶的预兆”与本句语境不符。忧患凶丧之事。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a004-o1",
+      "explanation": "忧患凶丧之事。",
+      "definition": "忧患凶丧之事。",
+      "sourceNoteTerm": "夙遭闵凶",
+      "sourceNoteDefinition": "小时候就遭遇不幸之事，指自己幼年父死母嫁。夙，早年。闵凶，忧患凶丧之事。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "c",
+      "sourceHash": "c3c5c6f4c35d30fe25b90423ad61d99d8d5137ae86324ea448fe477988b2a38c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q005",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a005",
+      "noteId": "chenqing-biao-p72-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "生孩六月，慈父见背；行年四岁，舅夺母志。",
+      "target": {
+        "text": "见背",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a005-o2",
+          "text": "父亲背对着我",
+          "explanation": "“父亲背对着我”不符合此处语境。六个月即丧父，“见背”是对死亡的婉辞。"
+        },
+        {
+          "id": "chenqing-biao-a005-o3",
+          "text": "父亲离家做官",
+          "explanation": "“父亲离家做官”不符合此处语境。六个月即丧父，“见背”是对死亡的婉辞。"
+        },
+        {
+          "id": "chenqing-biao-a005-o4",
+          "text": "父亲与我意见不和",
+          "explanation": "“父亲与我意见不和”不符合此处语境。六个月即丧父，“见背”是对死亡的婉辞。"
+        },
+        {
+          "id": "chenqing-biao-a005-o1",
+          "text": "指尊长去世",
+          "explanation": "六个月即丧父，“见背”是对死亡的婉辞。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a005-o1",
+      "explanation": "六个月即丧父，“见背”是对死亡的婉辞。",
+      "definition": "弃我而去，指尊长去世。",
+      "sourceNoteTerm": "见背",
+      "sourceNoteDefinition": "弃我而去，指尊长去世。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "d",
+      "sourceHash": "3a47e0e72baed18ee8ab343279b12c0be07a39a83c360a579489eab851ed8544",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页（PDF第77页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q006",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a006",
+      "noteId": "chenqing-biao-p72-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "生孩六月，慈父见背；行年四岁，舅夺母志。",
+      "target": {
+        "text": "行年",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a006-o3",
+          "text": "旅行的年数",
+          "explanation": "“旅行的年数”与本句语境不符。年岁，年龄。"
+        },
+        {
+          "id": "chenqing-biao-a006-o4",
+          "text": "任职的年数",
+          "explanation": "“任职的年数”与本句语境不符。年岁，年龄。"
+        },
+        {
+          "id": "chenqing-biao-a006-o1",
+          "text": "年岁，年龄",
+          "explanation": "年岁，年龄。"
+        },
+        {
+          "id": "chenqing-biao-a006-o2",
+          "text": "将要到来的一年",
+          "explanation": "“将要到来的一年”与本句语境不符。年岁，年龄。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a006-o1",
+      "explanation": "年岁，年龄。",
+      "definition": "年岁，年龄。",
+      "sourceNoteTerm": "行年",
+      "sourceNoteDefinition": "年岁，年龄。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "e",
+      "sourceHash": "af44a96a25a9d05d7ad66c8c71eba29ae3c666e67c3ed2b03eaff4b3770fe088",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q007",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a007",
+      "noteId": "chenqing-biao-p72-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "生孩六月，慈父见背；行年四岁，舅夺母志。",
+      "target": {
+        "text": "舅夺母志",
+        "start": 15,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a007-o4",
+          "text": "舅父反对母亲抚养我",
+          "explanation": "“舅父反对母亲抚养我”与本句语境不符。舅父强行改变了母亲想守节的志向。这是母亲改嫁的委婉说法。"
+        },
+        {
+          "id": "chenqing-biao-a007-o1",
+          "text": "舅父迫使母亲改嫁",
+          "explanation": "舅父强行改变了母亲想守节的志向。这是母亲改嫁的委婉说法。"
+        },
+        {
+          "id": "chenqing-biao-a007-o2",
+          "text": "舅父夺去母亲的财物",
+          "explanation": "“舅父夺去母亲的财物”与本句语境不符。舅父强行改变了母亲想守节的志向。这是母亲改嫁的委婉说法。"
+        },
+        {
+          "id": "chenqing-biao-a007-o3",
+          "text": "舅父劝母亲守节",
+          "explanation": "“舅父劝母亲守节”与本句语境不符。舅父强行改变了母亲想守节的志向。这是母亲改嫁的委婉说法。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a007-o1",
+      "explanation": "舅父强行改变了母亲想守节的志向。这是母亲改嫁的委婉说法。",
+      "definition": "舅父强行改变了母亲想守节的志向。这是母亲改嫁的委婉说法。",
+      "sourceNoteTerm": "舅夺母志",
+      "sourceNoteDefinition": "舅父强行改变了母亲想守节的志向。这是母亲改嫁的委婉说法。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "f",
+      "sourceHash": "e25336083de1579f813f9e228f86ceae414e8deda83df0072265ccd1c2b40148",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q008",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a008",
+      "noteId": "chenqing-biao-p72-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "祖母刘愍臣孤弱，躬亲抚养。",
+      "target": {
+        "text": "愍",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a008-o1",
+          "text": "怜惜",
+          "explanation": "怜惜。"
+        },
+        {
+          "id": "chenqing-biao-a008-o2",
+          "text": "伤心",
+          "explanation": "“伤心”与本句语境不符。怜惜。"
+        },
+        {
+          "id": "chenqing-biao-a008-o3",
+          "text": "担忧",
+          "explanation": "“担忧”与本句语境不符。怜惜。"
+        },
+        {
+          "id": "chenqing-biao-a008-o4",
+          "text": "抚养",
+          "explanation": "“抚养”与本句语境不符。怜惜。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a008-o1",
+      "explanation": "怜惜。",
+      "definition": "怜惜。",
+      "sourceNoteTerm": "愍",
+      "sourceNoteDefinition": "怜惜。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "g",
+      "sourceHash": "0cc1a9cbf5f7af3a8d75d24d64bad419acc414dc62ff3ab3b9c76724ee2e0b3f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q009",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a009",
+      "noteId": "chenqing-biao-p72-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "臣少多疾病，九岁不行，零丁孤苦，至于成立。",
+      "target": {
+        "text": "不行",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a009-o2",
+          "text": "不准出门",
+          "explanation": "“不准出门”不符合此处语境。与“少多疾病”相连，说九岁仍不能行走。"
+        },
+        {
+          "id": "chenqing-biao-a009-o3",
+          "text": "不愿远行",
+          "explanation": "“不愿远行”不符合此处语境。与“少多疾病”相连，说九岁仍不能行走。"
+        },
+        {
+          "id": "chenqing-biao-a009-o4",
+          "text": "品行不端",
+          "explanation": "“品行不端”不符合此处语境。与“少多疾病”相连，说九岁仍不能行走。"
+        },
+        {
+          "id": "chenqing-biao-a009-o1",
+          "text": "不会走路，形容柔弱",
+          "explanation": "与“少多疾病”相连，说九岁仍不能行走。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a009-o1",
+      "explanation": "与“少多疾病”相连，说九岁仍不能行走。",
+      "definition": "不会走路。这里形容柔弱。",
+      "sourceNoteTerm": "不行",
+      "sourceNoteDefinition": "不会走路。这里形容柔弱。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "h",
+      "sourceHash": "5ab1b63897626f5ea73f529c5a24944bc1560b3cfa335b94b4b6046e97b627c0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页（PDF第77页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q010",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a010",
+      "noteId": "chenqing-biao-p72-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "臣少多疾病，九岁不行，零丁孤苦，至于成立。",
+      "target": {
+        "text": "零丁",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a010-o3",
+          "text": "人数稀少",
+          "explanation": "“人数稀少”与本句语境不符。孤独的样子。"
+        },
+        {
+          "id": "chenqing-biao-a010-o4",
+          "text": "年纪幼小",
+          "explanation": "“年纪幼小”与本句语境不符。孤独的样子。"
+        },
+        {
+          "id": "chenqing-biao-a010-o1",
+          "text": "孤独的样子",
+          "explanation": "孤独的样子。"
+        },
+        {
+          "id": "chenqing-biao-a010-o2",
+          "text": "身体虚弱",
+          "explanation": "“身体虚弱”与本句语境不符。孤独的样子。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a010-o1",
+      "explanation": "孤独的样子。",
+      "definition": "孤独的样子。",
+      "sourceNoteTerm": "零丁",
+      "sourceNoteDefinition": "孤独的样子。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "i",
+      "sourceHash": "860ba233ba0e4ea868383fc75b6147e64ea67df4eb9a9bc9bc81597125b9d896",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q011",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a011",
+      "noteId": "chenqing-biao-p72-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "臣少多疾病，九岁不行，零丁孤苦，至于成立。",
+      "target": {
+        "text": "成立",
+        "start": 18,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a011-o4",
+          "text": "通过官吏考试",
+          "explanation": "“通过官吏考试”不符合此处语境。作者从幼年孤苦叙至长大成人。"
+        },
+        {
+          "id": "chenqing-biao-a011-o1",
+          "text": "成人自立",
+          "explanation": "作者从幼年孤苦叙至长大成人。"
+        },
+        {
+          "id": "chenqing-biao-a011-o2",
+          "text": "建立家族祠堂",
+          "explanation": "“建立家族祠堂”不符合此处语境。作者从幼年孤苦叙至长大成人。"
+        },
+        {
+          "id": "chenqing-biao-a011-o3",
+          "text": "形成正确观念",
+          "explanation": "“形成正确观念”不符合此处语境。作者从幼年孤苦叙至长大成人。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a011-o1",
+      "explanation": "作者从幼年孤苦叙至长大成人。",
+      "definition": "成人自立。",
+      "sourceNoteTerm": "成立",
+      "sourceNoteDefinition": "成人自立。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "j",
+      "sourceHash": "1b247d205f9518b14d6e9e0c7788c5108fb7d44520196ac0bb4eadba2aae6c64",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页（PDF第77页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q012",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a012",
+      "noteId": "chenqing-biao-p72-k",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "既无伯叔，终鲜兄弟，门衰祚薄，晚有儿息。",
+      "target": {
+        "text": "鲜",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a012-o1",
+          "text": "没有",
+          "explanation": "少。这里是“没有”的意思。"
+        },
+        {
+          "id": "chenqing-biao-a012-o2",
+          "text": "新鲜",
+          "explanation": "“新鲜”与本句语境不符。少。这里是“没有”的意思。"
+        },
+        {
+          "id": "chenqing-biao-a012-o3",
+          "text": "鲜明",
+          "explanation": "“鲜明”与本句语境不符。少。这里是“没有”的意思。"
+        },
+        {
+          "id": "chenqing-biao-a012-o4",
+          "text": "美好",
+          "explanation": "“美好”与本句语境不符。少。这里是“没有”的意思。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a012-o1",
+      "explanation": "少。这里是“没有”的意思。",
+      "definition": "少。这里是“没有”的意思。",
+      "sourceNoteTerm": "鲜",
+      "sourceNoteDefinition": "少。这里是“没有”的意思。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "k",
+      "sourceHash": "cc309cabccb4148d8e674dee68c376bf8d227c8525f316af2bfc22235338d7c6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q013",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a013",
+      "noteId": "chenqing-biao-p72-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "既无伯叔，终鲜兄弟，门衰祚薄，晚有儿息。",
+      "target": {
+        "text": "祚",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a013-o2",
+          "text": "皇位",
+          "explanation": "“皇位”与本句语境不符。福分。"
+        },
+        {
+          "id": "chenqing-biao-a013-o3",
+          "text": "寿命",
+          "explanation": "“寿命”与本句语境不符。福分。"
+        },
+        {
+          "id": "chenqing-biao-a013-o4",
+          "text": "俸禄",
+          "explanation": "“俸禄”与本句语境不符。福分。"
+        },
+        {
+          "id": "chenqing-biao-a013-o1",
+          "text": "福分",
+          "explanation": "福分。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a013-o1",
+      "explanation": "福分。",
+      "definition": "福分。",
+      "sourceNoteTerm": "门衰祚薄",
+      "sourceNoteDefinition": "家门衰微，福分浅薄。祚，福分。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "l",
+      "sourceHash": "e27564178054776f56dd76ee8d4c4fd8ddf1604292f535467eba84303713fa74",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q014",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a014",
+      "noteId": "chenqing-biao-p72-m",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "既无伯叔，终鲜兄弟，门衰祚薄，晚有儿息。",
+      "target": {
+        "text": "儿息",
+        "start": 17,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a014-o3",
+          "text": "儿时的生活",
+          "explanation": "“儿时的生活”与本句语境不符。子嗣。"
+        },
+        {
+          "id": "chenqing-biao-a014-o4",
+          "text": "幼儿的呼吸",
+          "explanation": "“幼儿的呼吸”与本句语境不符。子嗣。"
+        },
+        {
+          "id": "chenqing-biao-a014-o1",
+          "text": "子嗣",
+          "explanation": "子嗣。"
+        },
+        {
+          "id": "chenqing-biao-a014-o2",
+          "text": "儿子的消息",
+          "explanation": "“儿子的消息”与本句语境不符。子嗣。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a014-o1",
+      "explanation": "子嗣。",
+      "definition": "子嗣。",
+      "sourceNoteTerm": "儿息",
+      "sourceNoteDefinition": "子嗣。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "m",
+      "sourceHash": "839c0c2d56771fb3e8e6e0d77225b33185add623a0a978f72c5f7551e6278797",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q015",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a015",
+      "noteId": "chenqing-biao-p72-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "外无期功强近之亲，内无应门五尺之僮，茕茕孑立，形影相吊。",
+      "target": {
+        "text": "外",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a015-o4",
+          "text": "朝廷以外的地方",
+          "explanation": "“朝廷以外的地方”与本句语境不符。指自己一房之外的亲族。"
+        },
+        {
+          "id": "chenqing-biao-a015-o1",
+          "text": "自己一房以外的亲族",
+          "explanation": "指自己一房之外的亲族。"
+        },
+        {
+          "id": "chenqing-biao-a015-o2",
+          "text": "母亲娘家的亲属",
+          "explanation": "“母亲娘家的亲属”与本句语境不符。指自己一房之外的亲族。"
+        },
+        {
+          "id": "chenqing-biao-a015-o3",
+          "text": "家门外面",
+          "explanation": "“家门外面”与本句语境不符。指自己一房之外的亲族。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a015-o1",
+      "explanation": "指自己一房之外的亲族。",
+      "definition": "指自己一房之外的亲族。",
+      "sourceNoteTerm": "外无期功强近之亲",
+      "sourceNoteDefinition": "在外没有什么近亲。外，指自己一房之外的亲族。古代以亲属关系的远近确定丧服和服丧的时间。期，穿一年孝服的亲族。功，穿大功服（九个月）、小功服（五个月）的亲族。这都指关系比较近的亲属。强近，勉强算是亲近的。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "n",
+      "sourceHash": "dd5607c21afd01a75c741308ac2c01c07c0eb4738c3933371f7ce8e149995c38",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q016",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a016",
+      "noteId": "chenqing-biao-p72-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "外无期功强近之亲，内无应门五尺之僮，茕茕孑立，形影相吊。",
+      "target": {
+        "text": "期",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a016-o1",
+          "text": "穿一年孝服的亲族",
+          "explanation": "穿一年孝服的亲族。"
+        },
+        {
+          "id": "chenqing-biao-a016-o2",
+          "text": "穿三年孝服的亲族",
+          "explanation": "“穿三年孝服的亲族”与本句语境不符。穿一年孝服的亲族。"
+        },
+        {
+          "id": "chenqing-biao-a016-o3",
+          "text": "穿九个月孝服的亲族",
+          "explanation": "“穿九个月孝服的亲族”与本句语境不符。穿一年孝服的亲族。"
+        },
+        {
+          "id": "chenqing-biao-a016-o4",
+          "text": "穿五个月孝服的亲族",
+          "explanation": "“穿五个月孝服的亲族”与本句语境不符。穿一年孝服的亲族。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a016-o1",
+      "explanation": "穿一年孝服的亲族。",
+      "definition": "穿一年孝服的亲族。",
+      "sourceNoteTerm": "外无期功强近之亲",
+      "sourceNoteDefinition": "在外没有什么近亲。外，指自己一房之外的亲族。古代以亲属关系的远近确定丧服和服丧的时间。期，穿一年孝服的亲族。功，穿大功服（九个月）、小功服（五个月）的亲族。这都指关系比较近的亲属。强近，勉强算是亲近的。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "n",
+      "sourceHash": "1ba016e2a669e0fceedf46b19603b2643534086d78889407dbd22eaff446195a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q017",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a017",
+      "noteId": "chenqing-biao-p72-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "外无期功强近之亲，内无应门五尺之僮，茕茕孑立，形影相吊。",
+      "target": {
+        "text": "功",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a017-o2",
+          "text": "穿一年孝服的亲族",
+          "explanation": "“穿一年孝服的亲族”与本句语境不符。穿大功服（九个月）、小功服（五个月）的亲族。"
+        },
+        {
+          "id": "chenqing-biao-a017-o3",
+          "text": "有功名的亲族",
+          "explanation": "“有功名的亲族”与本句语境不符。穿大功服（九个月）、小功服（五个月）的亲族。"
+        },
+        {
+          "id": "chenqing-biao-a017-o4",
+          "text": "服丧三年的亲族",
+          "explanation": "“服丧三年的亲族”与本句语境不符。穿大功服（九个月）、小功服（五个月）的亲族。"
+        },
+        {
+          "id": "chenqing-biao-a017-o1",
+          "text": "穿九个月或五个月孝服的亲族",
+          "explanation": "穿大功服（九个月）、小功服（五个月）的亲族。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a017-o1",
+      "explanation": "穿大功服（九个月）、小功服（五个月）的亲族。",
+      "definition": "穿大功服（九个月）、小功服（五个月）的亲族。",
+      "sourceNoteTerm": "外无期功强近之亲",
+      "sourceNoteDefinition": "在外没有什么近亲。外，指自己一房之外的亲族。古代以亲属关系的远近确定丧服和服丧的时间。期，穿一年孝服的亲族。功，穿大功服（九个月）、小功服（五个月）的亲族。这都指关系比较近的亲属。强近，勉强算是亲近的。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "n",
+      "sourceHash": "8e87d3a4af3899036f1767abae91f15a1807bc28bd943e3c2986ac62529d64bc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q018",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a018",
+      "noteId": "chenqing-biao-p72-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "外无期功强近之亲，内无应门五尺之僮，茕茕孑立，形影相吊。",
+      "target": {
+        "text": "强近",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a018-o3",
+          "text": "亲密无间的",
+          "explanation": "“亲密无间的”与本句语境不符。勉强算是亲近的。"
+        },
+        {
+          "id": "chenqing-biao-a018-o4",
+          "text": "强行接近的",
+          "explanation": "“强行接近的”与本句语境不符。勉强算是亲近的。"
+        },
+        {
+          "id": "chenqing-biao-a018-o1",
+          "text": "勉强算是亲近的",
+          "explanation": "勉强算是亲近的。"
+        },
+        {
+          "id": "chenqing-biao-a018-o2",
+          "text": "身体强壮的近邻",
+          "explanation": "“身体强壮的近邻”与本句语境不符。勉强算是亲近的。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a018-o1",
+      "explanation": "勉强算是亲近的。",
+      "definition": "勉强算是亲近的。",
+      "sourceNoteTerm": "外无期功强近之亲",
+      "sourceNoteDefinition": "在外没有什么近亲。外，指自己一房之外的亲族。古代以亲属关系的远近确定丧服和服丧的时间。期，穿一年孝服的亲族。功，穿大功服（九个月）、小功服（五个月）的亲族。这都指关系比较近的亲属。强近，勉强算是亲近的。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "n",
+      "sourceHash": "b546723596e12081b2bb0ae5a3a358653eb672c7c8e2fb5e63bda892ee16eb30",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q019",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a019",
+      "noteId": "chenqing-biao-p72-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "外无期功强近之亲，内无应门五尺之僮，茕茕孑立，形影相吊。",
+      "target": {
+        "text": "应门",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a019-o4",
+          "text": "回应征召",
+          "explanation": "“回应征召”与本句语境不符。指守候和应接叩门。"
+        },
+        {
+          "id": "chenqing-biao-a019-o1",
+          "text": "守候和应接叩门",
+          "explanation": "指守候和应接叩门。"
+        },
+        {
+          "id": "chenqing-biao-a019-o2",
+          "text": "出门迎宾",
+          "explanation": "“出门迎宾”与本句语境不符。指守候和应接叩门。"
+        },
+        {
+          "id": "chenqing-biao-a019-o3",
+          "text": "答应亲事",
+          "explanation": "“答应亲事”与本句语境不符。指守候和应接叩门。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a019-o1",
+      "explanation": "指守候和应接叩门。",
+      "definition": "指守候和应接叩门。",
+      "sourceNoteTerm": "应门",
+      "sourceNoteDefinition": "指守候和应接叩门。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "o",
+      "sourceHash": "bb2d246c2e03fd12282feab82192caa22c40498bcba2374c38789c51bc11742d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q020",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a020",
+      "noteId": "chenqing-biao-p72-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "外无期功强近之亲，内无应门五尺之僮，茕茕孑立，形影相吊。",
+      "target": {
+        "text": "五尺之僮",
+        "start": 13,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a020-o1",
+          "text": "儿童",
+          "explanation": "指儿童、小孩子。"
+        },
+        {
+          "id": "chenqing-biao-a020-o2",
+          "text": "成年仆人",
+          "explanation": "“成年仆人”与本句语境不符。指儿童、小孩子。"
+        },
+        {
+          "id": "chenqing-biao-a020-o3",
+          "text": "五个家僮",
+          "explanation": "“五个家僮”与本句语境不符。指儿童、小孩子。"
+        },
+        {
+          "id": "chenqing-biao-a020-o4",
+          "text": "高大的侍卫",
+          "explanation": "“高大的侍卫”与本句语境不符。指儿童、小孩子。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a020-o1",
+      "explanation": "指儿童、小孩子。",
+      "definition": "指儿童、小孩子。",
+      "sourceNoteTerm": "五尺之僮",
+      "sourceNoteDefinition": "指儿童、小孩子。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "p",
+      "sourceHash": "c60cfc71cf10b64e179ca49a479575a2acc04d2aea49dd45c5dfcb03099de455",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q021",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a021",
+      "noteId": "chenqing-biao-p72-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "外无期功强近之亲，内无应门五尺之僮，茕茕孑立，形影相吊。",
+      "target": {
+        "text": "茕茕",
+        "start": 18,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a021-o2",
+          "text": "忧虑不安",
+          "explanation": "“忧虑不安”与本句语境不符。孤单的样子。"
+        },
+        {
+          "id": "chenqing-biao-a021-o3",
+          "text": "身体瘦弱",
+          "explanation": "“身体瘦弱”与本句语境不符。孤单的样子。"
+        },
+        {
+          "id": "chenqing-biao-a021-o4",
+          "text": "光线暗淡",
+          "explanation": "“光线暗淡”与本句语境不符。孤单的样子。"
+        },
+        {
+          "id": "chenqing-biao-a021-o1",
+          "text": "孤单的样子",
+          "explanation": "孤单的样子。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a021-o1",
+      "explanation": "孤单的样子。",
+      "definition": "孤单的样子。",
+      "sourceNoteTerm": "茕茕孑立",
+      "sourceNoteDefinition": "孤单无依靠地独自生活。茕茕，孤单的样子。孑，孤单。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "q",
+      "sourceHash": "ddc1505d4ad776133e1e10652ffee3ffe5bc741659397a82943277db90a885cc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q022",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a022",
+      "noteId": "chenqing-biao-p72-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "外无期功强近之亲，内无应门五尺之僮，茕茕孑立，形影相吊。",
+      "target": {
+        "text": "孑",
+        "start": 20,
+        "end": 21
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a022-o3",
+          "text": "悲苦",
+          "explanation": "“悲苦”与本句语境不符。孤单。"
+        },
+        {
+          "id": "chenqing-biao-a022-o4",
+          "text": "微弱",
+          "explanation": "“微弱”与本句语境不符。孤单。"
+        },
+        {
+          "id": "chenqing-biao-a022-o1",
+          "text": "孤单",
+          "explanation": "孤单。"
+        },
+        {
+          "id": "chenqing-biao-a022-o2",
+          "text": "细小",
+          "explanation": "“细小”与本句语境不符。孤单。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a022-o1",
+      "explanation": "孤单。",
+      "definition": "孤单。",
+      "sourceNoteTerm": "茕茕孑立",
+      "sourceNoteDefinition": "孤单无依靠地独自生活。茕茕，孤单的样子。孑，孤单。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "q",
+      "sourceHash": "b11dfd82800a6f9b19dd7c5d382f0812f7627fe179846cde8fa956986dec6cb6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q023",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a023",
+      "noteId": "chenqing-biao-p72-r",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "外无期功强近之亲，内无应门五尺之僮，茕茕孑立，形影相吊。",
+      "target": {
+        "text": "吊",
+        "start": 26,
+        "end": 27
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a023-o4",
+          "text": "慰问死者",
+          "explanation": "“慰问死者”与本句语境不符。安慰。"
+        },
+        {
+          "id": "chenqing-biao-a023-o1",
+          "text": "安慰",
+          "explanation": "安慰。"
+        },
+        {
+          "id": "chenqing-biao-a023-o2",
+          "text": "悼念",
+          "explanation": "“悼念”与本句语境不符。安慰。"
+        },
+        {
+          "id": "chenqing-biao-a023-o3",
+          "text": "悬挂",
+          "explanation": "“悬挂”与本句语境不符。安慰。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a023-o1",
+      "explanation": "安慰。",
+      "definition": "安慰。",
+      "sourceNoteTerm": "形影相吊",
+      "sourceNoteDefinition": "身体和影子互相安慰。吊，安慰。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "r",
+      "sourceHash": "6c880d511cbe518bd334b0e30b3be61f041f303d4ba9d3ee426255e821527565",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q024",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a024",
+      "noteId": "chenqing-biao-p72-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "而刘夙婴疾病，常在床蓐，臣侍汤药，未曾废离。",
+      "target": {
+        "text": "婴",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a024-o1",
+          "text": "缠绕",
+          "explanation": "缠绕。"
+        },
+        {
+          "id": "chenqing-biao-a024-o2",
+          "text": "幼儿",
+          "explanation": "“幼儿”与本句语境不符。缠绕。"
+        },
+        {
+          "id": "chenqing-biao-a024-o3",
+          "text": "照料",
+          "explanation": "“照料”与本句语境不符。缠绕。"
+        },
+        {
+          "id": "chenqing-biao-a024-o4",
+          "text": "遭遇",
+          "explanation": "“遭遇”与本句语境不符。缠绕。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a024-o1",
+      "explanation": "缠绕。",
+      "definition": "缠绕。",
+      "sourceNoteTerm": "夙婴疾病",
+      "sourceNoteDefinition": "早已疾病缠身。婴，缠绕。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "s",
+      "sourceHash": "001287d07cc35f8715e3d2da83a8b894a39562d84314167396271fb7b09495a3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q025",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a025",
+      "noteId": "chenqing-biao-p72-t",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "而刘夙婴疾病，常在床蓐，臣侍汤药，未曾废离。",
+      "target": {
+        "text": "蓐",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a025-o2",
+          "text": "被子",
+          "explanation": "“被子”与本句语境不符。草垫子。"
+        },
+        {
+          "id": "chenqing-biao-a025-o3",
+          "text": "床架",
+          "explanation": "“床架”与本句语境不符。草垫子。"
+        },
+        {
+          "id": "chenqing-biao-a025-o4",
+          "text": "药枕",
+          "explanation": "“药枕”与本句语境不符。草垫子。"
+        },
+        {
+          "id": "chenqing-biao-a025-o1",
+          "text": "草垫子",
+          "explanation": "草垫子。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a025-o1",
+      "explanation": "草垫子。",
+      "definition": "草垫子。",
+      "sourceNoteTerm": "蓐",
+      "sourceNoteDefinition": "草垫子。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "t",
+      "sourceHash": "39702ba536292912117274be02b13b46487ad36ae74b95d8464b2d029286d511",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q026",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a026",
+      "noteId": "chenqing-biao-p72-u",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "而刘夙婴疾病，常在床蓐，臣侍汤药，未曾废离。",
+      "target": {
+        "text": "废离",
+        "start": 19,
+        "end": 21
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a026-o3",
+          "text": "因病辞去官职",
+          "explanation": "“因病辞去官职”与本句语境不符。停止侍奉而离开（祖母）。"
+        },
+        {
+          "id": "chenqing-biao-a026-o4",
+          "text": "停止往来",
+          "explanation": "“停止往来”与本句语境不符。停止侍奉而离开（祖母）。"
+        },
+        {
+          "id": "chenqing-biao-a026-o1",
+          "text": "停止侍奉而离开祖母",
+          "explanation": "停止侍奉而离开（祖母）。"
+        },
+        {
+          "id": "chenqing-biao-a026-o2",
+          "text": "废弃原来的住所",
+          "explanation": "“废弃原来的住所”与本句语境不符。停止侍奉而离开（祖母）。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a026-o1",
+      "explanation": "停止侍奉而离开（祖母）。",
+      "definition": "停止侍奉而离开（祖母）。",
+      "sourceNoteTerm": "废离",
+      "sourceNoteDefinition": "停止侍奉而离开（祖母）。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "u",
+      "sourceHash": "ea78c8c3eb23fd8382fa7355982476924277ab89df294d79718992333718c978",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q027",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a027",
+      "noteId": "chenqing-biao-p72-v",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "逮奉圣朝，沐浴清化。",
+      "target": {
+        "text": "逮",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a027-o4",
+          "text": "等候",
+          "explanation": "“等候”与本句语境不符。及、至。"
+        },
+        {
+          "id": "chenqing-biao-a027-o1",
+          "text": "及、至",
+          "explanation": "及、至。"
+        },
+        {
+          "id": "chenqing-biao-a027-o2",
+          "text": "捕捉",
+          "explanation": "“捕捉”与本句语境不符。及、至。"
+        },
+        {
+          "id": "chenqing-biao-a027-o3",
+          "text": "赶上追兵",
+          "explanation": "“赶上追兵”与本句语境不符。及、至。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a027-o1",
+      "explanation": "及、至。",
+      "definition": "及、至。",
+      "sourceNoteTerm": "逮奉圣朝",
+      "sourceNoteDefinition": "意思是到了晋朝建立。逮，及、至。奉，承奉。圣朝，指晋朝。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "v",
+      "sourceHash": "92bb44915f330c10cad3d296e442cc26833307e820e0eac3b01531e5954da150",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q028",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a028",
+      "noteId": "chenqing-biao-p72-v",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "逮奉圣朝，沐浴清化。",
+      "target": {
+        "text": "奉",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a028-o1",
+          "text": "承奉",
+          "explanation": "承奉。"
+        },
+        {
+          "id": "chenqing-biao-a028-o2",
+          "text": "侍奉长辈",
+          "explanation": "“侍奉长辈”与本句语境不符。承奉。"
+        },
+        {
+          "id": "chenqing-biao-a028-o3",
+          "text": "赠送",
+          "explanation": "“赠送”与本句语境不符。承奉。"
+        },
+        {
+          "id": "chenqing-biao-a028-o4",
+          "text": "俸禄",
+          "explanation": "“俸禄”与本句语境不符。承奉。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a028-o1",
+      "explanation": "承奉。",
+      "definition": "承奉。",
+      "sourceNoteTerm": "逮奉圣朝",
+      "sourceNoteDefinition": "意思是到了晋朝建立。逮，及、至。奉，承奉。圣朝，指晋朝。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "v",
+      "sourceHash": "bba80d966c132f3d72c1ed5aa4f026152d23eea9488fbfababc32ba6770ee7b4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q029",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a029",
+      "noteId": "chenqing-biao-p72-v",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "逮奉圣朝，沐浴清化。",
+      "target": {
+        "text": "圣朝",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a029-o2",
+          "text": "蜀汉",
+          "explanation": "“蜀汉”与本句语境不符。指晋朝。"
+        },
+        {
+          "id": "chenqing-biao-a029-o3",
+          "text": "曹魏",
+          "explanation": "“曹魏”与本句语境不符。指晋朝。"
+        },
+        {
+          "id": "chenqing-biao-a029-o4",
+          "text": "东吴",
+          "explanation": "“东吴”与本句语境不符。指晋朝。"
+        },
+        {
+          "id": "chenqing-biao-a029-o1",
+          "text": "晋朝",
+          "explanation": "指晋朝。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a029-o1",
+      "explanation": "指晋朝。",
+      "definition": "指晋朝。",
+      "sourceNoteTerm": "逮奉圣朝",
+      "sourceNoteDefinition": "意思是到了晋朝建立。逮，及、至。奉，承奉。圣朝，指晋朝。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "v",
+      "sourceHash": "d284f8a5819b995fa75fbe182005e77b44c15de05a11c7c0ac803df3b978513f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q030",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a030",
+      "noteId": "chenqing-biao-p72-w",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "逮奉圣朝，沐浴清化。",
+      "target": {
+        "text": "沐浴",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a030-o3",
+          "text": "整洁衣冠",
+          "explanation": "“整洁衣冠”与本句语境不符。这里指承受恩泽。"
+        },
+        {
+          "id": "chenqing-biao-a030-o4",
+          "text": "接受洗礼",
+          "explanation": "“接受洗礼”与本句语境不符。这里指承受恩泽。"
+        },
+        {
+          "id": "chenqing-biao-a030-o1",
+          "text": "承受恩泽",
+          "explanation": "这里指承受恩泽。"
+        },
+        {
+          "id": "chenqing-biao-a030-o2",
+          "text": "洗浴身体",
+          "explanation": "“洗浴身体”与本句语境不符。这里指承受恩泽。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a030-o1",
+      "explanation": "这里指承受恩泽。",
+      "definition": "这里指承受恩泽。",
+      "sourceNoteTerm": "沐浴清化",
+      "sourceNoteDefinition": "（自己）受到晋朝清明教化的润泽。沐浴，这里指承受恩泽。清化，清明的教化。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "w",
+      "sourceHash": "446e1aa7972d8f6bd982c9643afdace6352892cb43160768825e38afeb2d8430",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q031",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a031",
+      "noteId": "chenqing-biao-p72-w",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "逮奉圣朝，沐浴清化。",
+      "target": {
+        "text": "清化",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a031-o4",
+          "text": "清除积弊",
+          "explanation": "“清除积弊”与本句语境不符。清明的教化。"
+        },
+        {
+          "id": "chenqing-biao-a031-o1",
+          "text": "清明的教化",
+          "explanation": "清明的教化。"
+        },
+        {
+          "id": "chenqing-biao-a031-o2",
+          "text": "清廉的风气",
+          "explanation": "“清廉的风气”与本句语境不符。清明的教化。"
+        },
+        {
+          "id": "chenqing-biao-a031-o3",
+          "text": "政治改革",
+          "explanation": "“政治改革”与本句语境不符。清明的教化。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a031-o1",
+      "explanation": "清明的教化。",
+      "definition": "清明的教化。",
+      "sourceNoteTerm": "沐浴清化",
+      "sourceNoteDefinition": "（自己）受到晋朝清明教化的润泽。沐浴，这里指承受恩泽。清化，清明的教化。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "w",
+      "sourceHash": "a0e14216f9beed9fbdb83d74d864bae9e0d8f3a13d1049435b9c959c1d7d16e7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q032",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a032",
+      "noteId": "chenqing-biao-p72-y",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "前太守臣逵察臣孝廉，后刺史臣荣举臣秀才。",
+      "target": {
+        "text": "察",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a032-o1",
+          "text": "经考察后予以推举",
+          "explanation": "经考察后予以推举。"
+        },
+        {
+          "id": "chenqing-biao-a032-o2",
+          "text": "仔细观察",
+          "explanation": "“仔细观察”与本句语境不符。经考察后予以推举。"
+        },
+        {
+          "id": "chenqing-biao-a032-o3",
+          "text": "审查罪过",
+          "explanation": "“审查罪过”与本句语境不符。经考察后予以推举。"
+        },
+        {
+          "id": "chenqing-biao-a032-o4",
+          "text": "暗中访察",
+          "explanation": "“暗中访察”与本句语境不符。经考察后予以推举。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a032-o1",
+      "explanation": "经考察后予以推举。",
+      "definition": "经考察后予以推举。",
+      "sourceNoteTerm": "察",
+      "sourceNoteDefinition": "经考察后予以推举。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "y",
+      "sourceHash": "6ce45e2c778347cd406bbe329ecf06690d21d6fe134848ebce390ee801f849fc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q033",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a033",
+      "noteId": "chenqing-biao-p72-@9",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "臣以供养无主，辞不赴命。",
+      "target": {
+        "text": "主",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a033-o2",
+          "text": "君主",
+          "explanation": "“君主”与本句语境不符。主事的人。"
+        },
+        {
+          "id": "chenqing-biao-a033-o3",
+          "text": "主人家",
+          "explanation": "“主人家”与本句语境不符。主事的人。"
+        },
+        {
+          "id": "chenqing-biao-a033-o4",
+          "text": "主要的",
+          "explanation": "“主要的”与本句语境不符。主事的人。"
+        },
+        {
+          "id": "chenqing-biao-a033-o1",
+          "text": "主事的人",
+          "explanation": "主事的人。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a033-o1",
+      "explanation": "主事的人。",
+      "definition": "主事的人。",
+      "sourceNoteTerm": "供养无主",
+      "sourceNoteDefinition": "供养祖母之事没有人来做。主，主事的人。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "@9",
+      "sourceHash": "e9f2a9b6ab1c949317015b44b32c20e4959719ea30e00f4ab854cf4486bef477",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q034",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a034",
+      "noteId": "chenqing-biao-p72-#0",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "臣以供养无主，辞不赴命。",
+      "target": {
+        "text": "辞不赴命",
+        "start": 7,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a034-o3",
+          "text": "拒绝传达命令",
+          "explanation": "“拒绝传达命令”与本句语境不符。辞谢而未接受任命。"
+        },
+        {
+          "id": "chenqing-biao-a034-o4",
+          "text": "辞去已经担任的官职",
+          "explanation": "“辞去已经担任的官职”与本句语境不符。辞谢而未接受任命。"
+        },
+        {
+          "id": "chenqing-biao-a034-o1",
+          "text": "辞谢而未接受任命",
+          "explanation": "辞谢而未接受任命。"
+        },
+        {
+          "id": "chenqing-biao-a034-o2",
+          "text": "辞别家人前去赴任",
+          "explanation": "“辞别家人前去赴任”与本句语境不符。辞谢而未接受任命。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a034-o1",
+      "explanation": "辞谢而未接受任命。",
+      "definition": "辞谢而未接受任命。",
+      "sourceNoteTerm": "辞不赴命",
+      "sourceNoteDefinition": "辞谢而未接受任命。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "#0",
+      "sourceHash": "b4dfdcb4cfb57ad71cc58f3a5514127ed184158f2f978614289172ac53d957b6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q035",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a035",
+      "noteId": "chenqing-biao-p73-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "诏书特下，拜臣郎中，寻蒙国恩，除臣洗马。",
+      "target": {
+        "text": "拜",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a035-o4",
+          "text": "道谢",
+          "explanation": "“道谢”与本句语境不符。授官。"
+        },
+        {
+          "id": "chenqing-biao-a035-o1",
+          "text": "授官",
+          "explanation": "授官。"
+        },
+        {
+          "id": "chenqing-biao-a035-o2",
+          "text": "行礼",
+          "explanation": "“行礼”与本句语境不符。授官。"
+        },
+        {
+          "id": "chenqing-biao-a035-o3",
+          "text": "拜访",
+          "explanation": "“拜访”与本句语境不符。授官。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a035-o1",
+      "explanation": "授官。",
+      "definition": "授官。",
+      "sourceNoteTerm": "拜臣郎中",
+      "sourceNoteDefinition": "任命我为郎中。拜，授官。郎中，尚书省的属官。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "a",
+      "sourceHash": "1bdb2f1f3b27a850a66ed6e7e61c6482a6f1ee80950856cb9c9aa62db2a5d6ce",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q036",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a036",
+      "noteId": "chenqing-biao-p73-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "诏书特下，拜臣郎中，寻蒙国恩，除臣洗马。",
+      "target": {
+        "text": "除",
+        "start": 15,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a036-o1",
+          "text": "授官",
+          "explanation": "授官。"
+        },
+        {
+          "id": "chenqing-biao-a036-o2",
+          "text": "免官",
+          "explanation": "“免官”与本句语境不符。授官。"
+        },
+        {
+          "id": "chenqing-biao-a036-o3",
+          "text": "清除",
+          "explanation": "“清除”与本句语境不符。授官。"
+        },
+        {
+          "id": "chenqing-biao-a036-o4",
+          "text": "台阶",
+          "explanation": "“台阶”与本句语境不符。授官。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a036-o1",
+      "explanation": "授官。",
+      "definition": "授官。",
+      "sourceNoteTerm": "除",
+      "sourceNoteDefinition": "授官。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "b",
+      "sourceHash": "16968e967186fb2a478a94bac15f094b844f769ae7c3377b56144d51def40ff2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q037",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a037",
+      "noteId": "chenqing-biao-p73-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "诏书特下，拜臣郎中，寻蒙国恩，除臣洗马。",
+      "target": {
+        "text": "洗马",
+        "start": 17,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a037-o2",
+          "text": "驿站管理马匹的吏员",
+          "explanation": "“驿站管理马匹的吏员”与本句语境不符。“除臣洗马”说李密被任命为太子洗马，是一种官职。"
+        },
+        {
+          "id": "chenqing-biao-a037-o3",
+          "text": "负责修路的地方官",
+          "explanation": "“负责修路的地方官”与本句语境不符。“除臣洗马”说李密被任命为太子洗马，是一种官职。"
+        },
+        {
+          "id": "chenqing-biao-a037-o4",
+          "text": "统领骑兵的武将",
+          "explanation": "“统领骑兵的武将”与本句语境不符。“除臣洗马”说李密被任命为太子洗马，是一种官职。"
+        },
+        {
+          "id": "chenqing-biao-a037-o1",
+          "text": "太子的侍从官",
+          "explanation": "“除臣洗马”说李密被任命为太子洗马，是一种官职。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a037-o1",
+      "explanation": "“除臣洗马”说李密被任命为太子洗马，是一种官职。",
+      "definition": "即太子洗马，太子的侍从官。",
+      "sourceNoteTerm": "洗马",
+      "sourceNoteDefinition": "即太子洗马，太子的侍从官。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "c",
+      "sourceHash": "e5518f481f7b31cbca522b26caf11e96c3e2f89e05c2339f020c6c738c92ecd2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q038",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a038",
+      "noteId": "chenqing-biao-p73-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "猥以微贱，当侍东宫，非臣陨首所能上报。",
+      "target": {
+        "text": "猥",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a038-o3",
+          "text": "鄙陋",
+          "explanation": "“鄙陋”与本句语境不符。谦辞，辱。"
+        },
+        {
+          "id": "chenqing-biao-a038-o4",
+          "text": "随意",
+          "explanation": "“随意”与本句语境不符。谦辞，辱。"
+        },
+        {
+          "id": "chenqing-biao-a038-o1",
+          "text": "谦辞，辱",
+          "explanation": "谦辞，辱。"
+        },
+        {
+          "id": "chenqing-biao-a038-o2",
+          "text": "众多",
+          "explanation": "“众多”与本句语境不符。谦辞，辱。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a038-o1",
+      "explanation": "谦辞，辱。",
+      "definition": "谦辞，辱。",
+      "sourceNoteTerm": "猥",
+      "sourceNoteDefinition": "谦辞，辱。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "d",
+      "sourceHash": "87527bb4e95071e31b61bea51a14b96990d8b55dcdfd8912a5f69ba98b0532c8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q039",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a039",
+      "noteId": "chenqing-biao-p73-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "猥以微贱，当侍东宫，非臣陨首所能上报。",
+      "target": {
+        "text": "东宫",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a039-o4",
+          "text": "太后",
+          "explanation": "“太后”与本句语境不符。指太子，太子居东宫。"
+        },
+        {
+          "id": "chenqing-biao-a039-o1",
+          "text": "太子",
+          "explanation": "指太子，太子居东宫。"
+        },
+        {
+          "id": "chenqing-biao-a039-o2",
+          "text": "皇帝",
+          "explanation": "“皇帝”与本句语境不符。指太子，太子居东宫。"
+        },
+        {
+          "id": "chenqing-biao-a039-o3",
+          "text": "皇后",
+          "explanation": "“皇后”与本句语境不符。指太子，太子居东宫。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a039-o1",
+      "explanation": "指太子，太子居东宫。",
+      "definition": "指太子，太子居东宫。",
+      "sourceNoteTerm": "当侍东宫",
+      "sourceNoteDefinition": "承担侍奉太子的职务。东宫，指太子，太子居东宫。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "e",
+      "sourceHash": "a549904eb492c31460b6e15d577af0418a860accbe4920dbae819a8abafc531d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q040",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a040",
+      "noteId": "chenqing-biao-p73-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "猥以微贱，当侍东宫，非臣陨首所能上报。",
+      "target": {
+        "text": "陨首",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a040-o1",
+          "text": "不惜性命",
+          "explanation": "头落地，指不惜性命。"
+        },
+        {
+          "id": "chenqing-biao-a040-o2",
+          "text": "低头认罪",
+          "explanation": "“低头认罪”与本句语境不符。头落地，指不惜性命。"
+        },
+        {
+          "id": "chenqing-biao-a040-o3",
+          "text": "贬官返乡",
+          "explanation": "“贬官返乡”与本句语境不符。头落地，指不惜性命。"
+        },
+        {
+          "id": "chenqing-biao-a040-o4",
+          "text": "羞愧难当",
+          "explanation": "“羞愧难当”与本句语境不符。头落地，指不惜性命。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a040-o1",
+      "explanation": "头落地，指不惜性命。",
+      "definition": "头落地，指不惜性命。",
+      "sourceNoteTerm": "非臣陨首所能上报",
+      "sourceNoteDefinition": "（皇帝的恩遇）不是我用生命所能报答的。陨首，头落地，指不惜性命。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "f",
+      "sourceHash": "80ae314ba72269bc4fe457c77d067fe1fafb75ed40d0d3d7ffa14bed567d245a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q041",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a041",
+      "noteId": "chenqing-biao-p73-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "臣具以表闻，辞不就职。",
+      "target": {
+        "text": "闻",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a041-o2",
+          "text": "听说",
+          "explanation": "“听说”与本句语境不符。使上闻、报告。"
+        },
+        {
+          "id": "chenqing-biao-a041-o3",
+          "text": "名声",
+          "explanation": "“名声”与本句语境不符。使上闻、报告。"
+        },
+        {
+          "id": "chenqing-biao-a041-o4",
+          "text": "使人听见",
+          "explanation": "“使人听见”与本句语境不符。使上闻、报告。"
+        },
+        {
+          "id": "chenqing-biao-a041-o1",
+          "text": "使上闻、报告",
+          "explanation": "使上闻、报告。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a041-o1",
+      "explanation": "使上闻、报告。",
+      "definition": "使上闻、报告。",
+      "sourceNoteTerm": "具以表闻",
+      "sourceNoteDefinition": "（把自己的苦衷）在奏表中一一呈报。闻，使上闻、报告。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "g",
+      "sourceHash": "5b84f2c0d85de4deface849074821746f5fd12c071457e47c599616ed403b046",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q042",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a042",
+      "noteId": "chenqing-biao-p73-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "诏书切峻，责臣逋慢；郡县逼迫，催臣上道；州司临门，急于星火。",
+      "target": {
+        "text": "切峻",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a042-o3",
+          "text": "急速简短",
+          "explanation": "“急速简短”与本句语境不符。急切严厉。"
+        },
+        {
+          "id": "chenqing-biao-a042-o4",
+          "text": "险峻陡峭",
+          "explanation": "“险峻陡峭”与本句语境不符。急切严厉。"
+        },
+        {
+          "id": "chenqing-biao-a042-o1",
+          "text": "急切严厉",
+          "explanation": "急切严厉。"
+        },
+        {
+          "id": "chenqing-biao-a042-o2",
+          "text": "恳切诚挚",
+          "explanation": "“恳切诚挚”与本句语境不符。急切严厉。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a042-o1",
+      "explanation": "急切严厉。",
+      "definition": "急切严厉。",
+      "sourceNoteTerm": "切峻",
+      "sourceNoteDefinition": "急切严厉。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "h",
+      "sourceHash": "7948557931fb5c0c8ccd04cd2e0cc5216cd82bf42a14cd41c78bf3d9af96bfe7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q043",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a043",
+      "noteId": "chenqing-biao-p73-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "诏书切峻，责臣逋慢；郡县逼迫，催臣上道；州司临门，急于星火。",
+      "target": {
+        "text": "逋",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a043-o4",
+          "text": "违背",
+          "explanation": "“违背”与本句语境不符。逃避。"
+        },
+        {
+          "id": "chenqing-biao-a043-o1",
+          "text": "逃避",
+          "explanation": "逃避。"
+        },
+        {
+          "id": "chenqing-biao-a043-o2",
+          "text": "拖欠",
+          "explanation": "“拖欠”与本句语境不符。逃避。"
+        },
+        {
+          "id": "chenqing-biao-a043-o3",
+          "text": "怠慢",
+          "explanation": "“怠慢”与本句语境不符。逃避。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a043-o1",
+      "explanation": "逃避。",
+      "definition": "逃避。",
+      "sourceNoteTerm": "逋慢",
+      "sourceNoteDefinition": "有意拖延，怠慢上命。逋，逃避。慢，怠慢、轻慢。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "i",
+      "sourceHash": "570ffdab2003c263fd2e168924a3cd0d8a3f3b286b39df36b75223079e73c712",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q044",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a044",
+      "noteId": "chenqing-biao-p73-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "诏书切峻，责臣逋慢；郡县逼迫，催臣上道；州司临门，急于星火。",
+      "target": {
+        "text": "慢",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a044-o1",
+          "text": "怠慢、轻慢",
+          "explanation": "怠慢、轻慢。"
+        },
+        {
+          "id": "chenqing-biao-a044-o2",
+          "text": "缓慢",
+          "explanation": "“缓慢”与本句语境不符。怠慢、轻慢。"
+        },
+        {
+          "id": "chenqing-biao-a044-o3",
+          "text": "迟到",
+          "explanation": "“迟到”与本句语境不符。怠慢、轻慢。"
+        },
+        {
+          "id": "chenqing-biao-a044-o4",
+          "text": "宽松",
+          "explanation": "“宽松”与本句语境不符。怠慢、轻慢。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a044-o1",
+      "explanation": "怠慢、轻慢。",
+      "definition": "怠慢、轻慢。",
+      "sourceNoteTerm": "逋慢",
+      "sourceNoteDefinition": "有意拖延，怠慢上命。逋，逃避。慢，怠慢、轻慢。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "i",
+      "sourceHash": "dc759ea6cd049e22cc4520b3f93eb85138cc6bc38348ae2d00bf8fd86c583943",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q045",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a045",
+      "noteId": "chenqing-biao-p73-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "诏书切峻，责臣逋慢；郡县逼迫，催臣上道；州司临门，急于星火。",
+      "target": {
+        "text": "星火",
+        "start": 27,
+        "end": 29
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a045-o2",
+          "text": "一点火光",
+          "explanation": "“一点火光”与本句语境不符。流星。"
+        },
+        {
+          "id": "chenqing-biao-a045-o3",
+          "text": "天上的星辰",
+          "explanation": "“天上的星辰”与本句语境不符。流星。"
+        },
+        {
+          "id": "chenqing-biao-a045-o4",
+          "text": "烽火",
+          "explanation": "“烽火”与本句语境不符。流星。"
+        },
+        {
+          "id": "chenqing-biao-a045-o1",
+          "text": "流星",
+          "explanation": "流星。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a045-o1",
+      "explanation": "流星。",
+      "definition": "流星。",
+      "sourceNoteTerm": "星火",
+      "sourceNoteDefinition": "流星。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "l",
+      "sourceHash": "4a7a5e63574ea14024adeb51109578ac3f93f619791ae23e2db8dd8ec2654f8f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q046",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a046",
+      "noteId": "chenqing-biao-p73-m",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "臣欲奉诏奔驰，则刘病日笃；欲苟顺私情，则告诉不许：臣之进退，实为狼狈。",
+      "target": {
+        "text": "笃",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a046-o3",
+          "text": "坚定",
+          "explanation": "“坚定”与本句语境不符。病重。"
+        },
+        {
+          "id": "chenqing-biao-a046-o4",
+          "text": "深切",
+          "explanation": "“深切”与本句语境不符。病重。"
+        },
+        {
+          "id": "chenqing-biao-a046-o1",
+          "text": "病重",
+          "explanation": "病重。"
+        },
+        {
+          "id": "chenqing-biao-a046-o2",
+          "text": "忠厚",
+          "explanation": "“忠厚”与本句语境不符。病重。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a046-o1",
+      "explanation": "病重。",
+      "definition": "病重。",
+      "sourceNoteTerm": "日笃",
+      "sourceNoteDefinition": "一天比一天沉重。笃，病重。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "m",
+      "sourceHash": "32a972fe423fbaaead08862b528eb8b6dda1cb357e8c45724cd42c65250bbb2f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q047",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a047",
+      "noteId": "chenqing-biao-p73-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "臣欲奉诏奔驰，则刘病日笃；欲苟顺私情，则告诉不许：臣之进退，实为狼狈。",
+      "target": {
+        "text": "告诉",
+        "start": 20,
+        "end": 22
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a047-o4",
+          "text": "提起诉讼",
+          "explanation": "“提起诉讼”与本句语境不符。申诉（苦衷）。"
+        },
+        {
+          "id": "chenqing-biao-a047-o1",
+          "text": "申诉（苦衷）",
+          "explanation": "申诉（苦衷）。"
+        },
+        {
+          "id": "chenqing-biao-a047-o2",
+          "text": "告知他人",
+          "explanation": "“告知他人”与本句语境不符。申诉（苦衷）。"
+        },
+        {
+          "id": "chenqing-biao-a047-o3",
+          "text": "传达命令",
+          "explanation": "“传达命令”与本句语境不符。申诉（苦衷）。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a047-o1",
+      "explanation": "申诉（苦衷）。",
+      "definition": "申诉（苦衷）。",
+      "sourceNoteTerm": "告诉不许",
+      "sourceNoteDefinition": "向上申诉不被许可。告诉，申诉（苦衷）。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "n",
+      "sourceHash": "8e229a2dd7844c8b75fdca39369b176b10888d8e40f977c4939686a7e4cfff8b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q048",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a048",
+      "noteId": "chenqing-biao-p73-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "臣欲奉诏奔驰，则刘病日笃；欲苟顺私情，则告诉不许：臣之进退，实为狼狈。",
+      "target": {
+        "text": "狼狈",
+        "start": 32,
+        "end": 34
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a048-o1",
+          "text": "进退两难",
+          "explanation": "形容进退两难的窘状。"
+        },
+        {
+          "id": "chenqing-biao-a048-o2",
+          "text": "奔走忙碌",
+          "explanation": "“奔走忙碌”与本句语境不符。形容进退两难的窘状。"
+        },
+        {
+          "id": "chenqing-biao-a048-o3",
+          "text": "旅途疲顿",
+          "explanation": "“旅途疲顿”与本句语境不符。形容进退两难的窘状。"
+        },
+        {
+          "id": "chenqing-biao-a048-o4",
+          "text": "惊恐逃窜",
+          "explanation": "“惊恐逃窜”与本句语境不符。形容进退两难的窘状。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a048-o1",
+      "explanation": "形容进退两难的窘状。",
+      "definition": "形容进退两难的窘状。",
+      "sourceNoteTerm": "狼狈",
+      "sourceNoteDefinition": "形容进退两难的窘状。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "o",
+      "sourceHash": "6c75ae3d0a0537b7acdfaab32cb4d494d633e59c710d4d59b30c2473f194d9dd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q049",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a049",
+      "noteId": "chenqing-biao-p73-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "伏惟圣朝以孝治天下，凡在故老，犹蒙矜育，况臣孤苦，特为尤甚。",
+      "target": {
+        "text": "故老",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a049-o2",
+          "text": "故乡的老人",
+          "explanation": "“故乡的老人”与本句语境不符。元老，旧臣。"
+        },
+        {
+          "id": "chenqing-biao-a049-o3",
+          "text": "年老的亲戚",
+          "explanation": "“年老的亲戚”与本句语境不符。元老，旧臣。"
+        },
+        {
+          "id": "chenqing-biao-a049-o4",
+          "text": "已故的长者",
+          "explanation": "“已故的长者”与本句语境不符。元老，旧臣。"
+        },
+        {
+          "id": "chenqing-biao-a049-o1",
+          "text": "元老，旧臣",
+          "explanation": "元老，旧臣。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a049-o1",
+      "explanation": "元老，旧臣。",
+      "definition": "元老，旧臣。",
+      "sourceNoteTerm": "故老",
+      "sourceNoteDefinition": "元老，旧臣。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "p",
+      "sourceHash": "0ba3b26ceb37db28aaf4f808417db63f3398336889d0025dd61118687848704a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q050",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a050",
+      "noteId": "chenqing-biao-p73-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "伏惟圣朝以孝治天下，凡在故老，犹蒙矜育，况臣孤苦，特为尤甚。",
+      "target": {
+        "text": "矜",
+        "start": 17,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a050-o3",
+          "text": "夸耀",
+          "explanation": "“夸耀”与本句语境不符。怜悯。"
+        },
+        {
+          "id": "chenqing-biao-a050-o4",
+          "text": "庄重",
+          "explanation": "“庄重”与本句语境不符。怜悯。"
+        },
+        {
+          "id": "chenqing-biao-a050-o1",
+          "text": "怜悯",
+          "explanation": "怜悯。"
+        },
+        {
+          "id": "chenqing-biao-a050-o2",
+          "text": "看重",
+          "explanation": "“看重”与本句语境不符。怜悯。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a050-o1",
+      "explanation": "怜悯。",
+      "definition": "怜悯。",
+      "sourceNoteTerm": "矜育",
+      "sourceNoteDefinition": "怜惜养育。矜，怜悯。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "q",
+      "sourceHash": "d409873ce081b8b68a9b244b1efce7dda9aff2083e6d7146f6f4857d604200df",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q051",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a051",
+      "noteId": "chenqing-biao-p73-r",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "且臣少仕伪朝，历职郎署，本图宦达，不矜名节。",
+      "target": {
+        "text": "伪朝",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a051-o4",
+          "text": "西晋",
+          "explanation": "“西晋”与本句语境不符。非正统的朝廷或非法政府，指蜀汉。"
+        },
+        {
+          "id": "chenqing-biao-a051-o1",
+          "text": "蜀汉",
+          "explanation": "非正统的朝廷或非法政府，指蜀汉。"
+        },
+        {
+          "id": "chenqing-biao-a051-o2",
+          "text": "曹魏",
+          "explanation": "“曹魏”与本句语境不符。非正统的朝廷或非法政府，指蜀汉。"
+        },
+        {
+          "id": "chenqing-biao-a051-o3",
+          "text": "东吴",
+          "explanation": "“东吴”与本句语境不符。非正统的朝廷或非法政府，指蜀汉。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a051-o1",
+      "explanation": "非正统的朝廷或非法政府，指蜀汉。",
+      "definition": "非正统的朝廷或非法政府，指蜀汉。",
+      "sourceNoteTerm": "少仕伪朝",
+      "sourceNoteDefinition": "年轻时做伪朝的官。伪朝，非正统的朝廷或非法政府，指蜀汉。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "r",
+      "sourceHash": "7959556b468639ed5d4c1db3c31fb940fbb3b20461fcaa8a538ac9977de55952",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q052",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a052",
+      "noteId": "chenqing-biao-p73-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "且臣少仕伪朝，历职郎署，本图宦达，不矜名节。",
+      "target": {
+        "text": "郎署",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a052-o1",
+          "text": "郎官的衙署",
+          "explanation": "郎官的衙署。李密在蜀汉曾任郎中和尚书郎。"
+        },
+        {
+          "id": "chenqing-biao-a052-o2",
+          "text": "地方长官的官署",
+          "explanation": "“地方长官的官署”与本句语境不符。郎官的衙署。李密在蜀汉曾任郎中和尚书郎。"
+        },
+        {
+          "id": "chenqing-biao-a052-o3",
+          "text": "太子的居所",
+          "explanation": "“太子的居所”与本句语境不符。郎官的衙署。李密在蜀汉曾任郎中和尚书郎。"
+        },
+        {
+          "id": "chenqing-biao-a052-o4",
+          "text": "宫廷的藏书处",
+          "explanation": "“宫廷的藏书处”与本句语境不符。郎官的衙署。李密在蜀汉曾任郎中和尚书郎。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a052-o1",
+      "explanation": "郎官的衙署。李密在蜀汉曾任郎中和尚书郎。",
+      "definition": "郎官的衙署。李密在蜀汉曾任郎中和尚书郎。",
+      "sourceNoteTerm": "郎署",
+      "sourceNoteDefinition": "郎官的衙署。李密在蜀汉曾任郎中和尚书郎。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "s",
+      "sourceHash": "05d8e848495e0d295fc3838748c4b042e6c4f76b8310ddd334de0e15206e0d37",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q053",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a053",
+      "noteId": "chenqing-biao-p73-t",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "且臣少仕伪朝，历职郎署，本图宦达，不矜名节。",
+      "target": {
+        "text": "本图宦达",
+        "start": 12,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a053-o2",
+          "text": "原本希望辞官归隐",
+          "explanation": "“原本希望辞官归隐”与本句语境不符。本来就希图官职显达。"
+        },
+        {
+          "id": "chenqing-biao-a053-o3",
+          "text": "原本想为故国尽忠",
+          "explanation": "“原本想为故国尽忠”与本句语境不符。本来就希图官职显达。"
+        },
+        {
+          "id": "chenqing-biao-a053-o4",
+          "text": "一向只求有俸禄养家",
+          "explanation": "“一向只求有俸禄养家”与本句语境不符。本来就希图官职显达。"
+        },
+        {
+          "id": "chenqing-biao-a053-o1",
+          "text": "本就希望仕途显达",
+          "explanation": "本来就希图官职显达。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a053-o1",
+      "explanation": "本来就希图官职显达。",
+      "definition": "本来就希图官职显达。",
+      "sourceNoteTerm": "本图宦达",
+      "sourceNoteDefinition": "本来就希图官职显达。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "t",
+      "sourceHash": "76d769fd8f2a0034dd8e0a3596a5a5807dd3024eeb0eafb692866d58ae08ea4d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q054",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a054",
+      "noteId": "chenqing-biao-p73-u",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "且臣少仕伪朝，历职郎署，本图宦达，不矜名节。",
+      "target": {
+        "text": "矜",
+        "start": 18,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a054-o3",
+          "text": "夸耀",
+          "explanation": "“夸耀”与本句语境不符。看重、推崇。"
+        },
+        {
+          "id": "chenqing-biao-a054-o4",
+          "text": "拘谨",
+          "explanation": "“拘谨”与本句语境不符。看重、推崇。"
+        },
+        {
+          "id": "chenqing-biao-a054-o1",
+          "text": "看重、推崇",
+          "explanation": "看重、推崇。"
+        },
+        {
+          "id": "chenqing-biao-a054-o2",
+          "text": "怜悯",
+          "explanation": "“怜悯”与本句语境不符。看重、推崇。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a054-o1",
+      "explanation": "看重、推崇。",
+      "definition": "看重、推崇。",
+      "sourceNoteTerm": "不矜名节",
+      "sourceNoteDefinition": "并不想顾惜名誉与节操。矜，看重、推崇。名节，名誉与节操。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "u",
+      "sourceHash": "462ddb274c5bcc81306bde4c42fad11c13dc305dbbf0517651f84468aaf38313",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q055",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a055",
+      "noteId": "chenqing-biao-p73-u",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "且臣少仕伪朝，历职郎署，本图宦达，不矜名节。",
+      "target": {
+        "text": "名节",
+        "start": 19,
+        "end": 21
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a055-o4",
+          "text": "功名和财富",
+          "explanation": "“功名和财富”与本句语境不符。名誉与节操。"
+        },
+        {
+          "id": "chenqing-biao-a055-o1",
+          "text": "名誉与节操",
+          "explanation": "名誉与节操。"
+        },
+        {
+          "id": "chenqing-biao-a055-o2",
+          "text": "名声和地位",
+          "explanation": "“名声和地位”与本句语境不符。名誉与节操。"
+        },
+        {
+          "id": "chenqing-biao-a055-o3",
+          "text": "著名的节日",
+          "explanation": "“著名的节日”与本句语境不符。名誉与节操。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a055-o1",
+      "explanation": "名誉与节操。",
+      "definition": "名誉与节操。",
+      "sourceNoteTerm": "不矜名节",
+      "sourceNoteDefinition": "并不想顾惜名誉与节操。矜，看重、推崇。名节，名誉与节操。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "u",
+      "sourceHash": "9c2a999487de970d1d464a3492541d9173f029d1469207195ecc01742c2ba74e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q056",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a056",
+      "noteId": "chenqing-biao-p73-v",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "今臣亡国贱俘，至微至陋，过蒙拔擢，宠命优渥，岂敢盘桓，有所希冀。",
+      "target": {
+        "text": "拔擢",
+        "start": 14,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a056-o1",
+          "text": "提拔、擢升",
+          "explanation": "提拔、擢升。"
+        },
+        {
+          "id": "chenqing-biao-a056-o2",
+          "text": "选拔考试",
+          "explanation": "“选拔考试”与本句语境不符。提拔、擢升。"
+        },
+        {
+          "id": "chenqing-biao-a056-o3",
+          "text": "免职回乡",
+          "explanation": "“免职回乡”与本句语境不符。提拔、擢升。"
+        },
+        {
+          "id": "chenqing-biao-a056-o4",
+          "text": "征召入伍",
+          "explanation": "“征召入伍”与本句语境不符。提拔、擢升。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a056-o1",
+      "explanation": "提拔、擢升。",
+      "definition": "提拔、擢升。",
+      "sourceNoteTerm": "过蒙拔擢",
+      "sourceNoteDefinition": "过分地受到提拔。拔擢，提拔、擢升。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "v",
+      "sourceHash": "523be7a496381011eda28802be320a10728dd0a94fb6e9f317dad786413b7989",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q057",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a057",
+      "noteId": "chenqing-biao-p73-w",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "今臣亡国贱俘，至微至陋，过蒙拔擢，宠命优渥，岂敢盘桓，有所希冀。",
+      "target": {
+        "text": "宠命",
+        "start": 17,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a057-o2",
+          "text": "受宠者的命运",
+          "explanation": "“受宠者的命运”与本句语境不符。加恩特赐的任命。对上司任命的敬辞。"
+        },
+        {
+          "id": "chenqing-biao-a057-o3",
+          "text": "赦免罪责的诏令",
+          "explanation": "“赦免罪责的诏令”与本句语境不符。加恩特赐的任命。对上司任命的敬辞。"
+        },
+        {
+          "id": "chenqing-biao-a057-o4",
+          "text": "延长寿命的恩典",
+          "explanation": "“延长寿命的恩典”与本句语境不符。加恩特赐的任命。对上司任命的敬辞。"
+        },
+        {
+          "id": "chenqing-biao-a057-o1",
+          "text": "加恩特赐的任命",
+          "explanation": "加恩特赐的任命。对上司任命的敬辞。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a057-o1",
+      "explanation": "加恩特赐的任命。对上司任命的敬辞。",
+      "definition": "加恩特赐的任命。对上司任命的敬辞。",
+      "sourceNoteTerm": "宠命",
+      "sourceNoteDefinition": "加恩特赐的任命。对上司任命的敬辞。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "w",
+      "sourceHash": "3e1ecb12baa0b11a4ddf7fdba8dd27f9ff1780a372cf2f1d805fe72424d0c50e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q058",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a058",
+      "noteId": "chenqing-biao-p73-x",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "今臣亡国贱俘，至微至陋，过蒙拔擢，宠命优渥，岂敢盘桓，有所希冀。",
+      "target": {
+        "text": "优渥",
+        "start": 19,
+        "end": 21
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a058-o3",
+          "text": "湿润",
+          "explanation": "“湿润”与本句语境不符。优厚。"
+        },
+        {
+          "id": "chenqing-biao-a058-o4",
+          "text": "丰收",
+          "explanation": "“丰收”与本句语境不符。优厚。"
+        },
+        {
+          "id": "chenqing-biao-a058-o1",
+          "text": "优厚",
+          "explanation": "优厚。"
+        },
+        {
+          "id": "chenqing-biao-a058-o2",
+          "text": "和善",
+          "explanation": "“和善”与本句语境不符。优厚。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a058-o1",
+      "explanation": "优厚。",
+      "definition": "优厚。",
+      "sourceNoteTerm": "优渥",
+      "sourceNoteDefinition": "优厚。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "x",
+      "sourceHash": "7c288a6c16d28f669f296e36b935b1d2c23d882d0030c45a74d88bedd18b4c6d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q059",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a059",
+      "noteId": "chenqing-biao-p73-y",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "今臣亡国贱俘，至微至陋，过蒙拔擢，宠命优渥，岂敢盘桓，有所希冀。",
+      "target": {
+        "text": "盘桓",
+        "start": 24,
+        "end": 26
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a059-o4",
+          "text": "安居不动",
+          "explanation": "“安居不动”与本句语境不符。犹疑不决的样子。"
+        },
+        {
+          "id": "chenqing-biao-a059-o1",
+          "text": "犹疑不决的样子",
+          "explanation": "犹疑不决的样子。"
+        },
+        {
+          "id": "chenqing-biao-a059-o2",
+          "text": "徘徊游览",
+          "explanation": "“徘徊游览”与本句语境不符。犹疑不决的样子。"
+        },
+        {
+          "id": "chenqing-biao-a059-o3",
+          "text": "盘曲回旋",
+          "explanation": "“盘曲回旋”与本句语境不符。犹疑不决的样子。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a059-o1",
+      "explanation": "犹疑不决的样子。",
+      "definition": "犹疑不决的样子。",
+      "sourceNoteTerm": "盘桓",
+      "sourceNoteDefinition": "犹疑不决的样子。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "y",
+      "sourceHash": "73d0cff4f0770f8c4426943e00f39190f7c093b0f43577dd4b114af2be073f49",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q060",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a060",
+      "noteId": "chenqing-biao-p73-z",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "今臣亡国贱俘，至微至陋，过蒙拔擢，宠命优渥，岂敢盘桓，有所希冀。",
+      "target": {
+        "text": "希冀",
+        "start": 29,
+        "end": 31
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a060-o1",
+          "text": "非分的愿望",
+          "explanation": "这里指非分的愿望。"
+        },
+        {
+          "id": "chenqing-biao-a060-o2",
+          "text": "微小的希望",
+          "explanation": "“微小的希望”与本句语境不符。这里指非分的愿望。"
+        },
+        {
+          "id": "chenqing-biao-a060-o3",
+          "text": "意外的好处",
+          "explanation": "“意外的好处”与本句语境不符。这里指非分的愿望。"
+        },
+        {
+          "id": "chenqing-biao-a060-o4",
+          "text": "求官的门路",
+          "explanation": "“求官的门路”与本句语境不符。这里指非分的愿望。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a060-o1",
+      "explanation": "这里指非分的愿望。",
+      "definition": "这里指非分的愿望。",
+      "sourceNoteTerm": "希冀",
+      "sourceNoteDefinition": "这里指非分的愿望。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "z",
+      "sourceHash": "ac4f155ecf6655677d5cb284de774b43ff571f0cf577fb4612996174185f4b9f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q061",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a061",
+      "noteId": "chenqing-biao-p73-@7",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "但以刘日薄西山，气息奄奄，人命危浅，朝不虑夕。",
+      "target": {
+        "text": "薄",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a061-o2",
+          "text": "轻视",
+          "explanation": "“轻视”与本句语境不符。迫近。"
+        },
+        {
+          "id": "chenqing-biao-a061-o3",
+          "text": "浅薄",
+          "explanation": "“浅薄”与本句语境不符。迫近。"
+        },
+        {
+          "id": "chenqing-biao-a061-o4",
+          "text": "减少",
+          "explanation": "“减少”与本句语境不符。迫近。"
+        },
+        {
+          "id": "chenqing-biao-a061-o1",
+          "text": "迫近",
+          "explanation": "迫近。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a061-o1",
+      "explanation": "迫近。",
+      "definition": "迫近。",
+      "sourceNoteTerm": "日薄西山",
+      "sourceNoteDefinition": "太阳快要落山。这里比喻人的寿命即将终了。薄，迫近。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "073566cf9de799265be4845c81946a77acbb4025b8e1124ffbcc7d0c4889eb42",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q062",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a062",
+      "noteId": "chenqing-biao-p73-@8",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "但以刘日薄西山，气息奄奄，人命危浅，朝不虑夕。",
+      "target": {
+        "text": "奄奄",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a062-o3",
+          "text": "心神恍惚",
+          "explanation": "“心神恍惚”与本句语境不符。气息微弱、将要断气的样子。"
+        },
+        {
+          "id": "chenqing-biao-a062-o4",
+          "text": "形单影只",
+          "explanation": "“形单影只”与本句语境不符。气息微弱、将要断气的样子。"
+        },
+        {
+          "id": "chenqing-biao-a062-o1",
+          "text": "气息微弱，生命将尽",
+          "explanation": "气息微弱、将要断气的样子。"
+        },
+        {
+          "id": "chenqing-biao-a062-o2",
+          "text": "暮色昏暗",
+          "explanation": "“暮色昏暗”与本句语境不符。气息微弱、将要断气的样子。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a062-o1",
+      "explanation": "气息微弱、将要断气的样子。",
+      "definition": "气息微弱、将要断气的样子。",
+      "sourceNoteTerm": "奄奄",
+      "sourceNoteDefinition": "气息微弱、将要断气的样子。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "@8",
+      "sourceHash": "3971c0e18b63825f5176cd8d5ea7aa7a0da143eae6c5d981c4fad76aec7a6503",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q063",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a063",
+      "noteId": "chenqing-biao-p73-@9",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "但以刘日薄西山，气息奄奄，人命危浅，朝不虑夕。",
+      "target": {
+        "text": "危浅",
+        "start": 15,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a063-o4",
+          "text": "见识浅薄",
+          "explanation": "“见识浅薄”与本句语境不符。垂危。"
+        },
+        {
+          "id": "chenqing-biao-a063-o1",
+          "text": "垂危",
+          "explanation": "垂危。"
+        },
+        {
+          "id": "chenqing-biao-a063-o2",
+          "text": "危险的浅滩",
+          "explanation": "“危险的浅滩”与本句语境不符。垂危。"
+        },
+        {
+          "id": "chenqing-biao-a063-o3",
+          "text": "时间短促",
+          "explanation": "“时间短促”与本句语境不符。垂危。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a063-o1",
+      "explanation": "垂危。",
+      "definition": "垂危。",
+      "sourceNoteTerm": "危浅",
+      "sourceNoteDefinition": "垂危。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "@9",
+      "sourceHash": "2100771e2c9908f6a5556b1c3ead4431d32b2d8fe7c12671de6d27aecffb58ef",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q064",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a064",
+      "noteId": "chenqing-biao-p73-#0",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "但以刘日薄西山，气息奄奄，人命危浅，朝不虑夕。",
+      "target": {
+        "text": "朝不虑夕",
+        "start": 18,
+        "end": 22
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a064-o1",
+          "text": "随时都可能离世",
+          "explanation": "早晨不能想到晚上怎样。意思是随时都可能离世。"
+        },
+        {
+          "id": "chenqing-biao-a064-o2",
+          "text": "只顾眼前不思将来",
+          "explanation": "“只顾眼前不思将来”与本句语境不符。早晨不能想到晚上怎样。意思是随时都可能离世。"
+        },
+        {
+          "id": "chenqing-biao-a064-o3",
+          "text": "早出晚归无暇休息",
+          "explanation": "“早出晚归无暇休息”与本句语境不符。早晨不能想到晚上怎样。意思是随时都可能离世。"
+        },
+        {
+          "id": "chenqing-biao-a064-o4",
+          "text": "从早到晚忧虑不安",
+          "explanation": "“从早到晚忧虑不安”与本句语境不符。早晨不能想到晚上怎样。意思是随时都可能离世。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a064-o1",
+      "explanation": "早晨不能想到晚上怎样。意思是随时都可能离世。",
+      "definition": "早晨不能想到晚上怎样。意思是随时都可能离世。",
+      "sourceNoteTerm": "朝不虑夕",
+      "sourceNoteDefinition": "早晨不能想到晚上怎样。意思是随时都可能离世。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "#0",
+      "sourceHash": "b86a9070df6afd83bf64cbf010aacd8e3e019bf807f804ff7432843166ec5c1c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q065",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a065",
+      "noteId": "chenqing-biao-p73-#1",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "母、孙二人，更相为命，是以区区不能废远。",
+      "target": {
+        "text": "更相",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a065-o2",
+          "text": "更换",
+          "explanation": "“更换”与本句语境不符。相互。"
+        },
+        {
+          "id": "chenqing-biao-a065-o3",
+          "text": "交替",
+          "explanation": "“交替”与本句语境不符。相互。"
+        },
+        {
+          "id": "chenqing-biao-a065-o4",
+          "text": "更加",
+          "explanation": "“更加”与本句语境不符。相互。"
+        },
+        {
+          "id": "chenqing-biao-a065-o1",
+          "text": "相互",
+          "explanation": "相互。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a065-o1",
+      "explanation": "相互。",
+      "definition": "相互。",
+      "sourceNoteTerm": "更相为命",
+      "sourceNoteDefinition": "相依为命。更相，相互。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "#1",
+      "sourceHash": "b6b470ccc0710805c461aaf6ea092196a756904427cfa7a1bf9fb71df3104b1f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q066",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a066",
+      "noteId": "chenqing-biao-p73-#2",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "母、孙二人，更相为命，是以区区不能废远。",
+      "target": {
+        "text": "区区",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a066-o3",
+          "text": "情意深挚",
+          "explanation": "“情意深挚”与本句语境不符。自己的私情。"
+        },
+        {
+          "id": "chenqing-biao-a066-o4",
+          "text": "自己的见识",
+          "explanation": "“自己的见识”与本句语境不符。自己的私情。"
+        },
+        {
+          "id": "chenqing-biao-a066-o1",
+          "text": "自己的私情",
+          "explanation": "自己的私情。"
+        },
+        {
+          "id": "chenqing-biao-a066-o2",
+          "text": "微不足道",
+          "explanation": "“微不足道”与本句语境不符。自己的私情。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a066-o1",
+      "explanation": "自己的私情。",
+      "definition": "自己的私情。",
+      "sourceNoteTerm": "区区",
+      "sourceNoteDefinition": "自己的私情。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "#2",
+      "sourceHash": "cd4e21e918238ca7f8b1080e3833edc42ab14679b5620babd532199215ac74af",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q067",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a067",
+      "noteId": "chenqing-biao-p73-#3",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "母、孙二人，更相为命，是以区区不能废远。",
+      "target": {
+        "text": "废远",
+        "start": 17,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a067-o4",
+          "text": "罢免边远地方的官员",
+          "explanation": "“罢免边远地方的官员”与本句语境不符。停止奉养而远离（祖母）。"
+        },
+        {
+          "id": "chenqing-biao-a067-o1",
+          "text": "停止奉养而远离祖母",
+          "explanation": "停止奉养而远离（祖母）。"
+        },
+        {
+          "id": "chenqing-biao-a067-o2",
+          "text": "辞官回到故乡",
+          "explanation": "“辞官回到故乡”与本句语境不符。停止奉养而远离（祖母）。"
+        },
+        {
+          "id": "chenqing-biao-a067-o3",
+          "text": "荒废学业远游",
+          "explanation": "“荒废学业远游”与本句语境不符。停止奉养而远离（祖母）。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a067-o1",
+      "explanation": "停止奉养而远离（祖母）。",
+      "definition": "停止奉养而远离（祖母）。",
+      "sourceNoteTerm": "废远",
+      "sourceNoteDefinition": "停止奉养而远离（祖母）。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "#3",
+      "sourceHash": "50abfe6aecdda08f2390e8bf04c07a5f40d84b1ab945dcd1ac4334ff5900ee36",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q068",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a068",
+      "noteId": "chenqing-biao-p73-#4",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "乌鸟私情，愿乞终养。",
+      "target": {
+        "text": "乌鸟",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a068-o1",
+          "text": "乌鸦，比喻孝亲之人",
+          "explanation": "乌鸦。传说乌鸦能反哺其母，常比喻孝亲之人。"
+        },
+        {
+          "id": "chenqing-biao-a068-o2",
+          "text": "燕子，比喻远游之人",
+          "explanation": "“燕子，比喻远游之人”与本句语境不符。乌鸦。传说乌鸦能反哺其母，常比喻孝亲之人。"
+        },
+        {
+          "id": "chenqing-biao-a068-o3",
+          "text": "雁，比喻手足情深",
+          "explanation": "“雁，比喻手足情深”与本句语境不符。乌鸦。传说乌鸦能反哺其母，常比喻孝亲之人。"
+        },
+        {
+          "id": "chenqing-biao-a068-o4",
+          "text": "喜鹊，比喻报喜之人",
+          "explanation": "“喜鹊，比喻报喜之人”与本句语境不符。乌鸦。传说乌鸦能反哺其母，常比喻孝亲之人。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a068-o1",
+      "explanation": "乌鸦。传说乌鸦能反哺其母，常比喻孝亲之人。",
+      "definition": "乌鸦。传说乌鸦能反哺其母，常比喻孝亲之人。",
+      "sourceNoteTerm": "乌鸟",
+      "sourceNoteDefinition": "乌鸦。传说乌鸦能反哺其母，常比喻孝亲之人。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "#4",
+      "sourceHash": "ae7d150a8555f681a63680b46671f37fc1446198d1fec7859d68b0d703f255eb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q069",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a069",
+      "noteId": "chenqing-biao-p73-#5",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "乌鸟私情，愿乞终养。",
+      "target": {
+        "text": "愿乞终养",
+        "start": 5,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a069-o2",
+          "text": "希望祖母长久养育自己",
+          "explanation": "“希望祖母长久养育自己”与本句语境不符。希望求得奉养祖母以终其天年。"
+        },
+        {
+          "id": "chenqing-biao-a069-o3",
+          "text": "请求朝廷供养祖母",
+          "explanation": "“请求朝廷供养祖母”与本句语境不符。希望求得奉养祖母以终其天年。"
+        },
+        {
+          "id": "chenqing-biao-a069-o4",
+          "text": "希望辞官安度自己的晚年",
+          "explanation": "“希望辞官安度自己的晚年”与本句语境不符。希望求得奉养祖母以终其天年。"
+        },
+        {
+          "id": "chenqing-biao-a069-o1",
+          "text": "请求奉养祖母到她去世",
+          "explanation": "希望求得奉养祖母以终其天年。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a069-o1",
+      "explanation": "希望求得奉养祖母以终其天年。",
+      "definition": "希望求得奉养祖母以终其天年。",
+      "sourceNoteTerm": "愿乞终养",
+      "sourceNoteDefinition": "希望求得奉养祖母以终其天年。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "#5",
+      "sourceHash": "9a32631cc149055c94b3f59aefeaa0be819df9540ffeb801dde85104e24f7a1d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q070",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a070",
+      "noteId": "chenqing-biao-p73-#6",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "臣之辛苦，非独蜀之人士及二州牧伯所见明知，皇天后土实所共鉴。",
+      "target": {
+        "text": "辛苦",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a070-o3",
+          "text": "生活贫困",
+          "explanation": "“生活贫困”与本句语境不符。辛酸悲苦。"
+        },
+        {
+          "id": "chenqing-biao-a070-o4",
+          "text": "旅途艰难",
+          "explanation": "“旅途艰难”与本句语境不符。辛酸悲苦。"
+        },
+        {
+          "id": "chenqing-biao-a070-o1",
+          "text": "辛酸悲苦",
+          "explanation": "辛酸悲苦。"
+        },
+        {
+          "id": "chenqing-biao-a070-o2",
+          "text": "劳碌疲惫",
+          "explanation": "“劳碌疲惫”与本句语境不符。辛酸悲苦。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a070-o1",
+      "explanation": "辛酸悲苦。",
+      "definition": "辛酸悲苦。",
+      "sourceNoteTerm": "辛苦",
+      "sourceNoteDefinition": "辛酸悲苦。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "#6",
+      "sourceHash": "25d0985a752c63ac673cb410caea9d6fd9bac4906613f1d8df0816314740d918",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q071",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a071",
+      "noteId": "chenqing-biao-p73-#7",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "臣之辛苦，非独蜀之人士及二州牧伯所见明知，皇天后土实所共鉴。",
+      "target": {
+        "text": "牧伯",
+        "start": 14,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a071-o4",
+          "text": "宫廷的侍卫",
+          "explanation": "“宫廷的侍卫”与本句语境不符。称州郡长官。"
+        },
+        {
+          "id": "chenqing-biao-a071-o1",
+          "text": "称州郡长官",
+          "explanation": "称州郡长官。"
+        },
+        {
+          "id": "chenqing-biao-a071-o2",
+          "text": "放牧的人",
+          "explanation": "“放牧的人”与本句语境不符。称州郡长官。"
+        },
+        {
+          "id": "chenqing-biao-a071-o3",
+          "text": "家族的长辈",
+          "explanation": "“家族的长辈”与本句语境不符。称州郡长官。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a071-o1",
+      "explanation": "称州郡长官。",
+      "definition": "称州郡长官。",
+      "sourceNoteTerm": "二州牧伯",
+      "sourceNoteDefinition": "指太守逵与刺史荣。二州，指梁州和益州。牧伯，称州郡长官。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "#7",
+      "sourceHash": "14b644280d832478ba9cb95d2b23d73565b655ee94b594a6d7f34358193594d2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q072",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a072",
+      "noteId": "chenqing-biao-p73-#8",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "臣之辛苦，非独蜀之人士及二州牧伯所见明知，皇天后土实所共鉴。",
+      "target": {
+        "text": "见",
+        "start": 17,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a072-o1",
+          "text": "表被动",
+          "explanation": "表被动。"
+        },
+        {
+          "id": "chenqing-biao-a072-o2",
+          "text": "看见",
+          "explanation": "“看见”与本句语境不符。表被动。"
+        },
+        {
+          "id": "chenqing-biao-a072-o3",
+          "text": "表示对自己怎样",
+          "explanation": "“表示对自己怎样”与本句语境不符。表被动。"
+        },
+        {
+          "id": "chenqing-biao-a072-o4",
+          "text": "出现",
+          "explanation": "“出现”与本句语境不符。表被动。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a072-o1",
+      "explanation": "表被动。",
+      "definition": "表被动。",
+      "sourceNoteTerm": "所见明知",
+      "sourceNoteDefinition": "明明白白知道的。见，表被动。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "#8",
+      "sourceHash": "1c0bdd3cf3a0aea667aa5ac7b8b01b22d3a5ba3e495ee09a684f47f5a39a75b8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q073",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a073",
+      "noteId": "chenqing-biao-p73-#9",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "臣之辛苦，非独蜀之人士及二州牧伯所见明知，皇天后土实所共鉴。",
+      "target": {
+        "text": "鉴",
+        "start": 28,
+        "end": 29
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a073-o2",
+          "text": "借鉴",
+          "explanation": "“借鉴”与本句语境不符。照察、审辨。"
+        },
+        {
+          "id": "chenqing-biao-a073-o3",
+          "text": "镜子",
+          "explanation": "“镜子”与本句语境不符。照察、审辨。"
+        },
+        {
+          "id": "chenqing-biao-a073-o4",
+          "text": "警戒",
+          "explanation": "“警戒”与本句语境不符。照察、审辨。"
+        },
+        {
+          "id": "chenqing-biao-a073-o1",
+          "text": "照察、审辨",
+          "explanation": "照察、审辨。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a073-o1",
+      "explanation": "照察、审辨。",
+      "definition": "照察、审辨。",
+      "sourceNoteTerm": "皇天后土实所共鉴",
+      "sourceNoteDefinition": "天地神明实在也都看得清清楚楚的。鉴，照察、审辨。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "#9",
+      "sourceHash": "7ce338258a466a442600fc5348493d7aaaa1f1d5bde9982fe73b24337ac0a858",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q074",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a074",
+      "noteId": "chenqing-biao-p73-$0",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "愿陛下矜愍愚诚，听臣微志，庶刘侥幸，保卒余年。",
+      "target": {
+        "text": "矜愍",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a074-o3",
+          "text": "敬重",
+          "explanation": "“敬重”与本句语境不符。怜恤。"
+        },
+        {
+          "id": "chenqing-biao-a074-o4",
+          "text": "夸奖",
+          "explanation": "“夸奖”与本句语境不符。怜恤。"
+        },
+        {
+          "id": "chenqing-biao-a074-o1",
+          "text": "怜恤",
+          "explanation": "怜恤。"
+        },
+        {
+          "id": "chenqing-biao-a074-o2",
+          "text": "推崇",
+          "explanation": "“推崇”与本句语境不符。怜恤。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a074-o1",
+      "explanation": "怜恤。",
+      "definition": "怜恤。",
+      "sourceNoteTerm": "矜愍",
+      "sourceNoteDefinition": "怜恤。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "$0",
+      "sourceHash": "463a2c42e9169bfbd578425ab4de3d7f95a1f3fbe2bd57caff315fac08966526",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q075",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a075",
+      "noteId": "chenqing-biao-p73-$1",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "愿陛下矜愍愚诚，听臣微志，庶刘侥幸，保卒余年。",
+      "target": {
+        "text": "愚诚",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a075-o4",
+          "text": "臣子的才干",
+          "explanation": "“臣子的才干”与本句语境不符。谦辞，指自己的诚意、衷情。"
+        },
+        {
+          "id": "chenqing-biao-a075-o1",
+          "text": "自己的诚意、衷情",
+          "explanation": "谦辞，指自己的诚意、衷情。"
+        },
+        {
+          "id": "chenqing-biao-a075-o2",
+          "text": "祖母的心愿",
+          "explanation": "“祖母的心愿”与本句语境不符。谦辞，指自己的诚意、衷情。"
+        },
+        {
+          "id": "chenqing-biao-a075-o3",
+          "text": "愚昧者的诚实",
+          "explanation": "“愚昧者的诚实”与本句语境不符。谦辞，指自己的诚意、衷情。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a075-o1",
+      "explanation": "谦辞，指自己的诚意、衷情。",
+      "definition": "谦辞，指自己的诚意、衷情。",
+      "sourceNoteTerm": "愚诚",
+      "sourceNoteDefinition": "谦辞，指自己的诚意、衷情。",
+      "textbookPage": 73,
+      "sourceNoteLabel": "$1",
+      "sourceHash": "91b23f1759d69a7c5f8e8080d08d5c16f4bb02ba02dd4bd284a7e5c034445e96",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第73页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q076",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a076",
+      "noteId": "chenqing-biao-p74-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "愿陛下矜愍愚诚，听臣微志，庶刘侥幸，保卒余年。",
+      "target": {
+        "text": "听",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a076-o1",
+          "text": "应许",
+          "explanation": "任从。这里指应许。"
+        },
+        {
+          "id": "chenqing-biao-a076-o2",
+          "text": "听见",
+          "explanation": "“听见”与本句语境不符。任从。这里指应许。"
+        },
+        {
+          "id": "chenqing-biao-a076-o3",
+          "text": "听闻",
+          "explanation": "“听闻”与本句语境不符。任从。这里指应许。"
+        },
+        {
+          "id": "chenqing-biao-a076-o4",
+          "text": "审理",
+          "explanation": "“审理”与本句语境不符。任从。这里指应许。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a076-o1",
+      "explanation": "任从。这里指应许。",
+      "definition": "任从。这里指应许。",
+      "sourceNoteTerm": "听",
+      "sourceNoteDefinition": "任从。这里指应许。",
+      "textbookPage": 74,
+      "sourceNoteLabel": "a",
+      "sourceHash": "967cb27c8d6e45331e5fde76526f95bcf2a635787a4631b487cd273f42349a38",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第74页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q077",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a077",
+      "noteId": "chenqing-biao-p74-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "愿陛下矜愍愚诚，听臣微志，庶刘侥幸，保卒余年。",
+      "target": {
+        "text": "庶",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a077-o2",
+          "text": "众多",
+          "explanation": "“众多”与本句语境不符。希望。"
+        },
+        {
+          "id": "chenqing-biao-a077-o3",
+          "text": "百姓",
+          "explanation": "“百姓”与本句语境不符。希望。"
+        },
+        {
+          "id": "chenqing-biao-a077-o4",
+          "text": "平常",
+          "explanation": "“平常”与本句语境不符。希望。"
+        },
+        {
+          "id": "chenqing-biao-a077-o1",
+          "text": "希望",
+          "explanation": "希望。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a077-o1",
+      "explanation": "希望。",
+      "definition": "希望。",
+      "sourceNoteTerm": "庶刘侥幸，保卒余年",
+      "sourceNoteDefinition": "意思是，希望刘氏能幸运地（蒙您恩典），（得以）终其余年。庶，希望。",
+      "textbookPage": 74,
+      "sourceNoteLabel": "b",
+      "sourceHash": "c2f466ec53681dcf64002c017eebd6335790f909c1e28164238ca839c06386de",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第74页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q078",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a078",
+      "noteId": "chenqing-biao-p74-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "臣生当陨首，死当结草。",
+      "target": {
+        "text": "死当结草",
+        "start": 6,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a078-o3",
+          "text": "死后以草为席",
+          "explanation": "“死后以草为席”与本句语境不符。《左传·宣公十五年》记载，晋大夫魏武子临死时，嘱咐他儿子魏颗把自己的爱妾杀了殉葬。魏颗没有照办而把她嫁了出去。后来魏颗与秦将杜回作战，看见一个老人结草，把杜回绊倒，因此擒获杜回。魏颗夜间梦见这个老人，自称是那个再嫁之妾的父亲，特来报恩。后世用“结草”代指报恩。"
+        },
+        {
+          "id": "chenqing-biao-a078-o4",
+          "text": "临死托付后事",
+          "explanation": "“临死托付后事”与本句语境不符。《左传·宣公十五年》记载，晋大夫魏武子临死时，嘱咐他儿子魏颗把自己的爱妾杀了殉葬。魏颗没有照办而把她嫁了出去。后来魏颗与秦将杜回作战，看见一个老人结草，把杜回绊倒，因此擒获杜回。魏颗夜间梦见这个老人，自称是那个再嫁之妾的父亲，特来报恩。后世用“结草”代指报恩。"
+        },
+        {
+          "id": "chenqing-biao-a078-o1",
+          "text": "死后也要报恩",
+          "explanation": "《左传·宣公十五年》记载，晋大夫魏武子临死时，嘱咐他儿子魏颗把自己的爱妾杀了殉葬。魏颗没有照办而把她嫁了出去。后来魏颗与秦将杜回作战，看见一个老人结草，把杜回绊倒，因此擒获杜回。魏颗夜间梦见这个老人，自称是那个再嫁之妾的父亲，特来报恩。后世用“结草”代指报恩。"
+        },
+        {
+          "id": "chenqing-biao-a078-o2",
+          "text": "死后归葬故乡",
+          "explanation": "“死后归葬故乡”与本句语境不符。《左传·宣公十五年》记载，晋大夫魏武子临死时，嘱咐他儿子魏颗把自己的爱妾杀了殉葬。魏颗没有照办而把她嫁了出去。后来魏颗与秦将杜回作战，看见一个老人结草，把杜回绊倒，因此擒获杜回。魏颗夜间梦见这个老人，自称是那个再嫁之妾的父亲，特来报恩。后世用“结草”代指报恩。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a078-o1",
+      "explanation": "《左传·宣公十五年》记载，晋大夫魏武子临死时，嘱咐他儿子魏颗把自己的爱妾杀了殉葬。魏颗没有照办而把她嫁了出去。后来魏颗与秦将杜回作战，看见一个老人结草，把杜回绊倒，因此擒获杜回。魏颗夜间梦见这个老人，自称是那个再嫁之妾的父亲，特来报恩。后世用“结草”代指报恩。",
+      "definition": "《左传·宣公十五年》记载，晋大夫魏武子临死时，嘱咐他儿子魏颗把自己的爱妾杀了殉葬。魏颗没有照办而把她嫁了出去。后来魏颗与秦将杜回作战，看见一个老人结草，把杜回绊倒，因此擒获杜回。魏颗夜间梦见这个老人，自称是那个再嫁之妾的父亲，特来报恩。后世用“结草”代指报恩。",
+      "sourceNoteTerm": "死当结草",
+      "sourceNoteDefinition": "《左传·宣公十五年》记载，晋大夫魏武子临死时，嘱咐他儿子魏颗把自己的爱妾杀了殉葬。魏颗没有照办而把她嫁了出去。后来魏颗与秦将杜回作战，看见一个老人结草，把杜回绊倒，因此擒获杜回。魏颗夜间梦见这个老人，自称是那个再嫁之妾的父亲，特来报恩。后世用“结草”代指报恩。",
+      "textbookPage": 74,
+      "sourceNoteLabel": "c",
+      "sourceHash": "7a36110e711a03296f12f37be116eaecd096196aeb04c33d30f7b182ed07755f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第74页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q079",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a079",
+      "noteId": "chenqing-biao-p74-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "臣不胜犬马怖惧之情，谨拜表以闻。",
+      "target": {
+        "text": "犬马怖惧之情",
+        "start": 3,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a079-o4",
+          "text": "形容母亲担心远行",
+          "explanation": "“形容母亲担心远行”与本句语境不符。这是臣子谦卑的话，用犬马自比。"
+        },
+        {
+          "id": "chenqing-biao-a079-o1",
+          "text": "臣子用犬马自比以示谦卑",
+          "explanation": "这是臣子谦卑的话，用犬马自比。"
+        },
+        {
+          "id": "chenqing-biao-a079-o2",
+          "text": "形容牲畜受到惊吓",
+          "explanation": "“形容牲畜受到惊吓”与本句语境不符。这是臣子谦卑的话，用犬马自比。"
+        },
+        {
+          "id": "chenqing-biao-a079-o3",
+          "text": "表明行路时的畏惧",
+          "explanation": "“表明行路时的畏惧”与本句语境不符。这是臣子谦卑的话，用犬马自比。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a079-o1",
+      "explanation": "这是臣子谦卑的话，用犬马自比。",
+      "definition": "这是臣子谦卑的话，用犬马自比。",
+      "sourceNoteTerm": "犬马怖惧之情",
+      "sourceNoteDefinition": "这是臣子谦卑的话，用犬马自比。",
+      "textbookPage": 74,
+      "sourceNoteLabel": "d",
+      "sourceHash": "90882a9ce9d52e0d46365cb2521179626956991c0d852ed7a002694b111fd0b5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第74页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q080",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a080",
+      "noteId": "chenqing-biao-p74-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "臣不胜犬马怖惧之情，谨拜表以闻。",
+      "target": {
+        "text": "拜表",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a080-o1",
+          "text": "上表章",
+          "explanation": "上表章。"
+        },
+        {
+          "id": "chenqing-biao-a080-o2",
+          "text": "跪拜谢恩",
+          "explanation": "“跪拜谢恩”与本句语境不符。上表章。"
+        },
+        {
+          "id": "chenqing-biao-a080-o3",
+          "text": "拜见君主",
+          "explanation": "“拜见君主”与本句语境不符。上表章。"
+        },
+        {
+          "id": "chenqing-biao-a080-o4",
+          "text": "阅读表章",
+          "explanation": "“阅读表章”与本句语境不符。上表章。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a080-o1",
+      "explanation": "上表章。",
+      "definition": "上表章。",
+      "sourceNoteTerm": "拜表",
+      "sourceNoteDefinition": "上表章。",
+      "textbookPage": 74,
+      "sourceNoteLabel": "e",
+      "sourceHash": "076f27334775f391a0cbaa447d1b50f6a4e48ee365e38cd008d4e48832158712",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第74页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chenqing-biao-q081",
+      "revision": 1,
+      "annotationId": "chenqing-biao-a081",
+      "noteId": "chenqing-biao-p72-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "chenqing-biao",
+      "title": "陈情表",
+      "sentence": "陈情表",
+      "target": {
+        "text": "陈",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "chenqing-biao-a081-o2",
+          "text": "摆放",
+          "explanation": "“摆放”与本句语境不符。陈述。"
+        },
+        {
+          "id": "chenqing-biao-a081-o3",
+          "text": "陈旧",
+          "explanation": "“陈旧”与本句语境不符。陈述。"
+        },
+        {
+          "id": "chenqing-biao-a081-o4",
+          "text": "排列",
+          "explanation": "“排列”与本句语境不符。陈述。"
+        },
+        {
+          "id": "chenqing-biao-a081-o1",
+          "text": "陈述",
+          "explanation": "陈述。"
+        }
+      ],
+      "correctOptionId": "chenqing-biao-a081-o1",
+      "explanation": "陈述。",
+      "definition": "陈述。",
+      "sourceNoteTerm": "陈",
+      "sourceNoteDefinition": "选自《文选》卷三十七（上海古籍出版社1986年版）。原题作《陈情事表》，后简称为《陈情表》。陈，陈述。李密（224—287），一名虔，字令伯，犍为武阳（今四川彭山）人。曾仕蜀汉，晋朝建立后，晋武帝征召他任太子洗（xiǎn）马时，他写了这篇表。",
+      "textbookPage": 72,
+      "sourceNoteLabel": "a",
+      "sourceHash": "802844e97a856c964d830371e6274987aa4a2235cad1b5921600f9c25219f55b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第72页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3777 @@
+{
+  "schemaVersion": 1,
+  "id": "guoqin-lun",
+  "version": 3,
+  "bookId": "selective-middle",
+  "book": "选必中",
+  "title": "过秦论",
+  "questions": [
+    {
+      "id": "guoqin-lun-q001",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a001",
+      "noteId": "guoqin-lun-p93-e",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "秦孝公据崤函之固，拥雍州之地，君臣固守以窥周室，有席卷天下，包举宇内，囊括四海之意，并吞八荒之心。",
+      "target": {
+        "text": "八荒",
+        "start": 44,
+        "end": 46
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a001-o2",
+          "text": "八片荒地",
+          "explanation": "“八片荒地”与本句语境不符。原指八方最边远的地方。"
+        },
+        {
+          "id": "guoqin-lun-a001-o3",
+          "text": "八个诸侯国",
+          "explanation": "“八个诸侯国”与本句语境不符。原指八方最边远的地方。"
+        },
+        {
+          "id": "guoqin-lun-a001-o4",
+          "text": "八座城池",
+          "explanation": "“八座城池”与本句语境不符。原指八方最边远的地方。"
+        },
+        {
+          "id": "guoqin-lun-a001-o1",
+          "text": "八方极远之地",
+          "explanation": "原指八方最边远的地方。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a001-o1",
+      "explanation": "原指八方最边远的地方。",
+      "definition": "原指八方最边远的地方。",
+      "sourceNoteTerm": "有席卷天下，包举宇内，囊括四海之意，并吞八荒之心",
+      "sourceNoteDefinition": "意思是，（秦孝公）有统一天下的野心。席卷、包举、囊括，都有“并吞”的意思。宇内、四海、八荒，都是“天下”的意思。八荒，原指八方最边远的地方。",
+      "textbookPage": 93,
+      "sourceNoteLabel": "e",
+      "sourceHash": "50375f1b370eed363575cd514c4cbdae78f4d845b833dbfdfaf1e8d500c0224c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第93页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q002",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a002",
+      "noteId": "guoqin-lun-p93-e",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "秦孝公据崤函之固，拥雍州之地，君臣固守以窥周室，有席卷天下，包举宇内，囊括四海之意，并吞八荒之心。",
+      "target": {
+        "text": "宇内",
+        "start": 32,
+        "end": 34
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a002-o3",
+          "text": "都城",
+          "explanation": "“都城”与本句语境不符。都是“天下”的意思。"
+        },
+        {
+          "id": "guoqin-lun-a002-o4",
+          "text": "朝廷",
+          "explanation": "“朝廷”与本句语境不符。都是“天下”的意思。"
+        },
+        {
+          "id": "guoqin-lun-a002-o1",
+          "text": "天下",
+          "explanation": "都是“天下”的意思。"
+        },
+        {
+          "id": "guoqin-lun-a002-o2",
+          "text": "屋内",
+          "explanation": "“屋内”与本句语境不符。都是“天下”的意思。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a002-o1",
+      "explanation": "都是“天下”的意思。",
+      "definition": "都是“天下”的意思。",
+      "sourceNoteTerm": "有席卷天下，包举宇内，囊括四海之意，并吞八荒之心",
+      "sourceNoteDefinition": "意思是，（秦孝公）有统一天下的野心。席卷、包举、囊括，都有“并吞”的意思。宇内、四海、八荒，都是“天下”的意思。八荒，原指八方最边远的地方。",
+      "textbookPage": 93,
+      "sourceNoteLabel": "e",
+      "sourceHash": "99a245357ea8aeb5248f58cd63d559d6d04f29e9bab9192cd4417440a5f2ce3f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第93页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q003",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a003",
+      "noteId": "guoqin-lun-p93-e",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "秦孝公据崤函之固，拥雍州之地，君臣固守以窥周室，有席卷天下，包举宇内，囊括四海之意，并吞八荒之心。",
+      "target": {
+        "text": "四海",
+        "start": 37,
+        "end": 39
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a003-o4",
+          "text": "邻国",
+          "explanation": "“邻国”与本句语境不符。都是“天下”的意思。"
+        },
+        {
+          "id": "guoqin-lun-a003-o1",
+          "text": "天下",
+          "explanation": "都是“天下”的意思。"
+        },
+        {
+          "id": "guoqin-lun-a003-o2",
+          "text": "四片海域",
+          "explanation": "“四片海域”与本句语境不符。都是“天下”的意思。"
+        },
+        {
+          "id": "guoqin-lun-a003-o3",
+          "text": "边境",
+          "explanation": "“边境”与本句语境不符。都是“天下”的意思。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a003-o1",
+      "explanation": "都是“天下”的意思。",
+      "definition": "都是“天下”的意思。",
+      "sourceNoteTerm": "有席卷天下，包举宇内，囊括四海之意，并吞八荒之心",
+      "sourceNoteDefinition": "意思是，（秦孝公）有统一天下的野心。席卷、包举、囊括，都有“并吞”的意思。宇内、四海、八荒，都是“天下”的意思。八荒，原指八方最边远的地方。",
+      "textbookPage": 93,
+      "sourceNoteLabel": "e",
+      "sourceHash": "241a344e2907d25b00864f67f8750641f17f2e815a8e760d8c8fc34d8c0234bf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第93页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q004",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a004",
+      "noteId": "guoqin-lun-p93-g",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "于是秦人拱手而取西河之外。",
+      "target": {
+        "text": "拱手",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a004-o1",
+          "text": "形容毫不费力",
+          "explanation": "“拱手而取”强调秦轻易取得土地。"
+        },
+        {
+          "id": "guoqin-lun-a004-o2",
+          "text": "形容恭敬告退",
+          "explanation": "“形容恭敬告退”不符合此处语境。“拱手而取”强调秦轻易取得土地。"
+        },
+        {
+          "id": "guoqin-lun-a004-o3",
+          "text": "表示请求援兵",
+          "explanation": "“表示请求援兵”不符合此处语境。“拱手而取”强调秦轻易取得土地。"
+        },
+        {
+          "id": "guoqin-lun-a004-o4",
+          "text": "表示归还土地",
+          "explanation": "“表示归还土地”不符合此处语境。“拱手而取”强调秦轻易取得土地。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a004-o1",
+      "explanation": "“拱手而取”强调秦轻易取得土地。",
+      "definition": "两手合抱，形容毫不费力。",
+      "sourceNoteTerm": "拱手",
+      "sourceNoteDefinition": "两手合抱，形容毫不费力。",
+      "textbookPage": 93,
+      "sourceNoteLabel": "g",
+      "sourceHash": "683294f6bac3ce7d8c4c41ce0fd75f6157788c3e2c86d12dd87b5ceaa577d7d5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第93页（PDF第98页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q005",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a005",
+      "noteId": "guoqin-lun-p93-j",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "孝公既没，惠文、武、昭襄蒙故业，因遗策，南取汉中，西举巴、蜀，东割膏腴之地，北收要害之郡。",
+      "target": {
+        "text": "蒙",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a005-o2",
+          "text": "遮盖",
+          "explanation": "“遮盖”与本句语境不符。继承。"
+        },
+        {
+          "id": "guoqin-lun-a005-o3",
+          "text": "蒙受责罚",
+          "explanation": "“蒙受责罚”与本句语境不符。继承。"
+        },
+        {
+          "id": "guoqin-lun-a005-o4",
+          "text": "欺骗",
+          "explanation": "“欺骗”与本句语境不符。继承。"
+        },
+        {
+          "id": "guoqin-lun-a005-o1",
+          "text": "继承",
+          "explanation": "继承。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a005-o1",
+      "explanation": "继承。",
+      "definition": "继承。",
+      "sourceNoteTerm": "蒙故业，因遗策",
+      "sourceNoteDefinition": "继承已有的基业，沿袭前代的政策。蒙，继承。",
+      "textbookPage": 93,
+      "sourceNoteLabel": "j",
+      "sourceHash": "4b1cd204b6ccc2588390d0b8ad194541ecfee4e2daf759632c218934e5a125a6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第93页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q006",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a006",
+      "noteId": "guoqin-lun-p93-k",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "孝公既没，惠文、武、昭襄蒙故业，因遗策，南取汉中，西举巴、蜀，东割膏腴之地，北收要害之郡。",
+      "target": {
+        "text": "要害之郡",
+        "start": 40,
+        "end": 44
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a006-o3",
+          "text": "急需援助的郡县",
+          "explanation": "“急需援助的郡县”与本句语境不符。（政治、经济、军事上都）非常重要的地区。"
+        },
+        {
+          "id": "guoqin-lun-a006-o4",
+          "text": "位于边远的荒地",
+          "explanation": "“位于边远的荒地”与本句语境不符。（政治、经济、军事上都）非常重要的地区。"
+        },
+        {
+          "id": "guoqin-lun-a006-o1",
+          "text": "极重要的地区",
+          "explanation": "（政治、经济、军事上都）非常重要的地区。"
+        },
+        {
+          "id": "guoqin-lun-a006-o2",
+          "text": "受灾严重的地方",
+          "explanation": "“受灾严重的地方”与本句语境不符。（政治、经济、军事上都）非常重要的地区。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a006-o1",
+      "explanation": "（政治、经济、军事上都）非常重要的地区。",
+      "definition": "（政治、经济、军事上都）非常重要的地区。",
+      "sourceNoteTerm": "要害之郡",
+      "sourceNoteDefinition": "（政治、经济、军事上都）非常重要的地区。",
+      "textbookPage": 93,
+      "sourceNoteLabel": "k",
+      "sourceHash": "6461294366d76ff5a0d088f2223c50cc6cc65b849cc65c477494ed656e2d5202",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第93页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q007",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a007",
+      "noteId": "guoqin-lun-p93-l",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "诸侯恐惧，会盟而谋弱秦，不爱珍器重宝肥饶之地，以致天下之士，合从缔交，相与为一。",
+      "target": {
+        "text": "弱",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a007-o4",
+          "text": "年幼",
+          "explanation": "“年幼”与本句语境不符。削弱。"
+        },
+        {
+          "id": "guoqin-lun-a007-o1",
+          "text": "削弱",
+          "explanation": "削弱。"
+        },
+        {
+          "id": "guoqin-lun-a007-o2",
+          "text": "软弱",
+          "explanation": "“软弱”与本句语境不符。削弱。"
+        },
+        {
+          "id": "guoqin-lun-a007-o3",
+          "text": "示弱",
+          "explanation": "“示弱”与本句语境不符。削弱。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a007-o1",
+      "explanation": "削弱。",
+      "definition": "削弱。",
+      "sourceNoteTerm": "弱",
+      "sourceNoteDefinition": "削弱。",
+      "textbookPage": 93,
+      "sourceNoteLabel": "l",
+      "sourceHash": "adb640e00588d344d4de361c41de79bf36481798d36cf249fad3f59727334369",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第93页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q008",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a008",
+      "noteId": "guoqin-lun-p93-m",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "诸侯恐惧，会盟而谋弱秦，不爱珍器重宝肥饶之地，以致天下之士，合从缔交，相与为一。",
+      "target": {
+        "text": "爱",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a008-o1",
+          "text": "吝惜",
+          "explanation": "吝惜。"
+        },
+        {
+          "id": "guoqin-lun-a008-o2",
+          "text": "喜爱",
+          "explanation": "“喜爱”与本句语境不符。吝惜。"
+        },
+        {
+          "id": "guoqin-lun-a008-o3",
+          "text": "爱护",
+          "explanation": "“爱护”与本句语境不符。吝惜。"
+        },
+        {
+          "id": "guoqin-lun-a008-o4",
+          "text": "亲近",
+          "explanation": "“亲近”与本句语境不符。吝惜。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a008-o1",
+      "explanation": "吝惜。",
+      "definition": "吝惜。",
+      "sourceNoteTerm": "爱",
+      "sourceNoteDefinition": "吝惜。",
+      "textbookPage": 93,
+      "sourceNoteLabel": "m",
+      "sourceHash": "959e7d3de78c1f6853b870cd42bff4ec92d4a652241df93916ee59d40b57ee00",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第93页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q009",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a009",
+      "noteId": "guoqin-lun-p93-n",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "诸侯恐惧，会盟而谋弱秦，不爱珍器重宝肥饶之地，以致天下之士，合从缔交，相与为一。",
+      "target": {
+        "text": "致",
+        "start": 24,
+        "end": 25
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a009-o2",
+          "text": "杀伤",
+          "explanation": "“杀伤”不符合此处语境。诸侯拿财宝和土地招揽谋士合纵。"
+        },
+        {
+          "id": "guoqin-lun-a009-o3",
+          "text": "送走",
+          "explanation": "“送走”不符合此处语境。诸侯拿财宝和土地招揽谋士合纵。"
+        },
+        {
+          "id": "guoqin-lun-a009-o4",
+          "text": "遣返",
+          "explanation": "“遣返”不符合此处语境。诸侯拿财宝和土地招揽谋士合纵。"
+        },
+        {
+          "id": "guoqin-lun-a009-o1",
+          "text": "招致、招引",
+          "explanation": "诸侯拿财宝和土地招揽谋士合纵。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a009-o1",
+      "explanation": "诸侯拿财宝和土地招揽谋士合纵。",
+      "definition": "招致，招引。",
+      "sourceNoteTerm": "致",
+      "sourceNoteDefinition": "招致，招引。",
+      "textbookPage": 93,
+      "sourceNoteLabel": "n",
+      "sourceHash": "05ad004053d06f48b9bdd2f656070fbbc4afd9ea6c8c31aee9adf8718742189b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第93页（PDF第98页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q010",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a010",
+      "noteId": "guoqin-lun-p93-o",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "诸侯恐惧，会盟而谋弱秦，不爱珍器重宝肥饶之地，以致天下之士，合从缔交，相与为一。",
+      "target": {
+        "text": "合从缔交，相与为一",
+        "start": 30,
+        "end": 39
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "guoqin-lun-a010-o3",
+          "text": "共同向秦国臣服",
+          "explanation": "“共同向秦国臣服”与本句语境不符。采用合纵的策略缔结盟约，互相援助，成为一体。"
+        },
+        {
+          "id": "guoqin-lun-a010-o4",
+          "text": "联合秦国攻打邻国",
+          "explanation": "“联合秦国攻打邻国”与本句语境不符。采用合纵的策略缔结盟约，互相援助，成为一体。"
+        },
+        {
+          "id": "guoqin-lun-a010-o1",
+          "text": "合纵结盟，互相援助",
+          "explanation": "采用合纵的策略缔结盟约，互相援助，成为一体。"
+        },
+        {
+          "id": "guoqin-lun-a010-o2",
+          "text": "各自为战，互不干涉",
+          "explanation": "“各自为战，互不干涉”与本句语境不符。采用合纵的策略缔结盟约，互相援助，成为一体。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a010-o1",
+      "explanation": "采用合纵的策略缔结盟约，互相援助，成为一体。",
+      "definition": "采用合纵的策略缔结盟约，互相援助，成为一体。",
+      "sourceNoteTerm": "合从缔交，相与为一",
+      "sourceNoteDefinition": "采用合纵的策略缔结盟约，互相援助，成为一体。",
+      "textbookPage": 93,
+      "sourceNoteLabel": "o",
+      "sourceHash": "85706d2ddeb8b4804aa7ab13555bd310066a2d85b58f4d9d03596a6d9fa917a3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第93页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q011",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a011",
+      "noteId": "guoqin-lun-p94-a",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "此四君者，皆明智而忠信，宽厚而爱人，尊贤而重士，约从离衡，兼韩、魏、燕、楚、齐、赵、宋、卫、中山之众。",
+      "target": {
+        "text": "约",
+        "start": 24,
+        "end": 25
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a011-o4",
+          "text": "节约",
+          "explanation": "“节约”与本句语境不符。结。"
+        },
+        {
+          "id": "guoqin-lun-a011-o1",
+          "text": "结",
+          "explanation": "结。"
+        },
+        {
+          "id": "guoqin-lun-a011-o2",
+          "text": "约束",
+          "explanation": "“约束”与本句语境不符。结。"
+        },
+        {
+          "id": "guoqin-lun-a011-o3",
+          "text": "大约",
+          "explanation": "“大约”与本句语境不符。结。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a011-o1",
+      "explanation": "结。",
+      "definition": "结。",
+      "sourceNoteTerm": "约从离衡",
+      "sourceNoteDefinition": "相约为合纵，击破秦国的连衡策略。约，结。离，离散。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "a",
+      "sourceHash": "70ad5b30e0ed864604f6eb2a33c6e5a8be0fd8bab143813d91efc03827502966",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q012",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a012",
+      "noteId": "guoqin-lun-p94-a",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "此四君者，皆明智而忠信，宽厚而爱人，尊贤而重士，约从离衡，兼韩、魏、燕、楚、齐、赵、宋、卫、中山之众。",
+      "target": {
+        "text": "离",
+        "start": 26,
+        "end": 27
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a012-o1",
+          "text": "离散",
+          "explanation": "离散。"
+        },
+        {
+          "id": "guoqin-lun-a012-o2",
+          "text": "离开家乡",
+          "explanation": "“离开家乡”与本句语境不符。离散。"
+        },
+        {
+          "id": "guoqin-lun-a012-o3",
+          "text": "距离",
+          "explanation": "“距离”与本句语境不符。离散。"
+        },
+        {
+          "id": "guoqin-lun-a012-o4",
+          "text": "遭受",
+          "explanation": "“遭受”与本句语境不符。离散。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a012-o1",
+      "explanation": "离散。",
+      "definition": "离散。",
+      "sourceNoteTerm": "约从离衡",
+      "sourceNoteDefinition": "相约为合纵，击破秦国的连衡策略。约，结。离，离散。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "a",
+      "sourceHash": "5fecdcb373b0f2dd462d302f0ad10874d76f04dba2556970fbec94a42d7076f9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q013",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a013",
+      "noteId": "guoqin-lun-p94-b",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "于是六国之士，有甯越、徐尚、苏秦、杜赫之属为之谋，齐明、周最、陈轸、召滑、楼缓、翟景、苏厉、乐毅之徒通其意，吴起、孙膑、带佗、倪良、王廖、田忌、廉颇、赵奢之伦制其兵。",
+      "target": {
+        "text": "属",
+        "start": 20,
+        "end": 21
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a013-o2",
+          "text": "隶属",
+          "explanation": "“隶属”与本句语境不符。与下文的“徒”“伦”都是“类、辈”的意思，指某一类人。"
+        },
+        {
+          "id": "guoqin-lun-a013-o3",
+          "text": "嘱托",
+          "explanation": "“嘱托”与本句语境不符。与下文的“徒”“伦”都是“类、辈”的意思，指某一类人。"
+        },
+        {
+          "id": "guoqin-lun-a013-o4",
+          "text": "亲属",
+          "explanation": "“亲属”与本句语境不符。与下文的“徒”“伦”都是“类、辈”的意思，指某一类人。"
+        },
+        {
+          "id": "guoqin-lun-a013-o1",
+          "text": "类、辈",
+          "explanation": "与下文的“徒”“伦”都是“类、辈”的意思，指某一类人。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a013-o1",
+      "explanation": "与下文的“徒”“伦”都是“类、辈”的意思，指某一类人。",
+      "definition": "与下文的“徒”“伦”都是“类、辈”的意思，指某一类人。",
+      "sourceNoteTerm": "甯越、徐尚、苏秦、杜赫之属为之谋",
+      "sourceNoteDefinition": "甯越、徐尚这些人为他们谋划。属，与下文的“徒”“伦”都是“类、辈”的意思，指某一类人。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "b",
+      "sourceHash": "27ede0e192d7616d79a4269895d54d240dc3a4bad17b401c167bfc77e43faf8c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q014",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a014",
+      "noteId": "guoqin-lun-p94-c",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "于是六国之士，有甯越、徐尚、苏秦、杜赫之属为之谋，齐明、周最、陈轸、召滑、楼缓、翟景、苏厉、乐毅之徒通其意，吴起、孙膑、带佗、倪良、王廖、田忌、廉颇、赵奢之伦制其兵。",
+      "target": {
+        "text": "齐明、周最、陈轸、召滑、楼缓、翟景、苏厉、乐毅之徒通其意",
+        "start": 25,
+        "end": 53
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "guoqin-lun-a014-o3",
+          "text": "齐明等人听从秦国意旨",
+          "explanation": "“齐明等人听从秦国意旨”与本句语境不符。齐明、周最这些人沟通他们的意图。"
+        },
+        {
+          "id": "guoqin-lun-a014-o4",
+          "text": "齐明等人猜测百姓心愿",
+          "explanation": "“齐明等人猜测百姓心愿”与本句语境不符。齐明、周最这些人沟通他们的意图。"
+        },
+        {
+          "id": "guoqin-lun-a014-o1",
+          "text": "齐明等人沟通各国意图",
+          "explanation": "齐明、周最这些人沟通他们的意图。"
+        },
+        {
+          "id": "guoqin-lun-a014-o2",
+          "text": "齐明等人统一各国法令",
+          "explanation": "“齐明等人统一各国法令”与本句语境不符。齐明、周最这些人沟通他们的意图。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a014-o1",
+      "explanation": "齐明、周最这些人沟通他们的意图。",
+      "definition": "齐明、周最这些人沟通他们的意图。",
+      "sourceNoteTerm": "齐明、周最、陈轸、召滑、楼缓、翟景、苏厉、乐毅之徒通其意",
+      "sourceNoteDefinition": "齐明、周最这些人沟通他们的意图。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "c",
+      "sourceHash": "4b215a38cc88ae5d0bcd1f3338b04e9fdf284e2e3c3417465f12071367016e64",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q015",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a015",
+      "noteId": "guoqin-lun-p94-d",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "于是六国之士，有甯越、徐尚、苏秦、杜赫之属为之谋，齐明、周最、陈轸、召滑、楼缓、翟景、苏厉、乐毅之徒通其意，吴起、孙膑、带佗、倪良、王廖、田忌、廉颇、赵奢之伦制其兵。",
+      "target": {
+        "text": "制",
+        "start": 79,
+        "end": 80
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a015-o4",
+          "text": "制造",
+          "explanation": "“制造”与本句语境不符。统领、统率。"
+        },
+        {
+          "id": "guoqin-lun-a015-o1",
+          "text": "统领、统率",
+          "explanation": "统领、统率。"
+        },
+        {
+          "id": "guoqin-lun-a015-o2",
+          "text": "制定",
+          "explanation": "“制定”与本句语境不符。统领、统率。"
+        },
+        {
+          "id": "guoqin-lun-a015-o3",
+          "text": "克制",
+          "explanation": "“克制”与本句语境不符。统领、统率。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a015-o1",
+      "explanation": "统领、统率。",
+      "definition": "统领、统率。",
+      "sourceNoteTerm": "吴起、孙膑、带佗、倪良、王廖、田忌、廉颇、赵奢之伦制其兵",
+      "sourceNoteDefinition": "吴起、孙膑这些人统率他们的军队。制，统领、统率。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "d",
+      "sourceHash": "eb43863fb5b15155f98bce062fc4b39204c0a66ed64d9d807c88cc5c47b4be51",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q016",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a016",
+      "noteId": "guoqin-lun-p94-e",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "尝以十倍之地，百万之众，叩关而攻秦。",
+      "target": {
+        "text": "叩",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a016-o1",
+          "text": "攻打",
+          "explanation": "攻打。"
+        },
+        {
+          "id": "guoqin-lun-a016-o2",
+          "text": "叩头",
+          "explanation": "“叩头”与本句语境不符。攻打。"
+        },
+        {
+          "id": "guoqin-lun-a016-o3",
+          "text": "询问",
+          "explanation": "“询问”与本句语境不符。攻打。"
+        },
+        {
+          "id": "guoqin-lun-a016-o4",
+          "text": "敲门",
+          "explanation": "“敲门”与本句语境不符。攻打。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a016-o1",
+      "explanation": "攻打。",
+      "definition": "攻打。",
+      "sourceNoteTerm": "叩关",
+      "sourceNoteDefinition": "攻打函谷关。叩，攻打。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "e",
+      "sourceHash": "4beef3a6592c448caf953b8101dc79dd337b974fe99693481cbdb431115fb29d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q017",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a017",
+      "noteId": "guoqin-lun-p94-f",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "秦人开关延敌，九国之师，逡巡而不敢进。",
+      "target": {
+        "text": "延敌",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a017-o2",
+          "text": "拖延战事",
+          "explanation": "“拖延战事”与本句语境不符。迎击敌人。"
+        },
+        {
+          "id": "guoqin-lun-a017-o3",
+          "text": "邀请来客",
+          "explanation": "“邀请来客”与本句语境不符。迎击敌人。"
+        },
+        {
+          "id": "guoqin-lun-a017-o4",
+          "text": "引敌深入",
+          "explanation": "“引敌深入”与本句语境不符。迎击敌人。"
+        },
+        {
+          "id": "guoqin-lun-a017-o1",
+          "text": "迎击敌人",
+          "explanation": "迎击敌人。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a017-o1",
+      "explanation": "迎击敌人。",
+      "definition": "迎击敌人。",
+      "sourceNoteTerm": "延敌",
+      "sourceNoteDefinition": "迎击敌人。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "f",
+      "sourceHash": "e6f623b95c7e1178e036e46aabf778038d4f333a4fac97e4f2788034a2445c9d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q018",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a018",
+      "noteId": "guoqin-lun-p94-h",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "秦人开关延敌，九国之师，逡巡而不敢进。",
+      "target": {
+        "text": "逡巡",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a018-o3",
+          "text": "按时巡守关门",
+          "explanation": "“按时巡守关门”不符合此处语境。后面直接承接“不敢进”。"
+        },
+        {
+          "id": "guoqin-lun-a018-o4",
+          "text": "列阵从容向前",
+          "explanation": "“列阵从容向前”不符合此处语境。后面直接承接“不敢进”。"
+        },
+        {
+          "id": "guoqin-lun-a018-o1",
+          "text": "有所顾虑而徘徊不敢前进",
+          "explanation": "后面直接承接“不敢进”。"
+        },
+        {
+          "id": "guoqin-lun-a018-o2",
+          "text": "迅速绕后包围敌人",
+          "explanation": "“迅速绕后包围敌人”不符合此处语境。后面直接承接“不敢进”。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a018-o1",
+      "explanation": "后面直接承接“不敢进”。",
+      "definition": "有所顾虑而徘徊不敢前进。",
+      "sourceNoteTerm": "逡巡",
+      "sourceNoteDefinition": "有所顾虑而徘徊不敢前进。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "h",
+      "sourceHash": "715e68664723f92c9d5d43f541ac8e01d698057c0d2e2c7884e57fb60b091ef1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页（PDF第99页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q019",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a019",
+      "noteId": "guoqin-lun-p94-i",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "秦无亡矢遗镞之费，而天下诸侯已困矣。",
+      "target": {
+        "text": "镞",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a019-o4",
+          "text": "盾牌",
+          "explanation": "“盾牌”与本句语境不符。箭头。"
+        },
+        {
+          "id": "guoqin-lun-a019-o1",
+          "text": "箭头",
+          "explanation": "箭头。"
+        },
+        {
+          "id": "guoqin-lun-a019-o2",
+          "text": "箭杆",
+          "explanation": "“箭杆”与本句语境不符。箭头。"
+        },
+        {
+          "id": "guoqin-lun-a019-o3",
+          "text": "弓弦",
+          "explanation": "“弓弦”与本句语境不符。箭头。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a019-o1",
+      "explanation": "箭头。",
+      "definition": "箭头。",
+      "sourceNoteTerm": "镞",
+      "sourceNoteDefinition": "箭头。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "i",
+      "sourceHash": "fe698fc28ac8a06b380ea285b6e806370ed0c2000f5fa3adfda944ebdc1a05c6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q020",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a020",
+      "noteId": "guoqin-lun-p94-j",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "秦有余力而制其弊，追亡逐北，伏尸百万，流血漂橹；因利乘便，宰割天下，分裂山河。",
+      "target": {
+        "text": "弊",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a020-o1",
+          "text": "弱点",
+          "explanation": "弱点。"
+        },
+        {
+          "id": "guoqin-lun-a020-o2",
+          "text": "疲困",
+          "explanation": "“疲困”与本句语境不符。弱点。"
+        },
+        {
+          "id": "guoqin-lun-a020-o3",
+          "text": "欺骗",
+          "explanation": "“欺骗”与本句语境不符。弱点。"
+        },
+        {
+          "id": "guoqin-lun-a020-o4",
+          "text": "弊政",
+          "explanation": "“弊政”与本句语境不符。弱点。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a020-o1",
+      "explanation": "弱点。",
+      "definition": "弱点。",
+      "sourceNoteTerm": "制其弊",
+      "sourceNoteDefinition": "利用他们的弱点制服他们。弊，弱点。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "j",
+      "sourceHash": "5bfeda77f8d659eac5fe890b5f0fbcd93496f82c4dd16c7f06c4c1265bce1f57",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q021",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a021",
+      "noteId": "guoqin-lun-p94-k",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "秦有余力而制其弊，追亡逐北，伏尸百万，流血漂橹；因利乘便，宰割天下，分裂山河。",
+      "target": {
+        "text": "北",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a021-o2",
+          "text": "北方的军队",
+          "explanation": "“北方的军队”与本句语境不符。败逃，这里指败逃的军队。"
+        },
+        {
+          "id": "guoqin-lun-a021-o3",
+          "text": "北面的城池",
+          "explanation": "“北面的城池”与本句语境不符。败逃，这里指败逃的军队。"
+        },
+        {
+          "id": "guoqin-lun-a021-o4",
+          "text": "追击的军队",
+          "explanation": "“追击的军队”与本句语境不符。败逃，这里指败逃的军队。"
+        },
+        {
+          "id": "guoqin-lun-a021-o1",
+          "text": "败逃的军队",
+          "explanation": "败逃，这里指败逃的军队。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a021-o1",
+      "explanation": "败逃，这里指败逃的军队。",
+      "definition": "败逃，这里指败逃的军队。",
+      "sourceNoteTerm": "追亡逐北",
+      "sourceNoteDefinition": "追逐败逃的军队。北，败逃，这里指败逃的军队。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "k",
+      "sourceHash": "20dbcf7747499e2de1049c0986343210a1fa5197353c61305eb17bd31256099c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q022",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a022",
+      "noteId": "guoqin-lun-p94-l",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "秦有余力而制其弊，追亡逐北，伏尸百万，流血漂橹；因利乘便，宰割天下，分裂山河。",
+      "target": {
+        "text": "橹",
+        "start": 22,
+        "end": 23
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a022-o3",
+          "text": "楼台",
+          "explanation": "“楼台”与本句语境不符。大盾牌。"
+        },
+        {
+          "id": "guoqin-lun-a022-o4",
+          "text": "弓箭",
+          "explanation": "“弓箭”与本句语境不符。大盾牌。"
+        },
+        {
+          "id": "guoqin-lun-a022-o1",
+          "text": "大盾牌",
+          "explanation": "大盾牌。"
+        },
+        {
+          "id": "guoqin-lun-a022-o2",
+          "text": "船桨",
+          "explanation": "“船桨”与本句语境不符。大盾牌。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a022-o1",
+      "explanation": "大盾牌。",
+      "definition": "大盾牌。",
+      "sourceNoteTerm": "橹",
+      "sourceNoteDefinition": "大盾牌。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "l",
+      "sourceHash": "44d99495bda23caafc98c8e0406b41d1dbab62639b68f58a6a061546a6211ad2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q023",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a023",
+      "noteId": "guoqin-lun-p94-n",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "及至始皇，奋六世之余烈，振长策而御宇内，吞二周而亡诸侯，履至尊而制六合，执敲扑而鞭笞天下，威振四海。",
+      "target": {
+        "text": "奋",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a023-o4",
+          "text": "举起",
+          "explanation": "“举起”与本句语境不符。振兴。"
+        },
+        {
+          "id": "guoqin-lun-a023-o1",
+          "text": "振兴",
+          "explanation": "振兴。"
+        },
+        {
+          "id": "guoqin-lun-a023-o2",
+          "text": "奋勇",
+          "explanation": "“奋勇”与本句语境不符。振兴。"
+        },
+        {
+          "id": "guoqin-lun-a023-o3",
+          "text": "发怒",
+          "explanation": "“发怒”与本句语境不符。振兴。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a023-o1",
+      "explanation": "振兴。",
+      "definition": "振兴。",
+      "sourceNoteTerm": "奋六世之余烈",
+      "sourceNoteDefinition": "奋力发展六世遗留下来的功业。奋，振兴。六世，指孝公、惠文王、武王、昭襄王、孝文王、庄襄王。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "n",
+      "sourceHash": "c24563bfe1ab35dc15f85a3f9b93d9a185971daa7c81bfd603e4f92c69711f4a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q024",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a024",
+      "noteId": "guoqin-lun-p94-o",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "及至始皇，奋六世之余烈，振长策而御宇内，吞二周而亡诸侯，履至尊而制六合，执敲扑而鞭笞天下，威振四海。",
+      "target": {
+        "text": "振",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a024-o1",
+          "text": "举起",
+          "explanation": "“振长策”指举起长鞭来驾驭天下。"
+        },
+        {
+          "id": "guoqin-lun-a024-o2",
+          "text": "摇动",
+          "explanation": "“摇动”与本句语境不符。“振长策”指举起长鞭来驾驭天下。"
+        },
+        {
+          "id": "guoqin-lun-a024-o3",
+          "text": "敲击",
+          "explanation": "“敲击”与本句语境不符。“振长策”指举起长鞭来驾驭天下。"
+        },
+        {
+          "id": "guoqin-lun-a024-o4",
+          "text": "丢掉",
+          "explanation": "“丢掉”与本句语境不符。“振长策”指举起长鞭来驾驭天下。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a024-o1",
+      "explanation": "“振长策”指举起长鞭来驾驭天下。",
+      "definition": "举起。",
+      "sourceNoteTerm": "振长策而御宇内",
+      "sourceNoteDefinition": "意思是用武力来统治各国。振，举起。策，马鞭子。御，驾驭、统治。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "o",
+      "sourceHash": "09e7f2b120be38060f0d7f9ff23b3ff4024654f3f68780dcb576db958044339f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q025",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a025",
+      "noteId": "guoqin-lun-p94-o",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "及至始皇，奋六世之余烈，振长策而御宇内，吞二周而亡诸侯，履至尊而制六合，执敲扑而鞭笞天下，威振四海。",
+      "target": {
+        "text": "策",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a025-o2",
+          "text": "计策",
+          "explanation": "“计策”与本句语境不符。马鞭子。"
+        },
+        {
+          "id": "guoqin-lun-a025-o3",
+          "text": "书简",
+          "explanation": "“书简”与本句语境不符。马鞭子。"
+        },
+        {
+          "id": "guoqin-lun-a025-o4",
+          "text": "谋士",
+          "explanation": "“谋士”与本句语境不符。马鞭子。"
+        },
+        {
+          "id": "guoqin-lun-a025-o1",
+          "text": "马鞭子",
+          "explanation": "马鞭子。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a025-o1",
+      "explanation": "马鞭子。",
+      "definition": "马鞭子。",
+      "sourceNoteTerm": "振长策而御宇内",
+      "sourceNoteDefinition": "意思是用武力来统治各国。振，举起。策，马鞭子。御，驾驭、统治。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "o",
+      "sourceHash": "c92e5bc223cc4d5283d30165f4f59b466cece53f7a7823a7bc0563fabdac6b0c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q026",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a026",
+      "noteId": "guoqin-lun-p94-o",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "及至始皇，奋六世之余烈，振长策而御宇内，吞二周而亡诸侯，履至尊而制六合，执敲扑而鞭笞天下，威振四海。",
+      "target": {
+        "text": "御",
+        "start": 16,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a026-o3",
+          "text": "抵挡",
+          "explanation": "“抵挡”与本句语境不符。驾驭、统治。"
+        },
+        {
+          "id": "guoqin-lun-a026-o4",
+          "text": "乘车",
+          "explanation": "“乘车”与本句语境不符。驾驭、统治。"
+        },
+        {
+          "id": "guoqin-lun-a026-o1",
+          "text": "驾驭、统治",
+          "explanation": "驾驭、统治。"
+        },
+        {
+          "id": "guoqin-lun-a026-o2",
+          "text": "防御",
+          "explanation": "“防御”与本句语境不符。驾驭、统治。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a026-o1",
+      "explanation": "驾驭、统治。",
+      "definition": "驾驭、统治。",
+      "sourceNoteTerm": "振长策而御宇内",
+      "sourceNoteDefinition": "意思是用武力来统治各国。振，举起。策，马鞭子。御，驾驭、统治。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "o",
+      "sourceHash": "e39997aaaec65553c5cb14095ebb87aae97c819c09a52b344ebf378776be9a31",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q027",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a027",
+      "noteId": "guoqin-lun-p94-q",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "及至始皇，奋六世之余烈，振长策而御宇内，吞二周而亡诸侯，履至尊而制六合，执敲扑而鞭笞天下，威振四海。",
+      "target": {
+        "text": "至尊",
+        "start": 29,
+        "end": 31
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a027-o4",
+          "text": "先王的遗命",
+          "explanation": "“先王的遗命”与本句语境不符。至高无上的地位，指帝位。"
+        },
+        {
+          "id": "guoqin-lun-a027-o1",
+          "text": "帝位",
+          "explanation": "至高无上的地位，指帝位。"
+        },
+        {
+          "id": "guoqin-lun-a027-o2",
+          "text": "最高山峰",
+          "explanation": "“最高山峰”与本句语境不符。至高无上的地位，指帝位。"
+        },
+        {
+          "id": "guoqin-lun-a027-o3",
+          "text": "尊贵的臣子",
+          "explanation": "“尊贵的臣子”与本句语境不符。至高无上的地位，指帝位。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a027-o1",
+      "explanation": "至高无上的地位，指帝位。",
+      "definition": "至高无上的地位，指帝位。",
+      "sourceNoteTerm": "履至尊而制六合",
+      "sourceNoteDefinition": "登上皇帝的宝座控制天下。至尊，至高无上的地位，指帝位。六合，天地四方。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "q",
+      "sourceHash": "a0e71613382391031db39de1e6b92969689a6a4c54a025d4dd273f5cb9850e86",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q028",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a028",
+      "noteId": "guoqin-lun-p94-q",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "及至始皇，奋六世之余烈，振长策而御宇内，吞二周而亡诸侯，履至尊而制六合，执敲扑而鞭笞天下，威振四海。",
+      "target": {
+        "text": "六合",
+        "start": 33,
+        "end": 35
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a028-o1",
+          "text": "天地四方",
+          "explanation": "天地四方。"
+        },
+        {
+          "id": "guoqin-lun-a028-o2",
+          "text": "六国",
+          "explanation": "“六国”与本句语境不符。天地四方。"
+        },
+        {
+          "id": "guoqin-lun-a028-o3",
+          "text": "六种盟约",
+          "explanation": "“六种盟约”与本句语境不符。天地四方。"
+        },
+        {
+          "id": "guoqin-lun-a028-o4",
+          "text": "六支军队",
+          "explanation": "“六支军队”与本句语境不符。天地四方。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a028-o1",
+      "explanation": "天地四方。",
+      "definition": "天地四方。",
+      "sourceNoteTerm": "履至尊而制六合",
+      "sourceNoteDefinition": "登上皇帝的宝座控制天下。至尊，至高无上的地位，指帝位。六合，天地四方。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "q",
+      "sourceHash": "3566ab279ba8eb34d1d14ac57536987500f7faf117122b4237b84621cb449f81",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q029",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a029",
+      "noteId": "guoqin-lun-p94-r",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "及至始皇，奋六世之余烈，振长策而御宇内，吞二周而亡诸侯，履至尊而制六合，执敲扑而鞭笞天下，威振四海。",
+      "target": {
+        "text": "敲扑",
+        "start": 37,
+        "end": 39
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a029-o2",
+          "text": "攻城的器械",
+          "explanation": "“攻城的器械”与本句语境不符。行刑用的棍杖，短的叫“敲”，长的叫“扑”。"
+        },
+        {
+          "id": "guoqin-lun-a029-o3",
+          "text": "报时的乐器",
+          "explanation": "“报时的乐器”与本句语境不符。行刑用的棍杖，短的叫“敲”，长的叫“扑”。"
+        },
+        {
+          "id": "guoqin-lun-a029-o4",
+          "text": "出征的旌旗",
+          "explanation": "“出征的旌旗”与本句语境不符。行刑用的棍杖，短的叫“敲”，长的叫“扑”。"
+        },
+        {
+          "id": "guoqin-lun-a029-o1",
+          "text": "行刑的棍杖",
+          "explanation": "行刑用的棍杖，短的叫“敲”，长的叫“扑”。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a029-o1",
+      "explanation": "行刑用的棍杖，短的叫“敲”，长的叫“扑”。",
+      "definition": "行刑用的棍杖，短的叫“敲”，长的叫“扑”。",
+      "sourceNoteTerm": "执敲扑而鞭笞天下",
+      "sourceNoteDefinition": "用严酷的刑罚来奴役天下的百姓。敲扑，行刑用的棍杖，短的叫“敲”，长的叫“扑”。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "r",
+      "sourceHash": "b577ae0fb20228a825f2f9c658af14a439a127f8ed9569dd1d36d6b714403922",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q030",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a030",
+      "noteId": "guoqin-lun-p94-u",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "南取百越之地，以为桂林、象郡；百越之君，俯首系颈，委命下吏。",
+      "target": {
+        "text": "系颈",
+        "start": 22,
+        "end": 24
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a030-o3",
+          "text": "以绳系颈表示立誓",
+          "explanation": "“以绳系颈表示立誓”与本句语境不符。颈上系绳，表示投降。"
+        },
+        {
+          "id": "guoqin-lun-a030-o4",
+          "text": "在领口系带表示整装",
+          "explanation": "“在领口系带表示整装”与本句语境不符。颈上系绳，表示投降。"
+        },
+        {
+          "id": "guoqin-lun-a030-o1",
+          "text": "颈上系绳表示投降",
+          "explanation": "颈上系绳，表示投降。"
+        },
+        {
+          "id": "guoqin-lun-a030-o2",
+          "text": "在颈上挂饰物表示高贵",
+          "explanation": "“在颈上挂饰物表示高贵”与本句语境不符。颈上系绳，表示投降。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a030-o1",
+      "explanation": "颈上系绳，表示投降。",
+      "definition": "颈上系绳，表示投降。",
+      "sourceNoteTerm": "俯首系颈",
+      "sourceNoteDefinition": "意思是愿意降服。系颈，颈上系绳，表示投降。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "u",
+      "sourceHash": "7dfb40d3180cbbb8a7b09135ac0fd6947d12c3dfae5822c222f0284dcdcb0455",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q031",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a031",
+      "noteId": "guoqin-lun-p94-x",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "乃使蒙恬北筑长城而守藩篱，却匈奴七百余里；胡人不敢南下而牧马，士不敢弯弓而报怨。",
+      "target": {
+        "text": "藩",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a031-o4",
+          "text": "城墙",
+          "explanation": "“城墙”与本句语境不符。篱笆。"
+        },
+        {
+          "id": "guoqin-lun-a031-o1",
+          "text": "篱笆",
+          "explanation": "篱笆。"
+        },
+        {
+          "id": "guoqin-lun-a031-o2",
+          "text": "封国",
+          "explanation": "“封国”与本句语境不符。篱笆。"
+        },
+        {
+          "id": "guoqin-lun-a031-o3",
+          "text": "边境的军队",
+          "explanation": "“边境的军队”与本句语境不符。篱笆。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a031-o1",
+      "explanation": "篱笆。",
+      "definition": "篱笆。",
+      "sourceNoteTerm": "藩篱",
+      "sourceNoteDefinition": "比喻边疆上的屏障。藩，篱笆。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "x",
+      "sourceHash": "a82f52a49adae7ad99cb46b2e9d5e0718c9206ef88f4ad315f8f4f5b1a777f33",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q032",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a032",
+      "noteId": "guoqin-lun-p94-y",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "乃使蒙恬北筑长城而守藩篱，却匈奴七百余里；胡人不敢南下而牧马，士不敢弯弓而报怨。",
+      "target": {
+        "text": "却",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a032-o1",
+          "text": "使退却",
+          "explanation": "使退却。"
+        },
+        {
+          "id": "guoqin-lun-a032-o2",
+          "text": "返回",
+          "explanation": "“返回”与本句语境不符。使退却。"
+        },
+        {
+          "id": "guoqin-lun-a032-o3",
+          "text": "推辞",
+          "explanation": "“推辞”与本句语境不符。使退却。"
+        },
+        {
+          "id": "guoqin-lun-a032-o4",
+          "text": "退避",
+          "explanation": "“退避”与本句语境不符。使退却。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a032-o1",
+      "explanation": "使退却。",
+      "definition": "使退却。",
+      "sourceNoteTerm": "却",
+      "sourceNoteDefinition": "使退却。",
+      "textbookPage": 94,
+      "sourceNoteLabel": "y",
+      "sourceHash": "e00fb392bb4c16a130f7adb8b13344b15b061a00cac676e6ffaadbbbd920f907",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第94页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q033",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a033",
+      "noteId": "guoqin-lun-p95-a",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "于是废先王之道，焚百家之言，以愚黔首；隳名城，杀豪杰；收天下之兵，聚之咸阳，销锋镝，铸以为金人十二，以弱天下之民。",
+      "target": {
+        "text": "百家之言",
+        "start": 9,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a033-o2",
+          "text": "百姓的言论",
+          "explanation": "“百姓的言论”与本句语境不符。各学派的著作。"
+        },
+        {
+          "id": "guoqin-lun-a033-o3",
+          "text": "诸侯的命令",
+          "explanation": "“诸侯的命令”与本句语境不符。各学派的著作。"
+        },
+        {
+          "id": "guoqin-lun-a033-o4",
+          "text": "历代的法令",
+          "explanation": "“历代的法令”与本句语境不符。各学派的著作。"
+        },
+        {
+          "id": "guoqin-lun-a033-o1",
+          "text": "各学派的著作",
+          "explanation": "各学派的著作。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a033-o1",
+      "explanation": "各学派的著作。",
+      "definition": "各学派的著作。",
+      "sourceNoteTerm": "百家之言",
+      "sourceNoteDefinition": "各学派的著作。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "a",
+      "sourceHash": "3bfbb450a941b533d926a0c316903661ed6028320b136910001012996922b74f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q034",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a034",
+      "noteId": "guoqin-lun-p95-b",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "于是废先王之道，焚百家之言，以愚黔首；隳名城，杀豪杰；收天下之兵，聚之咸阳，销锋镝，铸以为金人十二，以弱天下之民。",
+      "target": {
+        "text": "黔",
+        "start": 16,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a034-o3",
+          "text": "黄色",
+          "explanation": "“黄色”与本句语境不符。黑色。"
+        },
+        {
+          "id": "guoqin-lun-a034-o4",
+          "text": "红色",
+          "explanation": "“红色”与本句语境不符。黑色。"
+        },
+        {
+          "id": "guoqin-lun-a034-o1",
+          "text": "黑色",
+          "explanation": "黑色。"
+        },
+        {
+          "id": "guoqin-lun-a034-o2",
+          "text": "白色",
+          "explanation": "“白色”与本句语境不符。黑色。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a034-o1",
+      "explanation": "黑色。",
+      "definition": "黑色。",
+      "sourceNoteTerm": "黔首",
+      "sourceNoteDefinition": "秦朝对百姓的称呼。黔，黑色。秦朝百姓用黑色头巾包头，故称“黔首”。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "b",
+      "sourceHash": "1d76a0390641c1db095fc3d9c123956131b18c89a170598324c6bb85769ac7e2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q035",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a035",
+      "noteId": "guoqin-lun-p95-c",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "于是废先王之道，焚百家之言，以愚黔首；隳名城，杀豪杰；收天下之兵，聚之咸阳，销锋镝，铸以为金人十二，以弱天下之民。",
+      "target": {
+        "text": "隳",
+        "start": 19,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a035-o4",
+          "text": "熔化",
+          "explanation": "“熔化”与本句语境不符。毁坏。"
+        },
+        {
+          "id": "guoqin-lun-a035-o1",
+          "text": "毁坏",
+          "explanation": "毁坏。"
+        },
+        {
+          "id": "guoqin-lun-a035-o2",
+          "text": "建造",
+          "explanation": "“建造”与本句语境不符。毁坏。"
+        },
+        {
+          "id": "guoqin-lun-a035-o3",
+          "text": "收藏",
+          "explanation": "“收藏”与本句语境不符。毁坏。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a035-o1",
+      "explanation": "毁坏。",
+      "definition": "毁坏。",
+      "sourceNoteTerm": "隳",
+      "sourceNoteDefinition": "毁坏。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "c",
+      "sourceHash": "c4607daeabd3e0efd82f2f2f7915d692929f92172441f9af5d3ec81171973211",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q036",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a036",
+      "noteId": "guoqin-lun-p95-d",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "于是废先王之道，焚百家之言，以愚黔首；隳名城，杀豪杰；收天下之兵，聚之咸阳，销锋镝，铸以为金人十二，以弱天下之民。",
+      "target": {
+        "text": "锋",
+        "start": 39,
+        "end": 40
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a036-o1",
+          "text": "兵刃",
+          "explanation": "兵刃。"
+        },
+        {
+          "id": "guoqin-lun-a036-o2",
+          "text": "前锋",
+          "explanation": "“前锋”与本句语境不符。兵刃。"
+        },
+        {
+          "id": "guoqin-lun-a036-o3",
+          "text": "锋芒",
+          "explanation": "“锋芒”与本句语境不符。兵刃。"
+        },
+        {
+          "id": "guoqin-lun-a036-o4",
+          "text": "利刃上的光",
+          "explanation": "“利刃上的光”与本句语境不符。兵刃。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a036-o1",
+      "explanation": "兵刃。",
+      "definition": "兵刃。",
+      "sourceNoteTerm": "销锋镝",
+      "sourceNoteDefinition": "销毁兵器。锋，兵刃。镝，箭头。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "d",
+      "sourceHash": "c0c0655d5238582debff807debf3fbba0ebcf5b35dddee5444251495a402ddc0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q037",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a037",
+      "noteId": "guoqin-lun-p95-d",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "于是废先王之道，焚百家之言，以愚黔首；隳名城，杀豪杰；收天下之兵，聚之咸阳，销锋镝，铸以为金人十二，以弱天下之民。",
+      "target": {
+        "text": "镝",
+        "start": 40,
+        "end": 41
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a037-o2",
+          "text": "箭杆",
+          "explanation": "“箭杆”与本句语境不符。箭头。"
+        },
+        {
+          "id": "guoqin-lun-a037-o3",
+          "text": "弓弦",
+          "explanation": "“弓弦”与本句语境不符。箭头。"
+        },
+        {
+          "id": "guoqin-lun-a037-o4",
+          "text": "长矛",
+          "explanation": "“长矛”与本句语境不符。箭头。"
+        },
+        {
+          "id": "guoqin-lun-a037-o1",
+          "text": "箭头",
+          "explanation": "箭头。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a037-o1",
+      "explanation": "箭头。",
+      "definition": "箭头。",
+      "sourceNoteTerm": "销锋镝",
+      "sourceNoteDefinition": "销毁兵器。锋，兵刃。镝，箭头。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "d",
+      "sourceHash": "e247fa3caa6076ca5c8df2919cab3623b1ea0de4424ce0c2151a09e18b1d9ee2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q038",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a038",
+      "noteId": "guoqin-lun-p95-e",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "然后践华为城，因河为池，据亿丈之城，临不测之渊，以为固。",
+      "target": {
+        "text": "践",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a038-o3",
+          "text": "登位",
+          "explanation": "“登位”与本句语境不符。踏。"
+        },
+        {
+          "id": "guoqin-lun-a038-o4",
+          "text": "约定",
+          "explanation": "“约定”与本句语境不符。踏。"
+        },
+        {
+          "id": "guoqin-lun-a038-o1",
+          "text": "踏",
+          "explanation": "踏。"
+        },
+        {
+          "id": "guoqin-lun-a038-o2",
+          "text": "实行",
+          "explanation": "“实行”与本句语境不符。踏。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a038-o1",
+      "explanation": "踏。",
+      "definition": "踏。",
+      "sourceNoteTerm": "践华为城，因河为池",
+      "sourceNoteDefinition": "意思是，据守华山作为帝都城墙，凭借黄河作为帝都的护城河。践，踏。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "e",
+      "sourceHash": "843664c2dc6f2a9a05c956199177d3b670a852d4850e795162cb6e659a4b2074",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q039",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a039",
+      "noteId": "guoqin-lun-p95-f",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "然后践华为城，因河为池，据亿丈之城，临不测之渊，以为固。",
+      "target": {
+        "text": "亿丈之城",
+        "start": 13,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a039-o4",
+          "text": "函谷关",
+          "explanation": "“函谷关”与本句语境不符。指华山。"
+        },
+        {
+          "id": "guoqin-lun-a039-o1",
+          "text": "华山",
+          "explanation": "指华山。"
+        },
+        {
+          "id": "guoqin-lun-a039-o2",
+          "text": "长城",
+          "explanation": "“长城”与本句语境不符。指华山。"
+        },
+        {
+          "id": "guoqin-lun-a039-o3",
+          "text": "咸阳城",
+          "explanation": "“咸阳城”与本句语境不符。指华山。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a039-o1",
+      "explanation": "指华山。",
+      "definition": "指华山。",
+      "sourceNoteTerm": "亿丈之城",
+      "sourceNoteDefinition": "指华山。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "f",
+      "sourceHash": "45c7bde3e3816b9ae1f8511c63010cdd9cb888d0fcba11ec0ad945227f574fa6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q040",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a040",
+      "noteId": "guoqin-lun-p95-g",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "然后践华为城，因河为池，据亿丈之城，临不测之渊，以为固。",
+      "target": {
+        "text": "不测之渊",
+        "start": 19,
+        "end": 23
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a040-o1",
+          "text": "黄河",
+          "explanation": "指黄河。"
+        },
+        {
+          "id": "guoqin-lun-a040-o2",
+          "text": "渭河",
+          "explanation": "“渭河”与本句语境不符。指黄河。"
+        },
+        {
+          "id": "guoqin-lun-a040-o3",
+          "text": "长江",
+          "explanation": "“长江”与本句语境不符。指黄河。"
+        },
+        {
+          "id": "guoqin-lun-a040-o4",
+          "text": "洞庭湖",
+          "explanation": "“洞庭湖”与本句语境不符。指黄河。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a040-o1",
+      "explanation": "指黄河。",
+      "definition": "指黄河。",
+      "sourceNoteTerm": "不测之渊",
+      "sourceNoteDefinition": "指黄河。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "g",
+      "sourceHash": "aa0027dba30844ce66299c4ddece770a058bbb4ac8f989bd6aef4c9bada70502",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q041",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a041",
+      "noteId": "guoqin-lun-p95-h",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "良将劲弩守要害之处，信臣精卒陈利兵而谁何。",
+      "target": {
+        "text": "信臣",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a041-o2",
+          "text": "送信的臣子",
+          "explanation": "“送信的臣子”与本句语境不符。可靠的大臣。"
+        },
+        {
+          "id": "guoqin-lun-a041-o3",
+          "text": "诚实的百姓",
+          "explanation": "“诚实的百姓”与本句语境不符。可靠的大臣。"
+        },
+        {
+          "id": "guoqin-lun-a041-o4",
+          "text": "有威望的君王",
+          "explanation": "“有威望的君王”与本句语境不符。可靠的大臣。"
+        },
+        {
+          "id": "guoqin-lun-a041-o1",
+          "text": "可靠的大臣",
+          "explanation": "可靠的大臣。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a041-o1",
+      "explanation": "可靠的大臣。",
+      "definition": "可靠的大臣。",
+      "sourceNoteTerm": "信臣",
+      "sourceNoteDefinition": "可靠的大臣。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "h",
+      "sourceHash": "88d9fa67cfbecf8d77555f751f47288b3d41960f056195adea6e4dcf13e3061c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q042",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a042",
+      "noteId": "guoqin-lun-p95-i",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "良将劲弩守要害之处，信臣精卒陈利兵而谁何。",
+      "target": {
+        "text": "谁何",
+        "start": 18,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a042-o3",
+          "text": "有谁能够",
+          "explanation": "“有谁能够”与本句语境不符。盘诘查问。"
+        },
+        {
+          "id": "guoqin-lun-a042-o4",
+          "text": "询问姓名以示敬意",
+          "explanation": "“询问姓名以示敬意”与本句语境不符。盘诘查问。"
+        },
+        {
+          "id": "guoqin-lun-a042-o1",
+          "text": "盘诘查问",
+          "explanation": "盘诘查问。"
+        },
+        {
+          "id": "guoqin-lun-a042-o2",
+          "text": "何人何事",
+          "explanation": "“何人何事”与本句语境不符。盘诘查问。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a042-o1",
+      "explanation": "盘诘查问。",
+      "definition": "盘诘查问。",
+      "sourceNoteTerm": "谁何",
+      "sourceNoteDefinition": "盘诘查问。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "i",
+      "sourceHash": "d86ea13a8d38b8c7e9f357abae87b720250dfd4d89fc02916ce0381c306acfb2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q043",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a043",
+      "noteId": "guoqin-lun-p95-j",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "天下已定，始皇之心，自以为关中之固，金城千里，子孙帝王万世之业也。",
+      "target": {
+        "text": "金",
+        "start": 18,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a043-o4",
+          "text": "指金属器物",
+          "explanation": "“指金属器物”与本句语境不符。比喻坚固。"
+        },
+        {
+          "id": "guoqin-lun-a043-o1",
+          "text": "比喻坚固",
+          "explanation": "比喻坚固。"
+        },
+        {
+          "id": "guoqin-lun-a043-o2",
+          "text": "比喻富有",
+          "explanation": "“比喻富有”与本句语境不符。比喻坚固。"
+        },
+        {
+          "id": "guoqin-lun-a043-o3",
+          "text": "指黄金",
+          "explanation": "“指黄金”与本句语境不符。比喻坚固。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a043-o1",
+      "explanation": "比喻坚固。",
+      "definition": "比喻坚固。",
+      "sourceNoteTerm": "金城",
+      "sourceNoteDefinition": "坚固的城池。金，比喻坚固。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "j",
+      "sourceHash": "c0cd10d8789b6beb3e5e0e97a7108f77388e48778de53e64e48aa6580b2fb8fd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q044",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a044",
+      "noteId": "guoqin-lun-p95-k",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "始皇既没，余威震于殊俗。",
+      "target": {
+        "text": "殊俗",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a044-o1",
+          "text": "边远的地方",
+          "explanation": "不同的风俗，指边远的地方。"
+        },
+        {
+          "id": "guoqin-lun-a044-o2",
+          "text": "奇特的习惯",
+          "explanation": "“奇特的习惯”与本句语境不符。不同的风俗，指边远的地方。"
+        },
+        {
+          "id": "guoqin-lun-a044-o3",
+          "text": "普通的百姓",
+          "explanation": "“普通的百姓”与本句语境不符。不同的风俗，指边远的地方。"
+        },
+        {
+          "id": "guoqin-lun-a044-o4",
+          "text": "落后的制度",
+          "explanation": "“落后的制度”与本句语境不符。不同的风俗，指边远的地方。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a044-o1",
+      "explanation": "不同的风俗，指边远的地方。",
+      "definition": "不同的风俗，指边远的地方。",
+      "sourceNoteTerm": "殊俗",
+      "sourceNoteDefinition": "不同的风俗，指边远的地方。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "k",
+      "sourceHash": "de2964595501a42c3ded64c767f619c5814a9581bae485b6d9514d5274f9b9c8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q045",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a045",
+      "noteId": "guoqin-lun-p95-l",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "然陈涉瓮牖绳枢之子，氓隶之人，而迁徙之徒也",
+      "target": {
+        "text": "牖",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a045-o2",
+          "text": "门扇",
+          "explanation": "“门扇”与本句语境不符。窗户。"
+        },
+        {
+          "id": "guoqin-lun-a045-o3",
+          "text": "墙洞",
+          "explanation": "“墙洞”与本句语境不符。窗户。"
+        },
+        {
+          "id": "guoqin-lun-a045-o4",
+          "text": "屋顶",
+          "explanation": "“屋顶”与本句语境不符。窗户。"
+        },
+        {
+          "id": "guoqin-lun-a045-o1",
+          "text": "窗户",
+          "explanation": "窗户。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a045-o1",
+      "explanation": "窗户。",
+      "definition": "窗户。",
+      "sourceNoteTerm": "瓮牖绳枢",
+      "sourceNoteDefinition": "用瓮做窗户，用草绳系门扇，形容家里穷。牖，窗户。枢，门扇开关的枢轴。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "l",
+      "sourceHash": "1f2b31adf7559f733b7bd64bfb92c78db994cba8cb7b938a09b3803a6cc5baf7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q046",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a046",
+      "noteId": "guoqin-lun-p95-l",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "然陈涉瓮牖绳枢之子，氓隶之人，而迁徙之徒也",
+      "target": {
+        "text": "枢",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a046-o3",
+          "text": "窗上的横木",
+          "explanation": "“窗上的横木”与本句语境不符。门扇开关的枢轴。"
+        },
+        {
+          "id": "guoqin-lun-a046-o4",
+          "text": "车轮的中心",
+          "explanation": "“车轮的中心”与本句语境不符。门扇开关的枢轴。"
+        },
+        {
+          "id": "guoqin-lun-a046-o1",
+          "text": "门扇转动的轴",
+          "explanation": "门扇开关的枢轴。"
+        },
+        {
+          "id": "guoqin-lun-a046-o2",
+          "text": "门前的台阶",
+          "explanation": "“门前的台阶”与本句语境不符。门扇开关的枢轴。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a046-o1",
+      "explanation": "门扇开关的枢轴。",
+      "definition": "门扇开关的枢轴。",
+      "sourceNoteTerm": "瓮牖绳枢",
+      "sourceNoteDefinition": "用瓮做窗户，用草绳系门扇，形容家里穷。牖，窗户。枢，门扇开关的枢轴。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "l",
+      "sourceHash": "cb1fa364904cbc8e6640b0e5c5f6261e38cc86d79b5b0f27618dcf0b88a8ed83",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q047",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a047",
+      "noteId": "guoqin-lun-p95-m",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "然陈涉瓮牖绳枢之子，氓隶之人，而迁徙之徒也",
+      "target": {
+        "text": "氓",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a047-o4",
+          "text": "士兵",
+          "explanation": "“士兵”与本句语境不符。民。"
+        },
+        {
+          "id": "guoqin-lun-a047-o1",
+          "text": "民",
+          "explanation": "民。"
+        },
+        {
+          "id": "guoqin-lun-a047-o2",
+          "text": "商人",
+          "explanation": "“商人”与本句语境不符。民。"
+        },
+        {
+          "id": "guoqin-lun-a047-o3",
+          "text": "流民首领",
+          "explanation": "“流民首领”与本句语境不符。民。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a047-o1",
+      "explanation": "民。",
+      "definition": "民。",
+      "sourceNoteTerm": "氓隶",
+      "sourceNoteDefinition": "指下层百姓。氓，民。隶，低贱的人。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "m",
+      "sourceHash": "809374476071deeee4480a2910a54e6119c4ec36d03090da186c09eec6a70362",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q048",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a048",
+      "noteId": "guoqin-lun-p95-m",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "然陈涉瓮牖绳枢之子，氓隶之人，而迁徙之徒也",
+      "target": {
+        "text": "隶",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a048-o1",
+          "text": "地位低贱的人",
+          "explanation": "低贱的人。"
+        },
+        {
+          "id": "guoqin-lun-a048-o2",
+          "text": "管理下属的人",
+          "explanation": "“管理下属的人”与本句语境不符。低贱的人。"
+        },
+        {
+          "id": "guoqin-lun-a048-o3",
+          "text": "专门写字的人",
+          "explanation": "“专门写字的人”与本句语境不符。低贱的人。"
+        },
+        {
+          "id": "guoqin-lun-a048-o4",
+          "text": "年幼的人",
+          "explanation": "“年幼的人”与本句语境不符。低贱的人。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a048-o1",
+      "explanation": "低贱的人。",
+      "definition": "低贱的人。",
+      "sourceNoteTerm": "氓隶",
+      "sourceNoteDefinition": "指下层百姓。氓，民。隶，低贱的人。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "m",
+      "sourceHash": "c77edc1cff22d56c5fc29225e26e6c3ce9c81631dd157a0fb249df29d9799540",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q049",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a049",
+      "noteId": "guoqin-lun-p95-n",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "然陈涉瓮牖绳枢之子，氓隶之人，而迁徙之徒也",
+      "target": {
+        "text": "迁徙之徒",
+        "start": 16,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a049-o2",
+          "text": "自愿移居的人",
+          "explanation": "“自愿移居的人”与本句语境不符。被征发的人。指陈涉被征发戍守渔阳。"
+        },
+        {
+          "id": "guoqin-lun-a049-o3",
+          "text": "逃亡的人",
+          "explanation": "“逃亡的人”与本句语境不符。被征发的人。指陈涉被征发戍守渔阳。"
+        },
+        {
+          "id": "guoqin-lun-a049-o4",
+          "text": "被提拔任职的人",
+          "explanation": "“被提拔任职的人”与本句语境不符。被征发的人。指陈涉被征发戍守渔阳。"
+        },
+        {
+          "id": "guoqin-lun-a049-o1",
+          "text": "被征发戍边的人",
+          "explanation": "被征发的人。指陈涉被征发戍守渔阳。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a049-o1",
+      "explanation": "被征发的人。指陈涉被征发戍守渔阳。",
+      "definition": "被征发的人。指陈涉被征发戍守渔阳。",
+      "sourceNoteTerm": "迁徙之徒",
+      "sourceNoteDefinition": "被征发的人。指陈涉被征发戍守渔阳。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "n",
+      "sourceHash": "3bd201c4de16f1edb83f53027b6f5760e01244fdf99ab1cb5c1640ef992088ed",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q050",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a050",
+      "noteId": "guoqin-lun-p95-o",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "才能不及中人，非有仲尼、墨翟之贤，陶朱、猗顿之富",
+      "target": {
+        "text": "中人",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a050-o3",
+          "text": "宫中侍从",
+          "explanation": "“宫中侍从”与本句语境不符。平常的人。"
+        },
+        {
+          "id": "guoqin-lun-a050-o4",
+          "text": "中原人",
+          "explanation": "“中原人”与本句语境不符。平常的人。"
+        },
+        {
+          "id": "guoqin-lun-a050-o1",
+          "text": "平常的人",
+          "explanation": "平常的人。"
+        },
+        {
+          "id": "guoqin-lun-a050-o2",
+          "text": "介绍人",
+          "explanation": "“介绍人”与本句语境不符。平常的人。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a050-o1",
+      "explanation": "平常的人。",
+      "definition": "平常的人。",
+      "sourceNoteTerm": "中人",
+      "sourceNoteDefinition": "平常的人。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "o",
+      "sourceHash": "62894043eae3c96aba97ae949842380ab4e6c6a988745adc5554e29fada9ef96",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q051",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a051",
+      "noteId": "guoqin-lun-p95-q",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "蹑足行伍之间，而倔起阡陌之中",
+      "target": {
+        "text": "蹑足",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a051-o4",
+          "text": "小心行走",
+          "explanation": "“小心行走”与本句语境不符。置身，参与。"
+        },
+        {
+          "id": "guoqin-lun-a051-o1",
+          "text": "置身，参与",
+          "explanation": "置身，参与。"
+        },
+        {
+          "id": "guoqin-lun-a051-o2",
+          "text": "踮起脚尖",
+          "explanation": "“踮起脚尖”与本句语境不符。置身，参与。"
+        },
+        {
+          "id": "guoqin-lun-a051-o3",
+          "text": "追随脚步",
+          "explanation": "“追随脚步”与本句语境不符。置身，参与。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a051-o1",
+      "explanation": "置身，参与。",
+      "definition": "置身，参与。",
+      "sourceNoteTerm": "蹑足",
+      "sourceNoteDefinition": "置身，参与。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "q",
+      "sourceHash": "019f21da21e0b973e6bd56709f027526cc31ff1a2cdc5ad2cb79929e423ba8dc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q052",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a052",
+      "noteId": "guoqin-lun-p95-r",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "蹑足行伍之间，而倔起阡陌之中",
+      "target": {
+        "text": "倔起",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a052-o1",
+          "text": "兴起",
+          "explanation": "兴起。"
+        },
+        {
+          "id": "guoqin-lun-a052-o2",
+          "text": "固执己见",
+          "explanation": "“固执己见”与本句语境不符。兴起。"
+        },
+        {
+          "id": "guoqin-lun-a052-o3",
+          "text": "突然倒下",
+          "explanation": "“突然倒下”与本句语境不符。兴起。"
+        },
+        {
+          "id": "guoqin-lun-a052-o4",
+          "text": "独自离去",
+          "explanation": "“独自离去”与本句语境不符。兴起。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a052-o1",
+      "explanation": "兴起。",
+      "definition": "兴起。",
+      "sourceNoteTerm": "倔起",
+      "sourceNoteDefinition": "兴起。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "r",
+      "sourceHash": "3eb3dda53cfb7dc4e7a502d48387d89da19dce6e743cc0ef0d94641a280665a8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q053",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a053",
+      "noteId": "guoqin-lun-p95-s",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "斩木为兵，揭竿为旗，天下云集响应，赢粮而景从。",
+      "target": {
+        "text": "揭",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a053-o2",
+          "text": "揭露",
+          "explanation": "“揭露”与本句语境不符。举。"
+        },
+        {
+          "id": "guoqin-lun-a053-o3",
+          "text": "掀开",
+          "explanation": "“掀开”与本句语境不符。举。"
+        },
+        {
+          "id": "guoqin-lun-a053-o4",
+          "text": "公布",
+          "explanation": "“公布”与本句语境不符。举。"
+        },
+        {
+          "id": "guoqin-lun-a053-o1",
+          "text": "举",
+          "explanation": "举。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a053-o1",
+      "explanation": "举。",
+      "definition": "举。",
+      "sourceNoteTerm": "揭",
+      "sourceNoteDefinition": "举。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "s",
+      "sourceHash": "35a87b2655cbdab9a47225ed4c5a73943fa3ffa175bc3e1a8272177aaf039147",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q054",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a054",
+      "noteId": "guoqin-lun-p95-t",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "斩木为兵，揭竿为旗，天下云集响应，赢粮而景从。",
+      "target": {
+        "text": "赢",
+        "start": 17,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a054-o3",
+          "text": "剩余",
+          "explanation": "“剩余”与本句语境不符。担负。"
+        },
+        {
+          "id": "guoqin-lun-a054-o4",
+          "text": "获利",
+          "explanation": "“获利”与本句语境不符。担负。"
+        },
+        {
+          "id": "guoqin-lun-a054-o1",
+          "text": "担负",
+          "explanation": "担负。"
+        },
+        {
+          "id": "guoqin-lun-a054-o2",
+          "text": "赢得",
+          "explanation": "“赢得”与本句语境不符。担负。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a054-o1",
+      "explanation": "担负。",
+      "definition": "担负。",
+      "sourceNoteTerm": "赢粮而景从",
+      "sourceNoteDefinition": "（许多人）担着粮食如影随形地跟着（陈涉）。赢，担负。景，同“影”。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "t",
+      "sourceHash": "910b31a236dc426274faa6101d7d49f851f972405224712c874226963db3e31c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q055",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a055",
+      "noteId": "guoqin-lun-p95-t",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "斩木为兵，揭竿为旗，天下云集响应，赢粮而景从。",
+      "target": {
+        "text": "景",
+        "start": 20,
+        "end": 21
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "guoqin-lun-a055-o4",
+          "text": "颈",
+          "explanation": "“颈”与本句语境不符。同“影”。"
+        },
+        {
+          "id": "guoqin-lun-a055-o1",
+          "text": "影",
+          "explanation": "同“影”。"
+        },
+        {
+          "id": "guoqin-lun-a055-o2",
+          "text": "映",
+          "explanation": "“映”与本句语境不符。同“影”。"
+        },
+        {
+          "id": "guoqin-lun-a055-o3",
+          "text": "京",
+          "explanation": "“京”与本句语境不符。同“影”。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a055-o1",
+      "explanation": "同“影”。",
+      "definition": "同“影”。",
+      "sourceNoteTerm": "赢粮而景从",
+      "sourceNoteDefinition": "（许多人）担着粮食如影随形地跟着（陈涉）。赢，担负。景，同“影”。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "t",
+      "sourceHash": "22144503113c7e49ddc40fa2ed52e3ec6918ae91994d8fd4622a5740376adb09",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q056",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a056",
+      "noteId": "guoqin-lun-p95-v",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "且夫天下非小弱也，雍州之地，崤函之固，自若也。",
+      "target": {
+        "text": "自若",
+        "start": 19,
+        "end": 21
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a056-o1",
+          "text": "像原来一样",
+          "explanation": "意思是像是原来的样子。"
+        },
+        {
+          "id": "guoqin-lun-a056-o2",
+          "text": "神态镇静",
+          "explanation": "“神态镇静”与本句语境不符。意思是像是原来的样子。"
+        },
+        {
+          "id": "guoqin-lun-a056-o3",
+          "text": "好像自己",
+          "explanation": "“好像自己”与本句语境不符。意思是像是原来的样子。"
+        },
+        {
+          "id": "guoqin-lun-a056-o4",
+          "text": "自由自在",
+          "explanation": "“自由自在”与本句语境不符。意思是像是原来的样子。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a056-o1",
+      "explanation": "意思是像是原来的样子。",
+      "definition": "意思是像是原来的样子。",
+      "sourceNoteTerm": "自若",
+      "sourceNoteDefinition": "意思是像是原来的样子。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "v",
+      "sourceHash": "192204faaf6d48c3f3dd75a3ee9ddbe7754bf369b5e77b32e88e3f12161ed358",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q057",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a057",
+      "noteId": "guoqin-lun-p95-w",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "锄櫌棘矜，非铦于钩戟长铩也",
+      "target": {
+        "text": "櫌",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a057-o2",
+          "text": "割草的镰刀",
+          "explanation": "“割草的镰刀”与本句语境不符。同“耰”，碎土平田用的农具。"
+        },
+        {
+          "id": "guoqin-lun-a057-o3",
+          "text": "运土的车子",
+          "explanation": "“运土的车子”与本句语境不符。同“耰”，碎土平田用的农具。"
+        },
+        {
+          "id": "guoqin-lun-a057-o4",
+          "text": "舂米的器具",
+          "explanation": "“舂米的器具”与本句语境不符。同“耰”，碎土平田用的农具。"
+        },
+        {
+          "id": "guoqin-lun-a057-o1",
+          "text": "碎土平田的农具",
+          "explanation": "同“耰”，碎土平田用的农具。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a057-o1",
+      "explanation": "同“耰”，碎土平田用的农具。",
+      "definition": "同“耰”，碎土平田用的农具。",
+      "sourceNoteTerm": "锄櫌棘矜，非铦于钩戟长铩也",
+      "sourceNoteDefinition": "农具木棍不如钩戟长矛锋利。櫌，同“耰”，碎土平田用的农具。棘矜，用酸枣木做的棍子。棘，酸枣木。这里的意思是农民军的武器，只有农具和木棍。铦，锋利。钩戟，带钩的戟。长铩，长矛。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "w",
+      "sourceHash": "9d36b354f85d51ead758234389f99737eaac8cdce1c27016f61891b2ba6b229d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q058",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a058",
+      "noteId": "guoqin-lun-p95-w",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "锄櫌棘矜，非铦于钩戟长铩也",
+      "target": {
+        "text": "棘",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a058-o3",
+          "text": "竹竿",
+          "explanation": "“竹竿”与本句语境不符。酸枣木。"
+        },
+        {
+          "id": "guoqin-lun-a058-o4",
+          "text": "桑木",
+          "explanation": "“桑木”与本句语境不符。酸枣木。"
+        },
+        {
+          "id": "guoqin-lun-a058-o1",
+          "text": "酸枣木",
+          "explanation": "酸枣木。"
+        },
+        {
+          "id": "guoqin-lun-a058-o2",
+          "text": "松木",
+          "explanation": "“松木”与本句语境不符。酸枣木。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a058-o1",
+      "explanation": "酸枣木。",
+      "definition": "酸枣木。",
+      "sourceNoteTerm": "锄櫌棘矜，非铦于钩戟长铩也",
+      "sourceNoteDefinition": "农具木棍不如钩戟长矛锋利。櫌，同“耰”，碎土平田用的农具。棘矜，用酸枣木做的棍子。棘，酸枣木。这里的意思是农民军的武器，只有农具和木棍。铦，锋利。钩戟，带钩的戟。长铩，长矛。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "w",
+      "sourceHash": "a303e0c522b1da812d17ff78e6d6a9d5e43ae9df561a5853fb14201948c03ccf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q059",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a059",
+      "noteId": "guoqin-lun-p95-w",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "锄櫌棘矜，非铦于钩戟长铩也",
+      "target": {
+        "text": "铦",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a059-o4",
+          "text": "轻巧",
+          "explanation": "“轻巧”与本句语境不符。锋利。"
+        },
+        {
+          "id": "guoqin-lun-a059-o1",
+          "text": "锋利",
+          "explanation": "锋利。"
+        },
+        {
+          "id": "guoqin-lun-a059-o2",
+          "text": "坚固",
+          "explanation": "“坚固”与本句语境不符。锋利。"
+        },
+        {
+          "id": "guoqin-lun-a059-o3",
+          "text": "沉重",
+          "explanation": "“沉重”与本句语境不符。锋利。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a059-o1",
+      "explanation": "锋利。",
+      "definition": "锋利。",
+      "sourceNoteTerm": "锄櫌棘矜，非铦于钩戟长铩也",
+      "sourceNoteDefinition": "农具木棍不如钩戟长矛锋利。櫌，同“耰”，碎土平田用的农具。棘矜，用酸枣木做的棍子。棘，酸枣木。这里的意思是农民军的武器，只有农具和木棍。铦，锋利。钩戟，带钩的戟。长铩，长矛。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "w",
+      "sourceHash": "355fdad1416f645611d4004b3350562119d934e644b7298070431580ff8eb4cf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q060",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a060",
+      "noteId": "guoqin-lun-p95-w",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "锄櫌棘矜，非铦于钩戟长铩也",
+      "target": {
+        "text": "钩戟",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a060-o1",
+          "text": "带钩的戟",
+          "explanation": "带钩的戟。"
+        },
+        {
+          "id": "guoqin-lun-a060-o2",
+          "text": "长柄的刀",
+          "explanation": "“长柄的刀”与本句语境不符。带钩的戟。"
+        },
+        {
+          "id": "guoqin-lun-a060-o3",
+          "text": "带弦的弓",
+          "explanation": "“带弦的弓”与本句语境不符。带钩的戟。"
+        },
+        {
+          "id": "guoqin-lun-a060-o4",
+          "text": "短柄的斧",
+          "explanation": "“短柄的斧”与本句语境不符。带钩的戟。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a060-o1",
+      "explanation": "带钩的戟。",
+      "definition": "带钩的戟。",
+      "sourceNoteTerm": "锄櫌棘矜，非铦于钩戟长铩也",
+      "sourceNoteDefinition": "农具木棍不如钩戟长矛锋利。櫌，同“耰”，碎土平田用的农具。棘矜，用酸枣木做的棍子。棘，酸枣木。这里的意思是农民军的武器，只有农具和木棍。铦，锋利。钩戟，带钩的戟。长铩，长矛。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "w",
+      "sourceHash": "67227e904255f6b0e1d6fe6cbfdd00858af7aa3add3643c1c763eb1e99353b61",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q061",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a061",
+      "noteId": "guoqin-lun-p95-w",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "锄櫌棘矜，非铦于钩戟长铩也",
+      "target": {
+        "text": "长铩",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a061-o2",
+          "text": "短剑",
+          "explanation": "“短剑”与本句语境不符。长矛。"
+        },
+        {
+          "id": "guoqin-lun-a061-o3",
+          "text": "长弓",
+          "explanation": "“长弓”与本句语境不符。长矛。"
+        },
+        {
+          "id": "guoqin-lun-a061-o4",
+          "text": "大盾",
+          "explanation": "“大盾”与本句语境不符。长矛。"
+        },
+        {
+          "id": "guoqin-lun-a061-o1",
+          "text": "长矛",
+          "explanation": "长矛。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a061-o1",
+      "explanation": "长矛。",
+      "definition": "长矛。",
+      "sourceNoteTerm": "锄櫌棘矜，非铦于钩戟长铩也",
+      "sourceNoteDefinition": "农具木棍不如钩戟长矛锋利。櫌，同“耰”，碎土平田用的农具。棘矜，用酸枣木做的棍子。棘，酸枣木。这里的意思是农民军的武器，只有农具和木棍。铦，锋利。钩戟，带钩的戟。长铩，长矛。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "w",
+      "sourceHash": "ffcf99bf4fceda6524779e50c21e12a7ad781db22e49c6d55426a1c09f0e9184",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q062",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a062",
+      "noteId": "guoqin-lun-p95-x",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "谪戍之众，非抗于九国之师也",
+      "target": {
+        "text": "谪戍",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a062-o3",
+          "text": "奉命出使外国",
+          "explanation": "“奉命出使外国”与本句语境不符。因有罪而被征调去守边。"
+        },
+        {
+          "id": "guoqin-lun-a062-o4",
+          "text": "因战功调回都城",
+          "explanation": "“因战功调回都城”与本句语境不符。因有罪而被征调去守边。"
+        },
+        {
+          "id": "guoqin-lun-a062-o1",
+          "text": "因有罪被征调守边",
+          "explanation": "因有罪而被征调去守边。"
+        },
+        {
+          "id": "guoqin-lun-a062-o2",
+          "text": "自愿到边地经商",
+          "explanation": "“自愿到边地经商”与本句语境不符。因有罪而被征调去守边。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a062-o1",
+      "explanation": "因有罪而被征调去守边。",
+      "definition": "因有罪而被征调去守边。",
+      "sourceNoteTerm": "谪戍",
+      "sourceNoteDefinition": "因有罪而被征调去守边。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "x",
+      "sourceHash": "0999121beb6053685565003a40e16b45b88c5b4fea335aecb7b9df257f93dcd2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q063",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a063",
+      "noteId": "guoqin-lun-p95-y",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "谪戍之众，非抗于九国之师也",
+      "target": {
+        "text": "抗",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a063-o4",
+          "text": "举起",
+          "explanation": "“举起”与本句语境不符。匹敌，相当。"
+        },
+        {
+          "id": "guoqin-lun-a063-o1",
+          "text": "匹敌，相当",
+          "explanation": "匹敌，相当。"
+        },
+        {
+          "id": "guoqin-lun-a063-o2",
+          "text": "抵御",
+          "explanation": "“抵御”与本句语境不符。匹敌，相当。"
+        },
+        {
+          "id": "guoqin-lun-a063-o3",
+          "text": "抗议",
+          "explanation": "“抗议”与本句语境不符。匹敌，相当。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a063-o1",
+      "explanation": "匹敌，相当。",
+      "definition": "匹敌，相当。",
+      "sourceNoteTerm": "抗",
+      "sourceNoteDefinition": "匹敌，相当。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "y",
+      "sourceHash": "b835c9d59a7ce2493dae3d0a145c19956f298a61ce96a9b74d11c2dd1ee0eed6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q064",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a064",
+      "noteId": "guoqin-lun-p95-z",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "深谋远虑，行军用兵之道，非及乡时之士也。",
+      "target": {
+        "text": "乡",
+        "start": 14,
+        "end": 15
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "guoqin-lun-a064-o1",
+          "text": "向",
+          "explanation": "同“向”。"
+        },
+        {
+          "id": "guoqin-lun-a064-o2",
+          "text": "响",
+          "explanation": "“响”与本句语境不符。同“向”。"
+        },
+        {
+          "id": "guoqin-lun-a064-o3",
+          "text": "香",
+          "explanation": "“香”与本句语境不符。同“向”。"
+        },
+        {
+          "id": "guoqin-lun-a064-o4",
+          "text": "享",
+          "explanation": "“享”与本句语境不符。同“向”。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a064-o1",
+      "explanation": "同“向”。",
+      "definition": "同“向”。",
+      "sourceNoteTerm": "乡时",
+      "sourceNoteDefinition": "先前。乡，同“向”。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "z",
+      "sourceHash": "7eb19b212c81e11e513c55247bdb62fa271314897ec234dd8bf32b2011b57706",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q065",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a065",
+      "noteId": "guoqin-lun-p95-@7",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "试使山东之国与陈涉度长絜大，比权量力，则不可同年而语矣。",
+      "target": {
+        "text": "絜",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a065-o2",
+          "text": "清洁",
+          "explanation": "“清洁”与本句语境不符。衡量。"
+        },
+        {
+          "id": "guoqin-lun-a065-o3",
+          "text": "捆扎",
+          "explanation": "“捆扎”与本句语境不符。衡量。"
+        },
+        {
+          "id": "guoqin-lun-a065-o4",
+          "text": "选择",
+          "explanation": "“选择”与本句语境不符。衡量。"
+        },
+        {
+          "id": "guoqin-lun-a065-o1",
+          "text": "衡量",
+          "explanation": "衡量。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a065-o1",
+      "explanation": "衡量。",
+      "definition": "衡量。",
+      "sourceNoteTerm": "度长絜大",
+      "sourceNoteDefinition": "量量长短，比比大小。絜，衡量。",
+      "textbookPage": 95,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "17f1b5a9025bef77ce2c911ee066d6f8bd4adf438d2545b06aaecfd75079cfcd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第95页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q066",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a066",
+      "noteId": "guoqin-lun-p96-a",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "然秦以区区之地，致万乘之势，序八州而朝同列，百有余年矣",
+      "target": {
+        "text": "万乘",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a066-o3",
+          "text": "百姓拥有大量马匹",
+          "explanation": "“百姓拥有大量马匹”与本句语境不符。兵车万辆。表示军事力量强大。"
+        },
+        {
+          "id": "guoqin-lun-a066-o4",
+          "text": "车马往来络绎不绝",
+          "explanation": "“车马往来络绎不绝”与本句语境不符。兵车万辆。表示军事力量强大。"
+        },
+        {
+          "id": "guoqin-lun-a066-o1",
+          "text": "兵车万辆，表示军力强大",
+          "explanation": "兵车万辆。表示军事力量强大。"
+        },
+        {
+          "id": "guoqin-lun-a066-o2",
+          "text": "万辆车运送贡品",
+          "explanation": "“万辆车运送贡品”与本句语境不符。兵车万辆。表示军事力量强大。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a066-o1",
+      "explanation": "兵车万辆。表示军事力量强大。",
+      "definition": "兵车万辆。表示军事力量强大。",
+      "sourceNoteTerm": "万乘",
+      "sourceNoteDefinition": "兵车万辆。表示军事力量强大。",
+      "textbookPage": 96,
+      "sourceNoteLabel": "a",
+      "sourceHash": "04bc942793f1fda044185cc51e00840f11b1c9144f80289dc8b646f98c928468",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第96页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q067",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a067",
+      "noteId": "guoqin-lun-p96-b",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "然秦以区区之地，致万乘之势，序八州而朝同列，百有余年矣",
+      "target": {
+        "text": "序",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a067-o4",
+          "text": "依次到来",
+          "explanation": "“依次到来”与本句语境不符。安置使有序。"
+        },
+        {
+          "id": "guoqin-lun-a067-o1",
+          "text": "排列使有序",
+          "explanation": "安置使有序。"
+        },
+        {
+          "id": "guoqin-lun-a067-o2",
+          "text": "讲述经过",
+          "explanation": "“讲述经过”与本句语境不符。安置使有序。"
+        },
+        {
+          "id": "guoqin-lun-a067-o3",
+          "text": "开篇序文",
+          "explanation": "“开篇序文”与本句语境不符。安置使有序。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a067-o1",
+      "explanation": "安置使有序。",
+      "definition": "安置使有序。",
+      "sourceNoteTerm": "序八州而朝同列",
+      "sourceNoteDefinition": "统理八州，使六国诸侯都来朝见。序，安置使有序。八州，兖州、冀州、青州、徐州、豫州、荆州、扬州、梁州。古时天下分九州，秦居雍州，六国分居其他八州。同列，指六国诸侯。秦与六国本来是同列诸侯。",
+      "textbookPage": 96,
+      "sourceNoteLabel": "b",
+      "sourceHash": "7e0cc4809154854dd51970e2f880d6a828f4c1822307ed5aafbccf013fa5352f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第96页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q068",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a068",
+      "noteId": "guoqin-lun-p96-c",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "以区区之地，致万乘之势，序八州而朝同列，百有余年矣；然后以六合为家，崤函为宫；一夫作难而七庙隳，身死人手，为天下笑者，何也？",
+      "target": {
+        "text": "作难",
+        "start": 41,
+        "end": 43
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a068-o1",
+          "text": "起事",
+          "explanation": "起事。"
+        },
+        {
+          "id": "guoqin-lun-a068-o2",
+          "text": "制造困难",
+          "explanation": "“制造困难”与本句语境不符。起事。"
+        },
+        {
+          "id": "guoqin-lun-a068-o3",
+          "text": "遭遇灾难",
+          "explanation": "“遭遇灾难”与本句语境不符。起事。"
+        },
+        {
+          "id": "guoqin-lun-a068-o4",
+          "text": "提出质疑",
+          "explanation": "“提出质疑”与本句语境不符。起事。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a068-o1",
+      "explanation": "起事。",
+      "definition": "起事。",
+      "sourceNoteTerm": "一夫作难",
+      "sourceNoteDefinition": "指陈涉起义。作难，起事。",
+      "textbookPage": 96,
+      "sourceNoteLabel": "c",
+      "sourceHash": "82eebb1274d423eeeee40e488b22d29d1aeec893e6806177e8abfc0c6af95dd5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第96页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q069",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a069",
+      "noteId": "guoqin-lun-p96-f",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "仁义不施而攻守之势异也。",
+      "target": {
+        "text": "攻",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a069-o2",
+          "text": "六国联合攻秦",
+          "explanation": "“六国联合攻秦”与本句语境不符。指秦兼并六国时处于攻势。"
+        },
+        {
+          "id": "guoqin-lun-a069-o3",
+          "text": "秦统一后守卫疆土",
+          "explanation": "“秦统一后守卫疆土”与本句语境不符。指秦兼并六国时处于攻势。"
+        },
+        {
+          "id": "guoqin-lun-a069-o4",
+          "text": "秦末起义军的攻势",
+          "explanation": "“秦末起义军的攻势”与本句语境不符。指秦兼并六国时处于攻势。"
+        },
+        {
+          "id": "guoqin-lun-a069-o1",
+          "text": "秦兼并六国时的攻势",
+          "explanation": "指秦兼并六国时处于攻势。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a069-o1",
+      "explanation": "指秦兼并六国时处于攻势。",
+      "definition": "指秦兼并六国时处于攻势。",
+      "sourceNoteTerm": "攻守之势异也",
+      "sourceNoteDefinition": "攻和守的形势不同了。攻，指秦兼并六国时处于攻势。守，指秦统一天下后处于守势。",
+      "textbookPage": 96,
+      "sourceNoteLabel": "f",
+      "sourceHash": "0679a7a3b243043f152041fc54d4f3bbb79f3805d02a6df18c8ab1b86965cd4b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第96页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q070",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a070",
+      "noteId": "guoqin-lun-p96-f",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "仁义不施而攻守之势异也。",
+      "target": {
+        "text": "守",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a070-o3",
+          "text": "秦国兼并六国的攻势",
+          "explanation": "“秦国兼并六国的攻势”与本句语境不符。指秦统一天下后处于守势。"
+        },
+        {
+          "id": "guoqin-lun-a070-o4",
+          "text": "秦国郡守的官职",
+          "explanation": "“秦国郡守的官职”与本句语境不符。指秦统一天下后处于守势。"
+        },
+        {
+          "id": "guoqin-lun-a070-o1",
+          "text": "秦统一后的守势",
+          "explanation": "指秦统一天下后处于守势。"
+        },
+        {
+          "id": "guoqin-lun-a070-o2",
+          "text": "六国抵御秦军",
+          "explanation": "“六国抵御秦军”与本句语境不符。指秦统一天下后处于守势。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a070-o1",
+      "explanation": "指秦统一天下后处于守势。",
+      "definition": "指秦统一天下后处于守势。",
+      "sourceNoteTerm": "攻守之势异也",
+      "sourceNoteDefinition": "攻和守的形势不同了。攻，指秦兼并六国时处于攻势。守，指秦统一天下后处于守势。",
+      "textbookPage": 96,
+      "sourceNoteLabel": "f",
+      "sourceHash": "f491ee8ad0eb5bc1c37d9cf9da2bbf4af98ddb7661da9c7e21d2d55cd45cac70",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第96页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guoqin-lun-q071",
+      "revision": 1,
+      "annotationId": "guoqin-lun-a071",
+      "noteId": "guoqin-lun-p93-a",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "guoqin-lun",
+      "title": "过秦论",
+      "sentence": "过秦论",
+      "target": {
+        "text": "过秦",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "guoqin-lun-a071-o4",
+          "text": "称赞秦国",
+          "explanation": "“称赞秦国”与本句语境不符。意思是指斥秦的过失。"
+        },
+        {
+          "id": "guoqin-lun-a071-o1",
+          "text": "指斥秦的过失",
+          "explanation": "意思是指斥秦的过失。"
+        },
+        {
+          "id": "guoqin-lun-a071-o2",
+          "text": "经过秦国",
+          "explanation": "“经过秦国”与本句语境不符。意思是指斥秦的过失。"
+        },
+        {
+          "id": "guoqin-lun-a071-o3",
+          "text": "超过秦国",
+          "explanation": "“超过秦国”与本句语境不符。意思是指斥秦的过失。"
+        }
+      ],
+      "correctOptionId": "guoqin-lun-a071-o1",
+      "explanation": "意思是指斥秦的过失。",
+      "definition": "意思是指斥秦的过失。",
+      "sourceNoteTerm": "过秦",
+      "sourceNoteDefinition": "选自《新书校注》卷一（中华书局2000年版）。个别字句依《史记》和萧统《文选》改。贾谊（前200—前168），洛阳（今属河南）人，西汉政论家、文学家。著有《新书》十卷。《过秦论》有上中下三篇，这里选的是上篇。过秦，意思是指斥秦的过失。",
+      "textbookPage": 93,
+      "sourceNoteLabel": "a",
+      "sourceHash": "04f18a5b4329b751da9d762045287359bb9b6339c6e5ee28033aef34ce65a4be",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第93页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

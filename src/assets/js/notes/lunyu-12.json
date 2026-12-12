@@ -1,0 +1,1497 @@
+{
+  "schemaVersion": 1,
+  "id": "lunyu-12",
+  "version": 2,
+  "bookId": "selective-upper",
+  "book": "选必上",
+  "title": "《论语》十二章",
+  "questions": [
+    {
+      "id": "lunyu-12-q001",
+      "revision": 1,
+      "annotationId": "lunyu-12-a001",
+      "noteId": "lunyu-12-p44-b",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "子曰：“君子食无求饱，居无求安，敏于事而慎于言，就有道而正焉，可谓好学也已。”",
+      "target": {
+        "text": "敏",
+        "start": 16,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a001-o2",
+          "text": "敏捷",
+          "explanation": "误把勤于做事理解为动作迅速。"
+        },
+        {
+          "id": "lunyu-12-a001-o3",
+          "text": "聪慧",
+          "explanation": "混同聪明与勤勉；教材此处释为勤勉。"
+        },
+        {
+          "id": "lunyu-12-a001-o4",
+          "text": "谨慎",
+          "explanation": "谨慎是后文“慎”的意思。"
+        },
+        {
+          "id": "lunyu-12-a001-o1",
+          "text": "勤勉",
+          "explanation": "勤勉。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a001-o1",
+      "explanation": "这里的“敏”应按教材释义理解：勤勉。",
+      "definition": "勤勉。",
+      "sourceNoteTerm": "敏",
+      "sourceNoteDefinition": "勤勉。",
+      "textbookPage": 44,
+      "sourceNoteLabel": "b",
+      "sourceHash": "33404087813370ec366e534e2183413d4bf1ae862106447484323a80cd8ccc40",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q002",
+      "revision": 1,
+      "annotationId": "lunyu-12-a002",
+      "noteId": "lunyu-12-p44-c",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "子曰：“君子食无求饱，居无求安，敏于事而慎于言，就有道而正焉，可谓好学也已。”",
+      "target": {
+        "text": "有道",
+        "start": 25,
+        "end": 27
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a002-o3",
+          "text": "拥有权势地位的人",
+          "explanation": "有权势不等于此处的有才艺或德行。"
+        },
+        {
+          "id": "lunyu-12-a002-o4",
+          "text": "遵从他人命令的人",
+          "explanation": "把道德修养误解为听从命令。"
+        },
+        {
+          "id": "lunyu-12-a002-o1",
+          "text": "有才艺或德行的人",
+          "explanation": "指有才艺或有道德的人。"
+        },
+        {
+          "id": "lunyu-12-a002-o2",
+          "text": "熟悉道路方向的人",
+          "explanation": "把“道”误解为道路。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a002-o1",
+      "explanation": "这里的“有道”应按教材释义理解：指有才艺或有道德的人。",
+      "definition": "指有才艺或有道德的人。",
+      "sourceNoteTerm": "就有道而正焉",
+      "sourceNoteDefinition": "到有道的人那里去匡正自己。有道，指有才艺或有道德的人。",
+      "textbookPage": 44,
+      "sourceNoteLabel": "c",
+      "sourceHash": "dfc7f2caf52ac7958ff7f96e1ef68859657df15fcf6648118366a38f149a55c9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q003",
+      "revision": 1,
+      "annotationId": "lunyu-12-a003",
+      "noteId": "lunyu-12-p44-d",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "子曰：“人而不仁，如礼何？人而不仁，如乐何？”",
+      "target": {
+        "text": "而",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a003-o4",
+          "text": "因而",
+          "explanation": "前后不是因果连接。"
+        },
+        {
+          "id": "lunyu-12-a003-o1",
+          "text": "如果",
+          "explanation": "如果。"
+        },
+        {
+          "id": "lunyu-12-a003-o2",
+          "text": "但是",
+          "explanation": "本句提出假设，不是转折。"
+        },
+        {
+          "id": "lunyu-12-a003-o3",
+          "text": "而且",
+          "explanation": "本句不是递进关系。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a003-o1",
+      "explanation": "这里的“而”应按教材释义理解：如果。",
+      "definition": "如果。",
+      "sourceNoteTerm": "而",
+      "sourceNoteDefinition": "如果。",
+      "textbookPage": 44,
+      "sourceNoteLabel": "d",
+      "sourceHash": "b1dd8bfb377428c6cefb321b54e62ca7dccb92c7fbb5a2a8b2a1eb1997bb3954",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q004",
+      "revision": 1,
+      "annotationId": "lunyu-12-a004",
+      "noteId": "lunyu-12-p44-e",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "人而不仁，如礼何？人而不仁，如乐何？",
+      "target": {
+        "text": "如礼何",
+        "start": 5,
+        "end": 8
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "lunyu-12-a004-o1",
+          "text": "怎样对待礼呢？",
+          "explanation": "“如礼何”问不仁的人怎样对待礼，是“如……何”的反问。"
+        },
+        {
+          "id": "lunyu-12-a004-o2",
+          "text": "礼是怎样制定的？",
+          "explanation": "“礼是怎样制定的？”与本句语境不符。“如礼何”问不仁的人怎样对待礼，是“如……何”的反问。"
+        },
+        {
+          "id": "lunyu-12-a004-o3",
+          "text": "为何只谈礼呢？",
+          "explanation": "“为何只谈礼呢？”与本句语境不符。“如礼何”问不仁的人怎样对待礼，是“如……何”的反问。"
+        },
+        {
+          "id": "lunyu-12-a004-o4",
+          "text": "礼与乐有什么区别？",
+          "explanation": "“礼与乐有什么区别？”与本句语境不符。“如礼何”问不仁的人怎样对待礼，是“如……何”的反问。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a004-o1",
+      "explanation": "“如礼何”问不仁的人怎样对待礼，是“如……何”的反问。",
+      "definition": "怎样对待礼呢？",
+      "sourceNoteTerm": "如礼何",
+      "sourceNoteDefinition": "怎样对待礼呢？",
+      "textbookPage": 44,
+      "sourceNoteLabel": "e",
+      "sourceHash": "39732f5e685a277ec500f5b6fddb5cebf42fe3f360e2ef917180b2a63c9c8300",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第44页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q005",
+      "revision": 1,
+      "annotationId": "lunyu-12-a005",
+      "noteId": "lunyu-12-p44-f",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "子曰：“君子喻于义，小人喻于利。”",
+      "target": {
+        "text": "喻",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a005-o2",
+          "text": "比喻",
+          "explanation": "误用“喻”的比喻义。"
+        },
+        {
+          "id": "lunyu-12-a005-o3",
+          "text": "告知",
+          "explanation": "句中指自己明白，不是告知他人。"
+        },
+        {
+          "id": "lunyu-12-a005-o4",
+          "text": "劝说",
+          "explanation": "句中没有劝说的对象。"
+        },
+        {
+          "id": "lunyu-12-a005-o1",
+          "text": "明白",
+          "explanation": "知晓，明白。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a005-o1",
+      "explanation": "这里的“喻”应按教材释义理解：知晓，明白。",
+      "definition": "知晓，明白。",
+      "sourceNoteTerm": "喻",
+      "sourceNoteDefinition": "知晓，明白。",
+      "textbookPage": 44,
+      "sourceNoteLabel": "f",
+      "sourceHash": "cfb30ef19d456382a0a7b9736284a7ed075aa10569c9db3d0dad579e72150a64",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q006",
+      "revision": 1,
+      "annotationId": "lunyu-12-a006",
+      "noteId": "lunyu-12-p44-g",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "子曰：“质胜文则野，文胜质则史。文质彬彬，然后君子。”",
+      "target": {
+        "text": "质",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a006-o3",
+          "text": "身体的状况",
+          "explanation": "这里谈质朴与文采的配合，不是在描述身体状况。"
+        },
+        {
+          "id": "lunyu-12-a006-o4",
+          "text": "社会的身份",
+          "explanation": "此处不指人的社会身份或地位。"
+        },
+        {
+          "id": "lunyu-12-a006-o1",
+          "text": "质朴的本性",
+          "explanation": "质朴、朴实。"
+        },
+        {
+          "id": "lunyu-12-a006-o2",
+          "text": "天生的资质",
+          "explanation": "教材此处释为质朴、朴实，不是天赋才能。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a006-o1",
+      "explanation": "这里的“质”应按教材释义理解：质朴、朴实。",
+      "definition": "质朴、朴实。",
+      "sourceNoteTerm": "质胜文则野",
+      "sourceNoteDefinition": "质朴超过文采就会粗野鄙俗。质，质朴、朴实。文，华美、文采。野，粗野、鄙俗。",
+      "textbookPage": 44,
+      "sourceNoteLabel": "g",
+      "sourceHash": "8603fd1372713ae4bac9ba4809056174b69e2938bb2f791563c06829ac1dcc58",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q007",
+      "revision": 1,
+      "annotationId": "lunyu-12-a007",
+      "noteId": "lunyu-12-p44-g",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "子曰：“质胜文则野，文胜质则史。文质彬彬，然后君子。”",
+      "target": {
+        "text": "文",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a007-o4",
+          "text": "文书",
+          "explanation": "这里不是公文。"
+        },
+        {
+          "id": "lunyu-12-a007-o1",
+          "text": "文采",
+          "explanation": "华美、文采。"
+        },
+        {
+          "id": "lunyu-12-a007-o2",
+          "text": "文字",
+          "explanation": "这里不是书写符号。"
+        },
+        {
+          "id": "lunyu-12-a007-o3",
+          "text": "文章",
+          "explanation": "这里不是一篇文章。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a007-o1",
+      "explanation": "这里的“文”应按教材释义理解：华美、文采。",
+      "definition": "华美、文采。",
+      "sourceNoteTerm": "质胜文则野",
+      "sourceNoteDefinition": "质朴超过文采就会粗野鄙俗。质，质朴、朴实。文，华美、文采。野，粗野、鄙俗。",
+      "textbookPage": 44,
+      "sourceNoteLabel": "g",
+      "sourceHash": "b431232f5e5de576c3d739211b3567e55a6fac42183a5fa8e410e043b48beb4f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q008",
+      "revision": 1,
+      "annotationId": "lunyu-12-a008",
+      "noteId": "lunyu-12-p44-g",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "子曰：“质胜文则野，文胜质则史。文质彬彬，然后君子。”",
+      "target": {
+        "text": "野",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a008-o1",
+          "text": "粗野鄙俗",
+          "explanation": "粗野、鄙俗。"
+        },
+        {
+          "id": "lunyu-12-a008-o2",
+          "text": "恬淡安静",
+          "explanation": "恬淡安静不等于质朴过度所显出的粗野鄙俗。"
+        },
+        {
+          "id": "lunyu-12-a008-o3",
+          "text": "机敏圆滑",
+          "explanation": "教材此处释为粗野鄙俗，不是机敏圆滑。"
+        },
+        {
+          "id": "lunyu-12-a008-o4",
+          "text": "严肃端庄",
+          "explanation": "严肃端庄不是“质胜文”所致的粗鄙表现。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a008-o1",
+      "explanation": "这里的“野”应按教材释义理解：粗野、鄙俗。",
+      "definition": "粗野、鄙俗。",
+      "sourceNoteTerm": "质胜文则野",
+      "sourceNoteDefinition": "质朴超过文采就会粗野鄙俗。质，质朴、朴实。文，华美、文采。野，粗野、鄙俗。",
+      "textbookPage": 44,
+      "sourceNoteLabel": "g",
+      "sourceHash": "fe0bce7d50f36344a8424a1ced04abba997ea9965285dc2f32f2aaf982a58540",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q009",
+      "revision": 1,
+      "annotationId": "lunyu-12-a009",
+      "noteId": "lunyu-12-p44-h",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "子曰：“质胜文则野，文胜质则史。文质彬彬，然后君子。”",
+      "target": {
+        "text": "史",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a009-o2",
+          "text": "质朴敦厚",
+          "explanation": "质朴敦厚与此处文采过度造成的虚饰浮夸不同。"
+        },
+        {
+          "id": "lunyu-12-a009-o3",
+          "text": "刚直固执",
+          "explanation": "此处批评虚饰，不是性格刚直固执。"
+        },
+        {
+          "id": "lunyu-12-a009-o4",
+          "text": "敏捷善辩",
+          "explanation": "此处不是赞许反应敏捷或善于辩论。"
+        },
+        {
+          "id": "lunyu-12-a009-o1",
+          "text": "虚饰浮夸",
+          "explanation": "虚饰，浮夸。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a009-o1",
+      "explanation": "这里的“史”应按教材释义理解：虚饰，浮夸。",
+      "definition": "虚饰，浮夸。",
+      "sourceNoteTerm": "史",
+      "sourceNoteDefinition": "虚饰，浮夸。",
+      "textbookPage": 44,
+      "sourceNoteLabel": "h",
+      "sourceHash": "2ee9b198a2641168eacfa619c656417a0caf1c186bbe484a3e4809563e344bbd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q010",
+      "revision": 1,
+      "annotationId": "lunyu-12-a010",
+      "noteId": "lunyu-12-p44-i",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "子曰：“质胜文则野，文胜质则史。文质彬彬，然后君子。”",
+      "target": {
+        "text": "文质彬彬",
+        "start": 16,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a010-o3",
+          "text": "质朴胜过外在文采",
+          "explanation": "这对应前文“质胜文”，不是文质兼备。"
+        },
+        {
+          "id": "lunyu-12-a010-o4",
+          "text": "以外在文饰掩盖不足",
+          "explanation": "只有文饰掩盖不足，不能称为文质兼备。"
+        },
+        {
+          "id": "lunyu-12-a010-o1",
+          "text": "文采质朴配合适当",
+          "explanation": "文质兼备、配合适当的样子。"
+        },
+        {
+          "id": "lunyu-12-a010-o2",
+          "text": "文采压过质朴本性",
+          "explanation": "“彬彬”要求配合适当，不是文胜质。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a010-o1",
+      "explanation": "这里的“文质彬彬”应按教材释义理解：文质兼备、配合适当的样子。",
+      "definition": "文质兼备、配合适当的样子。",
+      "sourceNoteTerm": "文质彬彬",
+      "sourceNoteDefinition": "文质兼备、配合适当的样子。",
+      "textbookPage": 44,
+      "sourceNoteLabel": "i",
+      "sourceHash": "f59651571d20d0dcc1466c2be95c81b39e7e56a08b94fe52959f1543ab2ffb07",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q011",
+      "revision": 1,
+      "annotationId": "lunyu-12-a011",
+      "noteId": "lunyu-12-p44-j",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "曾子曰：“士不可以不弘毅，任重而道远。仁以为己任，不亦重乎？死而后已，不亦远乎？”",
+      "target": {
+        "text": "弘",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a011-o4",
+          "text": "言辞华美",
+          "explanation": "此处不评价言辞文采。"
+        },
+        {
+          "id": "lunyu-12-a011-o1",
+          "text": "志向远大",
+          "explanation": "广、大，这里指志向远大。"
+        },
+        {
+          "id": "lunyu-12-a011-o2",
+          "text": "声名显赫",
+          "explanation": "此处说志向远大，不是已有显赫声名。"
+        },
+        {
+          "id": "lunyu-12-a011-o3",
+          "text": "学识渊博",
+          "explanation": "教材将“弘”落实为志向，不是知识的广博。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a011-o1",
+      "explanation": "这里的“弘”应按教材释义理解：广、大，这里指志向远大。",
+      "definition": "广、大，这里指志向远大。",
+      "sourceNoteTerm": "弘毅",
+      "sourceNoteDefinition": "志向远大，意志坚强。弘，广、大，这里指志向远大。",
+      "textbookPage": 44,
+      "sourceNoteLabel": "j",
+      "sourceHash": "96a6629a7a2aa223802bfef9329f5c41a21613c20cc40997307293a1f777878f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q012",
+      "revision": 1,
+      "annotationId": "lunyu-12-a012",
+      "noteId": "lunyu-12-p44-k",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "子曰：“譬如为山，未成一篑，止，吾止也。譬如平地，虽覆一篑，进，吾往也。”",
+      "target": {
+        "text": "篑",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a012-o1",
+          "text": "盛土的竹筐",
+          "explanation": "盛土的竹筐。"
+        },
+        {
+          "id": "lunyu-12-a012-o2",
+          "text": "运土的木车",
+          "explanation": "木车用于运输，但不是篑。"
+        },
+        {
+          "id": "lunyu-12-a012-o3",
+          "text": "掘土的铁锹",
+          "explanation": "铁锹用于挖土，但不是篑。"
+        },
+        {
+          "id": "lunyu-12-a012-o4",
+          "text": "筑土的木板",
+          "explanation": "木板可用于筑土，但不是篑。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a012-o1",
+      "explanation": "这里的“篑”应按教材释义理解：盛土的竹筐。",
+      "definition": "盛土的竹筐。",
+      "sourceNoteTerm": "未成一篑",
+      "sourceNoteDefinition": "只差一筐土没有成功。篑，盛土的竹筐。",
+      "textbookPage": 44,
+      "sourceNoteLabel": "k",
+      "sourceHash": "9f2311e463491545403ce47df38d68ca6c56a15ae80d9884a5a81ca704281005",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q013",
+      "revision": 1,
+      "annotationId": "lunyu-12-a013",
+      "noteId": "lunyu-12-p44-l",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "譬如为山，未成一篑，止，吾止也。",
+      "target": {
+        "text": "止，吾止也",
+        "start": 10,
+        "end": 15
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "lunyu-12-a013-o2",
+          "text": "停下来是旁人劝阻的。",
+          "explanation": "“停下来是旁人劝阻的。”与本句语境不符。“未成一篑”说明尚未完成，“吾止也”强调决定停下的是自己。"
+        },
+        {
+          "id": "lunyu-12-a013-o3",
+          "text": "停下来是因为没有材料。",
+          "explanation": "“停下来是因为没有材料。”与本句语境不符。“未成一篑”说明尚未完成，“吾止也”强调决定停下的是自己。"
+        },
+        {
+          "id": "lunyu-12-a013-o4",
+          "text": "停下来是因为山已经堆成。",
+          "explanation": "“停下来是因为山已经堆成。”与本句语境不符。“未成一篑”说明尚未完成，“吾止也”强调决定停下的是自己。"
+        },
+        {
+          "id": "lunyu-12-a013-o1",
+          "text": "停下来是我自己停下来的。",
+          "explanation": "“未成一篑”说明尚未完成，“吾止也”强调决定停下的是自己。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a013-o1",
+      "explanation": "“未成一篑”说明尚未完成，“吾止也”强调决定停下的是自己。",
+      "definition": "停下来，是我自己停下来的。",
+      "sourceNoteTerm": "止，吾止也",
+      "sourceNoteDefinition": "停下来，是我自己停下来的。",
+      "textbookPage": 44,
+      "sourceNoteLabel": "l",
+      "sourceHash": "59898918dfd3546cb25bc6d337fbfa176ddbbd0cc856b25c714392935429d604",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第44页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q014",
+      "revision": 1,
+      "annotationId": "lunyu-12-a014",
+      "noteId": "lunyu-12-p44-m",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "子曰：“譬如为山，未成一篑，止，吾止也。譬如平地，虽覆一篑，进，吾往也。”",
+      "target": {
+        "text": "平地",
+        "start": 22,
+        "end": 24
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a014-o3",
+          "text": "清理田地",
+          "explanation": "此处是填洼，不是清理。"
+        },
+        {
+          "id": "lunyu-12-a014-o4",
+          "text": "测量土地",
+          "explanation": "此处没有测量之意。"
+        },
+        {
+          "id": "lunyu-12-a014-o1",
+          "text": "填平洼地",
+          "explanation": "填平洼地。"
+        },
+        {
+          "id": "lunyu-12-a014-o2",
+          "text": "平坦土地",
+          "explanation": "把动宾结构误读为名词性短语。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a014-o1",
+      "explanation": "这里的“平地”应按教材释义理解：填平洼地。",
+      "definition": "填平洼地。",
+      "sourceNoteTerm": "平地",
+      "sourceNoteDefinition": "填平洼地。",
+      "textbookPage": 44,
+      "sourceNoteLabel": "m",
+      "sourceHash": "44fea0043daabeaf8d5b965dbb02374f6845484b30ccf9277ffa86113605bd25",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q015",
+      "revision": 1,
+      "annotationId": "lunyu-12-a015",
+      "noteId": "lunyu-12-p45-a",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "“知者不惑，仁者不忧，勇者不惧。”",
+      "target": {
+        "text": "知",
+        "start": 1,
+        "end": 2
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "lunyu-12-a015-o4",
+          "text": "治",
+          "explanation": "“治”与本句语境不符。“知”同“智”。有智慧的人不迷惑。"
+        },
+        {
+          "id": "lunyu-12-a015-o1",
+          "text": "智",
+          "explanation": "“知”同“智”。有智慧的人不迷惑。"
+        },
+        {
+          "id": "lunyu-12-a015-o2",
+          "text": "志",
+          "explanation": "“志”与本句语境不符。“知”同“智”。有智慧的人不迷惑。"
+        },
+        {
+          "id": "lunyu-12-a015-o3",
+          "text": "执",
+          "explanation": "“执”与本句语境不符。“知”同“智”。有智慧的人不迷惑。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a015-o1",
+      "explanation": "“知”同“智”。有智慧的人不迷惑。",
+      "definition": "同“智”。",
+      "sourceNoteTerm": "知",
+      "sourceNoteDefinition": "同“智”。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "a",
+      "sourceHash": "632a60ad1aa00196d280ed39ddd7ba45da63478be81d692bda4b11313e01c0b6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第45页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q016",
+      "revision": 1,
+      "annotationId": "lunyu-12-a016",
+      "noteId": "lunyu-12-p45-b",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "颜渊问仁。子曰：“克己复礼为仁。一日克己复礼，天下归仁焉。为仁由己，而由人乎哉？”颜渊曰：“请问其目。”子曰：“非礼勿视，非礼勿听，非礼勿言，非礼勿动。”颜渊曰：“回虽不敏，请事斯语矣。”",
+      "target": {
+        "text": "克己复礼",
+        "start": 9,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a016-o1",
+          "text": "约束自己，使言行合于礼",
+          "explanation": "约束自我，使言行归复于先王之礼。"
+        },
+        {
+          "id": "lunyu-12-a016-o2",
+          "text": "战胜别人，使众人服从礼",
+          "explanation": "“克己”约束的是自己，不是战胜他人。"
+        },
+        {
+          "id": "lunyu-12-a016-o3",
+          "text": "放纵自己，使礼顺从人欲",
+          "explanation": "与约束自我的意思相反。"
+        },
+        {
+          "id": "lunyu-12-a016-o4",
+          "text": "效法先王，使礼制重建",
+          "explanation": "误将个人言行合礼理解为重建制度。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a016-o1",
+      "explanation": "这里的“克己复礼”应按教材释义理解：约束自我，使言行归复于先王之礼。",
+      "definition": "约束自我，使言行归复于先王之礼。",
+      "sourceNoteTerm": "克己复礼",
+      "sourceNoteDefinition": "约束自我，使言行归复于先王之礼。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "b",
+      "sourceHash": "9784fb6a8b9952a458760088555cfc60539a0e19b721df007c2e308b87011669",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q017",
+      "revision": 1,
+      "annotationId": "lunyu-12-a017",
+      "noteId": "lunyu-12-p45-c",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "颜渊问仁。子曰：“克己复礼为仁。一日克己复礼，天下归仁焉。为仁由己，而由人乎哉？”颜渊曰：“请问其目。”子曰：“非礼勿视，非礼勿听，非礼勿言，非礼勿动。”颜渊曰：“回虽不敏，请事斯语矣。”",
+      "target": {
+        "text": "一日",
+        "start": 16,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a017-o2",
+          "text": "一天",
+          "explanation": "这是常见字面义，此处教材释为一旦。"
+        },
+        {
+          "id": "lunyu-12-a017-o3",
+          "text": "从前",
+          "explanation": "句中不是追述过去。"
+        },
+        {
+          "id": "lunyu-12-a017-o4",
+          "text": "每天",
+          "explanation": "句中不是表示每日重复。"
+        },
+        {
+          "id": "lunyu-12-a017-o1",
+          "text": "一旦",
+          "explanation": "一旦。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a017-o1",
+      "explanation": "这里的“一日”应按教材释义理解：一旦。",
+      "definition": "一旦。",
+      "sourceNoteTerm": "一日",
+      "sourceNoteDefinition": "一旦。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "c",
+      "sourceHash": "c03a780ae186c64939b4ea4d40187016f12b8ff8826c5909e6bfebed5d18578d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q018",
+      "revision": 1,
+      "annotationId": "lunyu-12-a018",
+      "noteId": "lunyu-12-p45-d",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "颜渊问仁。子曰：“克己复礼为仁。一日克己复礼，天下归仁焉。为仁由己，而由人乎哉？”颜渊曰：“请问其目。”子曰：“非礼勿视，非礼勿听，非礼勿言，非礼勿动。”颜渊曰：“回虽不敏，请事斯语矣。”",
+      "target": {
+        "text": "归",
+        "start": 25,
+        "end": 26
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a018-o3",
+          "text": "归属",
+          "explanation": "教材此处释为称许，不是归属于仁。"
+        },
+        {
+          "id": "lunyu-12-a018-o4",
+          "text": "归还",
+          "explanation": "句中没有归还物品的意思。"
+        },
+        {
+          "id": "lunyu-12-a018-o1",
+          "text": "称许",
+          "explanation": "称赞，称许。"
+        },
+        {
+          "id": "lunyu-12-a018-o2",
+          "text": "返回",
+          "explanation": "误用“归”的返回义。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a018-o1",
+      "explanation": "这里的“归”应按教材释义理解：称赞，称许。",
+      "definition": "称赞，称许。",
+      "sourceNoteTerm": "归",
+      "sourceNoteDefinition": "称赞，称许。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "d",
+      "sourceHash": "2b9c62594aba7d6c147a8d764bb98f1edc0643fec18a17eab4279ee6cabb996a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q019",
+      "revision": 1,
+      "annotationId": "lunyu-12-a019",
+      "noteId": "lunyu-12-p45-e",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "颜渊问仁。子曰：“克己复礼为仁。一日克己复礼，天下归仁焉。为仁由己，而由人乎哉？”颜渊曰：“请问其目。”子曰：“非礼勿视，非礼勿听，非礼勿言，非礼勿动。”颜渊曰：“回虽不敏，请事斯语矣。”",
+      "target": {
+        "text": "目",
+        "start": 49,
+        "end": 50
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a019-o4",
+          "text": "目标方向",
+          "explanation": "问的是实行仁的条目，不是目标。"
+        },
+        {
+          "id": "lunyu-12-a019-o1",
+          "text": "条目细则",
+          "explanation": "条目，细则。"
+        },
+        {
+          "id": "lunyu-12-a019-o2",
+          "text": "眼睛视力",
+          "explanation": "误用“目”的器官义。"
+        },
+        {
+          "id": "lunyu-12-a019-o3",
+          "text": "名称题目",
+          "explanation": "颜渊问的是具体细则，不是名称。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a019-o1",
+      "explanation": "这里的“目”应按教材释义理解：条目，细则。",
+      "definition": "条目，细则。",
+      "sourceNoteTerm": "目",
+      "sourceNoteDefinition": "条目，细则。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "e",
+      "sourceHash": "3ef307a84913a581c73f0c8b32ee35a669aa769ac27ac07b9fa810a301fecd9a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q020",
+      "revision": 1,
+      "annotationId": "lunyu-12-a020",
+      "noteId": "lunyu-12-p45-f",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "颜渊问仁。子曰：“克己复礼为仁。一日克己复礼，天下归仁焉。为仁由己，而由人乎哉？”颜渊曰：“请问其目。”子曰：“非礼勿视，非礼勿听，非礼勿言，非礼勿动。”颜渊曰：“回虽不敏，请事斯语矣。”",
+      "target": {
+        "text": "事",
+        "start": 88,
+        "end": 89
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a020-o1",
+          "text": "实践",
+          "explanation": "实践，从事。"
+        },
+        {
+          "id": "lunyu-12-a020-o2",
+          "text": "侍奉",
+          "explanation": "这里宾语为“斯语”，不是侍奉某人。"
+        },
+        {
+          "id": "lunyu-12-a020-o3",
+          "text": "任职",
+          "explanation": "颜渊表示按这些教诲去做，不是担任官职。"
+        },
+        {
+          "id": "lunyu-12-a020-o4",
+          "text": "记述",
+          "explanation": "表示按教诲去做，不是把话记录下来。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a020-o1",
+      "explanation": "这里的“事”应按教材释义理解：实践，从事。",
+      "definition": "实践，从事。",
+      "sourceNoteTerm": "事",
+      "sourceNoteDefinition": "实践，从事。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "f",
+      "sourceHash": "34174b6521c9e07b9279be42f61f60b042e38c8573add4280be619de20706cd1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q021",
+      "revision": 1,
+      "annotationId": "lunyu-12-a021",
+      "noteId": "lunyu-12-p45-g",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "子贡问曰：“有一言而可以终身行之者乎？”子曰：“其‘恕’乎！己所不欲，勿施于人。”",
+      "target": {
+        "text": "一言",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a021-o2",
+          "text": "一句话",
+          "explanation": "“言”可泛指话语，但此处教材明确释为一个字，后文答“恕”。"
+        },
+        {
+          "id": "lunyu-12-a021-o3",
+          "text": "一次发言",
+          "explanation": "此处不是计数发言次数。"
+        },
+        {
+          "id": "lunyu-12-a021-o4",
+          "text": "一个承诺",
+          "explanation": "此处没有许诺的意思。"
+        },
+        {
+          "id": "lunyu-12-a021-o1",
+          "text": "一个字",
+          "explanation": "一个字。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a021-o1",
+      "explanation": "这里的“一言”应按教材释义理解：一个字。",
+      "definition": "一个字。",
+      "sourceNoteTerm": "一言",
+      "sourceNoteDefinition": "一个字。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "g",
+      "sourceHash": "a929d15d2860dddb1b09fafdbd9cfeb585d74d0a7fc62f75ee485b9812e365e7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q022",
+      "revision": 1,
+      "annotationId": "lunyu-12-a022",
+      "noteId": "lunyu-12-p45-h",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "子曰：“小子何莫学夫《诗》？《诗》可以兴，可以观，可以群，可以怨。迩之事父，远之事君。多识于鸟兽草木之名。”",
+      "target": {
+        "text": "小子",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a022-o3",
+          "text": "长辈对幼童的称呼",
+          "explanation": "虽可有其他称谓用法，此处专指学生。"
+        },
+        {
+          "id": "lunyu-12-a022-o4",
+          "text": "君主对臣子的称呼",
+          "explanation": "说话者与听者不是君臣关系。"
+        },
+        {
+          "id": "lunyu-12-a022-o1",
+          "text": "老师对学生的称呼",
+          "explanation": "老师对学生的称呼。"
+        },
+        {
+          "id": "lunyu-12-a022-o2",
+          "text": "父亲对儿子的称呼",
+          "explanation": "此处孔子对学生说话，不是父子称谓。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a022-o1",
+      "explanation": "这里的“小子”应按教材释义理解：老师对学生的称呼。",
+      "definition": "老师对学生的称呼。",
+      "sourceNoteTerm": "小子",
+      "sourceNoteDefinition": "老师对学生的称呼。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "h",
+      "sourceHash": "646d46ca8089f291a3960351ecb77e74b9c26030bc0083fc13edc1b2017996dc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q023",
+      "revision": 1,
+      "annotationId": "lunyu-12-a023",
+      "noteId": "lunyu-12-p45-i",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "子曰：“小子何莫学夫《诗》？《诗》可以兴，可以观，可以群，可以怨。迩之事父，远之事君。多识于鸟兽草木之名。”",
+      "target": {
+        "text": "夫",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a023-o4",
+          "text": "谁",
+          "explanation": "此处不是疑问代词。"
+        },
+        {
+          "id": "lunyu-12-a023-o1",
+          "text": "那",
+          "explanation": "那。"
+        },
+        {
+          "id": "lunyu-12-a023-o2",
+          "text": "这",
+          "explanation": "此处教材释为远指的“那”。"
+        },
+        {
+          "id": "lunyu-12-a023-o3",
+          "text": "他",
+          "explanation": "此处不是第三人称代词。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a023-o1",
+      "explanation": "这里的“夫”应按教材释义理解：那。",
+      "definition": "那。",
+      "sourceNoteTerm": "夫",
+      "sourceNoteDefinition": "那。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "i",
+      "sourceHash": "f70abb51a1164a6fed8303f17e0253b35f053033e88f9b4e65ceafdf9cd69d1a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q024",
+      "revision": 1,
+      "annotationId": "lunyu-12-a024",
+      "noteId": "lunyu-12-p45-j",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "子曰：“小子何莫学夫《诗》？《诗》可以兴，可以观，可以群，可以怨。迩之事父，远之事君。多识于鸟兽草木之名。”",
+      "target": {
+        "text": "兴",
+        "start": 19,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a024-o1",
+          "text": "激发人的感情",
+          "explanation": "指激发人的感情。"
+        },
+        {
+          "id": "lunyu-12-a024-o2",
+          "text": "兴办学校教育",
+          "explanation": "误用“兴”的兴办义。"
+        },
+        {
+          "id": "lunyu-12-a024-o3",
+          "text": "使国家兴盛",
+          "explanation": "误用“兴”的兴盛义。"
+        },
+        {
+          "id": "lunyu-12-a024-o4",
+          "text": "发动众人起事",
+          "explanation": "误用“兴”的发动义。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a024-o1",
+      "explanation": "这里的“兴”应按教材释义理解：指激发人的感情。",
+      "definition": "指激发人的感情。",
+      "sourceNoteTerm": "兴",
+      "sourceNoteDefinition": "指激发人的感情。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "j",
+      "sourceHash": "bcbc87aa4bfdc1795c4b3c3619d6b22c02fcaa245f5c990728bc75d5f937c303",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q025",
+      "revision": 1,
+      "annotationId": "lunyu-12-a025",
+      "noteId": "lunyu-12-p45-k",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "子曰：“小子何莫学夫《诗》？《诗》可以兴，可以观，可以群，可以怨。迩之事父，远之事君。多识于鸟兽草木之名。”",
+      "target": {
+        "text": "观",
+        "start": 23,
+        "end": 24
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a025-o2",
+          "text": "观赏山水景物、自然风光",
+          "explanation": "此处观察的是政治风俗，不是山水。"
+        },
+        {
+          "id": "lunyu-12-a025-o3",
+          "text": "观看礼乐表演、仪式场面",
+          "explanation": "此处不是观看表演。"
+        },
+        {
+          "id": "lunyu-12-a025-o4",
+          "text": "审察字句章法、声韵格律",
+          "explanation": "此处不是只分析诗的形式技巧。"
+        },
+        {
+          "id": "lunyu-12-a025-o1",
+          "text": "观察政治得失、风俗盛衰",
+          "explanation": "指观察政治的得失、风俗的盛衰。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a025-o1",
+      "explanation": "这里的“观”应按教材释义理解：指观察政治的得失、风俗的盛衰。",
+      "definition": "指观察政治的得失、风俗的盛衰。",
+      "sourceNoteTerm": "观",
+      "sourceNoteDefinition": "指观察政治的得失、风俗的盛衰。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "k",
+      "sourceHash": "94ac1e2c55ef8e3786efff5998c8cfad793e0322f1a1b4ddcb7b824b10c76265",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q026",
+      "revision": 1,
+      "annotationId": "lunyu-12-a026",
+      "noteId": "lunyu-12-p45-l",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "子曰：“小子何莫学夫《诗》？《诗》可以兴，可以观，可以群，可以怨。迩之事父，远之事君。多识于鸟兽草木之名。”",
+      "target": {
+        "text": "群",
+        "start": 27,
+        "end": 28
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a026-o3",
+          "text": "划分人群辨别类别",
+          "explanation": "此处没有分类的意思。"
+        },
+        {
+          "id": "lunyu-12-a026-o4",
+          "text": "追随众人迎合意见",
+          "explanation": "与人交往不等于盲从迎合。"
+        },
+        {
+          "id": "lunyu-12-a026-o1",
+          "text": "提高人际交往能力",
+          "explanation": "指提高人际交往能力。"
+        },
+        {
+          "id": "lunyu-12-a026-o2",
+          "text": "聚集人群形成队伍",
+          "explanation": "此处强调交往能力，不是编成队伍。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a026-o1",
+      "explanation": "这里的“群”应按教材释义理解：指提高人际交往能力。",
+      "definition": "指提高人际交往能力。",
+      "sourceNoteTerm": "群",
+      "sourceNoteDefinition": "指提高人际交往能力。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "l",
+      "sourceHash": "8595438713015782f3d1c893a40d9326cfa6d6a4ba46fe84bde320e088a82e1e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q027",
+      "revision": 1,
+      "annotationId": "lunyu-12-a027",
+      "noteId": "lunyu-12-p45-m",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "子曰：“小子何莫学夫《诗》？《诗》可以兴，可以观，可以群，可以怨。迩之事父，远之事君。多识于鸟兽草木之名。”",
+      "target": {
+        "text": "怨",
+        "start": 31,
+        "end": 32
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a027-o4",
+          "text": "责备自己",
+          "explanation": "此处不是自我责备。"
+        },
+        {
+          "id": "lunyu-12-a027-o1",
+          "text": "讽刺时政",
+          "explanation": "指讽刺时政。"
+        },
+        {
+          "id": "lunyu-12-a027-o2",
+          "text": "埋怨亲友",
+          "explanation": "此处指向时政，不是亲友。"
+        },
+        {
+          "id": "lunyu-12-a027-o3",
+          "text": "怨恨仇敌",
+          "explanation": "此处不是私人仇怨。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a027-o1",
+      "explanation": "这里的“怨”应按教材释义理解：指讽刺时政。",
+      "definition": "指讽刺时政。",
+      "sourceNoteTerm": "怨",
+      "sourceNoteDefinition": "指讽刺时政。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "m",
+      "sourceHash": "d8031fa1575e4e082b762131c80b4c2c59b42aaab6f8fb795a81878ca4927d27",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    },
+    {
+      "id": "lunyu-12-q028",
+      "revision": 1,
+      "annotationId": "lunyu-12-a028",
+      "noteId": "lunyu-12-p45-n",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "lunyu-12",
+      "title": "《论语》十二章",
+      "sentence": "子曰：“小子何莫学夫《诗》？《诗》可以兴，可以观，可以群，可以怨。迩之事父，远之事君。多识于鸟兽草木之名。”",
+      "target": {
+        "text": "迩",
+        "start": 33,
+        "end": 34
+      },
+      "options": [
+        {
+          "id": "lunyu-12-a028-o1",
+          "text": "近",
+          "explanation": "近。"
+        },
+        {
+          "id": "lunyu-12-a028-o2",
+          "text": "远",
+          "explanation": "与“迩”义相反，原句另有“远”。"
+        },
+        {
+          "id": "lunyu-12-a028-o3",
+          "text": "亲",
+          "explanation": "侍奉父亲是近处之事，不把“迩”释成亲属。"
+        },
+        {
+          "id": "lunyu-12-a028-o4",
+          "text": "晚",
+          "explanation": "此处不是表示时间晚。"
+        }
+      ],
+      "correctOptionId": "lunyu-12-a028-o1",
+      "explanation": "这里的“迩”应按教材释义理解：近。",
+      "definition": "近。",
+      "sourceNoteTerm": "迩",
+      "sourceNoteDefinition": "近。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "n",
+      "sourceHash": "34a6a0ea5cb226a4be8fe4307de77c09af7b9d4934e874affc040a184315bb7e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex content-review agent",
+        "reviewedAt": "2026-09-13",
+        "basis": "已目视核对本地选必上.pdf印刷44—45页（PDF第49—50页）的语境和脚注，并逐项审阅答案与干扰项；主代理已进行第二次内容检查并修订形式或语义风险项。这是代理审核，不代表用户人工验收。"
+      }
+    }
+  ]
+}

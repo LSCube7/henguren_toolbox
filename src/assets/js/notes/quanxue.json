@@ -1,0 +1,2608 @@
+{
+  "schemaVersion": 1,
+  "id": "quanxue",
+  "version": 3,
+  "bookId": "required-upper",
+  "book": "必修上",
+  "title": "劝学",
+  "questions": [
+    {
+      "id": "quanxue-q001",
+      "revision": 1,
+      "annotationId": "quanxue-a001",
+      "noteId": "quanxue-p84-a",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "劝学",
+      "target": {
+        "text": "劝",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "quanxue-a001-o2",
+          "text": "劝阻",
+          "explanation": "“劝阻”与本句语境不符。篇题是鼓励学习之意。"
+        },
+        {
+          "id": "quanxue-a001-o3",
+          "text": "限制",
+          "explanation": "“限制”与本句语境不符。篇题是鼓励学习之意。"
+        },
+        {
+          "id": "quanxue-a001-o4",
+          "text": "告诫",
+          "explanation": "“告诫”与本句语境不符。篇题是鼓励学习之意。"
+        },
+        {
+          "id": "quanxue-a001-o1",
+          "text": "鼓励",
+          "explanation": "篇题是鼓励学习之意。"
+        }
+      ],
+      "correctOptionId": "quanxue-a001-o1",
+      "explanation": "篇题是鼓励学习之意。",
+      "definition": "鼓励。",
+      "sourceNoteTerm": "劝",
+      "sourceNoteDefinition": "选自《荀子集解》卷一（中华书局1988年版）。有删节。劝，鼓励。《荀子》全书现存32篇，大部分为荀子自著，其余为荀子弟子记录的荀子言论和思想观点。荀子（约前313—前238），名况，字卿，赵国人，战国末期思想家。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "a",
+      "sourceHash": "ff57afe4aa873fa9f7137dcae3de5e06045bd56d1264428b726474854fa40fb7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q002",
+      "revision": 1,
+      "annotationId": "quanxue-a002",
+      "noteId": "quanxue-p84-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "君子曰：学不可以已。",
+      "target": {
+        "text": "君子",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "quanxue-a002-o3",
+          "text": "年高望重的长者",
+          "explanation": "“年高望重的长者”与本句语境不符。这里指有学问、有修养的人。"
+        },
+        {
+          "id": "quanxue-a002-o4",
+          "text": "专门传道的老师",
+          "explanation": "“专门传道的老师”与本句语境不符。这里指有学问、有修养的人。"
+        },
+        {
+          "id": "quanxue-a002-o1",
+          "text": "有学问有修养的人",
+          "explanation": "这里指有学问、有修养的人。"
+        },
+        {
+          "id": "quanxue-a002-o2",
+          "text": "拥有爵位的人",
+          "explanation": "“拥有爵位的人”与本句语境不符。这里指有学问、有修养的人。"
+        }
+      ],
+      "correctOptionId": "quanxue-a002-o1",
+      "explanation": "这里指有学问、有修养的人。",
+      "definition": "这里指有学问、有修养的人。",
+      "sourceNoteTerm": "君子",
+      "sourceNoteDefinition": "这里指有学问、有修养的人。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "b",
+      "sourceHash": "82fc262953939d30a1275d8bd856c966126dbbf4c18c55981ef54ff071ad982b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q003",
+      "revision": 1,
+      "annotationId": "quanxue-a003",
+      "noteId": "quanxue-p84-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "青，取之于蓝，而青于蓝",
+      "target": {
+        "text": "青",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "quanxue-a003-o4",
+          "text": "染过色的布料",
+          "explanation": "“染过色的布料”与本句语境不符。第一处“青”指从蓝草里取得的靛青，后一个“青”用于比较颜色深浅。"
+        },
+        {
+          "id": "quanxue-a003-o1",
+          "text": "靛青染料",
+          "explanation": "第一处“青”指从蓝草里取得的靛青，后一个“青”用于比较颜色深浅。"
+        },
+        {
+          "id": "quanxue-a003-o2",
+          "text": "蓝草",
+          "explanation": "“蓝草”与本句语境不符。第一处“青”指从蓝草里取得的靛青，后一个“青”用于比较颜色深浅。"
+        },
+        {
+          "id": "quanxue-a003-o3",
+          "text": "碧绿色",
+          "explanation": "“碧绿色”与本句语境不符。第一处“青”指从蓝草里取得的靛青，后一个“青”用于比较颜色深浅。"
+        }
+      ],
+      "correctOptionId": "quanxue-a003-o1",
+      "explanation": "第一处“青”指从蓝草里取得的靛青，后一个“青”用于比较颜色深浅。",
+      "definition": "靛青，一种染料。",
+      "sourceNoteTerm": "青，取之于蓝",
+      "sourceNoteDefinition": "靛（diàn）青从蓝草中取得。青，靛青，一种染料。蓝，草名，叶子可提取靛青。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "c",
+      "sourceHash": "18282ced4980987531d343a52fa76031a649e6ffc8f9fcf93a388b2379247e54",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q004",
+      "revision": 1,
+      "annotationId": "quanxue-a004",
+      "noteId": "quanxue-p84-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "青，取之于蓝",
+      "target": {
+        "text": "蓝",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "quanxue-a004-o1",
+          "text": "可提取靛青的草",
+          "explanation": "草名，叶子可提取靛青。"
+        },
+        {
+          "id": "quanxue-a004-o2",
+          "text": "加工后的染料",
+          "explanation": "“加工后的染料”与本句语境不符。草名，叶子可提取靛青。"
+        },
+        {
+          "id": "quanxue-a004-o3",
+          "text": "深蓝色的布料",
+          "explanation": "“深蓝色的布料”与本句语境不符。草名，叶子可提取靛青。"
+        },
+        {
+          "id": "quanxue-a004-o4",
+          "text": "清澈的河水",
+          "explanation": "“清澈的河水”与本句语境不符。草名，叶子可提取靛青。"
+        }
+      ],
+      "correctOptionId": "quanxue-a004-o1",
+      "explanation": "草名，叶子可提取靛青。",
+      "definition": "草名，叶子可提取靛青。",
+      "sourceNoteTerm": "青，取之于蓝",
+      "sourceNoteDefinition": "靛（diàn）青从蓝草中取得。青，靛青，一种染料。蓝，草名，叶子可提取靛青。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "c",
+      "sourceHash": "f09cf769d6025b895623fd44565e6d9eb62615452823f8654ae7439a613ec429",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q005",
+      "revision": 1,
+      "annotationId": "quanxue-a005",
+      "noteId": "quanxue-p84-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "青，取之于蓝，而青于蓝",
+      "target": {
+        "text": "青于蓝",
+        "start": 8,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "quanxue-a005-o2",
+          "text": "比蓝草气味浓",
+          "explanation": "“比蓝草气味浓”不符合此处语境。这里比较提取的青色和蓝草的颜色。"
+        },
+        {
+          "id": "quanxue-a005-o3",
+          "text": "比蓝草生长得快",
+          "explanation": "“比蓝草生长得快”不符合此处语境。这里比较提取的青色和蓝草的颜色。"
+        },
+        {
+          "id": "quanxue-a005-o4",
+          "text": "比蓝草枝叶茂盛",
+          "explanation": "“比蓝草枝叶茂盛”不符合此处语境。这里比较提取的青色和蓝草的颜色。"
+        },
+        {
+          "id": "quanxue-a005-o1",
+          "text": "比蓝草颜色深",
+          "explanation": "这里比较提取的青色和蓝草的颜色。"
+        }
+      ],
+      "correctOptionId": "quanxue-a005-o1",
+      "explanation": "这里比较提取的青色和蓝草的颜色。",
+      "definition": "比蓝草颜色深。",
+      "sourceNoteTerm": "青于蓝",
+      "sourceNoteDefinition": "比蓝草颜色深。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "d",
+      "sourceHash": "aca1b96758c199fde99e53a8e4a3a5270d3c3d93ba68c2b01c4a76fa85732e1e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页（PDF第91页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q006",
+      "revision": 1,
+      "annotationId": "quanxue-a006",
+      "noteId": "quanxue-p84-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "木直中绳，輮以为轮，其曲中规。",
+      "target": {
+        "text": "中绳",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "quanxue-a006-o3",
+          "text": "用绳子捆成一束",
+          "explanation": "“用绳子捆成一束”与本句语境不符。合乎木匠用来取直的墨线。"
+        },
+        {
+          "id": "quanxue-a006-o4",
+          "text": "正好达到绳子的长度",
+          "explanation": "“正好达到绳子的长度”与本句语境不符。合乎木匠用来取直的墨线。"
+        },
+        {
+          "id": "quanxue-a006-o1",
+          "text": "符合取直用的墨线",
+          "explanation": "合乎木匠用来取直的墨线。"
+        },
+        {
+          "id": "quanxue-a006-o2",
+          "text": "从中间系上绳子",
+          "explanation": "“从中间系上绳子”与本句语境不符。合乎木匠用来取直的墨线。"
+        }
+      ],
+      "correctOptionId": "quanxue-a006-o1",
+      "explanation": "合乎木匠用来取直的墨线。",
+      "definition": "合乎木匠用来取直的墨线。",
+      "sourceNoteTerm": "中绳",
+      "sourceNoteDefinition": "合乎木匠用来取直的墨线。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "e",
+      "sourceHash": "1304072ae7e3ee0718e47211706cfcfa79906937483e9e6d455eb63d2027929b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q007",
+      "revision": 1,
+      "annotationId": "quanxue-a007",
+      "noteId": "quanxue-p84-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "木直中绳，輮以为轮，其曲中规。",
+      "target": {
+        "text": "輮",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "quanxue-a007-o4",
+          "text": "把木材晒干使它变硬",
+          "explanation": "“把木材晒干使它变硬”与本句语境不符。“輮”同“煣”，说的是加热使木材弯曲以制成车轮。"
+        },
+        {
+          "id": "quanxue-a007-o1",
+          "text": "用火烘木材使它弯曲",
+          "explanation": "“輮”同“煣”，说的是加热使木材弯曲以制成车轮。"
+        },
+        {
+          "id": "quanxue-a007-o2",
+          "text": "用墨线将木材划直",
+          "explanation": "“用墨线将木材划直”与本句语境不符。“輮”同“煣”，说的是加热使木材弯曲以制成车轮。"
+        },
+        {
+          "id": "quanxue-a007-o3",
+          "text": "用刀削去木材的毛刺",
+          "explanation": "“用刀削去木材的毛刺”与本句语境不符。“輮”同“煣”，说的是加热使木材弯曲以制成车轮。"
+        }
+      ],
+      "correctOptionId": "quanxue-a007-o1",
+      "explanation": "“輮”同“煣”，说的是加热使木材弯曲以制成车轮。",
+      "definition": "同“煣”，用火烘烤木材使之弯曲。",
+      "sourceNoteTerm": "輮",
+      "sourceNoteDefinition": "同“煣”，用火烘烤木材使之弯曲。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "f",
+      "sourceHash": "c54d94e35f4f579d8429e13f3882907499b46148ce4fe0948725f386d45abcff",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q008",
+      "revision": 1,
+      "annotationId": "quanxue-a008",
+      "noteId": "quanxue-p84-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "木直中绳，輮以为轮，其曲中规。",
+      "target": {
+        "text": "规",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "quanxue-a008-o1",
+          "text": "圆规",
+          "explanation": "圆规。"
+        },
+        {
+          "id": "quanxue-a008-o2",
+          "text": "规矩",
+          "explanation": "“规矩”与本句语境不符。圆规。"
+        },
+        {
+          "id": "quanxue-a008-o3",
+          "text": "直尺",
+          "explanation": "“直尺”与本句语境不符。圆规。"
+        },
+        {
+          "id": "quanxue-a008-o4",
+          "text": "车轮",
+          "explanation": "“车轮”与本句语境不符。圆规。"
+        }
+      ],
+      "correctOptionId": "quanxue-a008-o1",
+      "explanation": "圆规。",
+      "definition": "圆规。",
+      "sourceNoteTerm": "规",
+      "sourceNoteDefinition": "圆规。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "g",
+      "sourceHash": "66e278add519f4f584738ec98d9d4dbe6a0adf1f0da34da38b704e215d23bd2e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q009",
+      "revision": 1,
+      "annotationId": "quanxue-a009",
+      "noteId": "quanxue-p84-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "虽有槁暴，不复挺者，使之然也。",
+      "target": {
+        "text": "有",
+        "start": 1,
+        "end": 2
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "quanxue-a009-o2",
+          "text": "右",
+          "explanation": "“右”与本句语境不符。同“又”。"
+        },
+        {
+          "id": "quanxue-a009-o3",
+          "text": "友",
+          "explanation": "“友”与本句语境不符。同“又”。"
+        },
+        {
+          "id": "quanxue-a009-o4",
+          "text": "佑",
+          "explanation": "“佑”与本句语境不符。同“又”。"
+        },
+        {
+          "id": "quanxue-a009-o1",
+          "text": "又",
+          "explanation": "同“又”。"
+        }
+      ],
+      "correctOptionId": "quanxue-a009-o1",
+      "explanation": "同“又”。",
+      "definition": "同“又”。",
+      "sourceNoteTerm": "虽有槁暴",
+      "sourceNoteDefinition": "即使又晒干了。有，同“又”。槁暴，晒干。槁，枯。暴，晒。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "h",
+      "sourceHash": "6297a8c7aa9a3afb4b708099be3944e6702783c1ff42c7b5e2239a6827c39cd9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q010",
+      "revision": 1,
+      "annotationId": "quanxue-a010",
+      "noteId": "quanxue-p84-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "虽有槁暴，不复挺者，使之然也。",
+      "target": {
+        "text": "槁",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "quanxue-a010-o3",
+          "text": "腐烂",
+          "explanation": "“腐烂”与本句语境不符。枯。"
+        },
+        {
+          "id": "quanxue-a010-o4",
+          "text": "弯曲",
+          "explanation": "“弯曲”与本句语境不符。枯。"
+        },
+        {
+          "id": "quanxue-a010-o1",
+          "text": "枯",
+          "explanation": "枯。"
+        },
+        {
+          "id": "quanxue-a010-o2",
+          "text": "干燥后变弯",
+          "explanation": "“干燥后变弯”与本句语境不符。枯。"
+        }
+      ],
+      "correctOptionId": "quanxue-a010-o1",
+      "explanation": "枯。",
+      "definition": "枯。",
+      "sourceNoteTerm": "虽有槁暴",
+      "sourceNoteDefinition": "即使又晒干了。有，同“又”。槁暴，晒干。槁，枯。暴，晒。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "h",
+      "sourceHash": "6251fff0c280e1224ad15c276adb644337696a57a0fe5b246f14aff428a8f9b9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q011",
+      "revision": 1,
+      "annotationId": "quanxue-a011",
+      "noteId": "quanxue-p84-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "虽有槁暴，不复挺者，使之然也。",
+      "target": {
+        "text": "暴",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "quanxue-a011-o4",
+          "text": "突然",
+          "explanation": "“突然”与本句语境不符。晒。"
+        },
+        {
+          "id": "quanxue-a011-o1",
+          "text": "晒",
+          "explanation": "晒。"
+        },
+        {
+          "id": "quanxue-a011-o2",
+          "text": "暴露",
+          "explanation": "“暴露”与本句语境不符。晒。"
+        },
+        {
+          "id": "quanxue-a011-o3",
+          "text": "猛烈",
+          "explanation": "“猛烈”与本句语境不符。晒。"
+        }
+      ],
+      "correctOptionId": "quanxue-a011-o1",
+      "explanation": "晒。",
+      "definition": "晒。",
+      "sourceNoteTerm": "虽有槁暴",
+      "sourceNoteDefinition": "即使又晒干了。有，同“又”。槁暴，晒干。槁，枯。暴，晒。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "h",
+      "sourceHash": "64f3d822fdd10aeb29bfabb0a358366bc48bab278fc5fad03d84a30564f271bc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q012",
+      "revision": 1,
+      "annotationId": "quanxue-a012",
+      "noteId": "quanxue-p84-i",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "虽有槁暴，不复挺者，使之然也。",
+      "target": {
+        "text": "挺",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "quanxue-a012-o1",
+          "text": "直",
+          "explanation": "直。"
+        },
+        {
+          "id": "quanxue-a012-o2",
+          "text": "挺立",
+          "explanation": "“挺立”与本句语境不符。直。"
+        },
+        {
+          "id": "quanxue-a012-o3",
+          "text": "突出",
+          "explanation": "“突出”与本句语境不符。直。"
+        },
+        {
+          "id": "quanxue-a012-o4",
+          "text": "坚持",
+          "explanation": "“坚持”与本句语境不符。直。"
+        }
+      ],
+      "correctOptionId": "quanxue-a012-o1",
+      "explanation": "直。",
+      "definition": "直。",
+      "sourceNoteTerm": "挺",
+      "sourceNoteDefinition": "直。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "i",
+      "sourceHash": "73cff1387118f508fd3d7d5269a2190e0d94fe081eaeb100ed47de1d3134bff0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q013",
+      "revision": 1,
+      "annotationId": "quanxue-a013",
+      "noteId": "quanxue-p84-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "故木受绳则直，金就砺则利",
+      "target": {
+        "text": "受绳",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "quanxue-a013-o2",
+          "text": "用绳索捆起",
+          "explanation": "“用绳索捆起”不符合此处语境。木材凭直墨线比量加工，才能端直。"
+        },
+        {
+          "id": "quanxue-a013-o3",
+          "text": "用皮尺测量长度",
+          "explanation": "“用皮尺测量长度”不符合此处语境。木材凭直墨线比量加工，才能端直。"
+        },
+        {
+          "id": "quanxue-a013-o4",
+          "text": "承受木材重量",
+          "explanation": "“承受木材重量”不符合此处语境。木材凭直墨线比量加工，才能端直。"
+        },
+        {
+          "id": "quanxue-a013-o1",
+          "text": "经过墨线比量",
+          "explanation": "木材凭直墨线比量加工，才能端直。"
+        }
+      ],
+      "correctOptionId": "quanxue-a013-o1",
+      "explanation": "木材凭直墨线比量加工，才能端直。",
+      "definition": "经过墨线比量。",
+      "sourceNoteTerm": "受绳",
+      "sourceNoteDefinition": "经过墨线比量。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "j",
+      "sourceHash": "2990713be69976ff7e2a50df083ab828196d506339ea26d8123066457d676bf6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页（PDF第91页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q014",
+      "revision": 1,
+      "annotationId": "quanxue-a014",
+      "noteId": "quanxue-p84-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "故木受绳则直，金就砺则利",
+      "target": {
+        "text": "金",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "quanxue-a014-o3",
+          "text": "钱财",
+          "explanation": "“钱财”与本句语境不符。指金属制的刀斧等。"
+        },
+        {
+          "id": "quanxue-a014-o4",
+          "text": "铜镜",
+          "explanation": "“铜镜”与本句语境不符。指金属制的刀斧等。"
+        },
+        {
+          "id": "quanxue-a014-o1",
+          "text": "金属刀斧",
+          "explanation": "指金属制的刀斧等。"
+        },
+        {
+          "id": "quanxue-a014-o2",
+          "text": "黄金",
+          "explanation": "“黄金”与本句语境不符。指金属制的刀斧等。"
+        }
+      ],
+      "correctOptionId": "quanxue-a014-o1",
+      "explanation": "指金属制的刀斧等。",
+      "definition": "指金属制的刀斧等。",
+      "sourceNoteTerm": "金",
+      "sourceNoteDefinition": "指金属制的刀斧等。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "k",
+      "sourceHash": "2a5db71c6b5a14c3f9ae0b2bb7712f4676caa161ee8cdfc7d6d76d2f2bc964e1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q015",
+      "revision": 1,
+      "annotationId": "quanxue-a015",
+      "noteId": "quanxue-p84-l",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "故木受绳则直，金就砺则利",
+      "target": {
+        "text": "就",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "quanxue-a015-o4",
+          "text": "顺从",
+          "explanation": "“顺从”与本句语境不符。接近、靠近。"
+        },
+        {
+          "id": "quanxue-a015-o1",
+          "text": "接近、靠近",
+          "explanation": "接近、靠近。"
+        },
+        {
+          "id": "quanxue-a015-o2",
+          "text": "完成",
+          "explanation": "“完成”与本句语境不符。接近、靠近。"
+        },
+        {
+          "id": "quanxue-a015-o3",
+          "text": "成就",
+          "explanation": "“成就”与本句语境不符。接近、靠近。"
+        }
+      ],
+      "correctOptionId": "quanxue-a015-o1",
+      "explanation": "接近、靠近。",
+      "definition": "接近、靠近。",
+      "sourceNoteTerm": "就砺",
+      "sourceNoteDefinition": "拿到磨刀石上去磨。就，接近、靠近。砺，磨刀石。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "l",
+      "sourceHash": "d38d35a195ab3603b8657f7a241325ced22d962b7d0b83f54c7eafbeeb60fa03",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q016",
+      "revision": 1,
+      "annotationId": "quanxue-a016",
+      "noteId": "quanxue-p84-l",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "故木受绳则直，金就砺则利",
+      "target": {
+        "text": "砺",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "quanxue-a016-o1",
+          "text": "磨刀石",
+          "explanation": "磨刀石。"
+        },
+        {
+          "id": "quanxue-a016-o2",
+          "text": "刀锋",
+          "explanation": "“刀锋”与本句语境不符。磨刀石。"
+        },
+        {
+          "id": "quanxue-a016-o3",
+          "text": "铁砧",
+          "explanation": "“铁砧”与本句语境不符。磨刀石。"
+        },
+        {
+          "id": "quanxue-a016-o4",
+          "text": "磨损",
+          "explanation": "“磨损”与本句语境不符。磨刀石。"
+        }
+      ],
+      "correctOptionId": "quanxue-a016-o1",
+      "explanation": "磨刀石。",
+      "definition": "磨刀石。",
+      "sourceNoteTerm": "就砺",
+      "sourceNoteDefinition": "拿到磨刀石上去磨。就，接近、靠近。砺，磨刀石。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "l",
+      "sourceHash": "cc126ed2758501e919164d166343ff3aa85b67ace3d588c53f35ff683eaa9bba",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q017",
+      "revision": 1,
+      "annotationId": "quanxue-a017",
+      "noteId": "quanxue-p84-m",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "君子博学而日参省乎己",
+      "target": {
+        "text": "参",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "quanxue-a017-o2",
+          "text": "参与",
+          "explanation": "“参与”与本句语境不符。检验。"
+        },
+        {
+          "id": "quanxue-a017-o3",
+          "text": "参照",
+          "explanation": "“参照”与本句语境不符。检验。"
+        },
+        {
+          "id": "quanxue-a017-o4",
+          "text": "拜访",
+          "explanation": "“拜访”与本句语境不符。检验。"
+        },
+        {
+          "id": "quanxue-a017-o1",
+          "text": "检验",
+          "explanation": "检验。"
+        }
+      ],
+      "correctOptionId": "quanxue-a017-o1",
+      "explanation": "检验。",
+      "definition": "检验。",
+      "sourceNoteTerm": "参省乎己",
+      "sourceNoteDefinition": "对自己检查、省察。参，检验。省，省察。乎，相当于“于”。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "m",
+      "sourceHash": "f065cf27ad9119e084a2efbc638070d1c8831678c82e736cea11d97e33f4874c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q018",
+      "revision": 1,
+      "annotationId": "quanxue-a018",
+      "noteId": "quanxue-p84-m",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "君子博学而日参省乎己",
+      "target": {
+        "text": "省",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "quanxue-a018-o3",
+          "text": "减少",
+          "explanation": "“减少”与本句语境不符。省察。"
+        },
+        {
+          "id": "quanxue-a018-o4",
+          "text": "问候",
+          "explanation": "“问候”与本句语境不符。省察。"
+        },
+        {
+          "id": "quanxue-a018-o1",
+          "text": "省察",
+          "explanation": "省察。"
+        },
+        {
+          "id": "quanxue-a018-o2",
+          "text": "节省",
+          "explanation": "“节省”与本句语境不符。省察。"
+        }
+      ],
+      "correctOptionId": "quanxue-a018-o1",
+      "explanation": "省察。",
+      "definition": "省察。",
+      "sourceNoteTerm": "参省乎己",
+      "sourceNoteDefinition": "对自己检查、省察。参，检验。省，省察。乎，相当于“于”。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "m",
+      "sourceHash": "f2cc52a8960e28ba0a171742ee7474babb59930d2f3470baac0ef899874bcf38",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q019",
+      "revision": 1,
+      "annotationId": "quanxue-a019",
+      "noteId": "quanxue-p84-m",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "君子博学而日参省乎己",
+      "target": {
+        "text": "乎",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "quanxue-a019-o4",
+          "text": "“乎哉”",
+          "explanation": "““乎哉””与本句语境不符。相当于“于”。"
+        },
+        {
+          "id": "quanxue-a019-o1",
+          "text": "相当于“于”",
+          "explanation": "相当于“于”。"
+        },
+        {
+          "id": "quanxue-a019-o2",
+          "text": "“也”",
+          "explanation": "““也””与本句语境不符。相当于“于”。"
+        },
+        {
+          "id": "quanxue-a019-o3",
+          "text": "“而”",
+          "explanation": "““而””与本句语境不符。相当于“于”。"
+        }
+      ],
+      "correctOptionId": "quanxue-a019-o1",
+      "explanation": "相当于“于”。",
+      "definition": "相当于“于”。",
+      "sourceNoteTerm": "参省乎己",
+      "sourceNoteDefinition": "对自己检查、省察。参，检验。省，省察。乎，相当于“于”。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "m",
+      "sourceHash": "905410e7eee585a9fabe9561235f65a5850e5ac04eaf99459a806da772024c6a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q020",
+      "revision": 1,
+      "annotationId": "quanxue-a020",
+      "noteId": "quanxue-p84-n",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "君子博学而日参省乎己，则知明而行无过矣。",
+      "target": {
+        "text": "知",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "quanxue-a020-o1",
+          "text": "见识",
+          "explanation": "同“智”，见识。"
+        },
+        {
+          "id": "quanxue-a020-o2",
+          "text": "知识的传授",
+          "explanation": "“知识的传授”与本句语境不符。同“智”，见识。"
+        },
+        {
+          "id": "quanxue-a020-o3",
+          "text": "朋友",
+          "explanation": "“朋友”与本句语境不符。同“智”，见识。"
+        },
+        {
+          "id": "quanxue-a020-o4",
+          "text": "知道",
+          "explanation": "“知道”与本句语境不符。同“智”，见识。"
+        }
+      ],
+      "correctOptionId": "quanxue-a020-o1",
+      "explanation": "同“智”，见识。",
+      "definition": "同“智”，见识。",
+      "sourceNoteTerm": "知",
+      "sourceNoteDefinition": "同“智”，见识。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "n",
+      "sourceHash": "5e869ff770d094b350e2c143e060d0de4de47ef0db5103584b1d5909061fbe86",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q021",
+      "revision": 1,
+      "annotationId": "quanxue-a021",
+      "noteId": "quanxue-p84-o",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "吾尝跂而望矣，不如登高之博见也。",
+      "target": {
+        "text": "跂",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "quanxue-a021-o2",
+          "text": "跪下身体",
+          "explanation": "“跪下身体”不符合此处语境。作者踮脚想看得更远。"
+        },
+        {
+          "id": "quanxue-a021-o3",
+          "text": "后仰抬头",
+          "explanation": "“后仰抬头”不符合此处语境。作者踮脚想看得更远。"
+        },
+        {
+          "id": "quanxue-a021-o4",
+          "text": "迈开大步",
+          "explanation": "“迈开大步”不符合此处语境。作者踮脚想看得更远。"
+        },
+        {
+          "id": "quanxue-a021-o1",
+          "text": "踮起脚后跟",
+          "explanation": "作者踮脚想看得更远。"
+        }
+      ],
+      "correctOptionId": "quanxue-a021-o1",
+      "explanation": "作者踮脚想看得更远。",
+      "definition": "踮起脚后跟。",
+      "sourceNoteTerm": "跂",
+      "sourceNoteDefinition": "踮起脚后跟。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "o",
+      "sourceHash": "760ded88d0d22874420d64f7795660181135e9228768aa1bed3e179cba1443af",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页（PDF第91页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q022",
+      "revision": 1,
+      "annotationId": "quanxue-a022",
+      "noteId": "quanxue-p84-p",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "登高而招，臂非加长也，而见者远。",
+      "target": {
+        "text": "见者远",
+        "start": 12,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "quanxue-a022-o3",
+          "text": "登高的人看得很远",
+          "explanation": "“登高的人看得很远”与本句语境不符。意思是远处的人也能看见。"
+        },
+        {
+          "id": "quanxue-a022-o4",
+          "text": "见识比别人深远",
+          "explanation": "“见识比别人深远”与本句语境不符。意思是远处的人也能看见。"
+        },
+        {
+          "id": "quanxue-a022-o1",
+          "text": "远处的人也能看见",
+          "explanation": "意思是远处的人也能看见。"
+        },
+        {
+          "id": "quanxue-a022-o2",
+          "text": "看的人眼光长远",
+          "explanation": "“看的人眼光长远”与本句语境不符。意思是远处的人也能看见。"
+        }
+      ],
+      "correctOptionId": "quanxue-a022-o1",
+      "explanation": "意思是远处的人也能看见。",
+      "definition": "意思是远处的人也能看见。",
+      "sourceNoteTerm": "见者远",
+      "sourceNoteDefinition": "意思是远处的人也能看见。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "p",
+      "sourceHash": "e2a2b76d5bbda07934f620b198877c1a41133d6e0e2e1fc951d95d8a3db26449",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q023",
+      "revision": 1,
+      "annotationId": "quanxue-a023",
+      "noteId": "quanxue-p84-q",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "顺风而呼，声非加疾也，而闻者彰。",
+      "target": {
+        "text": "疾",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "quanxue-a023-o4",
+          "text": "厌恶",
+          "explanation": "“厌恶”与本句语境不符。劲疾。"
+        },
+        {
+          "id": "quanxue-a023-o1",
+          "text": "声音劲疾",
+          "explanation": "劲疾。"
+        },
+        {
+          "id": "quanxue-a023-o2",
+          "text": "行动迅速",
+          "explanation": "“行动迅速”与本句语境不符。劲疾。"
+        },
+        {
+          "id": "quanxue-a023-o3",
+          "text": "疾病",
+          "explanation": "“疾病”与本句语境不符。劲疾。"
+        }
+      ],
+      "correctOptionId": "quanxue-a023-o1",
+      "explanation": "劲疾。",
+      "definition": "劲疾。",
+      "sourceNoteTerm": "疾",
+      "sourceNoteDefinition": "劲疾。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "q",
+      "sourceHash": "baf8dfd61654d13f9220cebeccfda9d7dbdbf00f4f519ede4450081f12d96b7a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q024",
+      "revision": 1,
+      "annotationId": "quanxue-a024",
+      "noteId": "quanxue-p84-r",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "顺风而呼，声非加疾也，而闻者彰。",
+      "target": {
+        "text": "彰",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "quanxue-a024-o1",
+          "text": "清楚",
+          "explanation": "清楚。"
+        },
+        {
+          "id": "quanxue-a024-o2",
+          "text": "表彰",
+          "explanation": "“表彰”与本句语境不符。清楚。"
+        },
+        {
+          "id": "quanxue-a024-o3",
+          "text": "显赫",
+          "explanation": "“显赫”与本句语境不符。清楚。"
+        },
+        {
+          "id": "quanxue-a024-o4",
+          "text": "光明",
+          "explanation": "“光明”与本句语境不符。清楚。"
+        }
+      ],
+      "correctOptionId": "quanxue-a024-o1",
+      "explanation": "清楚。",
+      "definition": "清楚。",
+      "sourceNoteTerm": "彰",
+      "sourceNoteDefinition": "清楚。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "r",
+      "sourceHash": "c363091ebf2def343e4029ad91f437217dcc4a8f6f64f6fc40469ff647526eb6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q025",
+      "revision": 1,
+      "annotationId": "quanxue-a025",
+      "noteId": "quanxue-p84-s",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "假舆马者，非利足也，而致千里",
+      "target": {
+        "text": "假",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "quanxue-a025-o2",
+          "text": "假装",
+          "explanation": "“假装”与本句语境不符。借助。"
+        },
+        {
+          "id": "quanxue-a025-o3",
+          "text": "假如",
+          "explanation": "“假如”与本句语境不符。借助。"
+        },
+        {
+          "id": "quanxue-a025-o4",
+          "text": "虚假",
+          "explanation": "“虚假”与本句语境不符。借助。"
+        },
+        {
+          "id": "quanxue-a025-o1",
+          "text": "借助",
+          "explanation": "借助。"
+        }
+      ],
+      "correctOptionId": "quanxue-a025-o1",
+      "explanation": "借助。",
+      "definition": "借助。",
+      "sourceNoteTerm": "假",
+      "sourceNoteDefinition": "借助。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "s",
+      "sourceHash": "3a922209c95c4d2c59ea19321d992fc0197fb3c956b992b586643696de883a78",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q026",
+      "revision": 1,
+      "annotationId": "quanxue-a026",
+      "noteId": "quanxue-p84-t",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "假舆马者，非利足也，而致千里",
+      "target": {
+        "text": "舆马",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "quanxue-a026-o3",
+          "text": "车夫",
+          "explanation": "“车夫”与本句语境不符。车马。这里指车子。"
+        },
+        {
+          "id": "quanxue-a026-o4",
+          "text": "马鞭",
+          "explanation": "“马鞭”与本句语境不符。车马。这里指车子。"
+        },
+        {
+          "id": "quanxue-a026-o1",
+          "text": "车子",
+          "explanation": "车马。这里指车子。"
+        },
+        {
+          "id": "quanxue-a026-o2",
+          "text": "马匹",
+          "explanation": "“马匹”与本句语境不符。车马。这里指车子。"
+        }
+      ],
+      "correctOptionId": "quanxue-a026-o1",
+      "explanation": "车马。这里指车子。",
+      "definition": "车马。这里指车子。",
+      "sourceNoteTerm": "舆马",
+      "sourceNoteDefinition": "车马。这里指车子。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "t",
+      "sourceHash": "48372b0a690153a99c0274ddbbaf7ceffb200a86218d3d6728968a41af55baa1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q027",
+      "revision": 1,
+      "annotationId": "quanxue-a027",
+      "noteId": "quanxue-p84-u",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "假舆马者，非利足也，而致千里",
+      "target": {
+        "text": "利足",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "quanxue-a027-o4",
+          "text": "使双脚轻松",
+          "explanation": "“使双脚轻松”与本句语境不符。善于奔走。"
+        },
+        {
+          "id": "quanxue-a027-o1",
+          "text": "善于奔走",
+          "explanation": "善于奔走。"
+        },
+        {
+          "id": "quanxue-a027-o2",
+          "text": "有利于步行",
+          "explanation": "“有利于步行”与本句语境不符。善于奔走。"
+        },
+        {
+          "id": "quanxue-a027-o3",
+          "text": "脚步稳健",
+          "explanation": "“脚步稳健”与本句语境不符。善于奔走。"
+        }
+      ],
+      "correctOptionId": "quanxue-a027-o1",
+      "explanation": "善于奔走。",
+      "definition": "善于奔走。",
+      "sourceNoteTerm": "利足",
+      "sourceNoteDefinition": "善于奔走。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "u",
+      "sourceHash": "77eeb265133a92b49b0d1b5b36526510421de38209edb554dee0f03988af15d5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q028",
+      "revision": 1,
+      "annotationId": "quanxue-a028",
+      "noteId": "quanxue-p84-v",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "假舆马者，非利足也，而致千里",
+      "target": {
+        "text": "致",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "quanxue-a028-o1",
+          "text": "到达",
+          "explanation": "到达。"
+        },
+        {
+          "id": "quanxue-a028-o2",
+          "text": "招致",
+          "explanation": "“招致”与本句语境不符。到达。"
+        },
+        {
+          "id": "quanxue-a028-o3",
+          "text": "表达",
+          "explanation": "“表达”与本句语境不符。到达。"
+        },
+        {
+          "id": "quanxue-a028-o4",
+          "text": "交付",
+          "explanation": "“交付”与本句语境不符。到达。"
+        }
+      ],
+      "correctOptionId": "quanxue-a028-o1",
+      "explanation": "到达。",
+      "definition": "到达。",
+      "sourceNoteTerm": "致",
+      "sourceNoteDefinition": "到达。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "v",
+      "sourceHash": "4b554bf6bf7b2b86647a688ef7f93a983bf57ec789d107638ef573424737e878",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q029",
+      "revision": 1,
+      "annotationId": "quanxue-a029",
+      "noteId": "quanxue-p84-w",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "假舟楫者，非能水也，而绝江河。",
+      "target": {
+        "text": "水",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "quanxue-a029-o2",
+          "text": "饮水",
+          "explanation": "“饮水”与本句语境不符。游泳。"
+        },
+        {
+          "id": "quanxue-a029-o3",
+          "text": "渡口",
+          "explanation": "“渡口”与本句语境不符。游泳。"
+        },
+        {
+          "id": "quanxue-a029-o4",
+          "text": "河流",
+          "explanation": "“河流”与本句语境不符。游泳。"
+        },
+        {
+          "id": "quanxue-a029-o1",
+          "text": "游泳",
+          "explanation": "游泳。"
+        }
+      ],
+      "correctOptionId": "quanxue-a029-o1",
+      "explanation": "游泳。",
+      "definition": "游泳。",
+      "sourceNoteTerm": "能水",
+      "sourceNoteDefinition": "善于游水。水，游泳。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "w",
+      "sourceHash": "73fe318a311deeea230a1ffd8c45b95fe09b44e35e3e96c36418056e9cde4f03",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q030",
+      "revision": 1,
+      "annotationId": "quanxue-a030",
+      "noteId": "quanxue-p84-x",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "假舟楫者，非能水也，而绝江河。",
+      "target": {
+        "text": "绝",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "quanxue-a030-o3",
+          "text": "停止",
+          "explanation": "“停止”与本句语境不符。横渡。"
+        },
+        {
+          "id": "quanxue-a030-o4",
+          "text": "超越",
+          "explanation": "“超越”与本句语境不符。横渡。"
+        },
+        {
+          "id": "quanxue-a030-o1",
+          "text": "横渡",
+          "explanation": "横渡。"
+        },
+        {
+          "id": "quanxue-a030-o2",
+          "text": "断绝",
+          "explanation": "“断绝”与本句语境不符。横渡。"
+        }
+      ],
+      "correctOptionId": "quanxue-a030-o1",
+      "explanation": "横渡。",
+      "definition": "横渡。",
+      "sourceNoteTerm": "绝",
+      "sourceNoteDefinition": "横渡。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "x",
+      "sourceHash": "e3135902edee3e0a5f410d1007c68b4c0e7dcec7de83f6430b9503f179734cb8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q031",
+      "revision": 1,
+      "annotationId": "quanxue-a031",
+      "noteId": "quanxue-p84-y",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "君子生非异也，善假于物也。",
+      "target": {
+        "text": "生",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "quanxue-a031-o4",
+          "text": "出生",
+          "explanation": "“出生”与本句语境不符。同“性”，天性。"
+        },
+        {
+          "id": "quanxue-a031-o1",
+          "text": "天性",
+          "explanation": "同“性”，天性。"
+        },
+        {
+          "id": "quanxue-a031-o2",
+          "text": "生命",
+          "explanation": "“生命”与本句语境不符。同“性”，天性。"
+        },
+        {
+          "id": "quanxue-a031-o3",
+          "text": "生长",
+          "explanation": "“生长”与本句语境不符。同“性”，天性。"
+        }
+      ],
+      "correctOptionId": "quanxue-a031-o1",
+      "explanation": "同“性”，天性。",
+      "definition": "同“性”，天性。",
+      "sourceNoteTerm": "生非异",
+      "sourceNoteDefinition": "天性（同一般人）没有差别。生，同“性”，天性。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "y",
+      "sourceHash": "59edb6528002b913ea7a59490f5ba4ddb588110470538d611eb6d1fce9e05484",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q032",
+      "revision": 1,
+      "annotationId": "quanxue-a032",
+      "noteId": "quanxue-p84-@6",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "君子生非异也，善假于物也。",
+      "target": {
+        "text": "物",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "quanxue-a032-o1",
+          "text": "外物和客观条件",
+          "explanation": "外物，包括各种客观条件。"
+        },
+        {
+          "id": "quanxue-a032-o2",
+          "text": "个人才智",
+          "explanation": "“个人才智”与本句语境不符。外物，包括各种客观条件。"
+        },
+        {
+          "id": "quanxue-a032-o3",
+          "text": "世间众人",
+          "explanation": "“世间众人”与本句语境不符。外物，包括各种客观条件。"
+        },
+        {
+          "id": "quanxue-a032-o4",
+          "text": "人的天性",
+          "explanation": "“人的天性”与本句语境不符。外物，包括各种客观条件。"
+        }
+      ],
+      "correctOptionId": "quanxue-a032-o1",
+      "explanation": "外物，包括各种客观条件。",
+      "definition": "外物，包括各种客观条件。",
+      "sourceNoteTerm": "物",
+      "sourceNoteDefinition": "外物，包括各种客观条件。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "@6",
+      "sourceHash": "98f09607e292b3805f3016f9b3c1fcf090afc7ed7ff9341c2b91bb75a289124c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q033",
+      "revision": 1,
+      "annotationId": "quanxue-a033",
+      "noteId": "quanxue-p84-@7",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "积土成山，风雨兴焉",
+      "target": {
+        "text": "兴",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "quanxue-a033-o2",
+          "text": "兴趣",
+          "explanation": "“兴趣”与本句语境不符。起。"
+        },
+        {
+          "id": "quanxue-a033-o3",
+          "text": "兴旺",
+          "explanation": "“兴旺”与本句语境不符。起。"
+        },
+        {
+          "id": "quanxue-a033-o4",
+          "text": "高兴",
+          "explanation": "“高兴”与本句语境不符。起。"
+        },
+        {
+          "id": "quanxue-a033-o1",
+          "text": "起",
+          "explanation": "起。"
+        }
+      ],
+      "correctOptionId": "quanxue-a033-o1",
+      "explanation": "起。",
+      "definition": "起。",
+      "sourceNoteTerm": "兴焉",
+      "sourceNoteDefinition": "在这里兴起。兴，起。焉，兼词，相当于“于此”。下文“生焉”的“焉”同此。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "9c189ed35b51beef170d5acec91f8ac5f58ddfbb600ca5d58005859a8690d583",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q034",
+      "revision": 1,
+      "annotationId": "quanxue-a034",
+      "noteId": "quanxue-p84-@7",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "积土成山，风雨兴焉",
+      "target": {
+        "text": "焉",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "quanxue-a034-o3",
+          "text": "他",
+          "explanation": "“他”与本句语境不符。兼词，相当于“于此”。"
+        },
+        {
+          "id": "quanxue-a034-o4",
+          "text": "吗",
+          "explanation": "“吗”与本句语境不符。兼词，相当于“于此”。"
+        },
+        {
+          "id": "quanxue-a034-o1",
+          "text": "于此",
+          "explanation": "兼词，相当于“于此”。"
+        },
+        {
+          "id": "quanxue-a034-o2",
+          "text": "哪里",
+          "explanation": "“哪里”与本句语境不符。兼词，相当于“于此”。"
+        }
+      ],
+      "correctOptionId": "quanxue-a034-o1",
+      "explanation": "兼词，相当于“于此”。",
+      "definition": "兼词，相当于“于此”。",
+      "sourceNoteTerm": "兴焉",
+      "sourceNoteDefinition": "在这里兴起。兴，起。焉，兼词，相当于“于此”。下文“生焉”的“焉”同此。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "99849eb09d9a365f75a4953a76b0912effa61fa3a0a98ed1110e9f5dc1440fe7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q035",
+      "revision": 1,
+      "annotationId": "quanxue-a035",
+      "noteId": "quanxue-p84-@8",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "积善成德，而神明自得，圣心备焉。",
+      "target": {
+        "text": "神明",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "quanxue-a035-o4",
+          "text": "圣人的行为",
+          "explanation": "“圣人的行为”与本句语境不符。非凡的智慧。"
+        },
+        {
+          "id": "quanxue-a035-o1",
+          "text": "非凡的智慧",
+          "explanation": "非凡的智慧。"
+        },
+        {
+          "id": "quanxue-a035-o2",
+          "text": "神灵",
+          "explanation": "“神灵”与本句语境不符。非凡的智慧。"
+        },
+        {
+          "id": "quanxue-a035-o3",
+          "text": "光明",
+          "explanation": "“光明”与本句语境不符。非凡的智慧。"
+        }
+      ],
+      "correctOptionId": "quanxue-a035-o1",
+      "explanation": "非凡的智慧。",
+      "definition": "非凡的智慧。",
+      "sourceNoteTerm": "神明",
+      "sourceNoteDefinition": "非凡的智慧。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "@8",
+      "sourceHash": "5f467c6df1a77d9175b6d487beeb53a3b9a20d245e8ee1ae9c4a8fd02e6d3d0a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q036",
+      "revision": 1,
+      "annotationId": "quanxue-a036",
+      "noteId": "quanxue-p84-@9",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "积善成德，而神明自得，圣心备焉。",
+      "target": {
+        "text": "圣心",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "quanxue-a036-o1",
+          "text": "圣人的心怀",
+          "explanation": "圣人的心怀。"
+        },
+        {
+          "id": "quanxue-a036-o2",
+          "text": "神灵的意旨",
+          "explanation": "“神灵的意旨”与本句语境不符。圣人的心怀。"
+        },
+        {
+          "id": "quanxue-a036-o3",
+          "text": "君主的命令",
+          "explanation": "“君主的命令”与本句语境不符。圣人的心怀。"
+        },
+        {
+          "id": "quanxue-a036-o4",
+          "text": "求学的决心",
+          "explanation": "“求学的决心”与本句语境不符。圣人的心怀。"
+        }
+      ],
+      "correctOptionId": "quanxue-a036-o1",
+      "explanation": "圣人的心怀。",
+      "definition": "圣人的心怀。",
+      "sourceNoteTerm": "圣心",
+      "sourceNoteDefinition": "圣人的心怀。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "@9",
+      "sourceHash": "962cc6c9a0eafe44fc774c3443629e37d63659267f7b75dffeffd6c152b39fca",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q037",
+      "revision": 1,
+      "annotationId": "quanxue-a037",
+      "noteId": "quanxue-p84-#0",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "故不积跬步，无以至千里",
+      "target": {
+        "text": "跬步",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "quanxue-a037-o2",
+          "text": "跨两脚为跬，跨一脚为步",
+          "explanation": "“跨两脚为跬，跨一脚为步”与本句语境不符。古代称跨出一脚为“跬”，跨出两脚为“步”。"
+        },
+        {
+          "id": "quanxue-a037-o3",
+          "text": "每走十步称为一跬",
+          "explanation": "“每走十步称为一跬”与本句语境不符。古代称跨出一脚为“跬”，跨出两脚为“步”。"
+        },
+        {
+          "id": "quanxue-a037-o4",
+          "text": "原地踏步称为跬",
+          "explanation": "“原地踏步称为跬”与本句语境不符。古代称跨出一脚为“跬”，跨出两脚为“步”。"
+        },
+        {
+          "id": "quanxue-a037-o1",
+          "text": "跨一脚为跬，跨两脚为步",
+          "explanation": "古代称跨出一脚为“跬”，跨出两脚为“步”。"
+        }
+      ],
+      "correctOptionId": "quanxue-a037-o1",
+      "explanation": "古代称跨出一脚为“跬”，跨出两脚为“步”。",
+      "definition": "古代称跨出一脚为“跬”，跨出两脚为“步”。",
+      "sourceNoteTerm": "跬步",
+      "sourceNoteDefinition": "古代称跨出一脚为“跬”，跨出两脚为“步”。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "#0",
+      "sourceHash": "1b6d93d7927967667efbdeeeac5d664f0067893b60a385c8a1c217e23c7b6923",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q038",
+      "revision": 1,
+      "annotationId": "quanxue-a038",
+      "noteId": "quanxue-p84-#1",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "故不积跬步，无以至千里",
+      "target": {
+        "text": "无以",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "quanxue-a038-o3",
+          "text": "不愿意",
+          "explanation": "“不愿意”与本句语境不符。没有用来……的，无从。"
+        },
+        {
+          "id": "quanxue-a038-o4",
+          "text": "不允许",
+          "explanation": "“不允许”与本句语境不符。没有用来……的，无从。"
+        },
+        {
+          "id": "quanxue-a038-o1",
+          "text": "无从",
+          "explanation": "没有用来……的，无从。"
+        },
+        {
+          "id": "quanxue-a038-o2",
+          "text": "没有原因",
+          "explanation": "“没有原因”与本句语境不符。没有用来……的，无从。"
+        }
+      ],
+      "correctOptionId": "quanxue-a038-o1",
+      "explanation": "没有用来……的，无从。",
+      "definition": "没有用来……的，无从。",
+      "sourceNoteTerm": "无以",
+      "sourceNoteDefinition": "没有用来……的，无从。",
+      "textbookPage": 84,
+      "sourceNoteLabel": "#1",
+      "sourceHash": "8f2e4ad460d3cc1f5e68abfa424f3400b04e91b069800cd4102db0cd0c2d400c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第84页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q039",
+      "revision": 1,
+      "annotationId": "quanxue-a039",
+      "noteId": "quanxue-p85-a",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "骐骥一跃，不能十步",
+      "target": {
+        "text": "骐骥",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "quanxue-a039-o4",
+          "text": "驯马人",
+          "explanation": "“驯马人”与本句语境不符。骏马。"
+        },
+        {
+          "id": "quanxue-a039-o1",
+          "text": "骏马",
+          "explanation": "骏马。"
+        },
+        {
+          "id": "quanxue-a039-o2",
+          "text": "劣马",
+          "explanation": "“劣马”与本句语境不符。骏马。"
+        },
+        {
+          "id": "quanxue-a039-o3",
+          "text": "马车",
+          "explanation": "“马车”与本句语境不符。骏马。"
+        }
+      ],
+      "correctOptionId": "quanxue-a039-o1",
+      "explanation": "骏马。",
+      "definition": "骏马。",
+      "sourceNoteTerm": "骐骥",
+      "sourceNoteDefinition": "骏马。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "a",
+      "sourceHash": "d36d3e774543878ac814ee63e8ad08d1025e4611a382ffbd8c29c93bc8d1dd92",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q040",
+      "revision": 1,
+      "annotationId": "quanxue-a040",
+      "noteId": "quanxue-p85-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "驽马十驾，功在不舍。",
+      "target": {
+        "text": "驾",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "quanxue-a040-o1",
+          "text": "一天的行程",
+          "explanation": "一天的行程。"
+        },
+        {
+          "id": "quanxue-a040-o2",
+          "text": "一次驾车的动作",
+          "explanation": "“一次驾车的动作”与本句语境不符。一天的行程。"
+        },
+        {
+          "id": "quanxue-a040-o3",
+          "text": "一匹马的脚力",
+          "explanation": "“一匹马的脚力”与本句语境不符。一天的行程。"
+        },
+        {
+          "id": "quanxue-a040-o4",
+          "text": "一段山路",
+          "explanation": "“一段山路”与本句语境不符。一天的行程。"
+        }
+      ],
+      "correctOptionId": "quanxue-a040-o1",
+      "explanation": "一天的行程。",
+      "definition": "一天的行程。",
+      "sourceNoteTerm": "驽马十驾",
+      "sourceNoteDefinition": "劣马拉车走十天。驾，一天的行程。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "b",
+      "sourceHash": "816313285f5cdcf5ffd00bf16dc3cc092723ecc1944c4683a00070e524e1c149",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q041",
+      "revision": 1,
+      "annotationId": "quanxue-a041",
+      "noteId": "quanxue-p85-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "驽马十驾，功在不舍。",
+      "target": {
+        "text": "舍",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "quanxue-a041-o2",
+          "text": "住宅",
+          "explanation": "“住宅”与本句语境不符。停止、止息。"
+        },
+        {
+          "id": "quanxue-a041-o3",
+          "text": "丢失",
+          "explanation": "“丢失”与本句语境不符。停止、止息。"
+        },
+        {
+          "id": "quanxue-a041-o4",
+          "text": "施舍",
+          "explanation": "“施舍”与本句语境不符。停止、止息。"
+        },
+        {
+          "id": "quanxue-a041-o1",
+          "text": "停止、止息",
+          "explanation": "停止、止息。"
+        }
+      ],
+      "correctOptionId": "quanxue-a041-o1",
+      "explanation": "停止、止息。",
+      "definition": "停止、止息。",
+      "sourceNoteTerm": "功在不舍",
+      "sourceNoteDefinition": "功效来源于走个不停。舍，停止、止息。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "c",
+      "sourceHash": "09418f08e5732240cb753dbf5550f17f8f85295901e2a64bcb918f6121e20152",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q042",
+      "revision": 1,
+      "annotationId": "quanxue-a042",
+      "noteId": "quanxue-p85-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "锲而舍之，朽木不折",
+      "target": {
+        "text": "锲",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "quanxue-a042-o3",
+          "text": "切断",
+          "explanation": "“切断”与本句语境不符。刻。"
+        },
+        {
+          "id": "quanxue-a042-o4",
+          "text": "打磨",
+          "explanation": "“打磨”与本句语境不符。刻。"
+        },
+        {
+          "id": "quanxue-a042-o1",
+          "text": "刻",
+          "explanation": "刻。"
+        },
+        {
+          "id": "quanxue-a042-o2",
+          "text": "折断",
+          "explanation": "“折断”与本句语境不符。刻。"
+        }
+      ],
+      "correctOptionId": "quanxue-a042-o1",
+      "explanation": "刻。",
+      "definition": "刻。",
+      "sourceNoteTerm": "锲",
+      "sourceNoteDefinition": "刻。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "d",
+      "sourceHash": "ca08677074e6b055b9176cdcbd4d99412fe7985391a49028042b8b49c50e9a9b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q043",
+      "revision": 1,
+      "annotationId": "quanxue-a043",
+      "noteId": "quanxue-p85-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "锲而不舍，金石可镂。",
+      "target": {
+        "text": "镂",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "quanxue-a043-o4",
+          "text": "锻造",
+          "explanation": "“锻造”与本句语境不符。雕刻。"
+        },
+        {
+          "id": "quanxue-a043-o1",
+          "text": "雕刻",
+          "explanation": "雕刻。"
+        },
+        {
+          "id": "quanxue-a043-o2",
+          "text": "熔化",
+          "explanation": "“熔化”与本句语境不符。雕刻。"
+        },
+        {
+          "id": "quanxue-a043-o3",
+          "text": "镶嵌",
+          "explanation": "“镶嵌”与本句语境不符。雕刻。"
+        }
+      ],
+      "correctOptionId": "quanxue-a043-o1",
+      "explanation": "雕刻。",
+      "definition": "雕刻。",
+      "sourceNoteTerm": "镂",
+      "sourceNoteDefinition": "雕刻。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "e",
+      "sourceHash": "3ffa4861f4c2bc5e7a290b268a6c1d9ac2097e67c9f48a836e6eff760a63b1b2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q044",
+      "revision": 1,
+      "annotationId": "quanxue-a044",
+      "noteId": "quanxue-p85-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "上食埃土，下饮黄泉",
+      "target": {
+        "text": "埃土",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "quanxue-a044-o1",
+          "text": "泥土，尘土",
+          "explanation": "泥土，尘土。"
+        },
+        {
+          "id": "quanxue-a044-o2",
+          "text": "砂石",
+          "explanation": "“砂石”与本句语境不符。泥土，尘土。"
+        },
+        {
+          "id": "quanxue-a044-o3",
+          "text": "虫卵",
+          "explanation": "“虫卵”与本句语境不符。泥土，尘土。"
+        },
+        {
+          "id": "quanxue-a044-o4",
+          "text": "树根",
+          "explanation": "“树根”与本句语境不符。泥土，尘土。"
+        }
+      ],
+      "correctOptionId": "quanxue-a044-o1",
+      "explanation": "泥土，尘土。",
+      "definition": "泥土，尘土。",
+      "sourceNoteTerm": "埃土",
+      "sourceNoteDefinition": "泥土，尘土。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "f",
+      "sourceHash": "9f4cddb62e11cc5cce756929af89ddc0ddc6c01df76acd7a9afe2654f05ad969",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q045",
+      "revision": 1,
+      "annotationId": "quanxue-a045",
+      "noteId": "quanxue-p85-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "上食埃土，下饮黄泉",
+      "target": {
+        "text": "黄泉",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "quanxue-a045-o2",
+          "text": "黄河水",
+          "explanation": "“黄河水”与本句语境不符。地下的泉水。"
+        },
+        {
+          "id": "quanxue-a045-o3",
+          "text": "阴间",
+          "explanation": "“阴间”与本句语境不符。地下的泉水。"
+        },
+        {
+          "id": "quanxue-a045-o4",
+          "text": "黄色的泥浆",
+          "explanation": "“黄色的泥浆”与本句语境不符。地下的泉水。"
+        },
+        {
+          "id": "quanxue-a045-o1",
+          "text": "地下的泉水",
+          "explanation": "地下的泉水。"
+        }
+      ],
+      "correctOptionId": "quanxue-a045-o1",
+      "explanation": "地下的泉水。",
+      "definition": "地下的泉水。",
+      "sourceNoteTerm": "黄泉",
+      "sourceNoteDefinition": "地下的泉水。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "g",
+      "sourceHash": "4621268eb6c23b7442b1ea966a2fa124af6b647ff38a0080d32d7a44ce603ec1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q046",
+      "revision": 1,
+      "annotationId": "quanxue-a046",
+      "noteId": "quanxue-p85-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "骐骥一跃，不能十步",
+      "target": {
+        "text": "一",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "quanxue-a046-o3",
+          "text": "统一",
+          "explanation": "“统一”与本句语境不符。专一。"
+        },
+        {
+          "id": "quanxue-a046-o4",
+          "text": "全都",
+          "explanation": "“全都”与本句语境不符。专一。"
+        },
+        {
+          "id": "quanxue-a046-o1",
+          "text": "专一",
+          "explanation": "专一。"
+        },
+        {
+          "id": "quanxue-a046-o2",
+          "text": "一样",
+          "explanation": "“一样”与本句语境不符。专一。"
+        }
+      ],
+      "correctOptionId": "quanxue-a046-o1",
+      "explanation": "专一。",
+      "definition": "专一。",
+      "sourceNoteTerm": "一",
+      "sourceNoteDefinition": "专一。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "h",
+      "sourceHash": "76fdefb4de5ca53d31b26f92222bd8a9e391e00fb9c6adc5fdc98652dcacc6fd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q047",
+      "revision": 1,
+      "annotationId": "quanxue-a047",
+      "noteId": "quanxue-p85-i",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "蟹六跪而二螯",
+      "target": {
+        "text": "六跪",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "quanxue-a047-o4",
+          "text": "六处洞穴",
+          "explanation": "“六处洞穴”与本句语境不符。蟹的六条腿。“六”应是“八”。"
+        },
+        {
+          "id": "quanxue-a047-o1",
+          "text": "蟹的腿",
+          "explanation": "蟹的六条腿。“六”应是“八”。"
+        },
+        {
+          "id": "quanxue-a047-o2",
+          "text": "跪下六次",
+          "explanation": "“跪下六次”与本句语境不符。蟹的六条腿。“六”应是“八”。"
+        },
+        {
+          "id": "quanxue-a047-o3",
+          "text": "蟹的钳子",
+          "explanation": "“蟹的钳子”与本句语境不符。蟹的六条腿。“六”应是“八”。"
+        }
+      ],
+      "correctOptionId": "quanxue-a047-o1",
+      "explanation": "蟹的六条腿。“六”应是“八”。",
+      "definition": "蟹的六条腿。“六”应是“八”。",
+      "sourceNoteTerm": "六跪",
+      "sourceNoteDefinition": "蟹的六条腿。“六”应是“八”。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "i",
+      "sourceHash": "f1bee102ea77c415fb807da1f992dcca643d4b6d2952cb0dfed3f14cc6ebdc4d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q048",
+      "revision": 1,
+      "annotationId": "quanxue-a048",
+      "noteId": "quanxue-p85-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "蟹六跪而二螯",
+      "target": {
+        "text": "螯",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "quanxue-a048-o1",
+          "text": "蟹钳",
+          "explanation": "蟹钳。"
+        },
+        {
+          "id": "quanxue-a048-o2",
+          "text": "蟹足",
+          "explanation": "“蟹足”与本句语境不符。蟹钳。"
+        },
+        {
+          "id": "quanxue-a048-o3",
+          "text": "蟹壳",
+          "explanation": "“蟹壳”与本句语境不符。蟹钳。"
+        },
+        {
+          "id": "quanxue-a048-o4",
+          "text": "蟹眼",
+          "explanation": "“蟹眼”与本句语境不符。蟹钳。"
+        }
+      ],
+      "correctOptionId": "quanxue-a048-o1",
+      "explanation": "蟹钳。",
+      "definition": "蟹钳。",
+      "sourceNoteTerm": "螯",
+      "sourceNoteDefinition": "蟹钳。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "j",
+      "sourceHash": "761c15c9e34faa5a776ed0d32f446db62e3130fd2cf365ff6cbd962accc5b2cd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "quanxue-q049",
+      "revision": 1,
+      "annotationId": "quanxue-a049",
+      "noteId": "quanxue-p85-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "quanxue",
+      "title": "劝学",
+      "sentence": "蟹六跪而二螯，非蛇鳝之穴无可寄托者，用心躁也。",
+      "target": {
+        "text": "躁",
+        "start": 20,
+        "end": 21
+      },
+      "options": [
+        {
+          "id": "quanxue-a049-o2",
+          "text": "烦热",
+          "explanation": "“烦热”与本句语境不符。浮躁，不专心。"
+        },
+        {
+          "id": "quanxue-a049-o3",
+          "text": "活跃",
+          "explanation": "“活跃”与本句语境不符。浮躁，不专心。"
+        },
+        {
+          "id": "quanxue-a049-o4",
+          "text": "暴怒",
+          "explanation": "“暴怒”与本句语境不符。浮躁，不专心。"
+        },
+        {
+          "id": "quanxue-a049-o1",
+          "text": "浮躁，不专心",
+          "explanation": "浮躁，不专心。"
+        }
+      ],
+      "correctOptionId": "quanxue-a049-o1",
+      "explanation": "浮躁，不专心。",
+      "definition": "浮躁，不专心。",
+      "sourceNoteTerm": "躁",
+      "sourceNoteDefinition": "浮躁，不专心。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "k",
+      "sourceHash": "6f0caeeefdc9173b0858bf03ed725ec439ba32cdf3fe5656aace06260e7cf6ba",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

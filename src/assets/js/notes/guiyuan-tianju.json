@@ -1,0 +1,911 @@
+{
+  "schemaVersion": 1,
+  "id": "guiyuan-tianju",
+  "version": 3,
+  "bookId": "required-upper",
+  "book": "必修上",
+  "title": "归园田居（其一）",
+  "questions": [
+    {
+      "id": "guiyuan-tianju-q001",
+      "revision": 1,
+      "annotationId": "guiyuan-tianju-a001",
+      "noteId": "guiyuan-tianju-p59-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "guiyuan-tianju",
+      "title": "归园田居（其一）",
+      "sentence": "少无适俗韵，性本爱丘山。",
+      "target": {
+        "text": "适俗",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "guiyuan-tianju-a001-o2",
+          "text": "迎合权贵",
+          "explanation": "“迎合权贵”与本句语境不符。适应世俗。"
+        },
+        {
+          "id": "guiyuan-tianju-a001-o3",
+          "text": "改变风俗",
+          "explanation": "“改变风俗”与本句语境不符。适应世俗。"
+        },
+        {
+          "id": "guiyuan-tianju-a001-o4",
+          "text": "顺应季节",
+          "explanation": "“顺应季节”与本句语境不符。适应世俗。"
+        },
+        {
+          "id": "guiyuan-tianju-a001-o1",
+          "text": "适应世俗",
+          "explanation": "适应世俗。"
+        }
+      ],
+      "correctOptionId": "guiyuan-tianju-a001-o1",
+      "explanation": "适应世俗。",
+      "definition": "适应世俗。",
+      "sourceNoteTerm": "适俗",
+      "sourceNoteDefinition": "适应世俗。",
+      "textbookPage": 59,
+      "sourceNoteLabel": "b",
+      "sourceHash": "2b51268c37e105dfc76f198733645c5e49de70d7cf78767ddfdce4212c562379",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第59页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiyuan-tianju-q002",
+      "revision": 1,
+      "annotationId": "guiyuan-tianju-a002",
+      "noteId": "guiyuan-tianju-p59-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "guiyuan-tianju",
+      "title": "归园田居（其一）",
+      "sentence": "少无适俗韵，性本爱丘山。",
+      "target": {
+        "text": "韵",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "guiyuan-tianju-a002-o3",
+          "text": "乐曲的旋律",
+          "explanation": "“乐曲的旋律”不符合此处语境。和“少无”“性本”连用，谈性情。"
+        },
+        {
+          "id": "guiyuan-tianju-a002-o4",
+          "text": "诗歌的格律",
+          "explanation": "“诗歌的格律”不符合此处语境。和“少无”“性本”连用，谈性情。"
+        },
+        {
+          "id": "guiyuan-tianju-a002-o1",
+          "text": "气质，情致",
+          "explanation": "和“少无”“性本”连用，谈性情。"
+        },
+        {
+          "id": "guiyuan-tianju-a002-o2",
+          "text": "押韵的字",
+          "explanation": "“押韵的字”不符合此处语境。和“少无”“性本”连用，谈性情。"
+        }
+      ],
+      "correctOptionId": "guiyuan-tianju-a002-o1",
+      "explanation": "和“少无”“性本”连用，谈性情。",
+      "definition": "气质，情致。",
+      "sourceNoteTerm": "韵",
+      "sourceNoteDefinition": "气质，情致。",
+      "textbookPage": 59,
+      "sourceNoteLabel": "c",
+      "sourceHash": "7be953e16824ea33beb8a6060db6eb10b19ce32b20070ebcaa64caabb2ab8433",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第59页（PDF第66页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "guiyuan-tianju-q003",
+      "revision": 1,
+      "annotationId": "guiyuan-tianju-a003",
+      "noteId": "guiyuan-tianju-p59-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "guiyuan-tianju",
+      "title": "归园田居（其一）",
+      "sentence": "少无适俗韵，性本爱丘山。",
+      "target": {
+        "text": "丘山",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "guiyuan-tianju-a003-o4",
+          "text": "园圃",
+          "explanation": "“园圃”与本句语境不符。指山林。"
+        },
+        {
+          "id": "guiyuan-tianju-a003-o1",
+          "text": "山林",
+          "explanation": "指山林。"
+        },
+        {
+          "id": "guiyuan-tianju-a003-o2",
+          "text": "祖坟",
+          "explanation": "“祖坟”与本句语境不符。指山林。"
+        },
+        {
+          "id": "guiyuan-tianju-a003-o3",
+          "text": "官场",
+          "explanation": "“官场”与本句语境不符。指山林。"
+        }
+      ],
+      "correctOptionId": "guiyuan-tianju-a003-o1",
+      "explanation": "指山林。",
+      "definition": "指山林。",
+      "sourceNoteTerm": "丘山",
+      "sourceNoteDefinition": "指山林。",
+      "textbookPage": 59,
+      "sourceNoteLabel": "d",
+      "sourceHash": "2b27f5a7c51c8049a2c7dd36ca95d0039a9ae7bdced339933e2eef1691e41f89",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第59页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiyuan-tianju-q004",
+      "revision": 1,
+      "annotationId": "guiyuan-tianju-a004",
+      "noteId": "guiyuan-tianju-p59-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "guiyuan-tianju",
+      "title": "归园田居（其一）",
+      "sentence": "误落尘网中，一去三十年。",
+      "target": {
+        "text": "尘网",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "guiyuan-tianju-a004-o1",
+          "text": "世俗的种种束缚",
+          "explanation": "“误落”以网比喻入仕后的束缚。"
+        },
+        {
+          "id": "guiyuan-tianju-a004-o2",
+          "text": "捕猎用的绳网",
+          "explanation": "“捕猎用的绳网”不符合此处语境。“误落”以网比喻入仕后的束缚。"
+        },
+        {
+          "id": "guiyuan-tianju-a004-o3",
+          "text": "山间交织的路径",
+          "explanation": "“山间交织的路径”不符合此处语境。“误落”以网比喻入仕后的束缚。"
+        },
+        {
+          "id": "guiyuan-tianju-a004-o4",
+          "text": "家中的窗纱",
+          "explanation": "“家中的窗纱”不符合此处语境。“误落”以网比喻入仕后的束缚。"
+        }
+      ],
+      "correctOptionId": "guiyuan-tianju-a004-o1",
+      "explanation": "“误落”以网比喻入仕后的束缚。",
+      "definition": "指世俗的种种束缚。",
+      "sourceNoteTerm": "尘网",
+      "sourceNoteDefinition": "指世俗的种种束缚。",
+      "textbookPage": 59,
+      "sourceNoteLabel": "e",
+      "sourceHash": "3115ece049918f00e810819ee8748c8f52f1ad556fe5f034b5df04294151bfb3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第59页（PDF第66页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "guiyuan-tianju-q005",
+      "revision": 1,
+      "annotationId": "guiyuan-tianju-a005",
+      "noteId": "guiyuan-tianju-p59-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "guiyuan-tianju",
+      "title": "归园田居（其一）",
+      "sentence": "羁鸟恋旧林，池鱼思故渊。",
+      "target": {
+        "text": "羁",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "guiyuan-tianju-a005-o2",
+          "text": "喂养",
+          "explanation": "“喂养”不符合此处语境。“羁鸟”是受拘束而思归旧林的鸟。"
+        },
+        {
+          "id": "guiyuan-tianju-a005-o3",
+          "text": "追逐",
+          "explanation": "“追逐”不符合此处语境。“羁鸟”是受拘束而思归旧林的鸟。"
+        },
+        {
+          "id": "guiyuan-tianju-a005-o4",
+          "text": "放飞",
+          "explanation": "“放飞”不符合此处语境。“羁鸟”是受拘束而思归旧林的鸟。"
+        },
+        {
+          "id": "guiyuan-tianju-a005-o1",
+          "text": "约束",
+          "explanation": "“羁鸟”是受拘束而思归旧林的鸟。"
+        }
+      ],
+      "correctOptionId": "guiyuan-tianju-a005-o1",
+      "explanation": "“羁鸟”是受拘束而思归旧林的鸟。",
+      "definition": "约束。",
+      "sourceNoteTerm": "羁鸟",
+      "sourceNoteDefinition": "被关在笼中的鸟。羁，约束。",
+      "textbookPage": 59,
+      "sourceNoteLabel": "g",
+      "sourceHash": "6cd2729362012108aa24826ac93426765a0f6adb9af3e27cd196027e67fd05c3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第59页（PDF第66页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "guiyuan-tianju-q006",
+      "revision": 1,
+      "annotationId": "guiyuan-tianju-a006",
+      "noteId": "guiyuan-tianju-p59-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "guiyuan-tianju",
+      "title": "归园田居（其一）",
+      "sentence": "开荒南野际，守拙归园田。",
+      "target": {
+        "text": "南野",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "guiyuan-tianju-a006-o3",
+          "text": "山南村庄",
+          "explanation": "“山南村庄”与本句语境不符。南面的田野。一作“南亩”，指农田。"
+        },
+        {
+          "id": "guiyuan-tianju-a006-o4",
+          "text": "荒僻山谷",
+          "explanation": "“荒僻山谷”与本句语境不符。南面的田野。一作“南亩”，指农田。"
+        },
+        {
+          "id": "guiyuan-tianju-a006-o1",
+          "text": "南面的农田",
+          "explanation": "南面的田野。一作“南亩”，指农田。"
+        },
+        {
+          "id": "guiyuan-tianju-a006-o2",
+          "text": "南方边境",
+          "explanation": "“南方边境”与本句语境不符。南面的田野。一作“南亩”，指农田。"
+        }
+      ],
+      "correctOptionId": "guiyuan-tianju-a006-o1",
+      "explanation": "南面的田野。一作“南亩”，指农田。",
+      "definition": "南面的田野。一作“南亩”，指农田。",
+      "sourceNoteTerm": "南野",
+      "sourceNoteDefinition": "南面的田野。一作“南亩”，指农田。",
+      "textbookPage": 59,
+      "sourceNoteLabel": "h",
+      "sourceHash": "75a7f01990f9c35bbc9b65eada3572c3cdc46e7bcf1cb7bce732c1d3475473a8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第59页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiyuan-tianju-q007",
+      "revision": 1,
+      "annotationId": "guiyuan-tianju-a007",
+      "noteId": "guiyuan-tianju-p59-i",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "guiyuan-tianju",
+      "title": "归园田居（其一）",
+      "sentence": "开荒南野际，守拙归园田。",
+      "target": {
+        "text": "守拙",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "guiyuan-tianju-a007-o4",
+          "text": "学习取巧谋生之术",
+          "explanation": "“学习取巧谋生之术”与本句语境不符。持守愚拙的本性，即不学巧伪，不争名利。"
+        },
+        {
+          "id": "guiyuan-tianju-a007-o1",
+          "text": "坚守本性，不争名利",
+          "explanation": "持守愚拙的本性，即不学巧伪，不争名利。"
+        },
+        {
+          "id": "guiyuan-tianju-a007-o2",
+          "text": "承认自己技艺笨拙",
+          "explanation": "“承认自己技艺笨拙”与本句语境不符。持守愚拙的本性，即不学巧伪，不争名利。"
+        },
+        {
+          "id": "guiyuan-tianju-a007-o3",
+          "text": "守住家业不肯外出",
+          "explanation": "“守住家业不肯外出”与本句语境不符。持守愚拙的本性，即不学巧伪，不争名利。"
+        }
+      ],
+      "correctOptionId": "guiyuan-tianju-a007-o1",
+      "explanation": "持守愚拙的本性，即不学巧伪，不争名利。",
+      "definition": "持守愚拙的本性，即不学巧伪，不争名利。",
+      "sourceNoteTerm": "守拙",
+      "sourceNoteDefinition": "持守愚拙的本性，即不学巧伪，不争名利。",
+      "textbookPage": 59,
+      "sourceNoteLabel": "i",
+      "sourceHash": "697ba2953272f88a600301254b647a0ac23d459a3c0ef67ea3710db093ea1ee3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第59页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiyuan-tianju-q008",
+      "revision": 1,
+      "annotationId": "guiyuan-tianju-a008",
+      "noteId": "guiyuan-tianju-p59-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "guiyuan-tianju",
+      "title": "归园田居（其一）",
+      "sentence": "方宅十余亩，草屋八九间。",
+      "target": {
+        "text": "方",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "guiyuan-tianju-a008-o1",
+          "text": "四周围绕",
+          "explanation": "四周围绕。"
+        },
+        {
+          "id": "guiyuan-tianju-a008-o2",
+          "text": "正在",
+          "explanation": "“正在”与本句语境不符。四周围绕。"
+        },
+        {
+          "id": "guiyuan-tianju-a008-o3",
+          "text": "方才",
+          "explanation": "“方才”与本句语境不符。四周围绕。"
+        },
+        {
+          "id": "guiyuan-tianju-a008-o4",
+          "text": "方正",
+          "explanation": "“方正”与本句语境不符。四周围绕。"
+        }
+      ],
+      "correctOptionId": "guiyuan-tianju-a008-o1",
+      "explanation": "四周围绕。",
+      "definition": "四周围绕。",
+      "sourceNoteTerm": "方宅十余亩",
+      "sourceNoteDefinition": "宅子四周有十几亩地。方，四周围绕。",
+      "textbookPage": 59,
+      "sourceNoteLabel": "j",
+      "sourceHash": "12d826a5c6592810ffdb61dc61f1f599ac025440c845ce22c7c7556b347dd4a6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第59页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiyuan-tianju-q009",
+      "revision": 1,
+      "annotationId": "guiyuan-tianju-a009",
+      "noteId": "guiyuan-tianju-p59-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "guiyuan-tianju",
+      "title": "归园田居（其一）",
+      "sentence": "暧暧远人村，依依墟里烟。",
+      "target": {
+        "text": "暧暧",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "guiyuan-tianju-a009-o2",
+          "text": "温暖明亮",
+          "explanation": "“温暖明亮”与本句语境不符。迷蒙隐约的样子。"
+        },
+        {
+          "id": "guiyuan-tianju-a009-o3",
+          "text": "寂静无声",
+          "explanation": "“寂静无声”与本句语境不符。迷蒙隐约的样子。"
+        },
+        {
+          "id": "guiyuan-tianju-a009-o4",
+          "text": "繁密茂盛",
+          "explanation": "“繁密茂盛”与本句语境不符。迷蒙隐约的样子。"
+        },
+        {
+          "id": "guiyuan-tianju-a009-o1",
+          "text": "迷蒙隐约的样子",
+          "explanation": "迷蒙隐约的样子。"
+        }
+      ],
+      "correctOptionId": "guiyuan-tianju-a009-o1",
+      "explanation": "迷蒙隐约的样子。",
+      "definition": "迷蒙隐约的样子。",
+      "sourceNoteTerm": "暧暧",
+      "sourceNoteDefinition": "迷蒙隐约的样子。",
+      "textbookPage": 59,
+      "sourceNoteLabel": "k",
+      "sourceHash": "459094e5a79622e65e34b1c788b4fccd9b76dc3f14b78bbe39e6c92ed1a75c9a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第59页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiyuan-tianju-q010",
+      "revision": 1,
+      "annotationId": "guiyuan-tianju-a010",
+      "noteId": "guiyuan-tianju-p59-l",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "guiyuan-tianju",
+      "title": "归园田居（其一）",
+      "sentence": "暧暧远人村，依依墟里烟。",
+      "target": {
+        "text": "依依",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "guiyuan-tianju-a010-o3",
+          "text": "整齐排列的样子",
+          "explanation": "“整齐排列的样子”与本句语境不符。隐约的样子。一说“轻柔的样子”。"
+        },
+        {
+          "id": "guiyuan-tianju-a010-o4",
+          "text": "来往不绝的样子",
+          "explanation": "“来往不绝的样子”与本句语境不符。隐约的样子。一说“轻柔的样子”。"
+        },
+        {
+          "id": "guiyuan-tianju-a010-o1",
+          "text": "隐约的样子",
+          "explanation": "隐约的样子。一说“轻柔的样子”。"
+        },
+        {
+          "id": "guiyuan-tianju-a010-o2",
+          "text": "依恋不舍的样子",
+          "explanation": "“依恋不舍的样子”与本句语境不符。隐约的样子。一说“轻柔的样子”。"
+        }
+      ],
+      "correctOptionId": "guiyuan-tianju-a010-o1",
+      "explanation": "隐约的样子。一说“轻柔的样子”。",
+      "definition": "隐约的样子。一说“轻柔的样子”。",
+      "sourceNoteTerm": "依依",
+      "sourceNoteDefinition": "隐约的样子。一说“轻柔的样子”。",
+      "textbookPage": 59,
+      "sourceNoteLabel": "l",
+      "sourceHash": "d3673aa166b53d347edcd4f8f173aa56bc1c43c0214c0c3d0942b1a10d107f2a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第59页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiyuan-tianju-q011",
+      "revision": 1,
+      "annotationId": "guiyuan-tianju-a011",
+      "noteId": "guiyuan-tianju-p59-m",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "guiyuan-tianju",
+      "title": "归园田居（其一）",
+      "sentence": "暧暧远人村，依依墟里烟。",
+      "target": {
+        "text": "墟里",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "guiyuan-tianju-a011-o4",
+          "text": "田埂",
+          "explanation": "“田埂”与本句语境不符。指村落。"
+        },
+        {
+          "id": "guiyuan-tianju-a011-o1",
+          "text": "指村落",
+          "explanation": "指村落。"
+        },
+        {
+          "id": "guiyuan-tianju-a011-o2",
+          "text": "废墟",
+          "explanation": "“废墟”与本句语境不符。指村落。"
+        },
+        {
+          "id": "guiyuan-tianju-a011-o3",
+          "text": "市集",
+          "explanation": "“市集”与本句语境不符。指村落。"
+        }
+      ],
+      "correctOptionId": "guiyuan-tianju-a011-o1",
+      "explanation": "指村落。",
+      "definition": "指村落。",
+      "sourceNoteTerm": "墟里",
+      "sourceNoteDefinition": "指村落。",
+      "textbookPage": 59,
+      "sourceNoteLabel": "m",
+      "sourceHash": "e26e3803353d07b5d0dca8bdc0582f8478a4db5875a781b58dc9ac29884b001d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第59页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiyuan-tianju-q012",
+      "revision": 1,
+      "annotationId": "guiyuan-tianju-a012",
+      "noteId": "guiyuan-tianju-p59-n",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "guiyuan-tianju",
+      "title": "归园田居（其一）",
+      "sentence": "狗吠深巷中，鸡鸣桑树颠。",
+      "target": {
+        "text": "颠",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "guiyuan-tianju-a012-o1",
+          "text": "顶端",
+          "explanation": "顶端。"
+        },
+        {
+          "id": "guiyuan-tianju-a012-o2",
+          "text": "根部",
+          "explanation": "“根部”与本句语境不符。顶端。"
+        },
+        {
+          "id": "guiyuan-tianju-a012-o3",
+          "text": "侧面",
+          "explanation": "“侧面”与本句语境不符。顶端。"
+        },
+        {
+          "id": "guiyuan-tianju-a012-o4",
+          "text": "中间",
+          "explanation": "“中间”与本句语境不符。顶端。"
+        }
+      ],
+      "correctOptionId": "guiyuan-tianju-a012-o1",
+      "explanation": "顶端。",
+      "definition": "顶端。",
+      "sourceNoteTerm": "颠",
+      "sourceNoteDefinition": "顶端。",
+      "textbookPage": 59,
+      "sourceNoteLabel": "n",
+      "sourceHash": "5baf944809fd878b34990b80a55f3ba71ba0654e23bab379ee0c529725a828e4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第59页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiyuan-tianju-q013",
+      "revision": 1,
+      "annotationId": "guiyuan-tianju-a013",
+      "noteId": "guiyuan-tianju-p59-o",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "guiyuan-tianju",
+      "title": "归园田居（其一）",
+      "sentence": "户庭无尘杂，虚室有余闲。",
+      "target": {
+        "text": "户庭",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "guiyuan-tianju-a013-o2",
+          "text": "乡间小路",
+          "explanation": "“乡间小路”与本句语境不符。门户庭院。"
+        },
+        {
+          "id": "guiyuan-tianju-a013-o3",
+          "text": "村中空地",
+          "explanation": "“村中空地”与本句语境不符。门户庭院。"
+        },
+        {
+          "id": "guiyuan-tianju-a013-o4",
+          "text": "屋内厅堂",
+          "explanation": "“屋内厅堂”与本句语境不符。门户庭院。"
+        },
+        {
+          "id": "guiyuan-tianju-a013-o1",
+          "text": "门户庭院",
+          "explanation": "门户庭院。"
+        }
+      ],
+      "correctOptionId": "guiyuan-tianju-a013-o1",
+      "explanation": "门户庭院。",
+      "definition": "门户庭院。",
+      "sourceNoteTerm": "户庭",
+      "sourceNoteDefinition": "门户庭院。",
+      "textbookPage": 59,
+      "sourceNoteLabel": "o",
+      "sourceHash": "ae955d95eb6132272c598c7b930bd29889821ad1065acab3df9fb6968f2c6c9f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第59页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiyuan-tianju-q014",
+      "revision": 1,
+      "annotationId": "guiyuan-tianju-a014",
+      "noteId": "guiyuan-tianju-p59-p",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "guiyuan-tianju",
+      "title": "归园田居（其一）",
+      "sentence": "户庭无尘杂，虚室有余闲。",
+      "target": {
+        "text": "尘杂",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "guiyuan-tianju-a014-o3",
+          "text": "田间杂草",
+          "explanation": "“田间杂草”与本句语境不符。指世俗的繁杂琐事。"
+        },
+        {
+          "id": "guiyuan-tianju-a014-o4",
+          "text": "邻里争执",
+          "explanation": "“邻里争执”与本句语境不符。指世俗的繁杂琐事。"
+        },
+        {
+          "id": "guiyuan-tianju-a014-o1",
+          "text": "世俗琐事",
+          "explanation": "指世俗的繁杂琐事。"
+        },
+        {
+          "id": "guiyuan-tianju-a014-o2",
+          "text": "尘土杂物",
+          "explanation": "“尘土杂物”与本句语境不符。指世俗的繁杂琐事。"
+        }
+      ],
+      "correctOptionId": "guiyuan-tianju-a014-o1",
+      "explanation": "指世俗的繁杂琐事。",
+      "definition": "指世俗的繁杂琐事。",
+      "sourceNoteTerm": "尘杂",
+      "sourceNoteDefinition": "指世俗的繁杂琐事。",
+      "textbookPage": 59,
+      "sourceNoteLabel": "p",
+      "sourceHash": "aaa81505cef4db1eb58c37ef970c3b6ed6729d45e01063ac61ca0579e59d34f7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第59页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiyuan-tianju-q015",
+      "revision": 1,
+      "annotationId": "guiyuan-tianju-a015",
+      "noteId": "guiyuan-tianju-p59-q",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "guiyuan-tianju",
+      "title": "归园田居（其一）",
+      "sentence": "户庭无尘杂，虚室有余闲。",
+      "target": {
+        "text": "虚室",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "guiyuan-tianju-a015-o4",
+          "text": "书房",
+          "explanation": "“书房”与本句语境不符。静室。"
+        },
+        {
+          "id": "guiyuan-tianju-a015-o1",
+          "text": "静室",
+          "explanation": "静室。"
+        },
+        {
+          "id": "guiyuan-tianju-a015-o2",
+          "text": "空屋",
+          "explanation": "“空屋”与本句语境不符。静室。"
+        },
+        {
+          "id": "guiyuan-tianju-a015-o3",
+          "text": "陋室",
+          "explanation": "“陋室”与本句语境不符。静室。"
+        }
+      ],
+      "correctOptionId": "guiyuan-tianju-a015-o1",
+      "explanation": "静室。",
+      "definition": "静室。",
+      "sourceNoteTerm": "虚室",
+      "sourceNoteDefinition": "静室。",
+      "textbookPage": 59,
+      "sourceNoteLabel": "q",
+      "sourceHash": "3797d91c67507b2c9b49f29d89485961003ff22e1d540f1c7e6f2210dcda7f21",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第59页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiyuan-tianju-q016",
+      "revision": 1,
+      "annotationId": "guiyuan-tianju-a016",
+      "noteId": "guiyuan-tianju-p59-r",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "guiyuan-tianju",
+      "title": "归园田居（其一）",
+      "sentence": "户庭无尘杂，虚室有余闲。",
+      "target": {
+        "text": "余闲",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "guiyuan-tianju-a016-o1",
+          "text": "余暇，空闲",
+          "explanation": "余暇，空闲。"
+        },
+        {
+          "id": "guiyuan-tianju-a016-o2",
+          "text": "农忙",
+          "explanation": "“农忙”与本句语境不符。余暇，空闲。"
+        },
+        {
+          "id": "guiyuan-tianju-a016-o3",
+          "text": "闲话",
+          "explanation": "“闲话”与本句语境不符。余暇，空闲。"
+        },
+        {
+          "id": "guiyuan-tianju-a016-o4",
+          "text": "荒地",
+          "explanation": "“荒地”与本句语境不符。余暇，空闲。"
+        }
+      ],
+      "correctOptionId": "guiyuan-tianju-a016-o1",
+      "explanation": "余暇，空闲。",
+      "definition": "余暇，空闲。",
+      "sourceNoteTerm": "余闲",
+      "sourceNoteDefinition": "余暇，空闲。",
+      "textbookPage": 59,
+      "sourceNoteLabel": "r",
+      "sourceHash": "c4f6ce1833543928a76a45d34e918767a53e0b314ab202ac8dc7070ac16b203b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第59页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guiyuan-tianju-q017",
+      "revision": 1,
+      "annotationId": "guiyuan-tianju-a017",
+      "noteId": "guiyuan-tianju-p59-s",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "guiyuan-tianju",
+      "title": "归园田居（其一）",
+      "sentence": "久在樊笼里，复得返自然。",
+      "target": {
+        "text": "樊笼",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "guiyuan-tianju-a017-o2",
+          "text": "破旧的农舍",
+          "explanation": "“破旧的农舍”与本句语境不符。关鸟兽的笼子。这里指束缚本性的俗世。"
+        },
+        {
+          "id": "guiyuan-tianju-a017-o3",
+          "text": "圈养家禽的院落",
+          "explanation": "“圈养家禽的院落”与本句语境不符。关鸟兽的笼子。这里指束缚本性的俗世。"
+        },
+        {
+          "id": "guiyuan-tianju-a017-o4",
+          "text": "幽深闭塞的山林",
+          "explanation": "“幽深闭塞的山林”与本句语境不符。关鸟兽的笼子。这里指束缚本性的俗世。"
+        },
+        {
+          "id": "guiyuan-tianju-a017-o1",
+          "text": "束缚本性的俗世",
+          "explanation": "关鸟兽的笼子。这里指束缚本性的俗世。"
+        }
+      ],
+      "correctOptionId": "guiyuan-tianju-a017-o1",
+      "explanation": "关鸟兽的笼子。这里指束缚本性的俗世。",
+      "definition": "关鸟兽的笼子。这里指束缚本性的俗世。",
+      "sourceNoteTerm": "樊笼",
+      "sourceNoteDefinition": "关鸟兽的笼子。这里指束缚本性的俗世。",
+      "textbookPage": 59,
+      "sourceNoteLabel": "s",
+      "sourceHash": "3b821813bfdb92edb2641a2b1695a95f60f98d9bcc867b45ec0e073f48224d1e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第59页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

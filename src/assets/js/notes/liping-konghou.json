@@ -1,0 +1,964 @@
+{
+  "schemaVersion": 1,
+  "id": "liping-konghou",
+  "version": 3,
+  "bookId": "selective-middle",
+  "book": "选必中",
+  "title": "李凭箜篌引",
+  "questions": [
+    {
+      "id": "liping-konghou-q001",
+      "revision": 1,
+      "annotationId": "liping-konghou-a001",
+      "noteId": "liping-konghou-p128-b",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "liping-konghou",
+      "title": "李凭箜篌引",
+      "sentence": "吴丝蜀桐张高秋，空山凝云颓不流。",
+      "target": {
+        "text": "吴丝蜀桐",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "liping-konghou-a001-o2",
+          "text": "吴地蜀地的两种乐曲",
+          "explanation": "“吴地蜀地的两种乐曲”与本句语境不符。指精美的箜篌，其弦用吴地所产的丝制作（吴地以产丝著称），其身干用蜀地所产的桐木制作（蜀中桐木适宜做乐器）。"
+        },
+        {
+          "id": "liping-konghou-a001-o3",
+          "text": "吴地的织物和蜀地的木器",
+          "explanation": "“吴地的织物和蜀地的木器”与本句语境不符。指精美的箜篌，其弦用吴地所产的丝制作（吴地以产丝著称），其身干用蜀地所产的桐木制作（蜀中桐木适宜做乐器）。"
+        },
+        {
+          "id": "liping-konghou-a001-o4",
+          "text": "吴地和蜀地的乐师",
+          "explanation": "“吴地和蜀地的乐师”与本句语境不符。指精美的箜篌，其弦用吴地所产的丝制作（吴地以产丝著称），其身干用蜀地所产的桐木制作（蜀中桐木适宜做乐器）。"
+        },
+        {
+          "id": "liping-konghou-a001-o1",
+          "text": "吴丝蜀桐制成的箜篌",
+          "explanation": "指精美的箜篌，其弦用吴地所产的丝制作（吴地以产丝著称），其身干用蜀地所产的桐木制作（蜀中桐木适宜做乐器）。"
+        }
+      ],
+      "correctOptionId": "liping-konghou-a001-o1",
+      "explanation": "指精美的箜篌，其弦用吴地所产的丝制作（吴地以产丝著称），其身干用蜀地所产的桐木制作（蜀中桐木适宜做乐器）。",
+      "definition": "指精美的箜篌，其弦用吴地所产的丝制作（吴地以产丝著称），其身干用蜀地所产的桐木制作（蜀中桐木适宜做乐器）。",
+      "sourceNoteTerm": "吴丝蜀桐",
+      "sourceNoteDefinition": "指精美的箜篌，其弦用吴地所产的丝制作（吴地以产丝著称），其身干用蜀地所产的桐木制作（蜀中桐木适宜做乐器）。",
+      "textbookPage": 128,
+      "sourceNoteLabel": "b",
+      "sourceHash": "e6c26ceb2646fca25427bf03cb5ffe91b4f56b08f44403d34d93e7144e7b86c8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第128页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liping-konghou-q002",
+      "revision": 1,
+      "annotationId": "liping-konghou-a002",
+      "noteId": "liping-konghou-p128-c",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "liping-konghou",
+      "title": "李凭箜篌引",
+      "sentence": "吴丝蜀桐张高秋，空山凝云颓不流。",
+      "target": {
+        "text": "张",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "liping-konghou-a002-o3",
+          "text": "扩展",
+          "explanation": "“扩展”与本句语境不符。弹奏。"
+        },
+        {
+          "id": "liping-konghou-a002-o4",
+          "text": "陈列",
+          "explanation": "“陈列”与本句语境不符。弹奏。"
+        },
+        {
+          "id": "liping-konghou-a002-o1",
+          "text": "弹奏",
+          "explanation": "弹奏。"
+        },
+        {
+          "id": "liping-konghou-a002-o2",
+          "text": "张望",
+          "explanation": "“张望”与本句语境不符。弹奏。"
+        }
+      ],
+      "correctOptionId": "liping-konghou-a002-o1",
+      "explanation": "弹奏。",
+      "definition": "弹奏。",
+      "sourceNoteTerm": "张",
+      "sourceNoteDefinition": "弹奏。",
+      "textbookPage": 128,
+      "sourceNoteLabel": "c",
+      "sourceHash": "610c40713c4ada2e9cbf5f26165a9d40fab3f90e45c49bc31cc07473adda6c9d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第128页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liping-konghou-q003",
+      "revision": 1,
+      "annotationId": "liping-konghou-a003",
+      "noteId": "liping-konghou-p128-d",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "liping-konghou",
+      "title": "李凭箜篌引",
+      "sentence": "吴丝蜀桐张高秋，空山凝云颓不流。",
+      "target": {
+        "text": "高秋",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "liping-konghou-a003-o4",
+          "text": "初秋月夜",
+          "explanation": "“初秋月夜”不符合此处语境。“高秋”标出弹箜篌的时令。"
+        },
+        {
+          "id": "liping-konghou-a003-o1",
+          "text": "深秋九月",
+          "explanation": "“高秋”标出弹箜篌的时令。"
+        },
+        {
+          "id": "liping-konghou-a003-o2",
+          "text": "早春二月",
+          "explanation": "“早春二月”不符合此处语境。“高秋”标出弹箜篌的时令。"
+        },
+        {
+          "id": "liping-konghou-a003-o3",
+          "text": "盛夏午后",
+          "explanation": "“盛夏午后”不符合此处语境。“高秋”标出弹箜篌的时令。"
+        }
+      ],
+      "correctOptionId": "liping-konghou-a003-o1",
+      "explanation": "“高秋”标出弹箜篌的时令。",
+      "definition": "深秋九月。",
+      "sourceNoteTerm": "高秋",
+      "sourceNoteDefinition": "深秋九月。",
+      "textbookPage": 128,
+      "sourceNoteLabel": "d",
+      "sourceHash": "d2508e57f63133a4ffeab147e90c84260e3264d6c46a74317ed19f5febb9a939",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第128页（PDF第133页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "liping-konghou-q004",
+      "revision": 1,
+      "annotationId": "liping-konghou-a004",
+      "noteId": "liping-konghou-p128-e",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "liping-konghou",
+      "title": "李凭箜篌引",
+      "sentence": "吴丝蜀桐张高秋，空山凝云颓不流。",
+      "target": {
+        "text": "颓",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "liping-konghou-a004-o1",
+          "text": "下垂堆积",
+          "explanation": "下垂、堆积的样子。"
+        },
+        {
+          "id": "liping-konghou-a004-o2",
+          "text": "颓废沮丧",
+          "explanation": "“颓废沮丧”与本句语境不符。下垂、堆积的样子。"
+        },
+        {
+          "id": "liping-konghou-a004-o3",
+          "text": "破败坍塌",
+          "explanation": "“破败坍塌”与本句语境不符。下垂、堆积的样子。"
+        },
+        {
+          "id": "liping-konghou-a004-o4",
+          "text": "逐渐远去",
+          "explanation": "“逐渐远去”与本句语境不符。下垂、堆积的样子。"
+        }
+      ],
+      "correctOptionId": "liping-konghou-a004-o1",
+      "explanation": "下垂、堆积的样子。",
+      "definition": "下垂、堆积的样子。",
+      "sourceNoteTerm": "颓",
+      "sourceNoteDefinition": "下垂、堆积的样子。",
+      "textbookPage": 128,
+      "sourceNoteLabel": "e",
+      "sourceHash": "e762aacfe0182d03f09b340185e3a5f5a6cde32ce88437b09dab4011b6d9e0b8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第128页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liping-konghou-q005",
+      "revision": 1,
+      "annotationId": "liping-konghou-a005",
+      "noteId": "liping-konghou-p128-f",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "liping-konghou",
+      "title": "李凭箜篌引",
+      "sentence": "江娥啼竹素女愁，李凭中国弹箜篌。",
+      "target": {
+        "text": "江娥",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "liping-konghou-a005-o2",
+          "text": "嫦娥、织女",
+          "explanation": "“嫦娥、织女”与本句语境不符。指娥皇、女英。"
+        },
+        {
+          "id": "liping-konghou-a005-o3",
+          "text": "女娲、西王母",
+          "explanation": "“女娲、西王母”与本句语境不符。指娥皇、女英。"
+        },
+        {
+          "id": "liping-konghou-a005-o4",
+          "text": "湘江边的歌女",
+          "explanation": "“湘江边的歌女”与本句语境不符。指娥皇、女英。"
+        },
+        {
+          "id": "liping-konghou-a005-o1",
+          "text": "娥皇、女英",
+          "explanation": "指娥皇、女英。"
+        }
+      ],
+      "correctOptionId": "liping-konghou-a005-o1",
+      "explanation": "指娥皇、女英。",
+      "definition": "指娥皇、女英。",
+      "sourceNoteTerm": "江娥啼竹",
+      "sourceNoteDefinition": "传说舜南巡，死于苍梧山（在今湖南宁远），二妃娥皇、女英得到消息，挥泪于竹，竹尽生斑。江娥，指娥皇、女英。",
+      "textbookPage": 128,
+      "sourceNoteLabel": "f",
+      "sourceHash": "ae6798ce266074cabe02bce29a77a2d6180839f946fc53d621659d832a5cf5f3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第128页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liping-konghou-q006",
+      "revision": 1,
+      "annotationId": "liping-konghou-a006",
+      "noteId": "liping-konghou-p128-g",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "liping-konghou",
+      "title": "李凭箜篌引",
+      "sentence": "江娥啼竹素女愁，李凭中国弹箜篌。",
+      "target": {
+        "text": "素女",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "liping-konghou-a006-o3",
+          "text": "穿白衣的乐师",
+          "explanation": "“穿白衣的乐师”与本句语境不符。传说中与黄帝同时期的神女，善于弹瑟歌唱。"
+        },
+        {
+          "id": "liping-konghou-a006-o4",
+          "text": "炼石补天的女神",
+          "explanation": "“炼石补天的女神”与本句语境不符。传说中与黄帝同时期的神女，善于弹瑟歌唱。"
+        },
+        {
+          "id": "liping-konghou-a006-o1",
+          "text": "善弹瑟歌唱的神女",
+          "explanation": "传说中与黄帝同时期的神女，善于弹瑟歌唱。"
+        },
+        {
+          "id": "liping-konghou-a006-o2",
+          "text": "月宫中捣药的仙女",
+          "explanation": "“月宫中捣药的仙女”与本句语境不符。传说中与黄帝同时期的神女，善于弹瑟歌唱。"
+        }
+      ],
+      "correctOptionId": "liping-konghou-a006-o1",
+      "explanation": "传说中与黄帝同时期的神女，善于弹瑟歌唱。",
+      "definition": "传说中与黄帝同时期的神女，善于弹瑟歌唱。",
+      "sourceNoteTerm": "素女",
+      "sourceNoteDefinition": "传说中与黄帝同时期的神女，善于弹瑟歌唱。",
+      "textbookPage": 128,
+      "sourceNoteLabel": "g",
+      "sourceHash": "4f5b3b394a15e7dc39e00775996052873e6348a1a869a456e40e39aadd0590de",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第128页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liping-konghou-q007",
+      "revision": 1,
+      "annotationId": "liping-konghou-a007",
+      "noteId": "liping-konghou-p128-h",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "liping-konghou",
+      "title": "李凭箜篌引",
+      "sentence": "江娥啼竹素女愁，李凭中国弹箜篌。",
+      "target": {
+        "text": "中国",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "liping-konghou-a007-o4",
+          "text": "边关军营中",
+          "explanation": "“边关军营中”不符合此处语境。唐诗此句的“中国”是国中，落在京城长安。"
+        },
+        {
+          "id": "liping-konghou-a007-o1",
+          "text": "国都长安城里",
+          "explanation": "唐诗此句的“中国”是国中，落在京城长安。"
+        },
+        {
+          "id": "liping-konghou-a007-o2",
+          "text": "中原各地",
+          "explanation": "“中原各地”不符合此处语境。唐诗此句的“中国”是国中，落在京城长安。"
+        },
+        {
+          "id": "liping-konghou-a007-o3",
+          "text": "整个国境内",
+          "explanation": "“整个国境内”不符合此处语境。唐诗此句的“中国”是国中，落在京城长安。"
+        }
+      ],
+      "correctOptionId": "liping-konghou-a007-o1",
+      "explanation": "唐诗此句的“中国”是国中，落在京城长安。",
+      "definition": "即国中，指在国都长安城里。",
+      "sourceNoteTerm": "中国",
+      "sourceNoteDefinition": "即国中，指在国都长安城里。",
+      "textbookPage": 128,
+      "sourceNoteLabel": "h",
+      "sourceHash": "573fc8cfb4d75016385425c017bbcaa0697483596e9509b1928e933aee563231",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第128页（PDF第133页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "liping-konghou-q008",
+      "revision": 1,
+      "annotationId": "liping-konghou-a008",
+      "noteId": "liping-konghou-p128-i",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "liping-konghou",
+      "title": "李凭箜篌引",
+      "sentence": "昆山玉碎凤凰叫，芙蓉泣露香兰笑。",
+      "target": {
+        "text": "昆山",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "liping-konghou-a008-o1",
+          "text": "昆仑山，传说中的美玉产地",
+          "explanation": "“昆山玉碎”借产玉的昆仑山来写乐声。"
+        },
+        {
+          "id": "liping-konghou-a008-o2",
+          "text": "华山，以险峻山路闻名",
+          "explanation": "“华山，以险峻山路闻名”不符合此处语境。“昆山玉碎”借产玉的昆仑山来写乐声。"
+        },
+        {
+          "id": "liping-konghou-a008-o3",
+          "text": "会稽山，以竹林闻名",
+          "explanation": "“会稽山，以竹林闻名”不符合此处语境。“昆山玉碎”借产玉的昆仑山来写乐声。"
+        },
+        {
+          "id": "liping-konghou-a008-o4",
+          "text": "长安城外的园林",
+          "explanation": "“长安城外的园林”不符合此处语境。“昆山玉碎”借产玉的昆仑山来写乐声。"
+        }
+      ],
+      "correctOptionId": "liping-konghou-a008-o1",
+      "explanation": "“昆山玉碎”借产玉的昆仑山来写乐声。",
+      "definition": "即昆仑山，传说中著名的美玉产地。",
+      "sourceNoteTerm": "昆山",
+      "sourceNoteDefinition": "即昆仑山，传说中著名的美玉产地。",
+      "textbookPage": 128,
+      "sourceNoteLabel": "i",
+      "sourceHash": "d94147d4dbc8317aa76cc8d13f668b7eed8f277974233508fb43138e0f8e7d7b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第128页（PDF第133页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "liping-konghou-q009",
+      "revision": 1,
+      "annotationId": "liping-konghou-a009",
+      "noteId": "liping-konghou-p128-j",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "liping-konghou",
+      "title": "李凭箜篌引",
+      "sentence": "昆山玉碎凤凰叫，芙蓉泣露香兰笑。",
+      "target": {
+        "text": "玉碎",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "liping-konghou-a009-o2",
+          "text": "形容声音低沉凝滞",
+          "explanation": "“形容声音低沉凝滞”与本句语境不符。美玉碎裂（声音清脆悦耳）。"
+        },
+        {
+          "id": "liping-konghou-a009-o3",
+          "text": "形容乐器突然损坏",
+          "explanation": "“形容乐器突然损坏”与本句语境不符。美玉碎裂（声音清脆悦耳）。"
+        },
+        {
+          "id": "liping-konghou-a009-o4",
+          "text": "形容琴声渐渐消失",
+          "explanation": "“形容琴声渐渐消失”与本句语境不符。美玉碎裂（声音清脆悦耳）。"
+        },
+        {
+          "id": "liping-konghou-a009-o1",
+          "text": "形容声音清脆悦耳",
+          "explanation": "美玉碎裂（声音清脆悦耳）。"
+        }
+      ],
+      "correctOptionId": "liping-konghou-a009-o1",
+      "explanation": "美玉碎裂（声音清脆悦耳）。",
+      "definition": "美玉碎裂（声音清脆悦耳）。",
+      "sourceNoteTerm": "玉碎",
+      "sourceNoteDefinition": "美玉碎裂（声音清脆悦耳）。",
+      "textbookPage": 128,
+      "sourceNoteLabel": "j",
+      "sourceHash": "9dd9f599d5a4b92ae3199e5cbce44446b4e9fdfab6f5d454cf5a4b40b85c2580",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第128页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liping-konghou-q010",
+      "revision": 1,
+      "annotationId": "liping-konghou-a010",
+      "noteId": "liping-konghou-p128-k",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "liping-konghou",
+      "title": "李凭箜篌引",
+      "sentence": "昆山玉碎凤凰叫，芙蓉泣露香兰笑。",
+      "target": {
+        "text": "泣露",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "liping-konghou-a010-o3",
+          "text": "泪水流尽",
+          "explanation": "“泪水流尽”与本句语境不符。指滴露。"
+        },
+        {
+          "id": "liping-konghou-a010-o4",
+          "text": "露出泪痕",
+          "explanation": "“露出泪痕”与本句语境不符。指滴露。"
+        },
+        {
+          "id": "liping-konghou-a010-o1",
+          "text": "指滴露",
+          "explanation": "指滴露。"
+        },
+        {
+          "id": "liping-konghou-a010-o2",
+          "text": "降下雨滴",
+          "explanation": "“降下雨滴”与本句语境不符。指滴露。"
+        }
+      ],
+      "correctOptionId": "liping-konghou-a010-o1",
+      "explanation": "指滴露。",
+      "definition": "指滴露。",
+      "sourceNoteTerm": "泣露",
+      "sourceNoteDefinition": "指滴露。",
+      "textbookPage": 128,
+      "sourceNoteLabel": "k",
+      "sourceHash": "8a745def1f466733998034127c032ca00ac770d0860f40a4a7467d96ed6e51ef",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第128页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liping-konghou-q011",
+      "revision": 1,
+      "annotationId": "liping-konghou-a011",
+      "noteId": "liping-konghou-p128-l",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "liping-konghou",
+      "title": "李凭箜篌引",
+      "sentence": "昆山玉碎凤凰叫，芙蓉泣露香兰笑。",
+      "target": {
+        "text": "笑",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "liping-konghou-a011-o4",
+          "text": "花凋谢",
+          "explanation": "“花凋谢”与本句语境不符。指花盛开。"
+        },
+        {
+          "id": "liping-konghou-a011-o1",
+          "text": "花盛开",
+          "explanation": "指花盛开。"
+        },
+        {
+          "id": "liping-konghou-a011-o2",
+          "text": "人欢笑",
+          "explanation": "“人欢笑”与本句语境不符。指花盛开。"
+        },
+        {
+          "id": "liping-konghou-a011-o3",
+          "text": "鸟鸣叫",
+          "explanation": "“鸟鸣叫”与本句语境不符。指花盛开。"
+        }
+      ],
+      "correctOptionId": "liping-konghou-a011-o1",
+      "explanation": "指花盛开。",
+      "definition": "指花盛开。",
+      "sourceNoteTerm": "笑",
+      "sourceNoteDefinition": "指花盛开。",
+      "textbookPage": 128,
+      "sourceNoteLabel": "l",
+      "sourceHash": "fc3d8a4afcdd2ef0a9308f84cb7cf38feac3e45a7f7e90d6ac84349b55d22d84",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第128页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liping-konghou-q012",
+      "revision": 1,
+      "annotationId": "liping-konghou-a012",
+      "noteId": "liping-konghou-p128-m",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "liping-konghou",
+      "title": "李凭箜篌引",
+      "sentence": "十二门前融冷光，二十三丝动紫皇。",
+      "target": {
+        "text": "十二门",
+        "start": 0,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "liping-konghou-a012-o1",
+          "text": "长安城的十二座城门",
+          "explanation": "长安城四面，每一面各有三门。"
+        },
+        {
+          "id": "liping-konghou-a012-o2",
+          "text": "皇宫里的十二重门",
+          "explanation": "“皇宫里的十二重门”与本句语境不符。长安城四面，每一面各有三门。"
+        },
+        {
+          "id": "liping-konghou-a012-o3",
+          "text": "天上的十二座宫殿",
+          "explanation": "“天上的十二座宫殿”与本句语境不符。长安城四面，每一面各有三门。"
+        },
+        {
+          "id": "liping-konghou-a012-o4",
+          "text": "乐曲中的十二个段落",
+          "explanation": "“乐曲中的十二个段落”与本句语境不符。长安城四面，每一面各有三门。"
+        }
+      ],
+      "correctOptionId": "liping-konghou-a012-o1",
+      "explanation": "长安城四面，每一面各有三门。",
+      "definition": "长安城四面，每一面各有三门。",
+      "sourceNoteTerm": "十二门前融冷光",
+      "sourceNoteDefinition": "指笼罩整个长安城的月光变得温煦。十二门，长安城四面，每一面各有三门。",
+      "textbookPage": 128,
+      "sourceNoteLabel": "m",
+      "sourceHash": "ba67c74b8407c68f8094b5310ae2ead60ddf044301b3b7b777773db415724cc9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第128页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liping-konghou-q013",
+      "revision": 1,
+      "annotationId": "liping-konghou-a013",
+      "noteId": "liping-konghou-p128-n",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "liping-konghou",
+      "title": "李凭箜篌引",
+      "sentence": "十二门前融冷光，二十三丝动紫皇。",
+      "target": {
+        "text": "二十三丝",
+        "start": 8,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "liping-konghou-a013-o2",
+          "text": "古琴",
+          "explanation": "“古琴”与本句语境不符。指箜篌。有一种竖箜篌，有二十三弦。"
+        },
+        {
+          "id": "liping-konghou-a013-o3",
+          "text": "琵琶",
+          "explanation": "“琵琶”与本句语境不符。指箜篌。有一种竖箜篌，有二十三弦。"
+        },
+        {
+          "id": "liping-konghou-a013-o4",
+          "text": "瑟",
+          "explanation": "“瑟”与本句语境不符。指箜篌。有一种竖箜篌，有二十三弦。"
+        },
+        {
+          "id": "liping-konghou-a013-o1",
+          "text": "箜篌",
+          "explanation": "指箜篌。有一种竖箜篌，有二十三弦。"
+        }
+      ],
+      "correctOptionId": "liping-konghou-a013-o1",
+      "explanation": "指箜篌。有一种竖箜篌，有二十三弦。",
+      "definition": "指箜篌。有一种竖箜篌，有二十三弦。",
+      "sourceNoteTerm": "二十三丝",
+      "sourceNoteDefinition": "指箜篌。有一种竖箜篌，有二十三弦。",
+      "textbookPage": 128,
+      "sourceNoteLabel": "n",
+      "sourceHash": "177b0590cef14199b1713745cd4ea7cfdacbf505aefce999d8c28bd7557c0ff7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第128页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liping-konghou-q014",
+      "revision": 1,
+      "annotationId": "liping-konghou-a014",
+      "noteId": "liping-konghou-p128-o",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "liping-konghou",
+      "title": "李凭箜篌引",
+      "sentence": "十二门前融冷光，二十三丝动紫皇。",
+      "target": {
+        "text": "紫皇",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "liping-konghou-a014-o3",
+          "text": "掌管音乐的官员",
+          "explanation": "“掌管音乐的官员”与本句语境不符。道教传说中地位最高的神仙。"
+        },
+        {
+          "id": "liping-konghou-a014-o4",
+          "text": "月宫中的仙人",
+          "explanation": "“月宫中的仙人”与本句语境不符。道教传说中地位最高的神仙。"
+        },
+        {
+          "id": "liping-konghou-a014-o1",
+          "text": "道教传说中地位最高的神仙",
+          "explanation": "道教传说中地位最高的神仙。"
+        },
+        {
+          "id": "liping-konghou-a014-o2",
+          "text": "人间身穿紫衣的君王",
+          "explanation": "“人间身穿紫衣的君王”与本句语境不符。道教传说中地位最高的神仙。"
+        }
+      ],
+      "correctOptionId": "liping-konghou-a014-o1",
+      "explanation": "道教传说中地位最高的神仙。",
+      "definition": "道教传说中地位最高的神仙。",
+      "sourceNoteTerm": "紫皇",
+      "sourceNoteDefinition": "道教传说中地位最高的神仙。",
+      "textbookPage": 128,
+      "sourceNoteLabel": "o",
+      "sourceHash": "aaf1cb35293d7938519f811d10cff8e9ae1c049c8ac82e7462b07ecf34de0954",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第128页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liping-konghou-q015",
+      "revision": 1,
+      "annotationId": "liping-konghou-a015",
+      "noteId": "liping-konghou-p128-p",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "liping-konghou",
+      "title": "李凭箜篌引",
+      "sentence": "女娲炼石补天处，石破天惊逗秋雨。",
+      "target": {
+        "text": "石破天惊",
+        "start": 8,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "liping-konghou-a015-o4",
+          "text": "乐师震惊于山石崩塌",
+          "explanation": "“乐师震惊于山石崩塌”与本句语境不符。女娲所补五色石为箜篌声破裂，天界为之震惊。"
+        },
+        {
+          "id": "liping-konghou-a015-o1",
+          "text": "箜篌声震破补天石，惊动天界",
+          "explanation": "女娲所补五色石为箜篌声破裂，天界为之震惊。"
+        },
+        {
+          "id": "liping-konghou-a015-o2",
+          "text": "雷雨击破山石，惊动世人",
+          "explanation": "“雷雨击破山石，惊动世人”与本句语境不符。女娲所补五色石为箜篌声破裂，天界为之震惊。"
+        },
+        {
+          "id": "liping-konghou-a015-o3",
+          "text": "女娲击石补天，乐曲随之停止",
+          "explanation": "“女娲击石补天，乐曲随之停止”与本句语境不符。女娲所补五色石为箜篌声破裂，天界为之震惊。"
+        }
+      ],
+      "correctOptionId": "liping-konghou-a015-o1",
+      "explanation": "女娲所补五色石为箜篌声破裂，天界为之震惊。",
+      "definition": "女娲所补五色石为箜篌声破裂，天界为之震惊。",
+      "sourceNoteTerm": "石破天惊",
+      "sourceNoteDefinition": "女娲所补五色石为箜篌声破裂，天界为之震惊。",
+      "textbookPage": 128,
+      "sourceNoteLabel": "p",
+      "sourceHash": "ae5273a4453e8feeb207cae64fa1280f848ffdec12ad8975c3161eb48c95b986",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第128页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liping-konghou-q016",
+      "revision": 1,
+      "annotationId": "liping-konghou-a016",
+      "noteId": "liping-konghou-p128-q",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "liping-konghou",
+      "title": "李凭箜篌引",
+      "sentence": "梦入神山教神妪，老鱼跳波瘦蛟舞。",
+      "target": {
+        "text": "神妪",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "liping-konghou-a016-o1",
+          "text": "女神成夫人",
+          "explanation": "指女神成夫人。据说她喜好音乐，善弹箜篌，听见有人依琴瑟咏歌就翩翩起舞。"
+        },
+        {
+          "id": "liping-konghou-a016-o2",
+          "text": "女神娥皇",
+          "explanation": "“女神娥皇”与本句语境不符。指女神成夫人。据说她喜好音乐，善弹箜篌，听见有人依琴瑟咏歌就翩翩起舞。"
+        },
+        {
+          "id": "liping-konghou-a016-o3",
+          "text": "织女",
+          "explanation": "“织女”与本句语境不符。指女神成夫人。据说她喜好音乐，善弹箜篌，听见有人依琴瑟咏歌就翩翩起舞。"
+        },
+        {
+          "id": "liping-konghou-a016-o4",
+          "text": "西王母",
+          "explanation": "“西王母”与本句语境不符。指女神成夫人。据说她喜好音乐，善弹箜篌，听见有人依琴瑟咏歌就翩翩起舞。"
+        }
+      ],
+      "correctOptionId": "liping-konghou-a016-o1",
+      "explanation": "指女神成夫人。据说她喜好音乐，善弹箜篌，听见有人依琴瑟咏歌就翩翩起舞。",
+      "definition": "指女神成夫人。据说她喜好音乐，善弹箜篌，听见有人依琴瑟咏歌就翩翩起舞。",
+      "sourceNoteTerm": "神妪",
+      "sourceNoteDefinition": "指女神成夫人。据说她喜好音乐，善弹箜篌，听见有人依琴瑟咏歌就翩翩起舞。",
+      "textbookPage": 128,
+      "sourceNoteLabel": "q",
+      "sourceHash": "b604b325a3c47be5855821c2ccc0329589d46fe8448967a32ac07ea649f8235e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第128页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liping-konghou-q017",
+      "revision": 1,
+      "annotationId": "liping-konghou-a017",
+      "noteId": "liping-konghou-p128-r",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "liping-konghou",
+      "title": "李凭箜篌引",
+      "sentence": "吴质不眠倚桂树，露脚斜飞湿寒兔。",
+      "target": {
+        "text": "吴质",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "liping-konghou-a017-o2",
+          "text": "李凭",
+          "explanation": "“李凭”与本句语境不符。即传说中月宫的仙人吴刚，其字为质。"
+        },
+        {
+          "id": "liping-konghou-a017-o3",
+          "text": "后羿",
+          "explanation": "“后羿”与本句语境不符。即传说中月宫的仙人吴刚，其字为质。"
+        },
+        {
+          "id": "liping-konghou-a017-o4",
+          "text": "吴地乐师",
+          "explanation": "“吴地乐师”与本句语境不符。即传说中月宫的仙人吴刚，其字为质。"
+        },
+        {
+          "id": "liping-konghou-a017-o1",
+          "text": "吴刚",
+          "explanation": "即传说中月宫的仙人吴刚，其字为质。"
+        }
+      ],
+      "correctOptionId": "liping-konghou-a017-o1",
+      "explanation": "即传说中月宫的仙人吴刚，其字为质。",
+      "definition": "即传说中月宫的仙人吴刚，其字为质。",
+      "sourceNoteTerm": "吴质",
+      "sourceNoteDefinition": "即传说中月宫的仙人吴刚，其字为质。",
+      "textbookPage": 128,
+      "sourceNoteLabel": "r",
+      "sourceHash": "22d5eeb7d7727254f18f977ed046b646707d484dcced2f584861d50780805037",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第128页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liping-konghou-q018",
+      "revision": 1,
+      "annotationId": "liping-konghou-a018",
+      "noteId": "liping-konghou-p128-s",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "liping-konghou",
+      "title": "李凭箜篌引",
+      "sentence": "吴质不眠倚桂树，露脚斜飞湿寒兔。",
+      "target": {
+        "text": "寒兔",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "liping-konghou-a018-o3",
+          "text": "月光",
+          "explanation": "“月光”与本句语境不符。玉兔。"
+        },
+        {
+          "id": "liping-konghou-a018-o4",
+          "text": "白霜",
+          "explanation": "“白霜”与本句语境不符。玉兔。"
+        },
+        {
+          "id": "liping-konghou-a018-o1",
+          "text": "玉兔",
+          "explanation": "玉兔。"
+        },
+        {
+          "id": "liping-konghou-a018-o2",
+          "text": "野兔",
+          "explanation": "“野兔”与本句语境不符。玉兔。"
+        }
+      ],
+      "correctOptionId": "liping-konghou-a018-o1",
+      "explanation": "玉兔。",
+      "definition": "玉兔。",
+      "sourceNoteTerm": "露脚斜飞湿寒兔",
+      "sourceNoteDefinition": "露滴斜斜坠落，打湿了（全神贯注聆听箜篌演奏的）玉兔。寒兔，玉兔。",
+      "textbookPage": 128,
+      "sourceNoteLabel": "s",
+      "sourceHash": "41bcba4dc5d61781d4825e31820e19612cb9d5f725a480d54f5c20329d0ed8c2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第128页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

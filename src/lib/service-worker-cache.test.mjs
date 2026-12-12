@@ -115,6 +115,10 @@ test("precaches current shell assets and migrates legacy learning data", async (
   const appCache = worker.cachesByName.get("henguren-v3-offline-v6-app");
   assert.ok(await appCache.match("/zh-CN"));
   assert.ok(await appCache.match("/en-US/settings"));
+  for (const locale of ["zh-CN", "en-US"]) {
+    assert.ok(await appCache.match("/" + locale + "/notes"));
+    assert.ok(await appCache.match("/" + locale + "/notes/history"));
+  }
   assert.ok(await appCache.match("/vocab"));
   const staticCache = worker.cachesByName.get("henguren-v3-offline-v6-static");
   assert.ok(await staticCache.match("/_next/static/app.js"));

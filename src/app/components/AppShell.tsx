@@ -25,7 +25,8 @@ const toolItems = [
   { edition: "junior", href: "/shici", label: "nav.shici", icon: "search" },
   { edition: "junior", href: "/wenchang", label: "nav.wenchang", icon: "menu_book" },
   { edition: "senior", href: "/vocab", label: "nav.vocab", icon: "spellcheck" },
-  { edition: "senior", href: "/text", label: "nav.text", icon: "article" }
+  { edition: "senior", href: "/text", label: "nav.text", icon: "article" },
+  { edition: "senior", href: "/notes", label: "nav.notes", icon: "menu_book" }
 ] as const;
 
 const overviewItem = { href: "/", label: "nav.overview", icon: "home" } as const;

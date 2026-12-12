@@ -2,6 +2,8 @@
 
 export const materialSymbolCodepoints = {
   "account_circle": "\u{e853}",
+  "arrow_back": "\u{e5c4}",
+  "arrow_drop_down": "\u{e5c5}",
   "article": "\u{ef42}",
   "auto_awesome": "\u{e65f}",
   "check": "\u{e5ca}",

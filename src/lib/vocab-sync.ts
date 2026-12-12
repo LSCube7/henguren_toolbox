@@ -3,11 +3,14 @@ import { preferredMasteryRecord } from "./mastery.ts";
 import type { WrongBookSnapshot } from "./types.ts";
 import { mergeWrongBooks, normalizeWrongBook, planMasteryReconciliation } from "./wrongbook.ts";
 
+import { mergeNotesHistory, parseNotesHistory, type NotesSyncSnapshot } from "./notes-sync.ts";
+
 // Additive extension keeps the existing v2 wrongbook and old clients readable.
 export type VocabSyncSnapshot = WrongBookSnapshot & {
   learningSchemaVersion: 1;
   masteryRecords: MasteryRecord[];
   revision?: string;
+  notes?: NotesSyncSnapshot;
 };
 export const maxSyncBytes = 5 * 1024 * 1024;
 
@@ -29,7 +32,7 @@ function timestamp(value: unknown): value is string {
   return typeof value === "string" && Number.isFinite(Date.parse(value));
 }
 
-export function parseVocabSnapshot(value: unknown, userId: string): VocabSyncSnapshot {
+export function parseVocabSnapshot(value: unknown, userId: string, source: "cloud" | "replica" = "replica"): VocabSyncSnapshot {
   if (!object(value) || !Array.isArray(value.records)) throw new SyncOperationError("INVALID_SNAPSHOT", 400);
   if ((value.schemaVersion !== undefined && value.schemaVersion !== 1 && value.schemaVersion !== 2) ||
       (value.learningSchemaVersion !== undefined && value.learningSchemaVersion !== 1)) {
@@ -92,7 +95,15 @@ export function parseVocabSnapshot(value: unknown, userId: string): VocabSyncSna
     wrongAttemptIds: record.wrongAttemptIds ?? [...(attemptsById.get(record.id) ?? [])].sort()
   }));
   const wrongbook = mergeWrongBooks(userId, normalizeWrongBook(value as Partial<WrongBookSnapshot>, userId));
-  return { ...wrongbook, learningSchemaVersion: 1, masteryRecords: activeMastery(wrongbook, scoped) };
+  let notes: NotesSyncSnapshot | undefined;
+  if (value.notes !== undefined) {
+    try { notes = parseNotesHistory(value.notes, source); }
+    catch (error) {
+      if (error instanceof Error && error.message === "NOTES_TOO_LARGE") throw new SyncOperationError("SNAPSHOT_TOO_LARGE", 413);
+      throw new SyncOperationError("INVALID_NOTES", 400);
+    }
+  }
+  return { ...wrongbook, learningSchemaVersion: 1, masteryRecords: activeMastery(wrongbook, scoped), ...(notes ? { notes } : {}) };
 }
 
 function activeMastery(wrongbook: WrongBookSnapshot, records: MasteryRecord[]) {
@@ -110,10 +121,23 @@ export function mergeVocabSnapshots(userId: string, ...snapshots: VocabSyncSnaps
       mastery.set(record.id, current ? preferredMasteryRecord(current, record) : record);
     }
   }
-  return { ...wrongbook, learningSchemaVersion: 1, masteryRecords: [...mastery.values()].sort((a, b) => a.id.localeCompare(b.id)) };
+  const histories = snapshots.flatMap((snapshot) => snapshot.notes ? [snapshot.notes] : []);
+  let notes = histories[0];
+  if (histories.length > 1) {
+    try { notes = mergeNotesHistory(histories); }
+    catch (error) {
+      if (error instanceof Error && error.message === "NOTES_TOO_LARGE") throw new SyncOperationError("SNAPSHOT_TOO_LARGE", 413);
+      throw new SyncOperationError("NOTES_CONFLICT", 409);
+    }
+  }
+  return { ...wrongbook, learningSchemaVersion: 1, ...(notes ? { notes } : {}), masteryRecords: [...mastery.values()].sort((a, b) => a.id.localeCompare(b.id)) };
 }
 
 export function overwriteVocabSnapshot(userId: string, incoming: VocabSyncSnapshot, cloud: VocabSyncSnapshot, includesMastery: boolean) {
-  if (includesMastery) return incoming;
-  return { ...incoming, masteryRecords: activeMastery(incoming, cloud.masteryRecords), userId };
+  // The overwrite dialog authorizes vocabulary only, even for legacy clients.
+  const result = { ...incoming, userId };
+  if (cloud.notes) result.notes = cloud.notes;
+  else delete result.notes;
+  if (!includesMastery) result.masteryRecords = activeMastery(incoming, cloud.masteryRecords);
+  return result;
 }

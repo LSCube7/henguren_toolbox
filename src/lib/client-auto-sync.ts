@@ -1,8 +1,9 @@
 "use client";
+import { notesCount } from "./notes-sync";
 import { useSyncExternalStore } from "react";
 import { automaticLearningSync, cachedSyncSummary, invalidateSyncSummary, cancelSyncRequests, readWrongBookSyncSummary, subscribeSyncSummary, type WrongBookSyncSummary } from "./client-sync";
 import { currentLearningOwner, learningChangeEventKey, learningOwnerEventKey, readLearningPartition, setLearningAutoSync, updateLearningPartition } from "./client-learning-storage";
-import { accountLearningOwner } from "./learning-ownership";
+import { accountLearningOwner, hasPendingLearning } from "./learning-ownership";
 import { developerSyncSourceChangeEvent, developerSyncSourceIdentity, readDeveloperSyncSource } from "./developer-sync-config";
 import { isOnline } from "./offline-cache";
 import { canRetrySync, nextSyncAt, retrySyncDelay } from "./learning-sync-policy";
@@ -15,7 +16,7 @@ const listeners = new Set<() => void>();
 const syncMetadataChangeKey = "henguren-v3-sync-metadata-change";
 let timer: ReturnType<typeof setTimeout> | undefined;
 let started = false, stopped = false, running = false, halted = false, manualBusy = false;
-let observedVersion = -1, lastChange = Date.now(), firstPending = Date.now(), retryAt = 0, attempts = 0;
+let observedVersion = "", lastChange = Date.now(), firstPending = Date.now(), retryAt = 0, attempts = 0;
 function publish(next: Partial<LearningSyncState>) {
   const value = { ...state, ...next };
   if (JSON.stringify(value) === JSON.stringify(state)) return;
@@ -28,13 +29,14 @@ function codeOf(error: unknown) {
 async function inspect() {
   const partition = await readLearningPartition();
   const enabled = Boolean(partition.sync?.enabled) && !readDeveloperSyncSource() && currentLearningOwner() !== "guest";
-  const pending = (partition.sync?.localVersion ?? 0) !== (partition.sync?.confirmedVersion ?? -1);
-  if (partition.sync?.localVersion !== observedVersion) {
+  const pending = hasPendingLearning(partition.sync);
+  const version = `${partition.sync?.localVersion ?? 0}:${partition.sync?.notesVersion ?? 0}`;
+  if (version !== observedVersion) {
     if (!state.pending) firstPending = Date.now();
-    observedVersion = partition.sync?.localVersion ?? 0; lastChange = Date.now();
+    observedVersion = version; lastChange = Date.now();
   }
   const cached = cachedSyncSummary() ?? state.summary;
-  const summary = cached ? { ...cached, localCount: partition.wrongbook.records.length, localMasteryCount: partition.masteryRecords.length, status: !isOnline() ? "offline" as const : halted && state.error === "UNAUTHORIZED" ? "signed-out" as const : cached.status, user: halted && state.error === "UNAUTHORIZED" ? null : cached.user } : null;
+  const summary = cached ? { ...cached, localNotesCount: notesCount(partition.noteRounds), localCount: partition.wrongbook.records.length, localMasteryCount: partition.masteryRecords.length, status: !isOnline() ? "offline" as const : halted && state.error === "UNAUTHORIZED" ? "signed-out" as const : cached.status, user: halted && state.error === "UNAUTHORIZED" ? null : cached.user } : null;
   publish({ enabled, pending, introductionSeen: Boolean(partition.sync?.introductionSeen), summary, lastSuccessAt: partition.sync?.lastSuccessAt, busy: running || manualBusy,
     status: running || manualBusy ? "syncing" : !isOnline() ? "offline" : halted || state.error ? state.status : !enabled ? "idle" : pending ? "pending" : partition.sync?.lastSuccessAt ? "synced" : "idle" });
   return partition;

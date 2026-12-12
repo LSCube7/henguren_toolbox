@@ -3,7 +3,7 @@
 import { learningContentKey } from "./learning-content";
 import type { MasteryRecord } from "./mastery";
 import { preferredMasteryRecord } from "./mastery";
-import { accountLearningOwner, guestLearningOwner, removeUploadedLearning, withLearningSyncDefaults, type LearningPartition } from "./learning-ownership";
+import { adoptGuestNotes, trackNotesChange, accountLearningOwner, guestLearningOwner, removeUploadedLearning, withLearningSyncDefaults, type LearningPartition } from "./learning-ownership";
 import { emptyWrongBook, mergeWrongBooks, normalizeWrongBook } from "./wrongbook";
 import type { WrongBookRecord, WrongBookSnapshot } from "./types";
 import { isOnline } from "./offline-cache";
@@ -152,6 +152,7 @@ export async function updateLearningPartition<T>(owner: string, update: (partiti
             const metadata = next.partition.sync ?? { enabled: false, localVersion: 0, confirmedVersion: 0 };
             next.partition.sync = { ...metadata, localVersion: metadata.localVersion + 1 };
           }
+          if (!synchronized) trackNotesChange(partition.noteRounds, next.partition);
           changed = JSON.stringify(next.partition) !== before;
           store.put(next.partition);
         } catch (failure) { error = failure; transaction.abort(); }
@@ -231,8 +232,11 @@ export async function adoptGuestLearning(userId: string) {
           const existing = mastery.get(record.id);
           mastery.set(record.id, existing ? preferredMasteryRecord(existing, record) : record);
         });
-        store.put({ ...local, wrongbook: mergeWrongBooks("local", local.wrongbook, source.wrongbook), masteryRecords: [...mastery.values()], sync: { ...local.sync!, localVersion: (local.sync?.localVersion ?? 0) + 1 } });
-        store.put(emptyPartition(guestLearningOwner));
+        const { notes, remaining } = adoptGuestNotes(local.noteRounds, source.noteRounds);
+        const adopted = { ...local, noteRounds: notes, wrongbook: mergeWrongBooks("local", local.wrongbook, source.wrongbook), masteryRecords: [...mastery.values()], sync: { ...local.sync!, localVersion: (local.sync?.localVersion ?? 0) + 1 } };
+        trackNotesChange(local.noteRounds, adopted);
+        store.put(adopted);
+        store.put({ ...emptyPartition(guestLearningOwner), noteRounds: remaining });
       } catch { transaction.abort(); }
     };
     [guest, target, state].forEach((request) => { request.onsuccess = apply; });

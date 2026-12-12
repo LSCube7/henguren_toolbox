@@ -1,0 +1,1442 @@
+{
+  "schemaVersion": 1,
+  "id": "yuqishu",
+  "version": 3,
+  "bookId": "required-lower",
+  "book": "必修下",
+  "title": "与妻书",
+  "questions": [
+    {
+      "id": "yuqishu-q001",
+      "revision": 1,
+      "annotationId": "yuqishu-a001",
+      "noteId": "yuqishu-p87-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "意映卿卿如晤，吾今以此书与汝永别矣！",
+      "target": {
+        "text": "意映",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "yuqishu-a001-o2",
+          "text": "作者儿子的名字",
+          "explanation": "“作者儿子的名字”与本句语境不符。作者妻子的名字。"
+        },
+        {
+          "id": "yuqishu-a001-o3",
+          "text": "作者母亲的名字",
+          "explanation": "“作者母亲的名字”与本句语境不符。作者妻子的名字。"
+        },
+        {
+          "id": "yuqishu-a001-o4",
+          "text": "作者自己的别名",
+          "explanation": "“作者自己的别名”与本句语境不符。作者妻子的名字。"
+        },
+        {
+          "id": "yuqishu-a001-o1",
+          "text": "作者妻子的名字",
+          "explanation": "作者妻子的名字。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a001-o1",
+      "explanation": "作者妻子的名字。",
+      "definition": "作者妻子的名字。",
+      "sourceNoteTerm": "意映卿卿如晤",
+      "sourceNoteDefinition": "意思如同“我妻见字如面”。意映，作者妻子的名字。卿卿，旧时夫对妻的爱称。如晤，如同见面，旧时书信用语。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "n",
+      "sourceHash": "f6329d92c75190d708933a52e3a695702cf09f985c16583ac04e5e796b1b66a7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q002",
+      "revision": 1,
+      "annotationId": "yuqishu-a002",
+      "noteId": "yuqishu-p87-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "意映卿卿如晤，吾今以此书与汝永别矣！",
+      "target": {
+        "text": "卿卿",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "yuqishu-a002-o3",
+          "text": "父亲对幼子的昵称",
+          "explanation": "“父亲对幼子的昵称”与本句语境不符。旧时夫对妻的爱称。"
+        },
+        {
+          "id": "yuqishu-a002-o4",
+          "text": "朋友之间的敬称",
+          "explanation": "“朋友之间的敬称”与本句语境不符。旧时夫对妻的爱称。"
+        },
+        {
+          "id": "yuqishu-a002-o1",
+          "text": "丈夫对妻子的爱称",
+          "explanation": "旧时夫对妻的爱称。"
+        },
+        {
+          "id": "yuqishu-a002-o2",
+          "text": "臣子对君主的尊称",
+          "explanation": "“臣子对君主的尊称”与本句语境不符。旧时夫对妻的爱称。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a002-o1",
+      "explanation": "旧时夫对妻的爱称。",
+      "definition": "旧时夫对妻的爱称。",
+      "sourceNoteTerm": "意映卿卿如晤",
+      "sourceNoteDefinition": "意思如同“我妻见字如面”。意映，作者妻子的名字。卿卿，旧时夫对妻的爱称。如晤，如同见面，旧时书信用语。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "n",
+      "sourceHash": "3544cf4933e718b3aa7238d2a4def0d64454534bd2072bdbf8c51859c8a5beef",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q003",
+      "revision": 1,
+      "annotationId": "yuqishu-a003",
+      "noteId": "yuqishu-p87-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "意映卿卿如晤，吾今以此书与汝永别矣！",
+      "target": {
+        "text": "如晤",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "yuqishu-a003-o4",
+          "text": "回想往事",
+          "explanation": "“回想往事”与本句语境不符。如同见面，旧时书信用语。"
+        },
+        {
+          "id": "yuqishu-a003-o1",
+          "text": "如同见面",
+          "explanation": "如同见面，旧时书信用语。"
+        },
+        {
+          "id": "yuqishu-a003-o2",
+          "text": "约定会面",
+          "explanation": "“约定会面”与本句语境不符。如同见面，旧时书信用语。"
+        },
+        {
+          "id": "yuqishu-a003-o3",
+          "text": "等候见面",
+          "explanation": "“等候见面”与本句语境不符。如同见面，旧时书信用语。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a003-o1",
+      "explanation": "如同见面，旧时书信用语。",
+      "definition": "如同见面，旧时书信用语。",
+      "sourceNoteTerm": "意映卿卿如晤",
+      "sourceNoteDefinition": "意思如同“我妻见字如面”。意映，作者妻子的名字。卿卿，旧时夫对妻的爱称。如晤，如同见面，旧时书信用语。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "n",
+      "sourceHash": "0c3d8fa46970c846b25de2d023294e44dec6dc18fd91cf302c114d22c57dad82",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q004",
+      "revision": 1,
+      "annotationId": "yuqishu-a004",
+      "noteId": "yuqishu-p87-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "不能竟书而欲搁笔，又恐汝不察吾衷",
+      "target": {
+        "text": "竟",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "yuqishu-a004-o1",
+          "text": "完成",
+          "explanation": "完成。"
+        },
+        {
+          "id": "yuqishu-a004-o2",
+          "text": "竟然",
+          "explanation": "“竟然”与本句语境不符。完成。"
+        },
+        {
+          "id": "yuqishu-a004-o3",
+          "text": "终究",
+          "explanation": "“终究”与本句语境不符。完成。"
+        },
+        {
+          "id": "yuqishu-a004-o4",
+          "text": "全都",
+          "explanation": "“全都”与本句语境不符。完成。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a004-o1",
+      "explanation": "完成。",
+      "definition": "完成。",
+      "sourceNoteTerm": "竟",
+      "sourceNoteDefinition": "完成。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "o",
+      "sourceHash": "8292b30df0e5e6829a9e2e5ad4adc4cc9feff553209a5c128dfb6910f736b429",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q005",
+      "revision": 1,
+      "annotationId": "yuqishu-a005",
+      "noteId": "yuqishu-p88-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "满街狼犬，称心快意，几家能彀？",
+      "target": {
+        "text": "彀",
+        "start": 13,
+        "end": 14
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "yuqishu-a005-o2",
+          "text": "构",
+          "explanation": "“构”与本句语境不符。同“够”。"
+        },
+        {
+          "id": "yuqishu-a005-o3",
+          "text": "购",
+          "explanation": "“购”与本句语境不符。同“够”。"
+        },
+        {
+          "id": "yuqishu-a005-o4",
+          "text": "苟",
+          "explanation": "“苟”与本句语境不符。同“够”。"
+        },
+        {
+          "id": "yuqishu-a005-o1",
+          "text": "够",
+          "explanation": "同“够”。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a005-o1",
+      "explanation": "同“够”。",
+      "definition": "同“够”。",
+      "sourceNoteTerm": "彀",
+      "sourceNoteDefinition": "同“够”。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "a",
+      "sourceHash": "4597f0a45cc77bcd8f6b04060b5f5012480c4f2bc56f57774c213dfed7e42a52",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q006",
+      "revision": 1,
+      "annotationId": "yuqishu-a006",
+      "noteId": "yuqishu-p88-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "司马春衫，吾不能学太上之忘情也。",
+      "target": {
+        "text": "春衫",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "yuqishu-a006-o3",
+          "text": "长衫",
+          "explanation": "“长衫”与本句语境不符。应为“青衫”。"
+        },
+        {
+          "id": "yuqishu-a006-o4",
+          "text": "白衫",
+          "explanation": "“白衫”与本句语境不符。应为“青衫”。"
+        },
+        {
+          "id": "yuqishu-a006-o1",
+          "text": "青衫",
+          "explanation": "应为“青衫”。"
+        },
+        {
+          "id": "yuqishu-a006-o2",
+          "text": "春衣",
+          "explanation": "“春衣”与本句语境不符。应为“青衫”。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a006-o1",
+      "explanation": "应为“青衫”。",
+      "definition": "应为“青衫”。",
+      "sourceNoteTerm": "司马春衫",
+      "sourceNoteDefinition": "语出唐白居易《琵琶行》：“座中泣下谁最多？江州司马青衫湿。”这里比喻极度悲伤。春衫，应为“青衫”。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "b",
+      "sourceHash": "a8dfe210565f5a8399c7ef0d2ef8f01ae285b8682dc25f8dcf39fc450c26dc23",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q007",
+      "revision": 1,
+      "annotationId": "yuqishu-a007",
+      "noteId": "yuqishu-p88-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "吾不能学太上之忘情也。",
+      "target": {
+        "text": "太上之忘情",
+        "start": 4,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "yuqishu-a007-o4",
+          "text": "修养高的人不说伤心事",
+          "explanation": "“修养高的人不说伤心事”与本句语境不符。古人有“太上忘情”之说，意思是修养最高的人，忘了喜怒哀乐之情。"
+        },
+        {
+          "id": "yuqishu-a007-o1",
+          "text": "修养最高的人忘却喜怒哀乐",
+          "explanation": "古人有“太上忘情”之说，意思是修养最高的人，忘了喜怒哀乐之情。"
+        },
+        {
+          "id": "yuqishu-a007-o2",
+          "text": "地位最高的人忘记旧交",
+          "explanation": "“地位最高的人忘记旧交”与本句语境不符。古人有“太上忘情”之说，意思是修养最高的人，忘了喜怒哀乐之情。"
+        },
+        {
+          "id": "yuqishu-a007-o3",
+          "text": "至亲的人难免忘情",
+          "explanation": "“至亲的人难免忘情”与本句语境不符。古人有“太上忘情”之说，意思是修养最高的人，忘了喜怒哀乐之情。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a007-o1",
+      "explanation": "古人有“太上忘情”之说，意思是修养最高的人，忘了喜怒哀乐之情。",
+      "definition": "古人有“太上忘情”之说，意思是修养最高的人，忘了喜怒哀乐之情。",
+      "sourceNoteTerm": "太上之忘情",
+      "sourceNoteDefinition": "古人有“太上忘情”之说，意思是修养最高的人，忘了喜怒哀乐之情。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "c",
+      "sourceHash": "6f6b592f918933bb03da095865210d955b31fddf24dcfb49e320d9587ee3cd81",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q008",
+      "revision": 1,
+      "annotationId": "yuqishu-a008",
+      "noteId": "yuqishu-p88-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "吾充吾爱汝之心，助天下人爱其所爱",
+      "target": {
+        "text": "充",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "yuqishu-a008-o1",
+          "text": "扩充",
+          "explanation": "扩充。"
+        },
+        {
+          "id": "yuqishu-a008-o2",
+          "text": "充足",
+          "explanation": "“充足”与本句语境不符。扩充。"
+        },
+        {
+          "id": "yuqishu-a008-o3",
+          "text": "充当",
+          "explanation": "“充当”与本句语境不符。扩充。"
+        },
+        {
+          "id": "yuqishu-a008-o4",
+          "text": "充满",
+          "explanation": "“充满”与本句语境不符。扩充。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a008-o1",
+      "explanation": "扩充。",
+      "definition": "扩充。",
+      "sourceNoteTerm": "充",
+      "sourceNoteDefinition": "扩充。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "d",
+      "sourceHash": "e575d3a1e316cf1b82792c75c45c95c773a52e122123511c70150139770c214d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q009",
+      "revision": 1,
+      "annotationId": "yuqishu-a009",
+      "noteId": "yuqishu-p88-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "“与使吾先死也，无宁汝先吾而死。”",
+      "target": {
+        "text": "与使",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "yuqishu-a009-o2",
+          "text": "如果",
+          "explanation": "“如果”与本句语境不符。与其。"
+        },
+        {
+          "id": "yuqishu-a009-o3",
+          "text": "即使",
+          "explanation": "“即使”与本句语境不符。与其。"
+        },
+        {
+          "id": "yuqishu-a009-o4",
+          "text": "因为",
+          "explanation": "“因为”与本句语境不符。与其。"
+        },
+        {
+          "id": "yuqishu-a009-o1",
+          "text": "与其",
+          "explanation": "与其。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a009-o1",
+      "explanation": "与其。",
+      "definition": "与其。",
+      "sourceNoteTerm": "与使",
+      "sourceNoteDefinition": "与其。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "e",
+      "sourceHash": "1f8289de7d91fd64320efdd85971c731fd01755f09e15fbf5af23234c3f3a289",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q010",
+      "revision": 1,
+      "annotationId": "yuqishu-a010",
+      "noteId": "yuqishu-p88-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "“与使吾先死也，无宁汝先吾而死。”",
+      "target": {
+        "text": "无宁",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "yuqishu-a010-o3",
+          "text": "不必",
+          "explanation": "“不必”与本句语境不符。不如。"
+        },
+        {
+          "id": "yuqishu-a010-o4",
+          "text": "何况",
+          "explanation": "“何况”与本句语境不符。不如。"
+        },
+        {
+          "id": "yuqishu-a010-o1",
+          "text": "不如",
+          "explanation": "不如。"
+        },
+        {
+          "id": "yuqishu-a010-o2",
+          "text": "宁可如此",
+          "explanation": "“宁可如此”与本句语境不符。不如。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a010-o1",
+      "explanation": "不如。",
+      "definition": "不如。",
+      "sourceNoteTerm": "无宁",
+      "sourceNoteDefinition": "不如。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "f",
+      "sourceHash": "2e609545036a9a79e475817b74faa7573f43fdecbb389da34889ae4dc4b58e9a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q011",
+      "revision": 1,
+      "annotationId": "yuqishu-a011",
+      "noteId": "yuqishu-p88-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "且以汝之有身也，更恐不胜悲",
+      "target": {
+        "text": "有身",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "yuqishu-a011-o4",
+          "text": "身在远方",
+          "explanation": "“身在远方”不符合此处语境。作者顾虑妻子怀孕而难以承受悲伤。"
+        },
+        {
+          "id": "yuqishu-a011-o1",
+          "text": "有身孕",
+          "explanation": "作者顾虑妻子怀孕而难以承受悲伤。"
+        },
+        {
+          "id": "yuqishu-a011-o2",
+          "text": "身体强壮",
+          "explanation": "“身体强壮”不符合此处语境。作者顾虑妻子怀孕而难以承受悲伤。"
+        },
+        {
+          "id": "yuqishu-a011-o3",
+          "text": "有正当身份",
+          "explanation": "“有正当身份”不符合此处语境。作者顾虑妻子怀孕而难以承受悲伤。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a011-o1",
+      "explanation": "作者顾虑妻子怀孕而难以承受悲伤。",
+      "definition": "有身孕。",
+      "sourceNoteTerm": "有身",
+      "sourceNoteDefinition": "有身孕。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "g",
+      "sourceHash": "2b1aa5369376ab88af93c0f54568e4b0185fbc4181a2e66e1ba6b266562d6f0f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第88页（PDF第95页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q012",
+      "revision": 1,
+      "annotationId": "yuqishu-a012",
+      "noteId": "yuqishu-p88-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "盖不能以寸管形容之。",
+      "target": {
+        "text": "寸管",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "yuqishu-a012-o1",
+          "text": "笔",
+          "explanation": "指笔。"
+        },
+        {
+          "id": "yuqishu-a012-o2",
+          "text": "短笛",
+          "explanation": "“短笛”与本句语境不符。指笔。"
+        },
+        {
+          "id": "yuqishu-a012-o3",
+          "text": "小竹筒",
+          "explanation": "“小竹筒”与本句语境不符。指笔。"
+        },
+        {
+          "id": "yuqishu-a012-o4",
+          "text": "书信",
+          "explanation": "“书信”与本句语境不符。指笔。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a012-o1",
+      "explanation": "指笔。",
+      "definition": "指笔。",
+      "sourceNoteTerm": "寸管",
+      "sourceNoteDefinition": "指笔。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "h",
+      "sourceHash": "3779efd370629469e0f22c8ff41b1a7849d4e615beab2aeacb6056b5785bf50e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q013",
+      "revision": 1,
+      "annotationId": "yuqishu-a013",
+      "noteId": "yuqishu-p88-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "第以今日事势观之，天灾可以死",
+      "target": {
+        "text": "第",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "yuqishu-a013-o2",
+          "text": "次序",
+          "explanation": "“次序”与本句语境不符。只是。"
+        },
+        {
+          "id": "yuqishu-a013-o3",
+          "text": "住宅",
+          "explanation": "“住宅”与本句语境不符。只是。"
+        },
+        {
+          "id": "yuqishu-a013-o4",
+          "text": "然而",
+          "explanation": "“然而”与本句语境不符。只是。"
+        },
+        {
+          "id": "yuqishu-a013-o1",
+          "text": "只是",
+          "explanation": "只是。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a013-o1",
+      "explanation": "只是。",
+      "definition": "只是。",
+      "sourceNoteTerm": "第",
+      "sourceNoteDefinition": "只是。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "i",
+      "sourceHash": "0cda3281a13280ff6ae61080bda7d124d79751237bbc294e9566f7b48576d231",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q014",
+      "revision": 1,
+      "annotationId": "yuqishu-a014",
+      "noteId": "yuqishu-p88-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "吾能之乎？抑汝能之乎？",
+      "target": {
+        "text": "抑",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "yuqishu-a014-o3",
+          "text": "难道",
+          "explanation": "“难道”与本句语境不符。还是。"
+        },
+        {
+          "id": "yuqishu-a014-o4",
+          "text": "况且",
+          "explanation": "“况且”与本句语境不符。还是。"
+        },
+        {
+          "id": "yuqishu-a014-o1",
+          "text": "还是",
+          "explanation": "还是。"
+        },
+        {
+          "id": "yuqishu-a014-o2",
+          "text": "或许",
+          "explanation": "“或许”与本句语境不符。还是。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a014-o1",
+      "explanation": "还是。",
+      "definition": "还是。",
+      "sourceNoteTerm": "抑",
+      "sourceNoteDefinition": "还是。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "j",
+      "sourceHash": "59e00dc2549caf75e85420a272b48217cbdde6aeca380e65c956534037857cc3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q015",
+      "revision": 1,
+      "annotationId": "yuqishu-a015",
+      "noteId": "yuqishu-p88-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "此吾所以敢率性就死不顾汝也。",
+      "target": {
+        "text": "率性",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "yuqishu-a015-o4",
+          "text": "随便举例",
+          "explanation": "“随便举例”与本句语境不符。任性。"
+        },
+        {
+          "id": "yuqishu-a015-o1",
+          "text": "任性",
+          "explanation": "任性。"
+        },
+        {
+          "id": "yuqishu-a015-o2",
+          "text": "直率",
+          "explanation": "“直率”与本句语境不符。任性。"
+        },
+        {
+          "id": "yuqishu-a015-o3",
+          "text": "本性",
+          "explanation": "“本性”与本句语境不符。任性。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a015-o1",
+      "explanation": "任性。",
+      "definition": "任性。",
+      "sourceNoteTerm": "率性",
+      "sourceNoteDefinition": "任性。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "l",
+      "sourceHash": "09f67c08e5cc084a294ca76ddcdb86e1f1a9e845cea823763e27563c264cf898",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q016",
+      "revision": 1,
+      "annotationId": "yuqishu-a016",
+      "noteId": "yuqishu-p88-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "依新已五岁，转眼成人",
+      "target": {
+        "text": "依新",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "yuqishu-a016-o1",
+          "text": "作者的儿子",
+          "explanation": "作者的儿子。"
+        },
+        {
+          "id": "yuqishu-a016-o2",
+          "text": "作者的女儿",
+          "explanation": "“作者的女儿”与本句语境不符。作者的儿子。"
+        },
+        {
+          "id": "yuqishu-a016-o3",
+          "text": "作者的妻子",
+          "explanation": "“作者的妻子”与本句语境不符。作者的儿子。"
+        },
+        {
+          "id": "yuqishu-a016-o4",
+          "text": "作者的兄弟",
+          "explanation": "“作者的兄弟”与本句语境不符。作者的儿子。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a016-o1",
+      "explanation": "作者的儿子。",
+      "definition": "作者的儿子。",
+      "sourceNoteTerm": "依新",
+      "sourceNoteDefinition": "作者的儿子。",
+      "textbookPage": 88,
+      "sourceNoteLabel": "m",
+      "sourceHash": "f66771f821e49d44d11b40c9bde46887a92f0eca6fef6849b64f52a42754bb0b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第88页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q017",
+      "revision": 1,
+      "annotationId": "yuqishu-a017",
+      "noteId": "yuqishu-p89-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "其善抚之，使之肖我。",
+      "target": {
+        "text": "肖",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "yuqishu-a017-o2",
+          "text": "画像",
+          "explanation": "“画像”与本句语境不符。像。"
+        },
+        {
+          "id": "yuqishu-a017-o3",
+          "text": "相貌",
+          "explanation": "“相貌”与本句语境不符。像。"
+        },
+        {
+          "id": "yuqishu-a017-o4",
+          "text": "细小",
+          "explanation": "“细小”与本句语境不符。像。"
+        },
+        {
+          "id": "yuqishu-a017-o1",
+          "text": "像",
+          "explanation": "像。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a017-o1",
+      "explanation": "像。",
+      "definition": "像。",
+      "sourceNoteTerm": "肖",
+      "sourceNoteDefinition": "像。",
+      "textbookPage": 89,
+      "sourceNoteLabel": "a",
+      "sourceHash": "7cb9120f443365f9ddc47cdf496da953bc15e87c3f76ffa8c08b7913e9f7b3c2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第89页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q018",
+      "revision": 1,
+      "annotationId": "yuqishu-a018",
+      "noteId": "yuqishu-p89-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "则吾之死，吾灵尚依依旁汝也",
+      "target": {
+        "text": "旁",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "yuqishu-a018-o3",
+          "text": "广泛",
+          "explanation": "“广泛”与本句语境不符。靠近。"
+        },
+        {
+          "id": "yuqishu-a018-o4",
+          "text": "离开",
+          "explanation": "“离开”与本句语境不符。靠近。"
+        },
+        {
+          "id": "yuqishu-a018-o1",
+          "text": "靠近",
+          "explanation": "靠近。"
+        },
+        {
+          "id": "yuqishu-a018-o2",
+          "text": "旁边的人",
+          "explanation": "“旁边的人”与本句语境不符。靠近。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a018-o1",
+      "explanation": "靠近。",
+      "definition": "靠近。",
+      "sourceNoteTerm": "旁",
+      "sourceNoteDefinition": "靠近。",
+      "textbookPage": 89,
+      "sourceNoteLabel": "b",
+      "sourceHash": "b5c347348efe1a1678c33a26bbbd4b3d0f5c7a902b721298ca96755c840b3957",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第89页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q019",
+      "revision": 1,
+      "annotationId": "yuqishu-a019",
+      "noteId": "yuqishu-p89-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "而使汝担忧，的的非吾所忍。",
+      "target": {
+        "text": "的的",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "yuqishu-a019-o4",
+          "text": "偏偏、特意",
+          "explanation": "“偏偏、特意”不符合此处语境。用来肯定“非吾所忍”，不是描写过程。"
+        },
+        {
+          "id": "yuqishu-a019-o1",
+          "text": "实在、的确",
+          "explanation": "用来肯定“非吾所忍”，不是描写过程。"
+        },
+        {
+          "id": "yuqishu-a019-o2",
+          "text": "渐渐、慢慢",
+          "explanation": "“渐渐、慢慢”不符合此处语境。用来肯定“非吾所忍”，不是描写过程。"
+        },
+        {
+          "id": "yuqishu-a019-o3",
+          "text": "清清楚楚地说",
+          "explanation": "“清清楚楚地说”不符合此处语境。用来肯定“非吾所忍”，不是描写过程。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a019-o1",
+      "explanation": "用来肯定“非吾所忍”，不是描写过程。",
+      "definition": "实在，的确。",
+      "sourceNoteTerm": "的的",
+      "sourceNoteDefinition": "实在，的确。",
+      "textbookPage": 89,
+      "sourceNoteLabel": "c",
+      "sourceHash": "2aa5483e25bf1b906780126ccb3664abd2e1a24fe485e29889353e8ee36a4f91",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第89页（PDF第96页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q020",
+      "revision": 1,
+      "annotationId": "yuqishu-a020",
+      "noteId": "yuqishu-p89-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "汝幸而偶我，又何不幸而生今日之中国！",
+      "target": {
+        "text": "偶",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "yuqishu-a020-o1",
+          "text": "婚配，嫁给",
+          "explanation": "丈夫写信给妻子，回顾的是两人的婚配。"
+        },
+        {
+          "id": "yuqishu-a020-o2",
+          "text": "偶然遇见",
+          "explanation": "“偶然遇见”不符合此处语境。丈夫写信给妻子，回顾的是两人的婚配。"
+        },
+        {
+          "id": "yuqishu-a020-o3",
+          "text": "同行作伴",
+          "explanation": "“同行作伴”不符合此处语境。丈夫写信给妻子，回顾的是两人的婚配。"
+        },
+        {
+          "id": "yuqishu-a020-o4",
+          "text": "共同抚养",
+          "explanation": "“共同抚养”不符合此处语境。丈夫写信给妻子，回顾的是两人的婚配。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a020-o1",
+      "explanation": "丈夫写信给妻子，回顾的是两人的婚配。",
+      "definition": "婚配，嫁给。",
+      "sourceNoteTerm": "偶",
+      "sourceNoteDefinition": "婚配，嫁给。",
+      "textbookPage": 89,
+      "sourceNoteLabel": "d",
+      "sourceHash": "2de9a3d799a3d1cf3b78a672d17eae47c7efc4d7e41b873c728a17c3dbe2b39b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第89页（PDF第96页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q021",
+      "revision": 1,
+      "annotationId": "yuqishu-a021",
+      "noteId": "yuqishu-p89-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "巾短情长，所未尽者，尚有万千",
+      "target": {
+        "text": "巾",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "yuqishu-a021-o2",
+          "text": "擦泪用的手帕",
+          "explanation": "“擦泪用的手帕”与本句语境不符。这封信写在一条白布方巾上，故云。"
+        },
+        {
+          "id": "yuqishu-a021-o3",
+          "text": "妻子的头巾",
+          "explanation": "“妻子的头巾”与本句语境不符。这封信写在一条白布方巾上，故云。"
+        },
+        {
+          "id": "yuqishu-a021-o4",
+          "text": "包裹书信的丝巾",
+          "explanation": "“包裹书信的丝巾”与本句语境不符。这封信写在一条白布方巾上，故云。"
+        },
+        {
+          "id": "yuqishu-a021-o1",
+          "text": "写信所用的白布方巾",
+          "explanation": "这封信写在一条白布方巾上，故云。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a021-o1",
+      "explanation": "这封信写在一条白布方巾上，故云。",
+      "definition": "这封信写在一条白布方巾上，故云。",
+      "sourceNoteTerm": "巾",
+      "sourceNoteDefinition": "这封信写在一条白布方巾上，故云。",
+      "textbookPage": 89,
+      "sourceNoteLabel": "e",
+      "sourceHash": "5bcb482b5430049408344cedb1886df59757ef2c77e7d9afff9272a928bc0c05",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第89页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q022",
+      "revision": 1,
+      "annotationId": "yuqishu-a022",
+      "noteId": "yuqishu-p89-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "尚有万千，汝可以模拟得之。",
+      "target": {
+        "text": "模拟",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "yuqishu-a022-o3",
+          "text": "临摹字迹",
+          "explanation": "“临摹字迹”与本句语境不符。想象，揣摩。"
+        },
+        {
+          "id": "yuqishu-a022-o4",
+          "text": "制定计划",
+          "explanation": "“制定计划”与本句语境不符。想象，揣摩。"
+        },
+        {
+          "id": "yuqishu-a022-o1",
+          "text": "想象，揣摩",
+          "explanation": "想象，揣摩。"
+        },
+        {
+          "id": "yuqishu-a022-o2",
+          "text": "模仿动作",
+          "explanation": "“模仿动作”与本句语境不符。想象，揣摩。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a022-o1",
+      "explanation": "想象，揣摩。",
+      "definition": "想象，揣摩。",
+      "sourceNoteTerm": "模拟",
+      "sourceNoteDefinition": "想象，揣摩。",
+      "textbookPage": 89,
+      "sourceNoteLabel": "f",
+      "sourceHash": "70f3b1472f59ca4a0075bf79ffe109cb7eb72271342eb5b5273b058f76f69528",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第89页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q023",
+      "revision": 1,
+      "annotationId": "yuqishu-a023",
+      "noteId": "yuqishu-p89-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "吾今不能见汝矣！汝不能舍吾，其时时于梦中得我乎？一恸。",
+      "target": {
+        "text": "一恸",
+        "start": 24,
+        "end": 26
+      },
+      "options": [
+        {
+          "id": "yuqishu-a023-o4",
+          "text": "一下惊醒",
+          "explanation": "“一下惊醒”与本句语境不符。大恸。"
+        },
+        {
+          "id": "yuqishu-a023-o1",
+          "text": "大恸",
+          "explanation": "大恸。"
+        },
+        {
+          "id": "yuqishu-a023-o2",
+          "text": "略感悲伤",
+          "explanation": "“略感悲伤”与本句语境不符。大恸。"
+        },
+        {
+          "id": "yuqishu-a023-o3",
+          "text": "痛恨",
+          "explanation": "“痛恨”与本句语境不符。大恸。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a023-o1",
+      "explanation": "大恸。",
+      "definition": "大恸。",
+      "sourceNoteTerm": "一恸",
+      "sourceNoteDefinition": "大恸。",
+      "textbookPage": 89,
+      "sourceNoteLabel": "g",
+      "sourceHash": "3d156e084a4fa67f4822281f726de7aa9cc67d4f330402b7fe86840a82829d87",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第89页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q024",
+      "revision": 1,
+      "annotationId": "yuqishu-a024",
+      "noteId": "yuqishu-p89-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "辛未三月念六夜四鼓",
+      "target": {
+        "text": "辛未",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "yuqishu-a024-o1",
+          "text": "辛亥，1911年",
+          "explanation": "应是“辛亥”，即1911年。"
+        },
+        {
+          "id": "yuqishu-a024-o2",
+          "text": "庚戌，1910年",
+          "explanation": "“庚戌，1910年”与本句语境不符。应是“辛亥”，即1911年。"
+        },
+        {
+          "id": "yuqishu-a024-o3",
+          "text": "壬子，1912年",
+          "explanation": "“壬子，1912年”与本句语境不符。应是“辛亥”，即1911年。"
+        },
+        {
+          "id": "yuqishu-a024-o4",
+          "text": "辛未，1931年",
+          "explanation": "“辛未，1931年”与本句语境不符。应是“辛亥”，即1911年。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a024-o1",
+      "explanation": "应是“辛亥”，即1911年。",
+      "definition": "应是“辛亥”，即1911年。",
+      "sourceNoteTerm": "辛未",
+      "sourceNoteDefinition": "应是“辛亥”，即1911年。",
+      "textbookPage": 89,
+      "sourceNoteLabel": "h",
+      "sourceHash": "5c0addd58f4189dbacae93847dcc7ea383f74018ef35d5aa67b589d4fdc55e5b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第89页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q025",
+      "revision": 1,
+      "annotationId": "yuqishu-a025",
+      "noteId": "yuqishu-p89-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "辛未三月念六夜四鼓",
+      "target": {
+        "text": "念",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "yuqishu-a025-o2",
+          "text": "十",
+          "explanation": "“十”与本句语境不符。俗同“廿”，二十。"
+        },
+        {
+          "id": "yuqishu-a025-o3",
+          "text": "三十",
+          "explanation": "“三十”与本句语境不符。俗同“廿”，二十。"
+        },
+        {
+          "id": "yuqishu-a025-o4",
+          "text": "思念",
+          "explanation": "“思念”与本句语境不符。俗同“廿”，二十。"
+        },
+        {
+          "id": "yuqishu-a025-o1",
+          "text": "二十",
+          "explanation": "俗同“廿”，二十。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a025-o1",
+      "explanation": "俗同“廿”，二十。",
+      "definition": "俗同“廿”，二十。",
+      "sourceNoteTerm": "念",
+      "sourceNoteDefinition": "俗同“廿”，二十。",
+      "textbookPage": 89,
+      "sourceNoteLabel": "i",
+      "sourceHash": "52746d86d40fb2afe4fdb5f81cd7ab8f973e3d527da56ec26b9d1d2be0129801",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第89页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q026",
+      "revision": 1,
+      "annotationId": "yuqishu-a026",
+      "noteId": "yuqishu-p89-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "辛未三月念六夜四鼓",
+      "target": {
+        "text": "四鼓",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "yuqishu-a026-o3",
+          "text": "四次击鼓",
+          "explanation": "“四次击鼓”与本句语境不符。四更天。"
+        },
+        {
+          "id": "yuqishu-a026-o4",
+          "text": "第四天",
+          "explanation": "“第四天”与本句语境不符。四更天。"
+        },
+        {
+          "id": "yuqishu-a026-o1",
+          "text": "四更天",
+          "explanation": "四更天。"
+        },
+        {
+          "id": "yuqishu-a026-o2",
+          "text": "清晨四点",
+          "explanation": "“清晨四点”与本句语境不符。四更天。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a026-o1",
+      "explanation": "四更天。",
+      "definition": "四更天。",
+      "sourceNoteTerm": "四鼓",
+      "sourceNoteDefinition": "四更天。",
+      "textbookPage": 89,
+      "sourceNoteLabel": "j",
+      "sourceHash": "0fa3e736ea5d3d548d2581448e6eec40a99ca5f20a73fdcede62b5e452e330d6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第89页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yuqishu-q027",
+      "revision": 1,
+      "annotationId": "yuqishu-a027",
+      "noteId": "yuqishu-p89-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "yuqishu",
+      "title": "与妻书",
+      "sentence": "家中诸母皆通文，有不解处",
+      "target": {
+        "text": "诸母",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "yuqishu-a027-o4",
+          "text": "姐妹们",
+          "explanation": "“姐妹们”与本句语境不符。各位伯母、叔母。"
+        },
+        {
+          "id": "yuqishu-a027-o1",
+          "text": "各位伯母、叔母",
+          "explanation": "各位伯母、叔母。"
+        },
+        {
+          "id": "yuqishu-a027-o2",
+          "text": "自己的母亲",
+          "explanation": "“自己的母亲”与本句语境不符。各位伯母、叔母。"
+        },
+        {
+          "id": "yuqishu-a027-o3",
+          "text": "岳母与母亲",
+          "explanation": "“岳母与母亲”与本句语境不符。各位伯母、叔母。"
+        }
+      ],
+      "correctOptionId": "yuqishu-a027-o1",
+      "explanation": "各位伯母、叔母。",
+      "definition": "各位伯母、叔母。",
+      "sourceNoteTerm": "诸母",
+      "sourceNoteDefinition": "各位伯母、叔母。",
+      "textbookPage": 89,
+      "sourceNoteLabel": "k",
+      "sourceHash": "dcbdfe210977f00d8e39177443c29a31a23a2c14da9e0e39a0988489fc417e73",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第89页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

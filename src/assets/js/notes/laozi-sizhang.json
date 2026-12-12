@@ -1,0 +1,1656 @@
+{
+  "schemaVersion": 1,
+  "id": "laozi-sizhang",
+  "version": 3,
+  "bookId": "selective-upper",
+  "book": "选必上",
+  "title": "《老子》四章",
+  "questions": [
+    {
+      "id": "laozi-sizhang-q001",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a001",
+      "noteId": "laozi-sizhang-p48-b",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "三十辐共一毂，当其无，有车之用。",
+      "target": {
+        "text": "毂",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a001-o2",
+          "text": "车轮外圈着地的部分",
+          "explanation": "“车轮外圈着地的部分”与本句语境不符。车轮的中心部位，周围与辐条的一端相接，中间的圆孔用来插车轴。"
+        },
+        {
+          "id": "laozi-sizhang-a001-o3",
+          "text": "连接车轮和车身的长轴",
+          "explanation": "“连接车轮和车身的长轴”与本句语境不符。车轮的中心部位，周围与辐条的一端相接，中间的圆孔用来插车轴。"
+        },
+        {
+          "id": "laozi-sizhang-a001-o4",
+          "text": "车轮上的一根辐条",
+          "explanation": "“车轮上的一根辐条”与本句语境不符。车轮的中心部位，周围与辐条的一端相接，中间的圆孔用来插车轴。"
+        },
+        {
+          "id": "laozi-sizhang-a001-o1",
+          "text": "车轮中心插轴的部分",
+          "explanation": "车轮的中心部位，周围与辐条的一端相接，中间的圆孔用来插车轴。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a001-o1",
+      "explanation": "车轮的中心部位，周围与辐条的一端相接，中间的圆孔用来插车轴。",
+      "definition": "车轮的中心部位，周围与辐条的一端相接，中间的圆孔用来插车轴。",
+      "sourceNoteTerm": "毂",
+      "sourceNoteDefinition": "车轮的中心部位，周围与辐条的一端相接，中间的圆孔用来插车轴。",
+      "textbookPage": 48,
+      "sourceNoteLabel": "b",
+      "sourceHash": "b10f53f29d948d8e1089870cf6546c2c60c955e3506a910afdfaeef58ae6b042",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第48页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q002",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a002",
+      "noteId": "laozi-sizhang-p48-c",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "三十辐共一毂，当其无，有车之用。",
+      "target": {
+        "text": "无",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a002-o3",
+          "text": "车厢内部",
+          "explanation": "“车厢内部”与本句语境不符。指车毂的中空处。"
+        },
+        {
+          "id": "laozi-sizhang-a002-o4",
+          "text": "车轴两端",
+          "explanation": "“车轴两端”与本句语境不符。指车毂的中空处。"
+        },
+        {
+          "id": "laozi-sizhang-a002-o1",
+          "text": "车毂中空处",
+          "explanation": "指车毂的中空处。"
+        },
+        {
+          "id": "laozi-sizhang-a002-o2",
+          "text": "车轮外缘",
+          "explanation": "“车轮外缘”与本句语境不符。指车毂的中空处。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a002-o1",
+      "explanation": "指车毂的中空处。",
+      "definition": "指车毂的中空处。",
+      "sourceNoteTerm": "当其无，有车之用",
+      "sourceNoteDefinition": "意思是，车的功用正是产生于车毂的“无”。无，指车毂的中空处。",
+      "textbookPage": 48,
+      "sourceNoteLabel": "c",
+      "sourceHash": "6989de15264d8c588c6948c45e7c7a08411fd5c642d1447a0eeee5b0b640b91f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第48页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q003",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a003",
+      "noteId": "laozi-sizhang-p48-d",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "埏埴以为器，当其无，有器之用。",
+      "target": {
+        "text": "埏",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a003-o4",
+          "text": "浇水",
+          "explanation": "“浇水”与本句语境不符。揉和。"
+        },
+        {
+          "id": "laozi-sizhang-a003-o1",
+          "text": "揉和",
+          "explanation": "揉和。"
+        },
+        {
+          "id": "laozi-sizhang-a003-o2",
+          "text": "烧制",
+          "explanation": "“烧制”与本句语境不符。揉和。"
+        },
+        {
+          "id": "laozi-sizhang-a003-o3",
+          "text": "切割",
+          "explanation": "“切割”与本句语境不符。揉和。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a003-o1",
+      "explanation": "揉和。",
+      "definition": "揉和。",
+      "sourceNoteTerm": "埏埴",
+      "sourceNoteDefinition": "和泥（制作陶器）。埏，揉和。埴，黏土。",
+      "textbookPage": 48,
+      "sourceNoteLabel": "d",
+      "sourceHash": "226540b25a91d93b0e4f7424538cf4bbb26e57d55fd67fcb576c36800d8e171c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第48页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q004",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a004",
+      "noteId": "laozi-sizhang-p48-d",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "埏埴以为器，当其无，有器之用。",
+      "target": {
+        "text": "埴",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a004-o1",
+          "text": "黏土",
+          "explanation": "黏土。"
+        },
+        {
+          "id": "laozi-sizhang-a004-o2",
+          "text": "木材",
+          "explanation": "“木材”与本句语境不符。黏土。"
+        },
+        {
+          "id": "laozi-sizhang-a004-o3",
+          "text": "砖瓦",
+          "explanation": "“砖瓦”与本句语境不符。黏土。"
+        },
+        {
+          "id": "laozi-sizhang-a004-o4",
+          "text": "砂石",
+          "explanation": "“砂石”与本句语境不符。黏土。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a004-o1",
+      "explanation": "黏土。",
+      "definition": "黏土。",
+      "sourceNoteTerm": "埏埴",
+      "sourceNoteDefinition": "和泥（制作陶器）。埏，揉和。埴，黏土。",
+      "textbookPage": 48,
+      "sourceNoteLabel": "d",
+      "sourceHash": "9099af9d82c1fba33217f10f8370680424b16df528418061d8097f807877580d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第48页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q005",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a005",
+      "noteId": "laozi-sizhang-p48-e",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "凿户牖以为室，当其无，有室之用。",
+      "target": {
+        "text": "户牖",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a005-o2",
+          "text": "庭院",
+          "explanation": "“庭院”与本句语境不符。门窗。"
+        },
+        {
+          "id": "laozi-sizhang-a005-o3",
+          "text": "屋梁",
+          "explanation": "“屋梁”与本句语境不符。门窗。"
+        },
+        {
+          "id": "laozi-sizhang-a005-o4",
+          "text": "住户",
+          "explanation": "“住户”与本句语境不符。门窗。"
+        },
+        {
+          "id": "laozi-sizhang-a005-o1",
+          "text": "门窗",
+          "explanation": "门窗。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a005-o1",
+      "explanation": "门窗。",
+      "definition": "门窗。",
+      "sourceNoteTerm": "户牖",
+      "sourceNoteDefinition": "门窗。",
+      "textbookPage": 48,
+      "sourceNoteLabel": "e",
+      "sourceHash": "ff26cfb2aeba40a5a74b8d596f9769c9256b17f1ab0af488e1fd649a293866a7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第48页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q006",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a006",
+      "noteId": "laozi-sizhang-p48-f",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "故有之以为利，无之以为用。",
+      "target": {
+        "text": "有之以为利，无之以为用",
+        "start": 1,
+        "end": 12
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "laozi-sizhang-a006-o3",
+          "text": "只有空处有用，实体全无价值",
+          "explanation": "“只有空处有用，实体全无价值”与本句语境不符。意思是，“有”（车子、器皿、屋室）供人方便利用，正是“无”起了作用。"
+        },
+        {
+          "id": "laozi-sizhang-a006-o4",
+          "text": "拥有财物才可以利用它们",
+          "explanation": "“拥有财物才可以利用它们”与本句语境不符。意思是，“有”（车子、器皿、屋室）供人方便利用，正是“无”起了作用。"
+        },
+        {
+          "id": "laozi-sizhang-a006-o1",
+          "text": "实体提供便利，空处发挥作用",
+          "explanation": "意思是，“有”（车子、器皿、屋室）供人方便利用，正是“无”起了作用。"
+        },
+        {
+          "id": "laozi-sizhang-a006-o2",
+          "text": "有形之物有用，空处毫无用处",
+          "explanation": "“有形之物有用，空处毫无用处”与本句语境不符。意思是，“有”（车子、器皿、屋室）供人方便利用，正是“无”起了作用。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a006-o1",
+      "explanation": "意思是，“有”（车子、器皿、屋室）供人方便利用，正是“无”起了作用。",
+      "definition": "意思是，“有”（车子、器皿、屋室）供人方便利用，正是“无”起了作用。",
+      "sourceNoteTerm": "有之以为利，无之以为用",
+      "sourceNoteDefinition": "意思是，“有”（车子、器皿、屋室）供人方便利用，正是“无”起了作用。",
+      "textbookPage": 48,
+      "sourceNoteLabel": "f",
+      "sourceHash": "ed439de1dbaeaa1824676d6ec6a54667f8b47391635ab3436196c1fae20b461a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第48页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q007",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a007",
+      "noteId": "laozi-sizhang-p48-g",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "企者不立，跨者不行",
+      "target": {
+        "text": "企者不立",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a007-o4",
+          "text": "企慕贤才的人无法治国",
+          "explanation": "“企慕贤才的人无法治国”不符合此处语境。从身体姿态说明为求高反而难以站得长久。"
+        },
+        {
+          "id": "laozi-sizhang-a007-o1",
+          "text": "踮起脚的人不能久立",
+          "explanation": "从身体姿态说明为求高反而难以站得长久。"
+        },
+        {
+          "id": "laozi-sizhang-a007-o2",
+          "text": "盼望上进的人难以成名",
+          "explanation": "“盼望上进的人难以成名”不符合此处语境。从身体姿态说明为求高反而难以站得长久。"
+        },
+        {
+          "id": "laozi-sizhang-a007-o3",
+          "text": "等候他人的人不愿坐下",
+          "explanation": "“等候他人的人不愿坐下”不符合此处语境。从身体姿态说明为求高反而难以站得长久。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a007-o1",
+      "explanation": "从身体姿态说明为求高反而难以站得长久。",
+      "definition": "踮起脚的人不能久立。",
+      "sourceNoteTerm": "企者不立",
+      "sourceNoteDefinition": "踮起脚的人不能久立。",
+      "textbookPage": 48,
+      "sourceNoteLabel": "g",
+      "sourceHash": "c47c18bb9499e47fc45c9b76e705e06e9b8cca0dfd4766c8a0b676e1fbbffa3b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第48页（PDF第53页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q008",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a008",
+      "noteId": "laozi-sizhang-p48-h",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "企者不立，跨者不行",
+      "target": {
+        "text": "跨者不行",
+        "start": 5,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a008-o1",
+          "text": "跨大步的人走不稳",
+          "explanation": "跨大步的人行走不稳。"
+        },
+        {
+          "id": "laozi-sizhang-a008-o2",
+          "text": "跨越障碍的人不肯走",
+          "explanation": "“跨越障碍的人不肯走”与本句语境不符。跨大步的人行走不稳。"
+        },
+        {
+          "id": "laozi-sizhang-a008-o3",
+          "text": "走得快的人无法停下",
+          "explanation": "“走得快的人无法停下”与本句语境不符。跨大步的人行走不稳。"
+        },
+        {
+          "id": "laozi-sizhang-a008-o4",
+          "text": "不能行走的人只能跨步",
+          "explanation": "“不能行走的人只能跨步”与本句语境不符。跨大步的人行走不稳。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a008-o1",
+      "explanation": "跨大步的人行走不稳。",
+      "definition": "跨大步的人行走不稳。",
+      "sourceNoteTerm": "跨者不行",
+      "sourceNoteDefinition": "跨大步的人行走不稳。",
+      "textbookPage": 48,
+      "sourceNoteLabel": "h",
+      "sourceHash": "b126443b37556f5a1cd08e19ad544b7dff3e9cc51f1b86fe296ca513287b5b2a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第48页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q009",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a009",
+      "noteId": "laozi-sizhang-p48-i",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "自见者不明，自是者不彰",
+      "target": {
+        "text": "自见者不明",
+        "start": 0,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a009-o2",
+          "text": "只照见自己的人看不见远处",
+          "explanation": "“只照见自己的人看不见远处”不符合此处语境。“自见”是表现、显露自己，与“明”形成反说。"
+        },
+        {
+          "id": "laozi-sizhang-a009-o3",
+          "text": "不了解自己的人不能行路",
+          "explanation": "“不了解自己的人不能行路”不符合此处语境。“自见”是表现、显露自己，与“明”形成反说。"
+        },
+        {
+          "id": "laozi-sizhang-a009-o4",
+          "text": "独自看书的人难以明理",
+          "explanation": "“独自看书的人难以明理”不符合此处语境。“自见”是表现、显露自己，与“明”形成反说。"
+        },
+        {
+          "id": "laozi-sizhang-a009-o1",
+          "text": "自我显露的不能显明",
+          "explanation": "“自见”是表现、显露自己，与“明”形成反说。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a009-o1",
+      "explanation": "“自见”是表现、显露自己，与“明”形成反说。",
+      "definition": "自我显露的不能显明。",
+      "sourceNoteTerm": "自见者不明",
+      "sourceNoteDefinition": "自我显露的不能显明。",
+      "textbookPage": 48,
+      "sourceNoteLabel": "i",
+      "sourceHash": "4f4b1342826fc2b394abb2c10c22d41d4e137a4870804a1300b11f982d410393",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第48页（PDF第53页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q010",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a010",
+      "noteId": "laozi-sizhang-p48-j",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "自见者不明，自是者不彰",
+      "target": {
+        "text": "自是者不彰",
+        "start": 6,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a010-o3",
+          "text": "坚持正道的人不愿显名",
+          "explanation": "“坚持正道的人不愿显名”与本句语境不符。自以为是的不能彰显。"
+        },
+        {
+          "id": "laozi-sizhang-a010-o4",
+          "text": "认为自己正确就能得到表彰",
+          "explanation": "“认为自己正确就能得到表彰”与本句语境不符。自以为是的不能彰显。"
+        },
+        {
+          "id": "laozi-sizhang-a010-o1",
+          "text": "自以为是者不能彰显",
+          "explanation": "自以为是的不能彰显。"
+        },
+        {
+          "id": "laozi-sizhang-a010-o2",
+          "text": "自我反省者不会犯错",
+          "explanation": "“自我反省者不会犯错”与本句语境不符。自以为是的不能彰显。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a010-o1",
+      "explanation": "自以为是的不能彰显。",
+      "definition": "自以为是的不能彰显。",
+      "sourceNoteTerm": "自是者不彰",
+      "sourceNoteDefinition": "自以为是的不能彰显。",
+      "textbookPage": 48,
+      "sourceNoteLabel": "j",
+      "sourceHash": "7e05a498b9fffb7762919275620e066a2c782bef7cd192980805baf6d26e4847",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第48页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q011",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a011",
+      "noteId": "laozi-sizhang-p48-k",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "自伐者无功，自矜者不长。",
+      "target": {
+        "text": "自伐",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a011-o4",
+          "text": "自毁功劳",
+          "explanation": "“自毁功劳”不符合此处语境。与同句“自矜”并列，都说夸耀自己。"
+        },
+        {
+          "id": "laozi-sizhang-a011-o1",
+          "text": "自我夸耀",
+          "explanation": "与同句“自矜”并列，都说夸耀自己。"
+        },
+        {
+          "id": "laozi-sizhang-a011-o2",
+          "text": "亲自出征",
+          "explanation": "“亲自出征”不符合此处语境。与同句“自矜”并列，都说夸耀自己。"
+        },
+        {
+          "id": "laozi-sizhang-a011-o3",
+          "text": "责罚自己",
+          "explanation": "“责罚自己”不符合此处语境。与同句“自矜”并列，都说夸耀自己。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a011-o1",
+      "explanation": "与同句“自矜”并列，都说夸耀自己。",
+      "definition": "和下文的“自矜”都是自我夸耀的意思。",
+      "sourceNoteTerm": "自伐",
+      "sourceNoteDefinition": "和下文的“自矜”都是自我夸耀的意思。",
+      "textbookPage": 48,
+      "sourceNoteLabel": "k",
+      "sourceHash": "021385c76f8973d647c2dc4124a53488ad46c13f7924b21927126d466a6bafda",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第48页（PDF第53页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q012",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a012",
+      "noteId": "laozi-sizhang-p48-l",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "自伐者无功，自矜者不长。",
+      "target": {
+        "text": "长",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a012-o1",
+          "text": "长久",
+          "explanation": "长久。一说读zhǎng，意思是得到敬重。"
+        },
+        {
+          "id": "laozi-sizhang-a012-o2",
+          "text": "生长",
+          "explanation": "“生长”与本句语境不符。长久。一说读zhǎng，意思是得到敬重。"
+        },
+        {
+          "id": "laozi-sizhang-a012-o3",
+          "text": "年长",
+          "explanation": "“年长”与本句语境不符。长久。一说读zhǎng，意思是得到敬重。"
+        },
+        {
+          "id": "laozi-sizhang-a012-o4",
+          "text": "擅长",
+          "explanation": "“擅长”与本句语境不符。长久。一说读zhǎng，意思是得到敬重。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a012-o1",
+      "explanation": "长久。一说读zhǎng，意思是得到敬重。",
+      "definition": "长久。一说读zhǎng，意思是得到敬重。",
+      "sourceNoteTerm": "长",
+      "sourceNoteDefinition": "长久。一说读zhǎng，意思是得到敬重。",
+      "textbookPage": 48,
+      "sourceNoteLabel": "l",
+      "sourceHash": "6ae17555a32223edb2fb7b83ce9d3c428077a89c80905d2d099b887965436afa",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第48页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q013",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a013",
+      "noteId": "laozi-sizhang-p48-m",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "其在道也，曰余食赘行，物或恶之，故有道者不处。",
+      "target": {
+        "text": "行",
+        "start": 9,
+        "end": 10
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "laozi-sizhang-a013-o2",
+          "text": "型",
+          "explanation": "“型”与本句语境不符。同“形”。"
+        },
+        {
+          "id": "laozi-sizhang-a013-o3",
+          "text": "刑",
+          "explanation": "“刑”与本句语境不符。同“形”。"
+        },
+        {
+          "id": "laozi-sizhang-a013-o4",
+          "text": "兴",
+          "explanation": "“兴”与本句语境不符。同“形”。"
+        },
+        {
+          "id": "laozi-sizhang-a013-o1",
+          "text": "形",
+          "explanation": "同“形”。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a013-o1",
+      "explanation": "同“形”。",
+      "definition": "同“形”。",
+      "sourceNoteTerm": "其在道也，曰余食赘行，物或恶之",
+      "sourceNoteDefinition": "（“自见”“自是”“自伐”“自矜”等行为）用道的观点来看，就叫作剩饭、赘瘤，人们常常厌恶它们。行，同“形”。",
+      "textbookPage": 48,
+      "sourceNoteLabel": "m",
+      "sourceHash": "4b76dfd7cfbb3d0f04d4901874d4c0d3ce84d2e542b4b99c89847f0a928a530c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第48页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q014",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a014",
+      "noteId": "laozi-sizhang-p48-n",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "其在道也，曰余食赘行，物或恶之，故有道者不处。",
+      "target": {
+        "text": "处",
+        "start": 21,
+        "end": 22
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a014-o3",
+          "text": "处所",
+          "explanation": "“处所”与本句语境不符。为，做。"
+        },
+        {
+          "id": "laozi-sizhang-a014-o4",
+          "text": "相处",
+          "explanation": "“相处”与本句语境不符。为，做。"
+        },
+        {
+          "id": "laozi-sizhang-a014-o1",
+          "text": "做",
+          "explanation": "为，做。"
+        },
+        {
+          "id": "laozi-sizhang-a014-o2",
+          "text": "居住",
+          "explanation": "“居住”与本句语境不符。为，做。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a014-o1",
+      "explanation": "为，做。",
+      "definition": "为，做。",
+      "sourceNoteTerm": "处",
+      "sourceNoteDefinition": "为，做。",
+      "textbookPage": 48,
+      "sourceNoteLabel": "n",
+      "sourceHash": "1f58a4e37c583bdbe22b29559dac118b9bb954574be444df19274a1986e8094d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第48页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q015",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a015",
+      "noteId": "laozi-sizhang-p49-a",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "知足者富，强行者有志。",
+      "target": {
+        "text": "强行者有志",
+        "start": 5,
+        "end": 10
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "laozi-sizhang-a015-o4",
+          "text": "勉强前行就可实现愿望",
+          "explanation": "“勉强前行就可实现愿望”与本句语境不符。勤勉而行的人有意志。"
+        },
+        {
+          "id": "laozi-sizhang-a015-o1",
+          "text": "勤勉而行的人有意志",
+          "explanation": "勤勉而行的人有意志。"
+        },
+        {
+          "id": "laozi-sizhang-a015-o2",
+          "text": "强迫别人做事才有志向",
+          "explanation": "“强迫别人做事才有志向”与本句语境不符。勤勉而行的人有意志。"
+        },
+        {
+          "id": "laozi-sizhang-a015-o3",
+          "text": "体力强健的人才有志向",
+          "explanation": "“体力强健的人才有志向”与本句语境不符。勤勉而行的人有意志。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a015-o1",
+      "explanation": "勤勉而行的人有意志。",
+      "definition": "勤勉而行的人有意志。",
+      "sourceNoteTerm": "强行者有志",
+      "sourceNoteDefinition": "勤勉而行的人有意志。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "a",
+      "sourceHash": "d42100689aa7c6e92ca9ab8e41ea837734ad422605c5e4d356bcd3e4e02c6c81",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q016",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a016",
+      "noteId": "laozi-sizhang-p49-b",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "不失其所者久，死而不亡者寿。",
+      "target": {
+        "text": "不失其所者久",
+        "start": 0,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a016-o1",
+          "text": "不丧失立身之基才能长久",
+          "explanation": "不丧失立身之基的人能够长久。"
+        },
+        {
+          "id": "laozi-sizhang-a016-o2",
+          "text": "不离开住处才能长寿",
+          "explanation": "“不离开住处才能长寿”与本句语境不符。不丧失立身之基的人能够长久。"
+        },
+        {
+          "id": "laozi-sizhang-a016-o3",
+          "text": "不失去财产就能长久",
+          "explanation": "“不失去财产就能长久”与本句语境不符。不丧失立身之基的人能够长久。"
+        },
+        {
+          "id": "laozi-sizhang-a016-o4",
+          "text": "不改变职业才能长寿",
+          "explanation": "“不改变职业才能长寿”与本句语境不符。不丧失立身之基的人能够长久。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a016-o1",
+      "explanation": "不丧失立身之基的人能够长久。",
+      "definition": "不丧失立身之基的人能够长久。",
+      "sourceNoteTerm": "不失其所者久",
+      "sourceNoteDefinition": "不丧失立身之基的人能够长久。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "b",
+      "sourceHash": "f0ba18c43b7c83bf7219ea5a24e1340dfb8548938c39ba5db41dc9943aa56254",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q017",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a017",
+      "noteId": "laozi-sizhang-p49-c",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "不失其所者久，死而不亡者寿。",
+      "target": {
+        "text": "死而不亡者寿",
+        "start": 7,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a017-o2",
+          "text": "只有肉身不死才是长寿",
+          "explanation": "“只有肉身不死才是长寿”与本句语境不符。死而不朽的人就是长寿。意思是，有道之人身死而道长存，这就是寿。"
+        },
+        {
+          "id": "laozi-sizhang-a017-o3",
+          "text": "活得长久就不会被遗忘",
+          "explanation": "“活得长久就不会被遗忘”与本句语境不符。死而不朽的人就是长寿。意思是，有道之人身死而道长存，这就是寿。"
+        },
+        {
+          "id": "laozi-sizhang-a017-o4",
+          "text": "牺牲生命就能获得长寿",
+          "explanation": "“牺牲生命就能获得长寿”与本句语境不符。死而不朽的人就是长寿。意思是，有道之人身死而道长存，这就是寿。"
+        },
+        {
+          "id": "laozi-sizhang-a017-o1",
+          "text": "身死而道长存才是长寿",
+          "explanation": "死而不朽的人就是长寿。意思是，有道之人身死而道长存，这就是寿。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a017-o1",
+      "explanation": "死而不朽的人就是长寿。意思是，有道之人身死而道长存，这就是寿。",
+      "definition": "死而不朽的人就是长寿。意思是，有道之人身死而道长存，这就是寿。",
+      "sourceNoteTerm": "死而不亡者寿",
+      "sourceNoteDefinition": "死而不朽的人就是长寿。意思是，有道之人身死而道长存，这就是寿。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "c",
+      "sourceHash": "25a23c6140d78e9157b22dd03c77f3606c41311f83a3a83198a1580b59919cbc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q018",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a018",
+      "noteId": "laozi-sizhang-p49-d",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "其安易持，其未兆易谋，其脆易泮，其微易散。",
+      "target": {
+        "text": "其安易持",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a018-o3",
+          "text": "安稳以后就应当改变",
+          "explanation": "“安稳以后就应当改变”与本句语境不符。事物安然未生变的时候容易持守。"
+        },
+        {
+          "id": "laozi-sizhang-a018-o4",
+          "text": "只要坚持就必然安定",
+          "explanation": "“只要坚持就必然安定”与本句语境不符。事物安然未生变的时候容易持守。"
+        },
+        {
+          "id": "laozi-sizhang-a018-o1",
+          "text": "安定未变时容易保持",
+          "explanation": "事物安然未生变的时候容易持守。"
+        },
+        {
+          "id": "laozi-sizhang-a018-o2",
+          "text": "越是动荡越容易保持",
+          "explanation": "“越是动荡越容易保持”与本句语境不符。事物安然未生变的时候容易持守。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a018-o1",
+      "explanation": "事物安然未生变的时候容易持守。",
+      "definition": "事物安然未生变的时候容易持守。",
+      "sourceNoteTerm": "其安易持",
+      "sourceNoteDefinition": "事物安然未生变的时候容易持守。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "d",
+      "sourceHash": "51b5213d18787f2a7bb356148f710cf7a8db8b65458aef9c731d6fbb752076e1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q019",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a019",
+      "noteId": "laozi-sizhang-p49-e",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "其安易持，其未兆易谋，其脆易泮，其微易散。",
+      "target": {
+        "text": "其未兆易谋",
+        "start": 5,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a019-o4",
+          "text": "没有计划就容易出问题",
+          "explanation": "“没有计划就容易出问题”与本句语境不符。问题还没有显露迹象的时候容易解决。"
+        },
+        {
+          "id": "laozi-sizhang-a019-o1",
+          "text": "问题未显露时容易解决",
+          "explanation": "问题还没有显露迹象的时候容易解决。"
+        },
+        {
+          "id": "laozi-sizhang-a019-o2",
+          "text": "没有迹象便无法谋划",
+          "explanation": "“没有迹象便无法谋划”与本句语境不符。问题还没有显露迹象的时候容易解决。"
+        },
+        {
+          "id": "laozi-sizhang-a019-o3",
+          "text": "显出征兆之后容易解决",
+          "explanation": "“显出征兆之后容易解决”与本句语境不符。问题还没有显露迹象的时候容易解决。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a019-o1",
+      "explanation": "问题还没有显露迹象的时候容易解决。",
+      "definition": "问题还没有显露迹象的时候容易解决。",
+      "sourceNoteTerm": "其未兆易谋",
+      "sourceNoteDefinition": "问题还没有显露迹象的时候容易解决。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "e",
+      "sourceHash": "c23257a98a76505445b77c15a8edd53840e9a4518a1f9a567576c6189098733c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q020",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a020",
+      "noteId": "laozi-sizhang-p49-f",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "其安易持，其未兆易谋，其脆易泮，其微易散。",
+      "target": {
+        "text": "泮",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a020-o1",
+          "text": "分离",
+          "explanation": "同“判”，分离。"
+        },
+        {
+          "id": "laozi-sizhang-a020-o2",
+          "text": "融化",
+          "explanation": "“融化”与本句语境不符。同“判”，分离。"
+        },
+        {
+          "id": "laozi-sizhang-a020-o3",
+          "text": "流动",
+          "explanation": "“流动”与本句语境不符。同“判”，分离。"
+        },
+        {
+          "id": "laozi-sizhang-a020-o4",
+          "text": "汇集",
+          "explanation": "“汇集”与本句语境不符。同“判”，分离。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a020-o1",
+      "explanation": "同“判”，分离。",
+      "definition": "同“判”，分离。",
+      "sourceNoteTerm": "其脆易泮",
+      "sourceNoteDefinition": "事物脆弱的时候容易分离。泮，同“判”，分离。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "f",
+      "sourceHash": "f17a01d25dea51925dcd6eab0a1d98945e28cc95c1c552c18963389c04852c5e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q021",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a021",
+      "noteId": "laozi-sizhang-p49-g",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "其安易持，其未兆易谋，其脆易泮，其微易散。",
+      "target": {
+        "text": "其微易散",
+        "start": 16,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a021-o2",
+          "text": "细小事物容易聚合",
+          "explanation": "“细小事物容易聚合”与本句语境不符。事物细微的时候容易散失。"
+        },
+        {
+          "id": "laozi-sizhang-a021-o3",
+          "text": "微弱时容易壮大",
+          "explanation": "“微弱时容易壮大”与本句语境不符。事物细微的时候容易散失。"
+        },
+        {
+          "id": "laozi-sizhang-a021-o4",
+          "text": "散开后才显得细小",
+          "explanation": "“散开后才显得细小”与本句语境不符。事物细微的时候容易散失。"
+        },
+        {
+          "id": "laozi-sizhang-a021-o1",
+          "text": "细微时容易散失",
+          "explanation": "事物细微的时候容易散失。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a021-o1",
+      "explanation": "事物细微的时候容易散失。",
+      "definition": "事物细微的时候容易散失。",
+      "sourceNoteTerm": "其微易散",
+      "sourceNoteDefinition": "事物细微的时候容易散失。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "g",
+      "sourceHash": "4f86056bc6328920b984bc2a3d9b8c306869284c94fcc3105d2fec878b21909b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q022",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a022",
+      "noteId": "laozi-sizhang-p49-h",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "为之于未有，治之于未乱。",
+      "target": {
+        "text": "为之于未有",
+        "start": 0,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a022-o3",
+          "text": "在毫无把握时放弃",
+          "explanation": "“在毫无把握时放弃”与本句语境不符。在事情未发生时就做。"
+        },
+        {
+          "id": "laozi-sizhang-a022-o4",
+          "text": "等准备充分后再做",
+          "explanation": "“等准备充分后再做”与本句语境不符。在事情未发生时就做。"
+        },
+        {
+          "id": "laozi-sizhang-a022-o1",
+          "text": "在事情未发生时就做",
+          "explanation": "在事情未发生时就做。"
+        },
+        {
+          "id": "laozi-sizhang-a022-o2",
+          "text": "在事情发生以后处理",
+          "explanation": "“在事情发生以后处理”与本句语境不符。在事情未发生时就做。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a022-o1",
+      "explanation": "在事情未发生时就做。",
+      "definition": "在事情未发生时就做。",
+      "sourceNoteTerm": "为之于未有",
+      "sourceNoteDefinition": "在事情未发生时就做。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "h",
+      "sourceHash": "6fd0515bac4af737f47da2fb1724b249a9826477cf125a856e61041aa0a22130",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q023",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a023",
+      "noteId": "laozi-sizhang-p49-i",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "合抱之木，生于毫末",
+      "target": {
+        "text": "毫末",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a023-o4",
+          "text": "比喻长久的时间",
+          "explanation": "“比喻长久的时间”与本句语境不符。毫毛的末端。比喻极其细微的事物。"
+        },
+        {
+          "id": "laozi-sizhang-a023-o1",
+          "text": "比喻极细微的事物",
+          "explanation": "毫毛的末端。比喻极其细微的事物。"
+        },
+        {
+          "id": "laozi-sizhang-a023-o2",
+          "text": "比喻事情的结局",
+          "explanation": "“比喻事情的结局”与本句语境不符。毫毛的末端。比喻极其细微的事物。"
+        },
+        {
+          "id": "laozi-sizhang-a023-o3",
+          "text": "比喻微薄的利益",
+          "explanation": "“比喻微薄的利益”与本句语境不符。毫毛的末端。比喻极其细微的事物。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a023-o1",
+      "explanation": "毫毛的末端。比喻极其细微的事物。",
+      "definition": "毫毛的末端。比喻极其细微的事物。",
+      "sourceNoteTerm": "毫末",
+      "sourceNoteDefinition": "毫毛的末端。比喻极其细微的事物。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "i",
+      "sourceHash": "2ae06a6aaa853bbadc10ce4bb5f6e4f91b35228d61a49a02f6248a703b815508",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q024",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a024",
+      "noteId": "laozi-sizhang-p49-j",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "九层之台，起于累土",
+      "target": {
+        "text": "累",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a024-o1",
+          "text": "土筐",
+          "explanation": "同“蔂”，土筐。"
+        },
+        {
+          "id": "laozi-sizhang-a024-o2",
+          "text": "劳累",
+          "explanation": "“劳累”与本句语境不符。同“蔂”，土筐。"
+        },
+        {
+          "id": "laozi-sizhang-a024-o3",
+          "text": "积累",
+          "explanation": "“积累”与本句语境不符。同“蔂”，土筐。"
+        },
+        {
+          "id": "laozi-sizhang-a024-o4",
+          "text": "重叠",
+          "explanation": "“重叠”与本句语境不符。同“蔂”，土筐。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a024-o1",
+      "explanation": "同“蔂”，土筐。",
+      "definition": "同“蔂”，土筐。",
+      "sourceNoteTerm": "累土",
+      "sourceNoteDefinition": "一筐土。累，同“蔂”，土筐。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "j",
+      "sourceHash": "85bc51c0a179c373bcb666782a37e96ff74c88722acf7301b2433df2b481e541",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q025",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a025",
+      "noteId": "laozi-sizhang-p49-k",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "为者败之，执者失之。",
+      "target": {
+        "text": "为者败之",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a025-o2",
+          "text": "失败就要重新去做",
+          "explanation": "“失败就要重新去做”与本句语境不符。动手去做的就会坏事。"
+        },
+        {
+          "id": "laozi-sizhang-a025-o3",
+          "text": "有所作为才能扭转失败",
+          "explanation": "“有所作为才能扭转失败”与本句语境不符。动手去做的就会坏事。"
+        },
+        {
+          "id": "laozi-sizhang-a025-o4",
+          "text": "只有懒惰的人才会失败",
+          "explanation": "“只有懒惰的人才会失败”与本句语境不符。动手去做的就会坏事。"
+        },
+        {
+          "id": "laozi-sizhang-a025-o1",
+          "text": "动手干预就会坏事",
+          "explanation": "动手去做的就会坏事。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a025-o1",
+      "explanation": "动手去做的就会坏事。",
+      "definition": "动手去做的就会坏事。",
+      "sourceNoteTerm": "为者败之",
+      "sourceNoteDefinition": "动手去做的就会坏事。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "k",
+      "sourceHash": "70ac731a4a025ad7cca940d62b5b29fcac9741bb187a8b0b080ccad18027286e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q026",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a026",
+      "noteId": "laozi-sizhang-p49-l",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "为者败之，执者失之。",
+      "target": {
+        "text": "执者失之",
+        "start": 5,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a026-o3",
+          "text": "失去后才懂得把握",
+          "explanation": "“失去后才懂得把握”与本句语境不符。有所把持的就会失去。"
+        },
+        {
+          "id": "laozi-sizhang-a026-o4",
+          "text": "掌权者必使别人失败",
+          "explanation": "“掌权者必使别人失败”与本句语境不符。有所把持的就会失去。"
+        },
+        {
+          "id": "laozi-sizhang-a026-o1",
+          "text": "执意把持就会失去",
+          "explanation": "有所把持的就会失去。"
+        },
+        {
+          "id": "laozi-sizhang-a026-o2",
+          "text": "只有坚持才不会失去",
+          "explanation": "“只有坚持才不会失去”与本句语境不符。有所把持的就会失去。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a026-o1",
+      "explanation": "有所把持的就会失去。",
+      "definition": "有所把持的就会失去。",
+      "sourceNoteTerm": "执者失之",
+      "sourceNoteDefinition": "有所把持的就会失去。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "l",
+      "sourceHash": "8b06efbce55157fa8331f5ca4549a63d33631fa90a53972c69f64ecfbf230120",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q027",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a027",
+      "noteId": "laozi-sizhang-p49-m",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "是以圣人无为，故无败",
+      "target": {
+        "text": "无为",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a027-o4",
+          "text": "凡事都要亲自处理",
+          "explanation": "“凡事都要亲自处理”与本句语境不符。指顺应自然，不求有所作为。"
+        },
+        {
+          "id": "laozi-sizhang-a027-o1",
+          "text": "顺应自然，不刻意作为",
+          "explanation": "指顺应自然，不求有所作为。"
+        },
+        {
+          "id": "laozi-sizhang-a027-o2",
+          "text": "什么事都不学习",
+          "explanation": "“什么事都不学习”与本句语境不符。指顺应自然，不求有所作为。"
+        },
+        {
+          "id": "laozi-sizhang-a027-o3",
+          "text": "遇事犹豫不能决断",
+          "explanation": "“遇事犹豫不能决断”与本句语境不符。指顺应自然，不求有所作为。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a027-o1",
+      "explanation": "指顺应自然，不求有所作为。",
+      "definition": "指顺应自然，不求有所作为。",
+      "sourceNoteTerm": "无为",
+      "sourceNoteDefinition": "指顺应自然，不求有所作为。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "m",
+      "sourceHash": "22e5faa11306ee69ffbc7669ebee3bc4258347a3f018ae3c043dd3d11a739c16",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q028",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a028",
+      "noteId": "laozi-sizhang-p49-n",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "民之从事，常于几成而败之。",
+      "target": {
+        "text": "几",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a028-o1",
+          "text": "接近",
+          "explanation": "接近。"
+        },
+        {
+          "id": "laozi-sizhang-a028-o2",
+          "text": "几个",
+          "explanation": "“几个”与本句语境不符。接近。"
+        },
+        {
+          "id": "laozi-sizhang-a028-o3",
+          "text": "机会",
+          "explanation": "“机会”与本句语境不符。接近。"
+        },
+        {
+          "id": "laozi-sizhang-a028-o4",
+          "text": "细微",
+          "explanation": "“细微”与本句语境不符。接近。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a028-o1",
+      "explanation": "接近。",
+      "definition": "接近。",
+      "sourceNoteTerm": "几",
+      "sourceNoteDefinition": "接近。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "n",
+      "sourceHash": "5817cc6a9a924bce001e45d3f420f463c305bc90f72f34a88f61842bba16579d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q029",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a029",
+      "noteId": "laozi-sizhang-p49-o",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "是以圣人欲不欲，不贵难得之货",
+      "target": {
+        "text": "欲不欲",
+        "start": 4,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a029-o2",
+          "text": "不想让别人有欲望",
+          "explanation": "“不想让别人有欲望”与本句语境不符。想要常人所不想要的。"
+        },
+        {
+          "id": "laozi-sizhang-a029-o3",
+          "text": "满足自己所有欲望",
+          "explanation": "“满足自己所有欲望”与本句语境不符。想要常人所不想要的。"
+        },
+        {
+          "id": "laozi-sizhang-a029-o4",
+          "text": "只求常人想要的",
+          "explanation": "“只求常人想要的”与本句语境不符。想要常人所不想要的。"
+        },
+        {
+          "id": "laozi-sizhang-a029-o1",
+          "text": "想要常人不想要的",
+          "explanation": "想要常人所不想要的。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a029-o1",
+      "explanation": "想要常人所不想要的。",
+      "definition": "想要常人所不想要的。",
+      "sourceNoteTerm": "欲不欲",
+      "sourceNoteDefinition": "想要常人所不想要的。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "o",
+      "sourceHash": "9a02d7aad552befcdcb1ff4449af6c90bcbb3062c5067d365f637fe36fab0119",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q030",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a030",
+      "noteId": "laozi-sizhang-p49-p",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "学不学，复众人之所过，以辅万物之自然而不敢为。",
+      "target": {
+        "text": "学不学",
+        "start": 0,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a030-o3",
+          "text": "学习怎样不被人教导",
+          "explanation": "“学习怎样不被人教导”与本句语境不符。学习常人所不学习的。"
+        },
+        {
+          "id": "laozi-sizhang-a030-o4",
+          "text": "只学人人都学的",
+          "explanation": "“只学人人都学的”与本句语境不符。学习常人所不学习的。"
+        },
+        {
+          "id": "laozi-sizhang-a030-o1",
+          "text": "学习常人不学的",
+          "explanation": "学习常人所不学习的。"
+        },
+        {
+          "id": "laozi-sizhang-a030-o2",
+          "text": "放弃所有学问",
+          "explanation": "“放弃所有学问”与本句语境不符。学习常人所不学习的。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a030-o1",
+      "explanation": "学习常人所不学习的。",
+      "definition": "学习常人所不学习的。",
+      "sourceNoteTerm": "学不学",
+      "sourceNoteDefinition": "学习常人所不学习的。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "p",
+      "sourceHash": "896c33896d6e63b896e76c01878ee014ee0c8a9fc6973bd83da4809bcb7f6784",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "laozi-sizhang-q031",
+      "revision": 1,
+      "annotationId": "laozi-sizhang-a031",
+      "noteId": "laozi-sizhang-p49-q",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "laozi-sizhang",
+      "title": "《老子》四章",
+      "sentence": "学不学，复众人之所过，以辅万物之自然而不敢为。",
+      "target": {
+        "text": "复",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "laozi-sizhang-a031-o4",
+          "text": "返回",
+          "explanation": "“返回”与本句语境不符。弥补、补救。"
+        },
+        {
+          "id": "laozi-sizhang-a031-o1",
+          "text": "弥补、补救",
+          "explanation": "弥补、补救。"
+        },
+        {
+          "id": "laozi-sizhang-a031-o2",
+          "text": "恢复原状",
+          "explanation": "“恢复原状”与本句语境不符。弥补、补救。"
+        },
+        {
+          "id": "laozi-sizhang-a031-o3",
+          "text": "再一次",
+          "explanation": "“再一次”与本句语境不符。弥补、补救。"
+        }
+      ],
+      "correctOptionId": "laozi-sizhang-a031-o1",
+      "explanation": "弥补、补救。",
+      "definition": "弥补、补救。",
+      "sourceNoteTerm": "复众人之所过",
+      "sourceNoteDefinition": "补救众人所犯的过错。复，弥补、补救。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "q",
+      "sourceHash": "e3179716993f3f2436552a92941426f186f82790e7ae1beee1aa072f6ced26c2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

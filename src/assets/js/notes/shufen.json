@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "id": "shufen",
+  "version": 3,
+  "bookId": "selective-middle",
+  "book": "选必中",
+  "title": "书愤",
+  "questions": [
+    {
+      "id": "shufen-q001",
+      "revision": 1,
+      "annotationId": "shufen-a001",
+      "noteId": "shufen-p130-b",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "shufen",
+      "title": "书愤",
+      "sentence": "早岁那知世事艰，中原北望气如山。",
+      "target": {
+        "text": "早岁",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "shufen-a001-o2",
+          "text": "年初",
+          "explanation": "“年初”与本句语境不符。早年。"
+        },
+        {
+          "id": "shufen-a001-o3",
+          "text": "清晨",
+          "explanation": "“清晨”与本句语境不符。早年。"
+        },
+        {
+          "id": "shufen-a001-o4",
+          "text": "去年",
+          "explanation": "“去年”与本句语境不符。早年。"
+        },
+        {
+          "id": "shufen-a001-o1",
+          "text": "早年",
+          "explanation": "早年。"
+        }
+      ],
+      "correctOptionId": "shufen-a001-o1",
+      "explanation": "早年。",
+      "definition": "早年。",
+      "sourceNoteTerm": "早岁",
+      "sourceNoteDefinition": "早年。",
+      "textbookPage": 130,
+      "sourceNoteLabel": "b",
+      "sourceHash": "bfbe51ecf5f1c060fcc9a29a8baf3fe8493a7dd44e108320aa87779dd74cff0c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第130页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shufen-q002",
+      "revision": 1,
+      "annotationId": "shufen-a002",
+      "noteId": "shufen-p130-c",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "shufen",
+      "title": "书愤",
+      "sentence": "早岁那知世事艰，中原北望气如山。",
+      "target": {
+        "text": "那",
+        "start": 2,
+        "end": 3
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "shufen-a002-o3",
+          "text": "乃",
+          "explanation": "“乃”与本句语境不符。同“哪”。"
+        },
+        {
+          "id": "shufen-a002-o4",
+          "text": "拿",
+          "explanation": "“拿”与本句语境不符。同“哪”。"
+        },
+        {
+          "id": "shufen-a002-o1",
+          "text": "哪",
+          "explanation": "同“哪”。"
+        },
+        {
+          "id": "shufen-a002-o2",
+          "text": "纳",
+          "explanation": "“纳”与本句语境不符。同“哪”。"
+        }
+      ],
+      "correctOptionId": "shufen-a002-o1",
+      "explanation": "同“哪”。",
+      "definition": "同“哪”。",
+      "sourceNoteTerm": "那",
+      "sourceNoteDefinition": "同“哪”。",
+      "textbookPage": 130,
+      "sourceNoteLabel": "c",
+      "sourceHash": "5244e595c62ef34c726d1f0a0ca0040e8cc7ea49957d045afeef04cfbc50a3e5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第130页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shufen-q003",
+      "revision": 1,
+      "annotationId": "shufen-a003",
+      "noteId": "shufen-p130-d",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "shufen",
+      "title": "书愤",
+      "sentence": "早岁那知世事艰，中原北望气如山。",
+      "target": {
+        "text": "中原北望",
+        "start": 8,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "shufen-a003-o4",
+          "text": "南望尚未沦陷的京华",
+          "explanation": "“南望尚未沦陷的京华”不符合此处语境。身处南宋而心向北方沦陷地区。"
+        },
+        {
+          "id": "shufen-a003-o1",
+          "text": "北望淮河以北被金人占领之地",
+          "explanation": "身处南宋而心向北方沦陷地区。"
+        },
+        {
+          "id": "shufen-a003-o2",
+          "text": "在中原向北观看长城",
+          "explanation": "“在中原向北观看长城”不符合此处语境。身处南宋而心向北方沦陷地区。"
+        },
+        {
+          "id": "shufen-a003-o3",
+          "text": "北上巡游收复后的故土",
+          "explanation": "“北上巡游收复后的故土”不符合此处语境。身处南宋而心向北方沦陷地区。"
+        }
+      ],
+      "correctOptionId": "shufen-a003-o1",
+      "explanation": "身处南宋而心向北方沦陷地区。",
+      "definition": "指北望淮河以北沦陷在金人手中的地区。",
+      "sourceNoteTerm": "中原北望",
+      "sourceNoteDefinition": "指北望淮河以北沦陷在金人手中的地区。",
+      "textbookPage": 130,
+      "sourceNoteLabel": "d",
+      "sourceHash": "56e2ebe519ab7c5bf54f3636f2c25c701a45ffd98f9455e2a97c056599d4482a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第130页（PDF第135页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "shufen-q004",
+      "revision": 1,
+      "annotationId": "shufen-a004",
+      "noteId": "shufen-p130-e",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "shufen",
+      "title": "书愤",
+      "sentence": "楼船夜雪瓜洲渡，铁马秋风大散关。",
+      "target": {
+        "text": "楼船",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "shufen-a004-o1",
+          "text": "高大战船",
+          "explanation": "有楼的高大战船。"
+        },
+        {
+          "id": "shufen-a004-o2",
+          "text": "水上楼阁",
+          "explanation": "“水上楼阁”与本句语境不符。有楼的高大战船。"
+        },
+        {
+          "id": "shufen-a004-o3",
+          "text": "运粮商船",
+          "explanation": "“运粮商船”与本句语境不符。有楼的高大战船。"
+        },
+        {
+          "id": "shufen-a004-o4",
+          "text": "江边客船",
+          "explanation": "“江边客船”与本句语境不符。有楼的高大战船。"
+        }
+      ],
+      "correctOptionId": "shufen-a004-o1",
+      "explanation": "有楼的高大战船。",
+      "definition": "有楼的高大战船。",
+      "sourceNoteTerm": "楼船夜雪瓜洲渡",
+      "sourceNoteDefinition": "指陆游40岁任镇江通判时的事。当时，右丞相张浚督视江淮兵马，过镇江，颇赏识陆游。张浚积极督练军马，防敌备战，但朝廷偏向议和，张浚处境艰难，最后被罢相。楼船，有楼的高大战船。瓜洲渡，长江渡口，在江苏扬州，与镇江隔江相对。",
+      "textbookPage": 130,
+      "sourceNoteLabel": "e",
+      "sourceHash": "b6459aa12b35c59350538418728ddc6f9b779649bac3a1f53943b96f1c8f6f9d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第130页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shufen-q005",
+      "revision": 1,
+      "annotationId": "shufen-a005",
+      "noteId": "shufen-p130-f",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "shufen",
+      "title": "书愤",
+      "sentence": "楼船夜雪瓜洲渡，铁马秋风大散关。",
+      "target": {
+        "text": "铁马",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "shufen-a005-o2",
+          "text": "铁铸的马像",
+          "explanation": "“铁铸的马像”与本句语境不符。配有铁甲的战马。"
+        },
+        {
+          "id": "shufen-a005-o3",
+          "text": "铁制的马鞍",
+          "explanation": "“铁制的马鞍”与本句语境不符。配有铁甲的战马。"
+        },
+        {
+          "id": "shufen-a005-o4",
+          "text": "军中运粮的车",
+          "explanation": "“军中运粮的车”与本句语境不符。配有铁甲的战马。"
+        },
+        {
+          "id": "shufen-a005-o1",
+          "text": "披甲的战马",
+          "explanation": "配有铁甲的战马。"
+        }
+      ],
+      "correctOptionId": "shufen-a005-o1",
+      "explanation": "配有铁甲的战马。",
+      "definition": "配有铁甲的战马。",
+      "sourceNoteTerm": "铁马秋风大散关",
+      "sourceNoteDefinition": "指陆游48岁时在陕南汉中的经历。当时，诗人入四川宣抚使王炎幕府，活跃在大散关前线，并曾经与金兵交战。铁马，配有铁甲的战马。大散关，即散关，在陕西宝鸡西南大散岭上。",
+      "textbookPage": 130,
+      "sourceNoteLabel": "f",
+      "sourceHash": "2641ab8d0e9eb5e92c6d6d1e1461d1cebcefd9e0a7075da0ed301a7ed31f577b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第130页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shufen-q006",
+      "revision": 1,
+      "annotationId": "shufen-a006",
+      "noteId": "shufen-p130-h",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "shufen",
+      "title": "书愤",
+      "sentence": "出师一表真名世，千载谁堪伯仲间！",
+      "target": {
+        "text": "名世",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "shufen-a006-o3",
+          "text": "最早提出这个观点",
+          "explanation": "“最早提出这个观点”不符合此处语境。诗人说《出师表》声名远播。"
+        },
+        {
+          "id": "shufen-a006-o4",
+          "text": "向后人讲述往事",
+          "explanation": "“向后人讲述往事”不符合此处语境。诗人说《出师表》声名远播。"
+        },
+        {
+          "id": "shufen-a006-o1",
+          "text": "名显于世",
+          "explanation": "诗人说《出师表》声名远播。"
+        },
+        {
+          "id": "shufen-a006-o2",
+          "text": "在世时更改姓名",
+          "explanation": "“在世时更改姓名”不符合此处语境。诗人说《出师表》声名远播。"
+        }
+      ],
+      "correctOptionId": "shufen-a006-o1",
+      "explanation": "诗人说《出师表》声名远播。",
+      "definition": "名显于世。",
+      "sourceNoteTerm": "名世",
+      "sourceNoteDefinition": "名显于世。",
+      "textbookPage": 130,
+      "sourceNoteLabel": "h",
+      "sourceHash": "474480e7a3f16d40296e221b210e7a9e2ddcb108a97370157c9b19d418de56c9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第130页（PDF第135页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "shufen-q007",
+      "revision": 1,
+      "annotationId": "shufen-a007",
+      "noteId": "shufen-p130-i",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "shufen",
+      "title": "书愤",
+      "sentence": "出师一表真名世，千载谁堪伯仲间！",
+      "target": {
+        "text": "伯仲间",
+        "start": 12,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "shufen-a007-o4",
+          "text": "师徒间的差别",
+          "explanation": "“师徒间的差别”不符合此处语境。以“谁堪”追问千载有谁能与诸葛亮相当。"
+        },
+        {
+          "id": "shufen-a007-o1",
+          "text": "不相上下",
+          "explanation": "以“谁堪”追问千载有谁能与诸葛亮相当。"
+        },
+        {
+          "id": "shufen-a007-o2",
+          "text": "亲兄弟一起出场",
+          "explanation": "“亲兄弟一起出场”不符合此处语境。以“谁堪”追问千载有谁能与诸葛亮相当。"
+        },
+        {
+          "id": "shufen-a007-o3",
+          "text": "按年龄分先后",
+          "explanation": "“按年龄分先后”不符合此处语境。以“谁堪”追问千载有谁能与诸葛亮相当。"
+        }
+      ],
+      "correctOptionId": "shufen-a007-o1",
+      "explanation": "以“谁堪”追问千载有谁能与诸葛亮相当。",
+      "definition": "指不相上下。",
+      "sourceNoteTerm": "伯仲间",
+      "sourceNoteDefinition": "指不相上下。",
+      "textbookPage": 130,
+      "sourceNoteLabel": "i",
+      "sourceHash": "0dad3811ea97963b02a2efa0f16dce17c0fbd2efe55e318cfb214dc15a278a66",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第130页（PDF第135页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    }
+  ]
+}

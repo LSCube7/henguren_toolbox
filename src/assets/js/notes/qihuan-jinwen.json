@@ -1,0 +1,5526 @@
+{
+  "schemaVersion": 1,
+  "id": "qihuan-jinwen",
+  "version": 3,
+  "bookId": "required-lower",
+  "book": "必修下",
+  "title": "齐桓晋文之事",
+  "questions": [
+    {
+      "id": "qihuan-jinwen-q001",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a001",
+      "noteId": "qihuan-jinwen-p4-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "孟子对曰：“仲尼之徒无道桓文之事者，是以后世无传焉，臣未之闻也。无以，则王乎？”",
+      "target": {
+        "text": "无以",
+        "start": 32,
+        "end": 34
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a001-o2",
+          "text": "没有办法使用",
+          "explanation": "“没有办法使用”与本句语境不符。不得已。"
+        },
+        {
+          "id": "qihuan-jinwen-a001-o3",
+          "text": "无所谓",
+          "explanation": "“无所谓”与本句语境不符。不得已。"
+        },
+        {
+          "id": "qihuan-jinwen-a001-o4",
+          "text": "无法停止",
+          "explanation": "“无法停止”与本句语境不符。不得已。"
+        },
+        {
+          "id": "qihuan-jinwen-a001-o1",
+          "text": "不得已",
+          "explanation": "不得已。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a001-o1",
+      "explanation": "不得已。",
+      "definition": "不得已。",
+      "sourceNoteTerm": "无以，则王乎",
+      "sourceNoteDefinition": "如果一定要说一说，那么还是说说行王道的事吧。无以，不得已。王，行王道以统一天下。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "c",
+      "sourceHash": "98c6e9c5c2cec46c0b48afa6bacef82cb33ebc0cc786a4eb70fe4085c88749d9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q002",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a002",
+      "noteId": "qihuan-jinwen-p4-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "孟子对曰：“仲尼之徒无道桓文之事者，是以后世无传焉，臣未之闻也。无以，则王乎？”",
+      "target": {
+        "text": "王",
+        "start": 36,
+        "end": 37
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a002-o3",
+          "text": "辅佐君王",
+          "explanation": "“辅佐君王”与本句语境不符。行王道以统一天下。"
+        },
+        {
+          "id": "qihuan-jinwen-a002-o4",
+          "text": "被封为王",
+          "explanation": "“被封为王”与本句语境不符。行王道以统一天下。"
+        },
+        {
+          "id": "qihuan-jinwen-a002-o1",
+          "text": "行王道以统一天下",
+          "explanation": "行王道以统一天下。"
+        },
+        {
+          "id": "qihuan-jinwen-a002-o2",
+          "text": "称霸诸侯",
+          "explanation": "“称霸诸侯”与本句语境不符。行王道以统一天下。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a002-o1",
+      "explanation": "行王道以统一天下。",
+      "definition": "行王道以统一天下。",
+      "sourceNoteTerm": "无以，则王乎",
+      "sourceNoteDefinition": "如果一定要说一说，那么还是说说行王道的事吧。无以，不得已。王，行王道以统一天下。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "c",
+      "sourceHash": "9b57bdb2099b4fa5b63329339fb082a3f7541a1b1ef67f7fe7dd2a6c919e27b3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q003",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a003",
+      "noteId": "qihuan-jinwen-p4-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "“保民而王，莫之能御也。”",
+      "target": {
+        "text": "保民",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a003-o4",
+          "text": "防止百姓迁居",
+          "explanation": "“防止百姓迁居”不符合此处语境。孟子以安养百姓说明行王道的基础。"
+        },
+        {
+          "id": "qihuan-jinwen-a003-o1",
+          "text": "安民，养民",
+          "explanation": "孟子以安养百姓说明行王道的基础。"
+        },
+        {
+          "id": "qihuan-jinwen-a003-o2",
+          "text": "选调百姓充军",
+          "explanation": "“选调百姓充军”不符合此处语境。孟子以安养百姓说明行王道的基础。"
+        },
+        {
+          "id": "qihuan-jinwen-a003-o3",
+          "text": "把百姓迁往边境",
+          "explanation": "“把百姓迁往边境”不符合此处语境。孟子以安养百姓说明行王道的基础。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a003-o1",
+      "explanation": "孟子以安养百姓说明行王道的基础。",
+      "definition": "安民，养民。",
+      "sourceNoteTerm": "保民",
+      "sourceNoteDefinition": "安民，养民。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "d",
+      "sourceHash": "4de5e36f323df4c95f2f52c20ac0b282fa4044e19f0bea55333f74da616aa73a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第4页（PDF第11页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q004",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a004",
+      "noteId": "qihuan-jinwen-p4-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "“臣闻之胡龁曰：王坐于堂上",
+      "target": {
+        "text": "胡龁",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a004-o1",
+          "text": "齐宣王的近臣",
+          "explanation": "齐宣王的近臣。"
+        },
+        {
+          "id": "qihuan-jinwen-a004-o2",
+          "text": "晋文公的近臣",
+          "explanation": "“晋文公的近臣”与本句语境不符。齐宣王的近臣。"
+        },
+        {
+          "id": "qihuan-jinwen-a004-o3",
+          "text": "齐桓公的谋士",
+          "explanation": "“齐桓公的谋士”与本句语境不符。齐宣王的近臣。"
+        },
+        {
+          "id": "qihuan-jinwen-a004-o4",
+          "text": "孟子的弟子",
+          "explanation": "“孟子的弟子”与本句语境不符。齐宣王的近臣。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a004-o1",
+      "explanation": "齐宣王的近臣。",
+      "definition": "齐宣王的近臣。",
+      "sourceNoteTerm": "胡龁",
+      "sourceNoteDefinition": "齐宣王的近臣。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "e",
+      "sourceHash": "446bb218c9d313734c664a191ee7912a6d2b172efb3ed020145cb89abea7f979",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q005",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a005",
+      "noteId": "qihuan-jinwen-p4-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "有牵牛而过堂下者，王见之，曰：‘牛何之？’",
+      "target": {
+        "text": "何之",
+        "start": 17,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a005-o2",
+          "text": "这是谁的",
+          "explanation": "“这是谁的”与本句语境不符。到哪里去？之，往。"
+        },
+        {
+          "id": "qihuan-jinwen-a005-o3",
+          "text": "为什么这样",
+          "explanation": "“为什么这样”与本句语境不符。到哪里去？之，往。"
+        },
+        {
+          "id": "qihuan-jinwen-a005-o4",
+          "text": "做什么事",
+          "explanation": "“做什么事”与本句语境不符。到哪里去？之，往。"
+        },
+        {
+          "id": "qihuan-jinwen-a005-o1",
+          "text": "到哪里去",
+          "explanation": "到哪里去？之，往。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a005-o1",
+      "explanation": "到哪里去？之，往。",
+      "definition": "到哪里去？之，往。",
+      "sourceNoteTerm": "何之",
+      "sourceNoteDefinition": "到哪里去？之，往。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "f",
+      "sourceHash": "802c78029843349c9616fe1dd8f1edec25a0d5e4680c8cec8276d01ef29fa76a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q006",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a006",
+      "noteId": "qihuan-jinwen-p4-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "对曰：‘将以衅钟。’",
+      "target": {
+        "text": "衅钟",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a006-o3",
+          "text": "熔毁旧钟铸新钟",
+          "explanation": "“熔毁旧钟铸新钟”与本句语境不符。古代新钟铸成，宰杀牲口，取血涂钟行祭，叫作“衅钟”。"
+        },
+        {
+          "id": "qihuan-jinwen-a006-o4",
+          "text": "用钟声驱赶牲畜",
+          "explanation": "“用钟声驱赶牲畜”与本句语境不符。古代新钟铸成，宰杀牲口，取血涂钟行祭，叫作“衅钟”。"
+        },
+        {
+          "id": "qihuan-jinwen-a006-o1",
+          "text": "取牲血涂新钟行祭",
+          "explanation": "古代新钟铸成，宰杀牲口，取血涂钟行祭，叫作“衅钟”。"
+        },
+        {
+          "id": "qihuan-jinwen-a006-o2",
+          "text": "击钟召集臣民",
+          "explanation": "“击钟召集臣民”与本句语境不符。古代新钟铸成，宰杀牲口，取血涂钟行祭，叫作“衅钟”。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a006-o1",
+      "explanation": "古代新钟铸成，宰杀牲口，取血涂钟行祭，叫作“衅钟”。",
+      "definition": "古代新钟铸成，宰杀牲口，取血涂钟行祭，叫作“衅钟”。",
+      "sourceNoteTerm": "衅钟",
+      "sourceNoteDefinition": "古代新钟铸成，宰杀牲口，取血涂钟行祭，叫作“衅钟”。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "g",
+      "sourceHash": "a9f91602bd463dec0ee89d2a870607f99dc20cca8285ba7981a512b98141fef5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q007",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a007",
+      "noteId": "qihuan-jinwen-p4-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "王曰：“舍之！吾不忍其觳觫，若无罪而就死地。”",
+      "target": {
+        "text": "舍",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a007-o4",
+          "text": "放弃仁政",
+          "explanation": "“放弃仁政”与本句语境不符。释放。"
+        },
+        {
+          "id": "qihuan-jinwen-a007-o1",
+          "text": "释放",
+          "explanation": "释放。"
+        },
+        {
+          "id": "qihuan-jinwen-a007-o2",
+          "text": "施舍",
+          "explanation": "“施舍”与本句语境不符。释放。"
+        },
+        {
+          "id": "qihuan-jinwen-a007-o3",
+          "text": "居住",
+          "explanation": "“居住”与本句语境不符。释放。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a007-o1",
+      "explanation": "释放。",
+      "definition": "释放。",
+      "sourceNoteTerm": "舍",
+      "sourceNoteDefinition": "释放。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "h",
+      "sourceHash": "ce2e0f9c773fa4c51f0571324fe0feddfd1d106a7c5eb24263b96588a3bc7fa5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q008",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a008",
+      "noteId": "qihuan-jinwen-p4-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "吾不忍其觳觫，若无罪而就死地。’",
+      "target": {
+        "text": "觳觫",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a008-o1",
+          "text": "恐惧战栗的样子",
+          "explanation": "齐王见牛仿佛无罪就死，写牛因畏惧而发抖。"
+        },
+        {
+          "id": "qihuan-jinwen-a008-o2",
+          "text": "愤怒咆哮的样子",
+          "explanation": "“愤怒咆哮的样子”不符合此处语境。齐王见牛仿佛无罪就死，写牛因畏惧而发抖。"
+        },
+        {
+          "id": "qihuan-jinwen-a008-o3",
+          "text": "欢欣雀跃的样子",
+          "explanation": "“欢欣雀跃的样子”不符合此处语境。齐王见牛仿佛无罪就死，写牛因畏惧而发抖。"
+        },
+        {
+          "id": "qihuan-jinwen-a008-o4",
+          "text": "疲惫困倦的样子",
+          "explanation": "“疲惫困倦的样子”不符合此处语境。齐王见牛仿佛无罪就死，写牛因畏惧而发抖。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a008-o1",
+      "explanation": "齐王见牛仿佛无罪就死，写牛因畏惧而发抖。",
+      "definition": "形容恐惧战栗的样子。",
+      "sourceNoteTerm": "觳觫",
+      "sourceNoteDefinition": "形容恐惧战栗的样子。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "i",
+      "sourceHash": "c94a86b457c5a6f87618f3445795514c4fa45945e6e12d3177f3fbbb9047eec2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第4页（PDF第11页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q009",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a009",
+      "noteId": "qihuan-jinwen-p4-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "吾不忍其觳觫，若无罪而就死地。’",
+      "target": {
+        "text": "就",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a009-o2",
+          "text": "接受",
+          "explanation": "“接受”与本句语境不符。走向。"
+        },
+        {
+          "id": "qihuan-jinwen-a009-o3",
+          "text": "完成",
+          "explanation": "“完成”与本句语境不符。走向。"
+        },
+        {
+          "id": "qihuan-jinwen-a009-o4",
+          "text": "随即",
+          "explanation": "“随即”与本句语境不符。走向。"
+        },
+        {
+          "id": "qihuan-jinwen-a009-o1",
+          "text": "走向",
+          "explanation": "走向。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a009-o1",
+      "explanation": "走向。",
+      "definition": "走向。",
+      "sourceNoteTerm": "就",
+      "sourceNoteDefinition": "走向。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "j",
+      "sourceHash": "f81799be7a437480a63548a9586be6b77bb0ce81f2efdbce3644560083cc90fc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q010",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a010",
+      "noteId": "qihuan-jinwen-p4-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "曰：“何可废也？以羊易之。”",
+      "target": {
+        "text": "以羊易之",
+        "start": 8,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a010-o3",
+          "text": "把牛羊一起放走",
+          "explanation": "“把牛羊一起放走”与本句语境不符。用羊来替换它（指牛）。古人以牛为牲之最大者，羊的地位低于牛。"
+        },
+        {
+          "id": "qihuan-jinwen-a010-o4",
+          "text": "改变祭祀的日期",
+          "explanation": "“改变祭祀的日期”与本句语境不符。用羊来替换它（指牛）。古人以牛为牲之最大者，羊的地位低于牛。"
+        },
+        {
+          "id": "qihuan-jinwen-a010-o1",
+          "text": "用羊换下牛",
+          "explanation": "用羊来替换它（指牛）。古人以牛为牲之最大者，羊的地位低于牛。"
+        },
+        {
+          "id": "qihuan-jinwen-a010-o2",
+          "text": "用牛换下羊",
+          "explanation": "“用牛换下羊”与本句语境不符。用羊来替换它（指牛）。古人以牛为牲之最大者，羊的地位低于牛。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a010-o1",
+      "explanation": "用羊来替换它（指牛）。古人以牛为牲之最大者，羊的地位低于牛。",
+      "definition": "用羊来替换它（指牛）。古人以牛为牲之最大者，羊的地位低于牛。",
+      "sourceNoteTerm": "以羊易之",
+      "sourceNoteDefinition": "用羊来替换它（指牛）。古人以牛为牲之最大者，羊的地位低于牛。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "k",
+      "sourceHash": "1ef25a7bd1feda32c54ca82e8e0cd549975080447eef409d6550d39faed0f4fb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q011",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a011",
+      "noteId": "qihuan-jinwen-p4-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "不识有诸？”曰：“有之。”",
+      "target": {
+        "text": "诸",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a011-o4",
+          "text": "表示陈述完毕的语气词",
+          "explanation": "“表示陈述完毕的语气词”不符合此处语境。“不识有诸”询问是否有这件事。"
+        },
+        {
+          "id": "qihuan-jinwen-a011-o1",
+          "text": "“之乎”的合音",
+          "explanation": "“不识有诸”询问是否有这件事。"
+        },
+        {
+          "id": "qihuan-jinwen-a011-o2",
+          "text": "“之于”的合音",
+          "explanation": "““之于”的合音”不符合此处语境。“不识有诸”询问是否有这件事。"
+        },
+        {
+          "id": "qihuan-jinwen-a011-o3",
+          "text": "许多人的意思",
+          "explanation": "“许多人的意思”不符合此处语境。“不识有诸”询问是否有这件事。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a011-o1",
+      "explanation": "“不识有诸”询问是否有这件事。",
+      "definition": "“之乎”的合音。",
+      "sourceNoteTerm": "诸",
+      "sourceNoteDefinition": "“之乎”的合音。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "l",
+      "sourceHash": "2042b33cc8429c68b9b4d93a499b37eee83560fec9e71df6b73caaa532c7409e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第4页（PDF第11页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q012",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a012",
+      "noteId": "qihuan-jinwen-p4-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "百姓皆以王为爱也，臣固知王之不忍也。”",
+      "target": {
+        "text": "爱",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a012-o1",
+          "text": "吝惜，舍不得",
+          "explanation": "吝惜，舍不得。"
+        },
+        {
+          "id": "qihuan-jinwen-a012-o2",
+          "text": "疼爱",
+          "explanation": "“疼爱”与本句语境不符。吝惜，舍不得。"
+        },
+        {
+          "id": "qihuan-jinwen-a012-o3",
+          "text": "喜好",
+          "explanation": "“喜好”与本句语境不符。吝惜，舍不得。"
+        },
+        {
+          "id": "qihuan-jinwen-a012-o4",
+          "text": "珍重",
+          "explanation": "“珍重”与本句语境不符。吝惜，舍不得。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a012-o1",
+      "explanation": "吝惜，舍不得。",
+      "definition": "吝惜，舍不得。",
+      "sourceNoteTerm": "爱",
+      "sourceNoteDefinition": "吝惜，舍不得。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "m",
+      "sourceHash": "24ffc13795e69159ec0286d37153eeb62ad285363e707732941fd229d5b1e967",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q013",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a013",
+      "noteId": "qihuan-jinwen-p4-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "王曰：“然，诚有百姓者。",
+      "target": {
+        "text": "诚有百姓者",
+        "start": 6,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a013-o2",
+          "text": "百姓确实很诚实",
+          "explanation": "“百姓确实很诚实”与本句语境不符。的确有（对我有这种误解的）百姓。"
+        },
+        {
+          "id": "qihuan-jinwen-a013-o3",
+          "text": "应该真诚对待百姓",
+          "explanation": "“应该真诚对待百姓”与本句语境不符。的确有（对我有这种误解的）百姓。"
+        },
+        {
+          "id": "qihuan-jinwen-a013-o4",
+          "text": "的确拥有天下的百姓",
+          "explanation": "“的确拥有天下的百姓”与本句语境不符。的确有（对我有这种误解的）百姓。"
+        },
+        {
+          "id": "qihuan-jinwen-a013-o1",
+          "text": "的确有这样误解我的百姓",
+          "explanation": "的确有（对我有这种误解的）百姓。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a013-o1",
+      "explanation": "的确有（对我有这种误解的）百姓。",
+      "definition": "的确有（对我有这种误解的）百姓。",
+      "sourceNoteTerm": "诚有百姓者",
+      "sourceNoteDefinition": "的确有（对我有这种误解的）百姓。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "n",
+      "sourceHash": "990efc24bb0b366f90ec380d7e254e3067f8b41b28ebfea4c1c8ad8ed73f4c08",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q014",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a014",
+      "noteId": "qihuan-jinwen-p4-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "齐国虽褊小，吾何爱一牛？",
+      "target": {
+        "text": "褊小",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a014-o3",
+          "text": "谦虚",
+          "explanation": "“谦虚”与本句语境不符。狭小。"
+        },
+        {
+          "id": "qihuan-jinwen-a014-o4",
+          "text": "贫寒",
+          "explanation": "“贫寒”与本句语境不符。狭小。"
+        },
+        {
+          "id": "qihuan-jinwen-a014-o1",
+          "text": "狭小",
+          "explanation": "狭小。"
+        },
+        {
+          "id": "qihuan-jinwen-a014-o2",
+          "text": "偏远",
+          "explanation": "“偏远”与本句语境不符。狭小。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a014-o1",
+      "explanation": "狭小。",
+      "definition": "狭小。",
+      "sourceNoteTerm": "褊小",
+      "sourceNoteDefinition": "狭小。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "o",
+      "sourceHash": "53edc65fbefb218c4fb7d5fc21b484204ec148db101c53861d3ef30962bd141e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q015",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a015",
+      "noteId": "qihuan-jinwen-p4-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "“王无异于百姓之以王为爱也。",
+      "target": {
+        "text": "异",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a015-o4",
+          "text": "反对",
+          "explanation": "“反对”与本句语境不符。对……感到奇怪。"
+        },
+        {
+          "id": "qihuan-jinwen-a015-o1",
+          "text": "觉得奇怪",
+          "explanation": "对……感到奇怪。"
+        },
+        {
+          "id": "qihuan-jinwen-a015-o2",
+          "text": "区别",
+          "explanation": "“区别”与本句语境不符。对……感到奇怪。"
+        },
+        {
+          "id": "qihuan-jinwen-a015-o3",
+          "text": "改变",
+          "explanation": "“改变”与本句语境不符。对……感到奇怪。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a015-o1",
+      "explanation": "对……感到奇怪。",
+      "definition": "对……感到奇怪。",
+      "sourceNoteTerm": "异",
+      "sourceNoteDefinition": "对……感到奇怪。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "p",
+      "sourceHash": "48e4d47358699feecfefc04bc885dbd3d0210146ef875d7242a52d33fb8af02e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q016",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a016",
+      "noteId": "qihuan-jinwen-p4-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "以小易大，彼恶知之？",
+      "target": {
+        "text": "彼恶知之",
+        "start": 5,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a016-o1",
+          "text": "他们怎么知道呢",
+          "explanation": "他们怎么知道呢？恶，疑问代词，怎么、哪里。"
+        },
+        {
+          "id": "qihuan-jinwen-a016-o2",
+          "text": "他们讨厌知道这件事",
+          "explanation": "“他们讨厌知道这件事”与本句语境不符。他们怎么知道呢？恶，疑问代词，怎么、哪里。"
+        },
+        {
+          "id": "qihuan-jinwen-a016-o3",
+          "text": "他们知道什么是恶吗",
+          "explanation": "“他们知道什么是恶吗”与本句语境不符。他们怎么知道呢？恶，疑问代词，怎么、哪里。"
+        },
+        {
+          "id": "qihuan-jinwen-a016-o4",
+          "text": "他们怎么会讨厌我",
+          "explanation": "“他们怎么会讨厌我”与本句语境不符。他们怎么知道呢？恶，疑问代词，怎么、哪里。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a016-o1",
+      "explanation": "他们怎么知道呢？恶，疑问代词，怎么、哪里。",
+      "definition": "他们怎么知道呢？恶，疑问代词，怎么、哪里。",
+      "sourceNoteTerm": "彼恶知之",
+      "sourceNoteDefinition": "他们怎么知道呢？恶，疑问代词，怎么、哪里。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "q",
+      "sourceHash": "bc328dd01781a83f251241c65aa4800db70abc46072306471701cd0d951f7186",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q017",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a017",
+      "noteId": "qihuan-jinwen-p4-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "王若隐其无罪而就死地",
+      "target": {
+        "text": "隐",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a017-o2",
+          "text": "隐藏",
+          "explanation": "“隐藏”与本句语境不符。痛惜，哀怜。"
+        },
+        {
+          "id": "qihuan-jinwen-a017-o3",
+          "text": "隐瞒",
+          "explanation": "“隐瞒”与本句语境不符。痛惜，哀怜。"
+        },
+        {
+          "id": "qihuan-jinwen-a017-o4",
+          "text": "隐约",
+          "explanation": "“隐约”与本句语境不符。痛惜，哀怜。"
+        },
+        {
+          "id": "qihuan-jinwen-a017-o1",
+          "text": "痛惜，哀怜",
+          "explanation": "痛惜，哀怜。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a017-o1",
+      "explanation": "痛惜，哀怜。",
+      "definition": "痛惜，哀怜。",
+      "sourceNoteTerm": "隐",
+      "sourceNoteDefinition": "痛惜，哀怜。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "r",
+      "sourceHash": "4bb7eb41e8c8e121a03b460db111672741d8ef60ef3d778c6b5f05d0d557ddad",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q018",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a018",
+      "noteId": "qihuan-jinwen-p4-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "王若隐其无罪而就死地，则牛羊何择焉？”",
+      "target": {
+        "text": "牛羊何择焉",
+        "start": 12,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a018-o3",
+          "text": "牛和羊该去哪里",
+          "explanation": "“牛和羊该去哪里”与本句语境不符。牛和羊有什么区别呢？择，区别。"
+        },
+        {
+          "id": "qihuan-jinwen-a018-o4",
+          "text": "为什么一定要选牛",
+          "explanation": "“为什么一定要选牛”与本句语境不符。牛和羊有什么区别呢？择，区别。"
+        },
+        {
+          "id": "qihuan-jinwen-a018-o1",
+          "text": "牛和羊有什么区别",
+          "explanation": "牛和羊有什么区别呢？择，区别。"
+        },
+        {
+          "id": "qihuan-jinwen-a018-o2",
+          "text": "牛羊应该选择哪一只",
+          "explanation": "“牛羊应该选择哪一只”与本句语境不符。牛和羊有什么区别呢？择，区别。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a018-o1",
+      "explanation": "牛和羊有什么区别呢？择，区别。",
+      "definition": "牛和羊有什么区别呢？择，区别。",
+      "sourceNoteTerm": "牛羊何择焉",
+      "sourceNoteDefinition": "牛和羊有什么区别呢？择，区别。",
+      "textbookPage": 4,
+      "sourceNoteLabel": "s",
+      "sourceHash": "eb269c068a002b40a220de2dfc74e20a85903a3c1434459784c2f11b02e46c20",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第4页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q019",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a019",
+      "noteId": "qihuan-jinwen-p5-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "我非爱其财而易之以羊也，宜乎百姓之谓我爱也。”",
+      "target": {
+        "text": "宜乎百姓之谓我爱也",
+        "start": 12,
+        "end": 21
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a019-o4",
+          "text": "我应该称赞百姓的节俭",
+          "explanation": "“我应该称赞百姓的节俭”与本句语境不符。百姓认为我吝啬是理所当然的啊。"
+        },
+        {
+          "id": "qihuan-jinwen-a019-o1",
+          "text": "百姓说我吝啬是理所当然的",
+          "explanation": "百姓认为我吝啬是理所当然的啊。"
+        },
+        {
+          "id": "qihuan-jinwen-a019-o2",
+          "text": "我认为百姓应该珍惜财物",
+          "explanation": "“我认为百姓应该珍惜财物”与本句语境不符。百姓认为我吝啬是理所当然的啊。"
+        },
+        {
+          "id": "qihuan-jinwen-a019-o3",
+          "text": "百姓爱戴我是理所当然的",
+          "explanation": "“百姓爱戴我是理所当然的”与本句语境不符。百姓认为我吝啬是理所当然的啊。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a019-o1",
+      "explanation": "百姓认为我吝啬是理所当然的啊。",
+      "definition": "百姓认为我吝啬是理所当然的啊。",
+      "sourceNoteTerm": "宜乎百姓之谓我爱也",
+      "sourceNoteDefinition": "百姓认为我吝啬是理所当然的啊。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "a",
+      "sourceHash": "26da64bcd4eea0fb179d7f024b0c7110117b2d4738d8a1ab96b0ebf3b8b23252",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q020",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a020",
+      "noteId": "qihuan-jinwen-p5-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "是乃仁术也，见牛未见羊也。",
+      "target": {
+        "text": "是",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a020-o1",
+          "text": "以羊换牛这件事",
+          "explanation": "这，指以羊易牛。"
+        },
+        {
+          "id": "qihuan-jinwen-a020-o2",
+          "text": "百姓议论这件事",
+          "explanation": "“百姓议论这件事”与本句语境不符。这，指以羊易牛。"
+        },
+        {
+          "id": "qihuan-jinwen-a020-o3",
+          "text": "举行祭礼的时刻",
+          "explanation": "“举行祭礼的时刻”与本句语境不符。这，指以羊易牛。"
+        },
+        {
+          "id": "qihuan-jinwen-a020-o4",
+          "text": "齐王所说的道理",
+          "explanation": "“齐王所说的道理”与本句语境不符。这，指以羊易牛。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a020-o1",
+      "explanation": "这，指以羊易牛。",
+      "definition": "这，指以羊易牛。",
+      "sourceNoteTerm": "是",
+      "sourceNoteDefinition": "这，指以羊易牛。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "b",
+      "sourceHash": "71445995fc6a95a2c0a95a3faef6de3ddbd057af9936e2719bea17856a7b5019",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q021",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a021",
+      "noteId": "qihuan-jinwen-p5-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "是乃仁术也，见牛未见羊也。",
+      "target": {
+        "text": "仁术",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a021-o2",
+          "text": "培养医术的方法",
+          "explanation": "“培养医术的方法”与本句语境不符。仁道，行仁政的方式。"
+        },
+        {
+          "id": "qihuan-jinwen-a021-o3",
+          "text": "争夺霸权的策略",
+          "explanation": "“争夺霸权的策略”与本句语境不符。仁道，行仁政的方式。"
+        },
+        {
+          "id": "qihuan-jinwen-a021-o4",
+          "text": "祭祀牲畜的礼节",
+          "explanation": "“祭祀牲畜的礼节”与本句语境不符。仁道，行仁政的方式。"
+        },
+        {
+          "id": "qihuan-jinwen-a021-o1",
+          "text": "施行仁政的方法",
+          "explanation": "仁道，行仁政的方式。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a021-o1",
+      "explanation": "仁道，行仁政的方式。",
+      "definition": "仁道，行仁政的方式。",
+      "sourceNoteTerm": "仁术",
+      "sourceNoteDefinition": "仁道，行仁政的方式。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "c",
+      "sourceHash": "c86882542d11d25723be5ccf8269d658874c5a130500619be551d6ef45318422",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q022",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a022",
+      "noteId": "qihuan-jinwen-p5-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "是以君子远庖厨也。”",
+      "target": {
+        "text": "庖厨",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a022-o3",
+          "text": "牲畜",
+          "explanation": "“牲畜”与本句语境不符。厨房。"
+        },
+        {
+          "id": "qihuan-jinwen-a022-o4",
+          "text": "餐具",
+          "explanation": "“餐具”与本句语境不符。厨房。"
+        },
+        {
+          "id": "qihuan-jinwen-a022-o1",
+          "text": "厨房",
+          "explanation": "厨房。"
+        },
+        {
+          "id": "qihuan-jinwen-a022-o2",
+          "text": "厨师",
+          "explanation": "“厨师”与本句语境不符。厨房。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a022-o1",
+      "explanation": "厨房。",
+      "definition": "厨房。",
+      "sourceNoteTerm": "远庖厨",
+      "sourceNoteDefinition": "远离厨房。庖厨，厨房。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "d",
+      "sourceHash": "09d8898f401d61a6ef0539869bd44c4ba149aa233fceb064eb4860aeb8761388",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q023",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a023",
+      "noteId": "qihuan-jinwen-p5-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "王说，曰：“《诗》云：‘他人有心",
+      "target": {
+        "text": "说",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a023-o4",
+          "text": "言论",
+          "explanation": "“言论”与本句语境不符。同“悦”，高兴。"
+        },
+        {
+          "id": "qihuan-jinwen-a023-o1",
+          "text": "悦，高兴",
+          "explanation": "同“悦”，高兴。"
+        },
+        {
+          "id": "qihuan-jinwen-a023-o2",
+          "text": "劝说",
+          "explanation": "“劝说”与本句语境不符。同“悦”，高兴。"
+        },
+        {
+          "id": "qihuan-jinwen-a023-o3",
+          "text": "讲解",
+          "explanation": "“讲解”与本句语境不符。同“悦”，高兴。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a023-o1",
+      "explanation": "同“悦”，高兴。",
+      "definition": "同“悦”，高兴。",
+      "sourceNoteTerm": "说",
+      "sourceNoteDefinition": "同“悦”，高兴。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "e",
+      "sourceHash": "98d413f3720c919fe966480b6f64803231fa5a9be55e3d8d9adba10c1cc302a1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q024",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a024",
+      "noteId": "qihuan-jinwen-p5-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "王说，曰：“《诗》云：‘他人有心，予忖度之。’",
+      "target": {
+        "text": "他人有心，予忖度之",
+        "start": 12,
+        "end": 21
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "qihuan-jinwen-a024-o1",
+          "text": "能揣测别人的心思",
+          "explanation": "语出《诗经·小雅·巧言》。意思是别人有什么心思，我能够揣测到。"
+        },
+        {
+          "id": "qihuan-jinwen-a024-o2",
+          "text": "让别人猜测我的想法",
+          "explanation": "“让别人猜测我的想法”与本句语境不符。语出《诗经·小雅·巧言》。意思是别人有什么心思，我能够揣测到。"
+        },
+        {
+          "id": "qihuan-jinwen-a024-o3",
+          "text": "别人有意替我谋划",
+          "explanation": "“别人有意替我谋划”与本句语境不符。语出《诗经·小雅·巧言》。意思是别人有什么心思，我能够揣测到。"
+        },
+        {
+          "id": "qihuan-jinwen-a024-o4",
+          "text": "我把自己的想法告诉别人",
+          "explanation": "“我把自己的想法告诉别人”与本句语境不符。语出《诗经·小雅·巧言》。意思是别人有什么心思，我能够揣测到。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a024-o1",
+      "explanation": "语出《诗经·小雅·巧言》。意思是别人有什么心思，我能够揣测到。",
+      "definition": "语出《诗经·小雅·巧言》。意思是别人有什么心思，我能够揣测到。",
+      "sourceNoteTerm": "他人有心，予忖度之",
+      "sourceNoteDefinition": "语出《诗经·小雅·巧言》。意思是别人有什么心思，我能够揣测到。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "f",
+      "sourceHash": "1e975a384d44ded53a146e2c31510305b30f70e9f5d7759084fdc4b260a41207",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q025",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a025",
+      "noteId": "qihuan-jinwen-p5-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "《诗》云：‘他人有心，予忖度之。’夫子之谓也。",
+      "target": {
+        "text": "夫子",
+        "start": 17,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a025-o2",
+          "text": "孔子",
+          "explanation": "“孔子”与本句语境不符。古代对男子的尊称，这里指孟子。"
+        },
+        {
+          "id": "qihuan-jinwen-a025-o3",
+          "text": "齐宣王",
+          "explanation": "“齐宣王”与本句语境不符。古代对男子的尊称，这里指孟子。"
+        },
+        {
+          "id": "qihuan-jinwen-a025-o4",
+          "text": "胡龁",
+          "explanation": "“胡龁”与本句语境不符。古代对男子的尊称，这里指孟子。"
+        },
+        {
+          "id": "qihuan-jinwen-a025-o1",
+          "text": "孟子",
+          "explanation": "古代对男子的尊称，这里指孟子。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a025-o1",
+      "explanation": "古代对男子的尊称，这里指孟子。",
+      "definition": "古代对男子的尊称，这里指孟子。",
+      "sourceNoteTerm": "夫子之谓也",
+      "sourceNoteDefinition": "（这话）说的就是您（这样的人）啊。夫子，古代对男子的尊称，这里指孟子。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "g",
+      "sourceHash": "38ed61ca43371987a688a1b04d6705c2a9908010366915aa3904ec760604f020",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q026",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a026",
+      "noteId": "qihuan-jinwen-p5-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "夫我乃行之，反而求之，不得吾心。",
+      "target": {
+        "text": "夫我乃行之，反而求之，不得吾心",
+        "start": 0,
+        "end": 15
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "qihuan-jinwen-a026-o3",
+          "text": "反复寻求别人的帮助却未如愿",
+          "explanation": "“反复寻求别人的帮助却未如愿”与本句语境不符。意思是我这样做了，回头再去想它，想不出是为什么。"
+        },
+        {
+          "id": "qihuan-jinwen-a026-o4",
+          "text": "后悔做了这件事，心里不得安宁",
+          "explanation": "“后悔做了这件事，心里不得安宁”与本句语境不符。意思是我这样做了，回头再去想它，想不出是为什么。"
+        },
+        {
+          "id": "qihuan-jinwen-a026-o1",
+          "text": "做了这件事，回头却想不清自己的动机",
+          "explanation": "意思是我这样做了，回头再去想它，想不出是为什么。"
+        },
+        {
+          "id": "qihuan-jinwen-a026-o2",
+          "text": "想清缘由之后才去做这件事",
+          "explanation": "“想清缘由之后才去做这件事”与本句语境不符。意思是我这样做了，回头再去想它，想不出是为什么。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a026-o1",
+      "explanation": "意思是我这样做了，回头再去想它，想不出是为什么。",
+      "definition": "意思是我这样做了，回头再去想它，想不出是为什么。",
+      "sourceNoteTerm": "夫我乃行之，反而求之，不得吾心",
+      "sourceNoteDefinition": "意思是我这样做了，回头再去想它，想不出是为什么。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "h",
+      "sourceHash": "f1910024e78f809f515c332701078ac54df6451f5f22ea44edfe9e6835a633e5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q027",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a027",
+      "noteId": "qihuan-jinwen-p5-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "夫子言之，于我心有戚戚焉。",
+      "target": {
+        "text": "戚戚",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a027-o4",
+          "text": "心里十分忧愁",
+          "explanation": "“心里十分忧愁”与本句语境不符。内心有所触动的样子。"
+        },
+        {
+          "id": "qihuan-jinwen-a027-o1",
+          "text": "内心有所触动",
+          "explanation": "内心有所触动的样子。"
+        },
+        {
+          "id": "qihuan-jinwen-a027-o2",
+          "text": "亲戚相处和睦",
+          "explanation": "“亲戚相处和睦”与本句语境不符。内心有所触动的样子。"
+        },
+        {
+          "id": "qihuan-jinwen-a027-o3",
+          "text": "小心谨慎",
+          "explanation": "“小心谨慎”与本句语境不符。内心有所触动的样子。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a027-o1",
+      "explanation": "内心有所触动的样子。",
+      "definition": "内心有所触动的样子。",
+      "sourceNoteTerm": "戚戚",
+      "sourceNoteDefinition": "内心有所触动的样子。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "i",
+      "sourceHash": "4a89be4d4335409f90d49edbe5e690ddfcb551090d3caac78e900bdb11f6de39",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q028",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a028",
+      "noteId": "qihuan-jinwen-p5-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "“有复于王者曰：‘吾力足以举百钧",
+      "target": {
+        "text": "复",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a028-o1",
+          "text": "禀报",
+          "explanation": "禀报。"
+        },
+        {
+          "id": "qihuan-jinwen-a028-o2",
+          "text": "重复",
+          "explanation": "“重复”与本句语境不符。禀报。"
+        },
+        {
+          "id": "qihuan-jinwen-a028-o3",
+          "text": "返回",
+          "explanation": "“返回”与本句语境不符。禀报。"
+        },
+        {
+          "id": "qihuan-jinwen-a028-o4",
+          "text": "恢复",
+          "explanation": "“恢复”与本句语境不符。禀报。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a028-o1",
+      "explanation": "禀报。",
+      "definition": "禀报。",
+      "sourceNoteTerm": "复",
+      "sourceNoteDefinition": "禀报。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "j",
+      "sourceHash": "2b1ca6a544ecb61fe73f79601357ef597521c83bc2ab23586bf1d09f5aadb6af",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q029",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a029",
+      "noteId": "qihuan-jinwen-p5-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "‘吾力足以举百钧，而不足以举一羽；明足以察秋毫之末，而不见舆薪。’",
+      "target": {
+        "text": "明",
+        "start": 17,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a029-o2",
+          "text": "明亮",
+          "explanation": "“明亮”与本句语境不符。视力。"
+        },
+        {
+          "id": "qihuan-jinwen-a029-o3",
+          "text": "明智",
+          "explanation": "“明智”与本句语境不符。视力。"
+        },
+        {
+          "id": "qihuan-jinwen-a029-o4",
+          "text": "清楚",
+          "explanation": "“清楚”与本句语境不符。视力。"
+        },
+        {
+          "id": "qihuan-jinwen-a029-o1",
+          "text": "眼力",
+          "explanation": "视力。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a029-o1",
+      "explanation": "视力。",
+      "definition": "视力。",
+      "sourceNoteTerm": "明",
+      "sourceNoteDefinition": "视力。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "l",
+      "sourceHash": "eaac4762b32d06afc4769f4eb5245adf89b1b13e3143f309942dccf753c79b6a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q030",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a030",
+      "noteId": "qihuan-jinwen-p5-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "‘吾力足以举百钧，而不足以举一羽；明足以察秋毫之末，而不见舆薪。’",
+      "target": {
+        "text": "秋毫之末",
+        "start": 21,
+        "end": 25
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a030-o3",
+          "text": "秋天草叶的尖端",
+          "explanation": "“秋天草叶的尖端”与本句语境不符。鸟兽秋天所生的细毛的尖端。"
+        },
+        {
+          "id": "qihuan-jinwen-a030-o4",
+          "text": "秋天刚生的胡须",
+          "explanation": "“秋天刚生的胡须”与本句语境不符。鸟兽秋天所生的细毛的尖端。"
+        },
+        {
+          "id": "qihuan-jinwen-a030-o1",
+          "text": "秋天鸟兽细毛的尖端",
+          "explanation": "鸟兽秋天所生的细毛的尖端。"
+        },
+        {
+          "id": "qihuan-jinwen-a030-o2",
+          "text": "鸟兽最粗的羽毛",
+          "explanation": "“鸟兽最粗的羽毛”与本句语境不符。鸟兽秋天所生的细毛的尖端。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a030-o1",
+      "explanation": "鸟兽秋天所生的细毛的尖端。",
+      "definition": "鸟兽秋天所生的细毛的尖端。",
+      "sourceNoteTerm": "秋毫之末",
+      "sourceNoteDefinition": "鸟兽秋天所生的细毛的尖端。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "m",
+      "sourceHash": "5df75264e18ac46912b7dc530cb64673d5267a629d4a6f13b42c890448b5f09c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q031",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a031",
+      "noteId": "qihuan-jinwen-p5-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "‘吾力足以举百钧，而不足以举一羽；明足以察秋毫之末，而不见舆薪。’",
+      "target": {
+        "text": "舆薪",
+        "start": 29,
+        "end": 31
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a031-o4",
+          "text": "装满粮食的车",
+          "explanation": "“装满粮食的车”与本句语境不符。整车的柴火。"
+        },
+        {
+          "id": "qihuan-jinwen-a031-o1",
+          "text": "一车柴火",
+          "explanation": "整车的柴火。"
+        },
+        {
+          "id": "qihuan-jinwen-a031-o2",
+          "text": "运柴的车夫",
+          "explanation": "“运柴的车夫”与本句语境不符。整车的柴火。"
+        },
+        {
+          "id": "qihuan-jinwen-a031-o3",
+          "text": "一捆柴草",
+          "explanation": "“一捆柴草”与本句语境不符。整车的柴火。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a031-o1",
+      "explanation": "整车的柴火。",
+      "definition": "整车的柴火。",
+      "sourceNoteTerm": "舆薪",
+      "sourceNoteDefinition": "整车的柴火。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "n",
+      "sourceHash": "20d465521fa0de6f0a7de433c4603b828827a1410d304e6e2967fb30f2581ffe",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q032",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a032",
+      "noteId": "qihuan-jinwen-p5-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "‘吾力足以举百钧，而不足以举一羽；明足以察秋毫之末，而不见舆薪。’则王许之乎？”",
+      "target": {
+        "text": "许",
+        "start": 35,
+        "end": 36
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a032-o1",
+          "text": "相信",
+          "explanation": "相信。"
+        },
+        {
+          "id": "qihuan-jinwen-a032-o2",
+          "text": "答应",
+          "explanation": "“答应”与本句语境不符。相信。"
+        },
+        {
+          "id": "qihuan-jinwen-a032-o3",
+          "text": "称赞",
+          "explanation": "“称赞”与本句语境不符。相信。"
+        },
+        {
+          "id": "qihuan-jinwen-a032-o4",
+          "text": "允许",
+          "explanation": "“允许”与本句语境不符。相信。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a032-o1",
+      "explanation": "相信。",
+      "definition": "相信。",
+      "sourceNoteTerm": "许",
+      "sourceNoteDefinition": "相信。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "o",
+      "sourceHash": "3089c460913fd2ba702526355ed296bb0f931f9cf92b654fa98035ea45145670",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q033",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a033",
+      "noteId": "qihuan-jinwen-p5-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "而功不至于百姓者，独何与？",
+      "target": {
+        "text": "独何与",
+        "start": 9,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a033-o2",
+          "text": "只有谁参加呢",
+          "explanation": "“只有谁参加呢”与本句语境不符。却是为什么呢？独，偏偏、却。"
+        },
+        {
+          "id": "qihuan-jinwen-a033-o3",
+          "text": "为何独自前往呢",
+          "explanation": "“为何独自前往呢”与本句语境不符。却是为什么呢？独，偏偏、却。"
+        },
+        {
+          "id": "qihuan-jinwen-a033-o4",
+          "text": "难道只给他吗",
+          "explanation": "“难道只给他吗”与本句语境不符。却是为什么呢？独，偏偏、却。"
+        },
+        {
+          "id": "qihuan-jinwen-a033-o1",
+          "text": "却是为什么呢",
+          "explanation": "却是为什么呢？独，偏偏、却。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a033-o1",
+      "explanation": "却是为什么呢？独，偏偏、却。",
+      "definition": "却是为什么呢？独，偏偏、却。",
+      "sourceNoteTerm": "独何与",
+      "sourceNoteDefinition": "却是为什么呢？独，偏偏、却。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "p",
+      "sourceHash": "b19af83f34ceb007fcb6c601f98092805567956b6394ebf3c1e5c79e21880293",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q034",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a034",
+      "noteId": "qihuan-jinwen-p5-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "百姓之不见保，为不用恩焉。",
+      "target": {
+        "text": "见",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a034-o3",
+          "text": "拜见",
+          "explanation": "“拜见”与本句语境不符。表示被动。"
+        },
+        {
+          "id": "qihuan-jinwen-a034-o4",
+          "text": "显现",
+          "explanation": "“显现”与本句语境不符。表示被动。"
+        },
+        {
+          "id": "qihuan-jinwen-a034-o1",
+          "text": "表示被动",
+          "explanation": "表示被动。"
+        },
+        {
+          "id": "qihuan-jinwen-a034-o2",
+          "text": "看见",
+          "explanation": "“看见”与本句语境不符。表示被动。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a034-o1",
+      "explanation": "表示被动。",
+      "definition": "表示被动。",
+      "sourceNoteTerm": "不见保",
+      "sourceNoteDefinition": "没有受到爱护。见，表示被动。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "q",
+      "sourceHash": "3cb49394c0e2425e08827baf743f5d5e83cc1d5ef124e37d31f0d0fa49143ee8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q035",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a035",
+      "noteId": "qihuan-jinwen-p5-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "“不为者与不能者之形何以异？”",
+      "target": {
+        "text": "形",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a035-o4",
+          "text": "刑罚",
+          "explanation": "“刑罚”与本句语境不符。表现。"
+        },
+        {
+          "id": "qihuan-jinwen-a035-o1",
+          "text": "表现",
+          "explanation": "表现。"
+        },
+        {
+          "id": "qihuan-jinwen-a035-o2",
+          "text": "形状",
+          "explanation": "“形状”与本句语境不符。表现。"
+        },
+        {
+          "id": "qihuan-jinwen-a035-o3",
+          "text": "身体",
+          "explanation": "“身体”与本句语境不符。表现。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a035-o1",
+      "explanation": "表现。",
+      "definition": "表现。",
+      "sourceNoteTerm": "形",
+      "sourceNoteDefinition": "表现。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "r",
+      "sourceHash": "66613ce58cb5af1918c9564112a928968b9055d9f75b3cc5fb3decd3d51efa6c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q036",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a036",
+      "noteId": "qihuan-jinwen-p5-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "“不为者与不能者之形何以异？”",
+      "target": {
+        "text": "何以异",
+        "start": 10,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a036-o1",
+          "text": "怎么区分",
+          "explanation": "怎么区分？何以，怎么、用什么。"
+        },
+        {
+          "id": "qihuan-jinwen-a036-o2",
+          "text": "为何不同意",
+          "explanation": "“为何不同意”与本句语境不符。怎么区分？何以，怎么、用什么。"
+        },
+        {
+          "id": "qihuan-jinwen-a036-o3",
+          "text": "如何使人惊异",
+          "explanation": "“如何使人惊异”与本句语境不符。怎么区分？何以，怎么、用什么。"
+        },
+        {
+          "id": "qihuan-jinwen-a036-o4",
+          "text": "有什么奇怪",
+          "explanation": "“有什么奇怪”与本句语境不符。怎么区分？何以，怎么、用什么。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a036-o1",
+      "explanation": "怎么区分？何以，怎么、用什么。",
+      "definition": "怎么区分？何以，怎么、用什么。",
+      "sourceNoteTerm": "何以异",
+      "sourceNoteDefinition": "怎么区分？何以，怎么、用什么。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "s",
+      "sourceHash": "7c67f9d2afe40194046d236709cfe6005020dbff8d2fb9999224313cc19bb9ca",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q037",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a037",
+      "noteId": "qihuan-jinwen-p5-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "“挟太山以超北海，语人曰",
+      "target": {
+        "text": "太山",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a037-o2",
+          "text": "华山",
+          "explanation": "“华山”与本句语境不符。即泰山。"
+        },
+        {
+          "id": "qihuan-jinwen-a037-o3",
+          "text": "太行山",
+          "explanation": "“太行山”与本句语境不符。即泰山。"
+        },
+        {
+          "id": "qihuan-jinwen-a037-o4",
+          "text": "嵩山",
+          "explanation": "“嵩山”与本句语境不符。即泰山。"
+        },
+        {
+          "id": "qihuan-jinwen-a037-o1",
+          "text": "泰山",
+          "explanation": "即泰山。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a037-o1",
+      "explanation": "即泰山。",
+      "definition": "即泰山。",
+      "sourceNoteTerm": "挟太山以超北海",
+      "sourceNoteDefinition": "挟着泰山跃过北海。太山，即泰山。北海，指齐国北边的渤海。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "t",
+      "sourceHash": "545f5645ec6fb3d49671acfb01a1afea09f41478310e6b74c078cee00376f790",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q038",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a038",
+      "noteId": "qihuan-jinwen-p5-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "“挟太山以超北海，语人曰",
+      "target": {
+        "text": "北海",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a038-o3",
+          "text": "东海",
+          "explanation": "“东海”与本句语境不符。指齐国北边的渤海。"
+        },
+        {
+          "id": "qihuan-jinwen-a038-o4",
+          "text": "北方湖泊",
+          "explanation": "“北方湖泊”与本句语境不符。指齐国北边的渤海。"
+        },
+        {
+          "id": "qihuan-jinwen-a038-o1",
+          "text": "渤海",
+          "explanation": "指齐国北边的渤海。"
+        },
+        {
+          "id": "qihuan-jinwen-a038-o2",
+          "text": "黄海",
+          "explanation": "“黄海”与本句语境不符。指齐国北边的渤海。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a038-o1",
+      "explanation": "指齐国北边的渤海。",
+      "definition": "指齐国北边的渤海。",
+      "sourceNoteTerm": "挟太山以超北海",
+      "sourceNoteDefinition": "挟着泰山跃过北海。太山，即泰山。北海，指齐国北边的渤海。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "t",
+      "sourceHash": "488fb4ba3bcadc3d6b0f27daeb14f76097cfc0eed05aace5609e0b330e614133",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q039",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a039",
+      "noteId": "qihuan-jinwen-p5-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "“挟太山以超北海，语人曰",
+      "target": {
+        "text": "语",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a039-o4",
+          "text": "谚语",
+          "explanation": "“谚语”与本句语境不符。告诉。"
+        },
+        {
+          "id": "qihuan-jinwen-a039-o1",
+          "text": "告诉",
+          "explanation": "告诉。"
+        },
+        {
+          "id": "qihuan-jinwen-a039-o2",
+          "text": "谈论",
+          "explanation": "“谈论”与本句语境不符。告诉。"
+        },
+        {
+          "id": "qihuan-jinwen-a039-o3",
+          "text": "言辞",
+          "explanation": "“言辞”与本句语境不符。告诉。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a039-o1",
+      "explanation": "告诉。",
+      "definition": "告诉。",
+      "sourceNoteTerm": "语",
+      "sourceNoteDefinition": "告诉。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "u",
+      "sourceHash": "7763f094cae9afdaac29f28daf35f81345fa34857e0aaec811af56268aeb4fc8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q040",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a040",
+      "noteId": "qihuan-jinwen-p5-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "为长者折枝，语人曰：‘我不能。’",
+      "target": {
+        "text": "枝",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a040-o1",
+          "text": "肢体",
+          "explanation": "同“肢”，肢体。"
+        },
+        {
+          "id": "qihuan-jinwen-a040-o2",
+          "text": "树枝",
+          "explanation": "“树枝”与本句语境不符。同“肢”，肢体。"
+        },
+        {
+          "id": "qihuan-jinwen-a040-o3",
+          "text": "分支",
+          "explanation": "“分支”与本句语境不符。同“肢”，肢体。"
+        },
+        {
+          "id": "qihuan-jinwen-a040-o4",
+          "text": "子孙",
+          "explanation": "“子孙”与本句语境不符。同“肢”，肢体。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a040-o1",
+      "explanation": "同“肢”，肢体。",
+      "definition": "同“肢”，肢体。",
+      "sourceNoteTerm": "为长者折枝",
+      "sourceNoteDefinition": "为长者按摩肢体。枝，同“肢”，肢体。一说“折枝”指弯腰行礼。另一说“折枝”即折取树枝。均喻指常人较易办到的事情。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "v",
+      "sourceHash": "731c6f2934f338c47d49244fcb0bc43bff1079952b0f78c2d025ccd856230a06",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q041",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a041",
+      "noteId": "qihuan-jinwen-p5-w",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "老吾老，以及人之老",
+      "target": {
+        "text": "老",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a041-o2",
+          "text": "年老",
+          "explanation": "“年老”与本句语境不符。第一个“老”是动作，表示敬爱，后两个才指老人。"
+        },
+        {
+          "id": "qihuan-jinwen-a041-o3",
+          "text": "衰弱",
+          "explanation": "“衰弱”与本句语境不符。第一个“老”是动作，表示敬爱，后两个才指老人。"
+        },
+        {
+          "id": "qihuan-jinwen-a041-o4",
+          "text": "白发",
+          "explanation": "“白发”与本句语境不符。第一个“老”是动作，表示敬爱，后两个才指老人。"
+        },
+        {
+          "id": "qihuan-jinwen-a041-o1",
+          "text": "敬爱",
+          "explanation": "第一个“老”是动作，表示敬爱，后两个才指老人。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a041-o1",
+      "explanation": "第一个“老”是动作，表示敬爱，后两个才指老人。",
+      "definition": "敬爱，后两个“老”指老人。",
+      "sourceNoteTerm": "老吾老，以及人之老；幼吾幼，以及人之幼",
+      "sourceNoteDefinition": "敬爱自家的老人，从而推广到（敬爱）别人家的老人；爱护自家的小孩，从而推广到（爱护）别人家的小孩。老，敬爱，后两个“老”指老人。幼，爱护，后两个“幼”指小孩。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "w",
+      "sourceHash": "65b6b16683a26c8f519a47e8ad7bc53d2d5457087c0a71f39d4b65b6c88eb274",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q042",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a042",
+      "noteId": "qihuan-jinwen-p5-w",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "幼吾幼，以及人之幼：天下可运于掌。",
+      "target": {
+        "text": "幼",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a042-o3",
+          "text": "稚嫩",
+          "explanation": "“稚嫩”与本句语境不符。第一个“幼”是动作，表示爱护，后两个指小孩。"
+        },
+        {
+          "id": "qihuan-jinwen-a042-o4",
+          "text": "年轻",
+          "explanation": "“年轻”与本句语境不符。第一个“幼”是动作，表示爱护，后两个指小孩。"
+        },
+        {
+          "id": "qihuan-jinwen-a042-o1",
+          "text": "爱护",
+          "explanation": "第一个“幼”是动作，表示爱护，后两个指小孩。"
+        },
+        {
+          "id": "qihuan-jinwen-a042-o2",
+          "text": "幼小",
+          "explanation": "“幼小”与本句语境不符。第一个“幼”是动作，表示爱护，后两个指小孩。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a042-o1",
+      "explanation": "第一个“幼”是动作，表示爱护，后两个指小孩。",
+      "definition": "爱护，后两个“幼”指小孩。",
+      "sourceNoteTerm": "老吾老，以及人之老；幼吾幼，以及人之幼",
+      "sourceNoteDefinition": "敬爱自家的老人，从而推广到（敬爱）别人家的老人；爱护自家的小孩，从而推广到（爱护）别人家的小孩。老，敬爱，后两个“老”指老人。幼，爱护，后两个“幼”指小孩。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "w",
+      "sourceHash": "c8aed16a12338b434fe6b84401e9c1fed389eeb8776574433a2fbad063d1f64a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q043",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a043",
+      "noteId": "qihuan-jinwen-p5-x",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "以及人之幼：天下可运于掌。",
+      "target": {
+        "text": "天下可运于掌",
+        "start": 6,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a043-o4",
+          "text": "治理天下靠武力",
+          "explanation": "“治理天下靠武力”与本句语境不符。天下可以在手掌上转动。比喻天下很容易治理。"
+        },
+        {
+          "id": "qihuan-jinwen-a043-o1",
+          "text": "天下很容易治理",
+          "explanation": "天下可以在手掌上转动。比喻天下很容易治理。"
+        },
+        {
+          "id": "qihuan-jinwen-a043-o2",
+          "text": "天下难以掌握",
+          "explanation": "“天下难以掌握”与本句语境不符。天下可以在手掌上转动。比喻天下很容易治理。"
+        },
+        {
+          "id": "qihuan-jinwen-a043-o3",
+          "text": "天下人都能随意调动",
+          "explanation": "“天下人都能随意调动”与本句语境不符。天下可以在手掌上转动。比喻天下很容易治理。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a043-o1",
+      "explanation": "天下可以在手掌上转动。比喻天下很容易治理。",
+      "definition": "天下可以在手掌上转动。比喻天下很容易治理。",
+      "sourceNoteTerm": "天下可运于掌",
+      "sourceNoteDefinition": "天下可以在手掌上转动。比喻天下很容易治理。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "x",
+      "sourceHash": "1ed1aee80805ad583aeaad630585692f434cfe78b673304ab235adfdee69a3ba",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q044",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a044",
+      "noteId": "qihuan-jinwen-p5-y",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "‘刑于寡妻，至于兄弟，以御于家邦。’",
+      "target": {
+        "text": "刑",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a044-o1",
+          "text": "做榜样",
+          "explanation": "同“型”，典范、榜样，这里用作动词，做榜样。"
+        },
+        {
+          "id": "qihuan-jinwen-a044-o2",
+          "text": "惩罚",
+          "explanation": "“惩罚”与本句语境不符。同“型”，典范、榜样，这里用作动词，做榜样。"
+        },
+        {
+          "id": "qihuan-jinwen-a044-o3",
+          "text": "约束",
+          "explanation": "“约束”与本句语境不符。同“型”，典范、榜样，这里用作动词，做榜样。"
+        },
+        {
+          "id": "qihuan-jinwen-a044-o4",
+          "text": "判决",
+          "explanation": "“判决”与本句语境不符。同“型”，典范、榜样，这里用作动词，做榜样。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a044-o1",
+      "explanation": "同“型”，典范、榜样，这里用作动词，做榜样。",
+      "definition": "同“型”，典范、榜样，这里用作动词，做榜样。",
+      "sourceNoteTerm": "刑于寡妻，至于兄弟，以御于家邦",
+      "sourceNoteDefinition": "语出《诗经·大雅·思齐》。意思是给自己的妻子做榜样，推广到兄弟，进而治理好家和国。刑，同“型”，典范、榜样，这里用作动词，做榜样。寡妻，正妻，一说为贤妻。御，治理。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "y",
+      "sourceHash": "58038735f680f134da67912133dc7b4c928bb7e0e8f1abe9de963e8339cc62b7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q045",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a045",
+      "noteId": "qihuan-jinwen-p5-y",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "‘刑于寡妻，至于兄弟，以御于家邦。’",
+      "target": {
+        "text": "寡妻",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a045-o2",
+          "text": "寡妇",
+          "explanation": "“寡妇”与本句语境不符。正妻，一说为贤妻。"
+        },
+        {
+          "id": "qihuan-jinwen-a045-o3",
+          "text": "妾室",
+          "explanation": "“妾室”与本句语境不符。正妻，一说为贤妻。"
+        },
+        {
+          "id": "qihuan-jinwen-a045-o4",
+          "text": "女儿",
+          "explanation": "“女儿”与本句语境不符。正妻，一说为贤妻。"
+        },
+        {
+          "id": "qihuan-jinwen-a045-o1",
+          "text": "正妻",
+          "explanation": "正妻，一说为贤妻。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a045-o1",
+      "explanation": "正妻，一说为贤妻。",
+      "definition": "正妻，一说为贤妻。",
+      "sourceNoteTerm": "刑于寡妻，至于兄弟，以御于家邦",
+      "sourceNoteDefinition": "语出《诗经·大雅·思齐》。意思是给自己的妻子做榜样，推广到兄弟，进而治理好家和国。刑，同“型”，典范、榜样，这里用作动词，做榜样。寡妻，正妻，一说为贤妻。御，治理。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "y",
+      "sourceHash": "662b9629e11dd2d8176c95a3a2716c22eabebf25427a2db043d291675ad16f91",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q046",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a046",
+      "noteId": "qihuan-jinwen-p5-y",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "‘刑于寡妻，至于兄弟，以御于家邦。’",
+      "target": {
+        "text": "御",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a046-o3",
+          "text": "抵抗",
+          "explanation": "“抵抗”与本句语境不符。治理。"
+        },
+        {
+          "id": "qihuan-jinwen-a046-o4",
+          "text": "侍奉",
+          "explanation": "“侍奉”与本句语境不符。治理。"
+        },
+        {
+          "id": "qihuan-jinwen-a046-o1",
+          "text": "治理",
+          "explanation": "治理。"
+        },
+        {
+          "id": "qihuan-jinwen-a046-o2",
+          "text": "驾车",
+          "explanation": "“驾车”与本句语境不符。治理。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a046-o1",
+      "explanation": "治理。",
+      "definition": "治理。",
+      "sourceNoteTerm": "刑于寡妻，至于兄弟，以御于家邦",
+      "sourceNoteDefinition": "语出《诗经·大雅·思齐》。意思是给自己的妻子做榜样，推广到兄弟，进而治理好家和国。刑，同“型”，典范、榜样，这里用作动词，做榜样。寡妻，正妻，一说为贤妻。御，治理。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "y",
+      "sourceHash": "51681b4e73079de3d5b6d42dacb5eda09e08a38ec4e80a12ea2cebe419219b79",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q047",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a047",
+      "noteId": "qihuan-jinwen-p5-z",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "言举斯心加诸彼而已。",
+      "target": {
+        "text": "言举斯心加诸彼而已",
+        "start": 0,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a047-o4",
+          "text": "把这种心思只用在自己身上",
+          "explanation": "“把这种心思只用在自己身上”与本句语境不符。这是说拿这样的心思施加到别人身上罢了。"
+        },
+        {
+          "id": "qihuan-jinwen-a047-o1",
+          "text": "把这样的心思推及别人",
+          "explanation": "这是说拿这样的心思施加到别人身上罢了。"
+        },
+        {
+          "id": "qihuan-jinwen-a047-o2",
+          "text": "把别人的想法强加给自己",
+          "explanation": "“把别人的想法强加给自己”与本句语境不符。这是说拿这样的心思施加到别人身上罢了。"
+        },
+        {
+          "id": "qihuan-jinwen-a047-o3",
+          "text": "劝人收起自己的念头",
+          "explanation": "“劝人收起自己的念头”与本句语境不符。这是说拿这样的心思施加到别人身上罢了。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a047-o1",
+      "explanation": "这是说拿这样的心思施加到别人身上罢了。",
+      "definition": "这是说拿这样的心思施加到别人身上罢了。",
+      "sourceNoteTerm": "言举斯心加诸彼而已",
+      "sourceNoteDefinition": "这是说拿这样的心思施加到别人身上罢了。",
+      "textbookPage": 5,
+      "sourceNoteLabel": "z",
+      "sourceHash": "baef1c1c23e99f3a8065c9b938441ca5528bba8dd66db63675cf46058f77e105",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第5页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q048",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a048",
+      "noteId": "qihuan-jinwen-p6-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "权，然后知轻重；度，然后知长短。",
+      "target": {
+        "text": "权",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a048-o1",
+          "text": "称量",
+          "explanation": "称量。"
+        },
+        {
+          "id": "qihuan-jinwen-a048-o2",
+          "text": "权力",
+          "explanation": "“权力”与本句语境不符。称量。"
+        },
+        {
+          "id": "qihuan-jinwen-a048-o3",
+          "text": "权宜",
+          "explanation": "“权宜”与本句语境不符。称量。"
+        },
+        {
+          "id": "qihuan-jinwen-a048-o4",
+          "text": "衡量轻重的器具",
+          "explanation": "“衡量轻重的器具”与本句语境不符。称量。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a048-o1",
+      "explanation": "称量。",
+      "definition": "称量。",
+      "sourceNoteTerm": "权",
+      "sourceNoteDefinition": "称量。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "a",
+      "sourceHash": "0468a44dcd2ad2e5707b6bfa5701b2b18533b93339f443d1bf3f00baaf1ce479",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q049",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a049",
+      "noteId": "qihuan-jinwen-p6-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "权，然后知轻重；度，然后知长短。",
+      "target": {
+        "text": "度",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a049-o2",
+          "text": "推测",
+          "explanation": "“推测”与本句语境不符。丈量。"
+        },
+        {
+          "id": "qihuan-jinwen-a049-o3",
+          "text": "法度",
+          "explanation": "“法度”与本句语境不符。丈量。"
+        },
+        {
+          "id": "qihuan-jinwen-a049-o4",
+          "text": "度过",
+          "explanation": "“度过”与本句语境不符。丈量。"
+        },
+        {
+          "id": "qihuan-jinwen-a049-o1",
+          "text": "丈量",
+          "explanation": "丈量。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a049-o1",
+      "explanation": "丈量。",
+      "definition": "丈量。",
+      "sourceNoteTerm": "度",
+      "sourceNoteDefinition": "丈量。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "b",
+      "sourceHash": "07d0839343eee1fdf9b0542c3f49e522d66b42f06383fbc100a84ae915f7326e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q050",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a050",
+      "noteId": "qihuan-jinwen-p6-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "“抑王兴甲兵，危士臣，构怨于诸侯",
+      "target": {
+        "text": "抑",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a050-o3",
+          "text": "况且",
+          "explanation": "“况且”与本句语境不符。表示反问，相当于“难道”。"
+        },
+        {
+          "id": "qihuan-jinwen-a050-o4",
+          "text": "于是",
+          "explanation": "“于是”与本句语境不符。表示反问，相当于“难道”。"
+        },
+        {
+          "id": "qihuan-jinwen-a050-o1",
+          "text": "难道",
+          "explanation": "表示反问，相当于“难道”。"
+        },
+        {
+          "id": "qihuan-jinwen-a050-o2",
+          "text": "或者",
+          "explanation": "“或者”与本句语境不符。表示反问，相当于“难道”。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a050-o1",
+      "explanation": "表示反问，相当于“难道”。",
+      "definition": "表示反问，相当于“难道”。",
+      "sourceNoteTerm": "抑",
+      "sourceNoteDefinition": "表示反问，相当于“难道”。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "c",
+      "sourceHash": "59bf36b7830dba0860d484689deb7c67d053e66c2f4f834ee13625cc63896109",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q051",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a051",
+      "noteId": "qihuan-jinwen-p6-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "“抑王兴甲兵，危士臣，构怨于诸侯",
+      "target": {
+        "text": "危士臣",
+        "start": 7,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a051-o4",
+          "text": "让士兵保护大臣",
+          "explanation": "“让士兵保护大臣”与本句语境不符。危害将士。意思是使将士处于险境。"
+        },
+        {
+          "id": "qihuan-jinwen-a051-o1",
+          "text": "使将士陷入险境",
+          "explanation": "危害将士。意思是使将士处于险境。"
+        },
+        {
+          "id": "qihuan-jinwen-a051-o2",
+          "text": "让大臣恐吓士兵",
+          "explanation": "“让大臣恐吓士兵”与本句语境不符。危害将士。意思是使将士处于险境。"
+        },
+        {
+          "id": "qihuan-jinwen-a051-o3",
+          "text": "责罚失职的将领",
+          "explanation": "“责罚失职的将领”与本句语境不符。危害将士。意思是使将士处于险境。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a051-o1",
+      "explanation": "危害将士。意思是使将士处于险境。",
+      "definition": "危害将士。意思是使将士处于险境。",
+      "sourceNoteTerm": "危士臣",
+      "sourceNoteDefinition": "危害将士。意思是使将士处于险境。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "d",
+      "sourceHash": "d822eb4aa0634333448e950298491d36e7bc9463cdb4d6c254c81293214bf8b0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q052",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a052",
+      "noteId": "qihuan-jinwen-p6-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "构怨于诸侯，然后快于心与？”",
+      "target": {
+        "text": "构怨",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a052-o1",
+          "text": "结怨",
+          "explanation": "结怨。"
+        },
+        {
+          "id": "qihuan-jinwen-a052-o2",
+          "text": "诉苦",
+          "explanation": "“诉苦”与本句语境不符。结怨。"
+        },
+        {
+          "id": "qihuan-jinwen-a052-o3",
+          "text": "修建",
+          "explanation": "“修建”与本句语境不符。结怨。"
+        },
+        {
+          "id": "qihuan-jinwen-a052-o4",
+          "text": "构想",
+          "explanation": "“构想”与本句语境不符。结怨。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a052-o1",
+      "explanation": "结怨。",
+      "definition": "结怨。",
+      "sourceNoteTerm": "构怨",
+      "sourceNoteDefinition": "结怨。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "e",
+      "sourceHash": "7670cf9503058b5486605b4b359978224f0b43af686b9314f465039ccf6b3e2d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q053",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a053",
+      "noteId": "qihuan-jinwen-p6-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "构怨于诸侯，然后快于心与？”",
+      "target": {
+        "text": "快于心",
+        "start": 8,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a053-o2",
+          "text": "心中不安",
+          "explanation": "“心中不安”与本句语境不符。心里痛快。"
+        },
+        {
+          "id": "qihuan-jinwen-a053-o3",
+          "text": "做事迅速",
+          "explanation": "“做事迅速”与本句语境不符。心里痛快。"
+        },
+        {
+          "id": "qihuan-jinwen-a053-o4",
+          "text": "急于求成",
+          "explanation": "“急于求成”与本句语境不符。心里痛快。"
+        },
+        {
+          "id": "qihuan-jinwen-a053-o1",
+          "text": "心里痛快",
+          "explanation": "心里痛快。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a053-o1",
+      "explanation": "心里痛快。",
+      "definition": "心里痛快。",
+      "sourceNoteTerm": "快于心",
+      "sourceNoteDefinition": "心里痛快。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "f",
+      "sourceHash": "f3830fdeb96d4b2d048f9c4bef509f3876a27b9d2ab6071305802db0be2d486d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q054",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a054",
+      "noteId": "qihuan-jinwen-p6-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "将以求吾所大欲也。”",
+      "target": {
+        "text": "求吾所大欲",
+        "start": 2,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a054-o3",
+          "text": "替百姓求得所需",
+          "explanation": "“替百姓求得所需”与本句语境不符。求得我最想要的东西。"
+        },
+        {
+          "id": "qihuan-jinwen-a054-o4",
+          "text": "使自己的欲望越来越大",
+          "explanation": "“使自己的欲望越来越大”与本句语境不符。求得我最想要的东西。"
+        },
+        {
+          "id": "qihuan-jinwen-a054-o1",
+          "text": "得到自己最想要的东西",
+          "explanation": "求得我最想要的东西。"
+        },
+        {
+          "id": "qihuan-jinwen-a054-o2",
+          "text": "要求自己克制欲望",
+          "explanation": "“要求自己克制欲望”与本句语境不符。求得我最想要的东西。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a054-o1",
+      "explanation": "求得我最想要的东西。",
+      "definition": "求得我最想要的东西。",
+      "sourceNoteTerm": "求吾所大欲",
+      "sourceNoteDefinition": "求得我最想要的东西。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "g",
+      "sourceHash": "988d865575bd5a03a4dc7745c912643e475fbe50b4c3135ce3c98cc104908727",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q055",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a055",
+      "noteId": "qihuan-jinwen-p6-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "曰：“为肥甘不足于口与？",
+      "target": {
+        "text": "肥甘",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a055-o4",
+          "text": "安适的生活",
+          "explanation": "“安适的生活”与本句语境不符。指美味的食物。"
+        },
+        {
+          "id": "qihuan-jinwen-a055-o1",
+          "text": "美味的食物",
+          "explanation": "指美味的食物。"
+        },
+        {
+          "id": "qihuan-jinwen-a055-o2",
+          "text": "肥沃的田地",
+          "explanation": "“肥沃的田地”与本句语境不符。指美味的食物。"
+        },
+        {
+          "id": "qihuan-jinwen-a055-o3",
+          "text": "甜美的饮料",
+          "explanation": "“甜美的饮料”与本句语境不符。指美味的食物。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a055-o1",
+      "explanation": "指美味的食物。",
+      "definition": "指美味的食物。",
+      "sourceNoteTerm": "肥甘",
+      "sourceNoteDefinition": "指美味的食物。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "h",
+      "sourceHash": "60bcdfd81ab37d29c285b3339e695431c4964a3d8c85265fd4b2913cf3f7e499",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q056",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a056",
+      "noteId": "qihuan-jinwen-p6-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "轻暖不足于体与？",
+      "target": {
+        "text": "轻暖",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a056-o1",
+          "text": "轻软暖和的衣服",
+          "explanation": "指轻软暖和的衣服。"
+        },
+        {
+          "id": "qihuan-jinwen-a056-o2",
+          "text": "温和的天气",
+          "explanation": "“温和的天气”与本句语境不符。指轻软暖和的衣服。"
+        },
+        {
+          "id": "qihuan-jinwen-a056-o3",
+          "text": "舒适的居所",
+          "explanation": "“舒适的居所”与本句语境不符。指轻软暖和的衣服。"
+        },
+        {
+          "id": "qihuan-jinwen-a056-o4",
+          "text": "柔软的被褥",
+          "explanation": "“柔软的被褥”与本句语境不符。指轻软暖和的衣服。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a056-o1",
+      "explanation": "指轻软暖和的衣服。",
+      "definition": "指轻软暖和的衣服。",
+      "sourceNoteTerm": "轻暖",
+      "sourceNoteDefinition": "指轻软暖和的衣服。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "i",
+      "sourceHash": "5cd34217f8e0517c37c4ff2c7413a272cbd7022810c817533a0008deff5e2bf1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q057",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a057",
+      "noteId": "qihuan-jinwen-p6-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "抑为采色不足视于目与？",
+      "target": {
+        "text": "采",
+        "start": 2,
+        "end": 3
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "qihuan-jinwen-a057-o2",
+          "text": "菜",
+          "explanation": "“菜”与本句语境不符。同“彩”。"
+        },
+        {
+          "id": "qihuan-jinwen-a057-o3",
+          "text": "材",
+          "explanation": "“材”与本句语境不符。同“彩”。"
+        },
+        {
+          "id": "qihuan-jinwen-a057-o4",
+          "text": "睬",
+          "explanation": "“睬”与本句语境不符。同“彩”。"
+        },
+        {
+          "id": "qihuan-jinwen-a057-o1",
+          "text": "彩",
+          "explanation": "同“彩”。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a057-o1",
+      "explanation": "同“彩”。",
+      "definition": "同“彩”。",
+      "sourceNoteTerm": "采色",
+      "sourceNoteDefinition": "指绚丽的颜色。采，同“彩”。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "j",
+      "sourceHash": "339654cd9e5d4b378ff7a52a44f84303e34258bcce277268e54d84ddf9e37f41",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q058",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a058",
+      "noteId": "qihuan-jinwen-p6-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "声音不足听于耳与？",
+      "target": {
+        "text": "声音",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a058-o3",
+          "text": "名声",
+          "explanation": "“名声”与本句语境不符。指音乐。"
+        },
+        {
+          "id": "qihuan-jinwen-a058-o4",
+          "text": "号令",
+          "explanation": "“号令”与本句语境不符。指音乐。"
+        },
+        {
+          "id": "qihuan-jinwen-a058-o1",
+          "text": "音乐",
+          "explanation": "指音乐。"
+        },
+        {
+          "id": "qihuan-jinwen-a058-o2",
+          "text": "说话声",
+          "explanation": "“说话声”与本句语境不符。指音乐。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a058-o1",
+      "explanation": "指音乐。",
+      "definition": "指音乐。",
+      "sourceNoteTerm": "声音",
+      "sourceNoteDefinition": "指音乐。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "k",
+      "sourceHash": "827ffc0d08f90ece71df8c95a1df7487c4553657f2be80e0fdcdb960d039eb67",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q059",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a059",
+      "noteId": "qihuan-jinwen-p6-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "便嬖不足使令于前与？",
+      "target": {
+        "text": "便嬖",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a059-o4",
+          "text": "商旅中的随从",
+          "explanation": "“商旅中的随从”与本句语境不符。君主左右受宠爱的人。"
+        },
+        {
+          "id": "qihuan-jinwen-a059-o1",
+          "text": "君主身边受宠的人",
+          "explanation": "君主左右受宠爱的人。"
+        },
+        {
+          "id": "qihuan-jinwen-a059-o2",
+          "text": "负责传令的使者",
+          "explanation": "“负责传令的使者”与本句语境不符。君主左右受宠爱的人。"
+        },
+        {
+          "id": "qihuan-jinwen-a059-o3",
+          "text": "前来朝拜的诸侯",
+          "explanation": "“前来朝拜的诸侯”与本句语境不符。君主左右受宠爱的人。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a059-o1",
+      "explanation": "君主左右受宠爱的人。",
+      "definition": "君主左右受宠爱的人。",
+      "sourceNoteTerm": "便嬖",
+      "sourceNoteDefinition": "君主左右受宠爱的人。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "l",
+      "sourceHash": "0be6b94a302f7fa007a24d1fe643bb51bcb3bf74e9f6fcb87aa05393ba317fb0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q060",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a060",
+      "noteId": "qihuan-jinwen-p6-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "欲辟土地，朝秦楚，莅中国而抚四夷也。",
+      "target": {
+        "text": "辟",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a060-o1",
+          "text": "开辟",
+          "explanation": "开辟。"
+        },
+        {
+          "id": "qihuan-jinwen-a060-o2",
+          "text": "躲避",
+          "explanation": "“躲避”与本句语境不符。开辟。"
+        },
+        {
+          "id": "qihuan-jinwen-a060-o3",
+          "text": "征召",
+          "explanation": "“征召”与本句语境不符。开辟。"
+        },
+        {
+          "id": "qihuan-jinwen-a060-o4",
+          "text": "驳斥",
+          "explanation": "“驳斥”与本句语境不符。开辟。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a060-o1",
+      "explanation": "开辟。",
+      "definition": "开辟。",
+      "sourceNoteTerm": "辟",
+      "sourceNoteDefinition": "开辟。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "m",
+      "sourceHash": "8beff3f2001cd20ec5ca855b040d61d87d409a90400bee4ff5bf00ccbe85bc13",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q061",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a061",
+      "noteId": "qihuan-jinwen-p6-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "朝秦楚，莅中国而抚四夷也。",
+      "target": {
+        "text": "朝秦楚",
+        "start": 0,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a061-o2",
+          "text": "去朝见秦楚国君",
+          "explanation": "“去朝见秦楚国君”与本句语境不符。使秦楚来朝见。"
+        },
+        {
+          "id": "qihuan-jinwen-a061-o3",
+          "text": "与秦楚结为盟国",
+          "explanation": "“与秦楚结为盟国”与本句语境不符。使秦楚来朝见。"
+        },
+        {
+          "id": "qihuan-jinwen-a061-o4",
+          "text": "派使者出访秦楚",
+          "explanation": "“派使者出访秦楚”与本句语境不符。使秦楚来朝见。"
+        },
+        {
+          "id": "qihuan-jinwen-a061-o1",
+          "text": "使秦楚来朝见",
+          "explanation": "使秦楚来朝见。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a061-o1",
+      "explanation": "使秦楚来朝见。",
+      "definition": "使秦楚来朝见。",
+      "sourceNoteTerm": "朝秦楚",
+      "sourceNoteDefinition": "使秦楚来朝见。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "n",
+      "sourceHash": "2247c034303c18aff5fbe52071191163c7c1ae659a98a61b2f2abe2a9465609a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q062",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a062",
+      "noteId": "qihuan-jinwen-p6-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "朝秦楚，莅中国而抚四夷也。",
+      "target": {
+        "text": "莅",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a062-o3",
+          "text": "巡视",
+          "explanation": "“巡视”与本句语境不符。统治。"
+        },
+        {
+          "id": "qihuan-jinwen-a062-o4",
+          "text": "接近",
+          "explanation": "“接近”与本句语境不符。统治。"
+        },
+        {
+          "id": "qihuan-jinwen-a062-o1",
+          "text": "统治",
+          "explanation": "统治。"
+        },
+        {
+          "id": "qihuan-jinwen-a062-o2",
+          "text": "来到",
+          "explanation": "“来到”与本句语境不符。统治。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a062-o1",
+      "explanation": "统治。",
+      "definition": "统治。",
+      "sourceNoteTerm": "莅中国",
+      "sourceNoteDefinition": "统治中原地区。莅，统治。中国，古代指中原地区。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "o",
+      "sourceHash": "63e942e54f0356fde7d1e6771b2cd6927a3c728a702586df30742dd4606a706b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q063",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a063",
+      "noteId": "qihuan-jinwen-p6-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "朝秦楚，莅中国而抚四夷也。",
+      "target": {
+        "text": "中国",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a063-o4",
+          "text": "四方边境",
+          "explanation": "“四方边境”与本句语境不符。“莅中国而抚四夷”中，“中国”是中原地区。"
+        },
+        {
+          "id": "qihuan-jinwen-a063-o1",
+          "text": "中原地区",
+          "explanation": "“莅中国而抚四夷”中，“中国”是中原地区。"
+        },
+        {
+          "id": "qihuan-jinwen-a063-o2",
+          "text": "秦楚两国",
+          "explanation": "“秦楚两国”与本句语境不符。“莅中国而抚四夷”中，“中国”是中原地区。"
+        },
+        {
+          "id": "qihuan-jinwen-a063-o3",
+          "text": "古都城内",
+          "explanation": "“古都城内”与本句语境不符。“莅中国而抚四夷”中，“中国”是中原地区。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a063-o1",
+      "explanation": "“莅中国而抚四夷”中，“中国”是中原地区。",
+      "definition": "古代指中原地区。",
+      "sourceNoteTerm": "莅中国",
+      "sourceNoteDefinition": "统治中原地区。莅，统治。中国，古代指中原地区。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "o",
+      "sourceHash": "f0e70125bc0106309c6a8698bbe64afd3e3837853dc4af328ff4e90e863944d9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q064",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a064",
+      "noteId": "qihuan-jinwen-p6-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "以若所为，求若所欲，犹缘木而求鱼也。”",
+      "target": {
+        "text": "若",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a064-o1",
+          "text": "如此",
+          "explanation": "如此。"
+        },
+        {
+          "id": "qihuan-jinwen-a064-o2",
+          "text": "如同",
+          "explanation": "“如同”与本句语境不符。如此。"
+        },
+        {
+          "id": "qihuan-jinwen-a064-o3",
+          "text": "如果",
+          "explanation": "“如果”与本句语境不符。如此。"
+        },
+        {
+          "id": "qihuan-jinwen-a064-o4",
+          "text": "你",
+          "explanation": "“你”与本句语境不符。如此。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a064-o1",
+      "explanation": "如此。",
+      "definition": "如此。",
+      "sourceNoteTerm": "若",
+      "sourceNoteDefinition": "如此。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "p",
+      "sourceHash": "466aa55f63f1635414718ac651827e12181ef374ae3bd28f44234e262f3722b5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q065",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a065",
+      "noteId": "qihuan-jinwen-p6-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "求若所欲，犹缘木而求鱼也。”",
+      "target": {
+        "text": "缘木而求鱼",
+        "start": 6,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a065-o2",
+          "text": "付出努力终能实现愿望",
+          "explanation": "“付出努力终能实现愿望”与本句语境不符。爬上树去找鱼。比喻方向、方法不对，一定达不到目的。"
+        },
+        {
+          "id": "qihuan-jinwen-a065-o3",
+          "text": "准备充分便可事半功倍",
+          "explanation": "“准备充分便可事半功倍”与本句语境不符。爬上树去找鱼。比喻方向、方法不对，一定达不到目的。"
+        },
+        {
+          "id": "qihuan-jinwen-a065-o4",
+          "text": "等待时机以获取利益",
+          "explanation": "“等待时机以获取利益”与本句语境不符。爬上树去找鱼。比喻方向、方法不对，一定达不到目的。"
+        },
+        {
+          "id": "qihuan-jinwen-a065-o1",
+          "text": "方法不对，无法达到目的",
+          "explanation": "爬上树去找鱼。比喻方向、方法不对，一定达不到目的。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a065-o1",
+      "explanation": "爬上树去找鱼。比喻方向、方法不对，一定达不到目的。",
+      "definition": "爬上树去找鱼。比喻方向、方法不对，一定达不到目的。",
+      "sourceNoteTerm": "缘木而求鱼",
+      "sourceNoteDefinition": "爬上树去找鱼。比喻方向、方法不对，一定达不到目的。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "q",
+      "sourceHash": "3ceca71848770a7f1ea69a8ac31156c0bfabbd5157ccccd01b229d78ffed4282",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q066",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a066",
+      "noteId": "qihuan-jinwen-p6-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "王曰：“若是其甚与？”曰：“殆有甚焉。”",
+      "target": {
+        "text": "殆",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a066-o3",
+          "text": "疲惫",
+          "explanation": "“疲惫”与本句语境不符。恐怕，可能。"
+        },
+        {
+          "id": "qihuan-jinwen-a066-o4",
+          "text": "必定",
+          "explanation": "“必定”与本句语境不符。恐怕，可能。"
+        },
+        {
+          "id": "qihuan-jinwen-a066-o1",
+          "text": "恐怕，可能",
+          "explanation": "恐怕，可能。"
+        },
+        {
+          "id": "qihuan-jinwen-a066-o2",
+          "text": "危险",
+          "explanation": "“危险”与本句语境不符。恐怕，可能。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a066-o1",
+      "explanation": "恐怕，可能。",
+      "definition": "恐怕，可能。",
+      "sourceNoteTerm": "殆",
+      "sourceNoteDefinition": "恐怕，可能。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "r",
+      "sourceHash": "b6777d46f4aeb7f24cb45fb0ec3677e2f94014f7035ed2c026a1882c010e9817",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q067",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a067",
+      "noteId": "qihuan-jinwen-p6-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "海内之地，方千里者九",
+      "target": {
+        "text": "方千里者九",
+        "start": 5,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a067-o4",
+          "text": "纵横各九千里",
+          "explanation": "“纵横各九千里”与本句语境不符。纵横各一千里的地方有九块。这是当时流行的说法。《礼记·王制》：“凡四海之内九州，州方千里。”"
+        },
+        {
+          "id": "qihuan-jinwen-a067-o1",
+          "text": "有九块方圆千里的地方",
+          "explanation": "纵横各一千里的地方有九块。这是当时流行的说法。《礼记·王制》：“凡四海之内九州，州方千里。”"
+        },
+        {
+          "id": "qihuan-jinwen-a067-o2",
+          "text": "千里之地分成九等",
+          "explanation": "“千里之地分成九等”与本句语境不符。纵横各一千里的地方有九块。这是当时流行的说法。《礼记·王制》：“凡四海之内九州，州方千里。”"
+        },
+        {
+          "id": "qihuan-jinwen-a067-o3",
+          "text": "九国相距各有千里",
+          "explanation": "“九国相距各有千里”与本句语境不符。纵横各一千里的地方有九块。这是当时流行的说法。《礼记·王制》：“凡四海之内九州，州方千里。”"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a067-o1",
+      "explanation": "纵横各一千里的地方有九块。这是当时流行的说法。《礼记·王制》：“凡四海之内九州，州方千里。”",
+      "definition": "纵横各一千里的地方有九块。这是当时流行的说法。《礼记·王制》：“凡四海之内九州，州方千里。”",
+      "sourceNoteTerm": "方千里者九",
+      "sourceNoteDefinition": "纵横各一千里的地方有九块。这是当时流行的说法。《礼记·王制》：“凡四海之内九州，州方千里。”",
+      "textbookPage": 6,
+      "sourceNoteLabel": "t",
+      "sourceHash": "d440b78544566637f6fcc8a6047cae8c7239c749ec852b5f8e520b6eb3e0309c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q068",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a068",
+      "noteId": "qihuan-jinwen-p6-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "方千里者九，齐集有其一。",
+      "target": {
+        "text": "集",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a068-o1",
+          "text": "总计面积",
+          "explanation": "集聚，这里指总计面积。"
+        },
+        {
+          "id": "qihuan-jinwen-a068-o2",
+          "text": "集合军队",
+          "explanation": "“集合军队”与本句语境不符。集聚，这里指总计面积。"
+        },
+        {
+          "id": "qihuan-jinwen-a068-o3",
+          "text": "召集商人",
+          "explanation": "“召集商人”与本句语境不符。集聚，这里指总计面积。"
+        },
+        {
+          "id": "qihuan-jinwen-a068-o4",
+          "text": "聚居村落",
+          "explanation": "“聚居村落”与本句语境不符。集聚，这里指总计面积。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a068-o1",
+      "explanation": "集聚，这里指总计面积。",
+      "definition": "集聚，这里指总计面积。",
+      "sourceNoteTerm": "齐集有其一",
+      "sourceNoteDefinition": "齐国的土地总算起来，也只有九分之一。集，集聚，这里指总计面积。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "u",
+      "sourceHash": "a6afff9dcb18921e94726fa522f3da42ab1003e906b9b4783a9deb81135e2d34",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q069",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a069",
+      "noteId": "qihuan-jinwen-p6-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "盖亦反其本矣？",
+      "target": {
+        "text": "本",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a069-o2",
+          "text": "农业生产",
+          "explanation": "“农业生产”与本句语境不符。指仁政王道。"
+        },
+        {
+          "id": "qihuan-jinwen-a069-o3",
+          "text": "根本原因",
+          "explanation": "“根本原因”与本句语境不符。指仁政王道。"
+        },
+        {
+          "id": "qihuan-jinwen-a069-o4",
+          "text": "土地财产",
+          "explanation": "“土地财产”与本句语境不符。指仁政王道。"
+        },
+        {
+          "id": "qihuan-jinwen-a069-o1",
+          "text": "仁政王道",
+          "explanation": "指仁政王道。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a069-o1",
+      "explanation": "指仁政王道。",
+      "definition": "指仁政王道。",
+      "sourceNoteTerm": "盖亦反其本矣",
+      "sourceNoteDefinition": "为什么不回到根本上来呢？盖，同“盍”，何不。本，指仁政王道。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "v",
+      "sourceHash": "95003f0825ab79ba859684a4f667778b9f56017d61bb98f51b7bbb252a270c2b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q070",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a070",
+      "noteId": "qihuan-jinwen-p6-w",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "今王发政施仁，使天下仕者皆欲立于王之朝",
+      "target": {
+        "text": "发政施仁",
+        "start": 2,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a070-o3",
+          "text": "征收赋税，救济贫民",
+          "explanation": "“征收赋税，救济贫民”与本句语境不符。发布政令，施行仁政。"
+        },
+        {
+          "id": "qihuan-jinwen-a070-o4",
+          "text": "任命官员，施行刑罚",
+          "explanation": "“任命官员，施行刑罚”与本句语境不符。发布政令，施行仁政。"
+        },
+        {
+          "id": "qihuan-jinwen-a070-o1",
+          "text": "发布政令，施行仁政",
+          "explanation": "发布政令，施行仁政。"
+        },
+        {
+          "id": "qihuan-jinwen-a070-o2",
+          "text": "发动战争，推行政令",
+          "explanation": "“发动战争，推行政令”与本句语境不符。发布政令，施行仁政。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a070-o1",
+      "explanation": "发布政令，施行仁政。",
+      "definition": "发布政令，施行仁政。",
+      "sourceNoteTerm": "发政施仁",
+      "sourceNoteDefinition": "发布政令，施行仁政。",
+      "textbookPage": 6,
+      "sourceNoteLabel": "w",
+      "sourceHash": "44413ef986b9378fdc54c3e21ee04f6d9729874a8b8b2cb540698cf84b4b537c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第6页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q071",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a071",
+      "noteId": "qihuan-jinwen-p7-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "耕者皆欲耕于王之野，商贾皆欲藏于王之市，行旅皆欲出于王之涂，天下之欲疾其君者皆欲赴诉于王。",
+      "target": {
+        "text": "商贾皆欲藏于王之市",
+        "start": 10,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a071-o4",
+          "text": "商人都想让大王收购货物",
+          "explanation": "“商人都想让大王收购货物”与本句语境不符。做生意的人都想（把货物）储存在大王的市场上。"
+        },
+        {
+          "id": "qihuan-jinwen-a071-o1",
+          "text": "商人都想把货物存在大王的市场",
+          "explanation": "做生意的人都想（把货物）储存在大王的市场上。"
+        },
+        {
+          "id": "qihuan-jinwen-a071-o2",
+          "text": "商人都想隐居在大王的城市",
+          "explanation": "“商人都想隐居在大王的城市”与本句语境不符。做生意的人都想（把货物）储存在大王的市场上。"
+        },
+        {
+          "id": "qihuan-jinwen-a071-o3",
+          "text": "商人都想藏起货物逃避征税",
+          "explanation": "“商人都想藏起货物逃避征税”与本句语境不符。做生意的人都想（把货物）储存在大王的市场上。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a071-o1",
+      "explanation": "做生意的人都想（把货物）储存在大王的市场上。",
+      "definition": "做生意的人都想（把货物）储存在大王的市场上。",
+      "sourceNoteTerm": "商贾皆欲藏于王之市",
+      "sourceNoteDefinition": "做生意的人都想（把货物）储存在大王的市场上。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "a",
+      "sourceHash": "ef81971b8fc1d01aacf8211f076552ba732fbebff1d54737fc38d3e8cec8e5f9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q072",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a072",
+      "noteId": "qihuan-jinwen-p7-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "行旅皆欲出于王之涂",
+      "target": {
+        "text": "涂",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a072-o1",
+          "text": "道路",
+          "explanation": "同“途”，道路。"
+        },
+        {
+          "id": "qihuan-jinwen-a072-o2",
+          "text": "泥土",
+          "explanation": "“泥土”与本句语境不符。同“途”，道路。"
+        },
+        {
+          "id": "qihuan-jinwen-a072-o3",
+          "text": "涂抹",
+          "explanation": "“涂抹”与本句语境不符。同“途”，道路。"
+        },
+        {
+          "id": "qihuan-jinwen-a072-o4",
+          "text": "糊涂",
+          "explanation": "“糊涂”与本句语境不符。同“途”，道路。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a072-o1",
+      "explanation": "同“途”，道路。",
+      "definition": "同“途”，道路。",
+      "sourceNoteTerm": "涂",
+      "sourceNoteDefinition": "同“途”，道路。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "b",
+      "sourceHash": "643812b9492a790af6ab4257d52a041bf9cc908a7d64e02cae0e040816487d25",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q073",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a073",
+      "noteId": "qihuan-jinwen-p7-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "天下之欲疾其君者皆欲赴诉于王。",
+      "target": {
+        "text": "疾",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a073-o2",
+          "text": "疾病",
+          "explanation": "“疾病”与本句语境不符。憎恨。"
+        },
+        {
+          "id": "qihuan-jinwen-a073-o3",
+          "text": "迅速",
+          "explanation": "“迅速”与本句语境不符。憎恨。"
+        },
+        {
+          "id": "qihuan-jinwen-a073-o4",
+          "text": "嫉妒",
+          "explanation": "“嫉妒”与本句语境不符。憎恨。"
+        },
+        {
+          "id": "qihuan-jinwen-a073-o1",
+          "text": "憎恨",
+          "explanation": "憎恨。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a073-o1",
+      "explanation": "憎恨。",
+      "definition": "憎恨。",
+      "sourceNoteTerm": "疾",
+      "sourceNoteDefinition": "憎恨。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "c",
+      "sourceHash": "b8483f20f6e3728547d2f08ccaea03a6f8820541a0d1723ec8288d5e23d000a2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q074",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a074",
+      "noteId": "qihuan-jinwen-p7-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "天下之欲疾其君者皆欲赴诉于王。",
+      "target": {
+        "text": "赴诉",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a074-o3",
+          "text": "争相诉讼",
+          "explanation": "“争相诉讼”与本句语境不符。奔走求告。"
+        },
+        {
+          "id": "qihuan-jinwen-a074-o4",
+          "text": "前往任职",
+          "explanation": "“前往任职”与本句语境不符。奔走求告。"
+        },
+        {
+          "id": "qihuan-jinwen-a074-o1",
+          "text": "奔走求告",
+          "explanation": "奔走求告。"
+        },
+        {
+          "id": "qihuan-jinwen-a074-o2",
+          "text": "赶赴战场",
+          "explanation": "“赶赴战场”与本句语境不符。奔走求告。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a074-o1",
+      "explanation": "奔走求告。",
+      "definition": "奔走求告。",
+      "sourceNoteTerm": "赴诉",
+      "sourceNoteDefinition": "奔走求告。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "d",
+      "sourceHash": "961bacb845778f3b2d4c339959c963840a8fc7a85e1d3ddda2ed2a0762b247d6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q075",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a075",
+      "noteId": "qihuan-jinwen-p7-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "王曰：“吾惛，不能进于是矣。",
+      "target": {
+        "text": "惛",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a075-o4",
+          "text": "年老",
+          "explanation": "“年老”与本句语境不符。不明事理，糊涂。"
+        },
+        {
+          "id": "qihuan-jinwen-a075-o1",
+          "text": "糊涂",
+          "explanation": "不明事理，糊涂。"
+        },
+        {
+          "id": "qihuan-jinwen-a075-o2",
+          "text": "昏暗",
+          "explanation": "“昏暗”与本句语境不符。不明事理，糊涂。"
+        },
+        {
+          "id": "qihuan-jinwen-a075-o3",
+          "text": "困倦",
+          "explanation": "“困倦”与本句语境不符。不明事理，糊涂。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a075-o1",
+      "explanation": "不明事理，糊涂。",
+      "definition": "不明事理，糊涂。",
+      "sourceNoteTerm": "惛",
+      "sourceNoteDefinition": "不明事理，糊涂。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "e",
+      "sourceHash": "a85bcee4e9098cac334d51ffecc393b389d2d25170554c95eadcb495fdc41bca",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q076",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a076",
+      "noteId": "qihuan-jinwen-p7-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "王曰：“吾惛，不能进于是矣。",
+      "target": {
+        "text": "进于是",
+        "start": 9,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a076-o1",
+          "text": "达到这一步",
+          "explanation": "达到这一步。"
+        },
+        {
+          "id": "qihuan-jinwen-a076-o2",
+          "text": "走到这里",
+          "explanation": "“走到这里”与本句语境不符。达到这一步。"
+        },
+        {
+          "id": "qihuan-jinwen-a076-o3",
+          "text": "向他进言",
+          "explanation": "“向他进言”与本句语境不符。达到这一步。"
+        },
+        {
+          "id": "qihuan-jinwen-a076-o4",
+          "text": "超过这个人",
+          "explanation": "“超过这个人”与本句语境不符。达到这一步。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a076-o1",
+      "explanation": "达到这一步。",
+      "definition": "达到这一步。",
+      "sourceNoteTerm": "进于是",
+      "sourceNoteDefinition": "达到这一步。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "f",
+      "sourceHash": "dadf8b1740bda5082a84f86e005c297c30c0219f5ea41e47436d9f4b6a8ae773",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q077",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a077",
+      "noteId": "qihuan-jinwen-p7-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "愿夫子辅吾志，明以教我。",
+      "target": {
+        "text": "辅吾志",
+        "start": 3,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a077-o2",
+          "text": "赞美我的志向",
+          "explanation": "“赞美我的志向”与本句语境不符。帮助（实现）我的志愿。"
+        },
+        {
+          "id": "qihuan-jinwen-a077-o3",
+          "text": "改变我的心意",
+          "explanation": "“改变我的心意”与本句语境不符。帮助（实现）我的志愿。"
+        },
+        {
+          "id": "qihuan-jinwen-a077-o4",
+          "text": "替我记录心愿",
+          "explanation": "“替我记录心愿”与本句语境不符。帮助（实现）我的志愿。"
+        },
+        {
+          "id": "qihuan-jinwen-a077-o1",
+          "text": "帮助我实现志愿",
+          "explanation": "帮助（实现）我的志愿。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a077-o1",
+      "explanation": "帮助（实现）我的志愿。",
+      "definition": "帮助（实现）我的志愿。",
+      "sourceNoteTerm": "辅吾志",
+      "sourceNoteDefinition": "帮助（实现）我的志愿。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "g",
+      "sourceHash": "1b479eb06a033bf5fb4a305bb27918d64e965106d1ee62971797f99d68e268ea",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q078",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a078",
+      "noteId": "qihuan-jinwen-p7-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "我虽不敏，请尝试之。”",
+      "target": {
+        "text": "敏",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a078-o3",
+          "text": "勤奋",
+          "explanation": "“勤奋”与本句语境不符。聪慧。"
+        },
+        {
+          "id": "qihuan-jinwen-a078-o4",
+          "text": "谨慎",
+          "explanation": "“谨慎”与本句语境不符。聪慧。"
+        },
+        {
+          "id": "qihuan-jinwen-a078-o1",
+          "text": "聪慧",
+          "explanation": "聪慧。"
+        },
+        {
+          "id": "qihuan-jinwen-a078-o2",
+          "text": "迅速",
+          "explanation": "“迅速”与本句语境不符。聪慧。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a078-o1",
+      "explanation": "聪慧。",
+      "definition": "聪慧。",
+      "sourceNoteTerm": "不敏",
+      "sourceNoteDefinition": "愚钝。谦辞。敏，聪慧。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "h",
+      "sourceHash": "71da2fbe1406147cbbf2df85b2c3e076cb83e83e5ebadc029c2812b30c7ca32f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q079",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a079",
+      "noteId": "qihuan-jinwen-p7-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "我虽不敏，请尝试之。”",
+      "target": {
+        "text": "尝试",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a079-o4",
+          "text": "试探对方",
+          "explanation": "“试探对方”与本句语境不符。试行。"
+        },
+        {
+          "id": "qihuan-jinwen-a079-o1",
+          "text": "试行",
+          "explanation": "试行。"
+        },
+        {
+          "id": "qihuan-jinwen-a079-o2",
+          "text": "品尝",
+          "explanation": "“品尝”与本句语境不符。试行。"
+        },
+        {
+          "id": "qihuan-jinwen-a079-o3",
+          "text": "曾经尝试",
+          "explanation": "“曾经尝试”与本句语境不符。试行。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a079-o1",
+      "explanation": "试行。",
+      "definition": "试行。",
+      "sourceNoteTerm": "尝试",
+      "sourceNoteDefinition": "试行。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "i",
+      "sourceHash": "0179f5062e6fe1ad6d5379920b947725dbfcc44dbcdf904beff74328d00c704c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q080",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a080",
+      "noteId": "qihuan-jinwen-p7-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "“无恒产而有恒心者，惟士为能。",
+      "target": {
+        "text": "恒产",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a080-o1",
+          "text": "能维持生活的固定财产",
+          "explanation": "可以长久维持生活的固定财产。"
+        },
+        {
+          "id": "qihuan-jinwen-a080-o2",
+          "text": "临时获得的赏赐",
+          "explanation": "“临时获得的赏赐”与本句语境不符。可以长久维持生活的固定财产。"
+        },
+        {
+          "id": "qihuan-jinwen-a080-o3",
+          "text": "历年应缴的赋税",
+          "explanation": "“历年应缴的赋税”与本句语境不符。可以长久维持生活的固定财产。"
+        },
+        {
+          "id": "qihuan-jinwen-a080-o4",
+          "text": "永久不变的职业",
+          "explanation": "“永久不变的职业”与本句语境不符。可以长久维持生活的固定财产。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a080-o1",
+      "explanation": "可以长久维持生活的固定财产。",
+      "definition": "可以长久维持生活的固定财产。",
+      "sourceNoteTerm": "恒产",
+      "sourceNoteDefinition": "可以长久维持生活的固定财产。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "j",
+      "sourceHash": "2dc72703cf022a5984460c5fd75b1668ac14c2dc91cb344f88c264e4674fbf16",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q081",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a081",
+      "noteId": "qihuan-jinwen-p7-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "“无恒产而有恒心者，惟士为能。",
+      "target": {
+        "text": "士",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a081-o2",
+          "text": "作战的士兵",
+          "explanation": "“作战的士兵”与本句语境不符。这里指有道德操守的读书人。下文的“民”指普通百姓。"
+        },
+        {
+          "id": "qihuan-jinwen-a081-o3",
+          "text": "普通百姓",
+          "explanation": "“普通百姓”与本句语境不符。这里指有道德操守的读书人。下文的“民”指普通百姓。"
+        },
+        {
+          "id": "qihuan-jinwen-a081-o4",
+          "text": "受封的诸侯",
+          "explanation": "“受封的诸侯”与本句语境不符。这里指有道德操守的读书人。下文的“民”指普通百姓。"
+        },
+        {
+          "id": "qihuan-jinwen-a081-o1",
+          "text": "有操守的读书人",
+          "explanation": "这里指有道德操守的读书人。下文的“民”指普通百姓。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a081-o1",
+      "explanation": "这里指有道德操守的读书人。下文的“民”指普通百姓。",
+      "definition": "这里指有道德操守的读书人。下文的“民”指普通百姓。",
+      "sourceNoteTerm": "士",
+      "sourceNoteDefinition": "这里指有道德操守的读书人。下文的“民”指普通百姓。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "k",
+      "sourceHash": "ed117002132a8ede0f6f526b7f3d949e3f8230dbe2d4516ea74dfa84fda9a09f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q082",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a082",
+      "noteId": "qihuan-jinwen-p7-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "放辟邪侈，无不为已。",
+      "target": {
+        "text": "放",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a082-o3",
+          "text": "释放",
+          "explanation": "“释放”与本句语境不符。放纵。"
+        },
+        {
+          "id": "qihuan-jinwen-a082-o4",
+          "text": "安放",
+          "explanation": "“安放”与本句语境不符。放纵。"
+        },
+        {
+          "id": "qihuan-jinwen-a082-o1",
+          "text": "放纵",
+          "explanation": "放纵。"
+        },
+        {
+          "id": "qihuan-jinwen-a082-o2",
+          "text": "放逐",
+          "explanation": "“放逐”与本句语境不符。放纵。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a082-o1",
+      "explanation": "放纵。",
+      "definition": "放纵。",
+      "sourceNoteTerm": "放辟邪侈，无不为已",
+      "sourceNoteDefinition": "不遵守礼义法度，无所不为。放，放纵。辟，不正。侈，过度。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "l",
+      "sourceHash": "d3adabe018348ec86629f153481c2cad2674907ff1e453ebbbde0d25f84eec8c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q083",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a083",
+      "noteId": "qihuan-jinwen-p7-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "放辟邪侈，无不为已。",
+      "target": {
+        "text": "辟",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a083-o4",
+          "text": "征召",
+          "explanation": "“征召”与本句语境不符。不正。"
+        },
+        {
+          "id": "qihuan-jinwen-a083-o1",
+          "text": "不正",
+          "explanation": "不正。"
+        },
+        {
+          "id": "qihuan-jinwen-a083-o2",
+          "text": "开辟",
+          "explanation": "“开辟”与本句语境不符。不正。"
+        },
+        {
+          "id": "qihuan-jinwen-a083-o3",
+          "text": "躲避",
+          "explanation": "“躲避”与本句语境不符。不正。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a083-o1",
+      "explanation": "不正。",
+      "definition": "不正。",
+      "sourceNoteTerm": "放辟邪侈，无不为已",
+      "sourceNoteDefinition": "不遵守礼义法度，无所不为。放，放纵。辟，不正。侈，过度。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "l",
+      "sourceHash": "9d5d8a4706348cfbf4a06f8cf84174b8bce1ab6a47b1b9d7d8511b6a87173a42",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q084",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a084",
+      "noteId": "qihuan-jinwen-p7-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "放辟邪侈，无不为已。",
+      "target": {
+        "text": "侈",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a084-o1",
+          "text": "过度",
+          "explanation": "过度。"
+        },
+        {
+          "id": "qihuan-jinwen-a084-o2",
+          "text": "富有",
+          "explanation": "“富有”与本句语境不符。过度。"
+        },
+        {
+          "id": "qihuan-jinwen-a084-o3",
+          "text": "宽阔",
+          "explanation": "“宽阔”与本句语境不符。过度。"
+        },
+        {
+          "id": "qihuan-jinwen-a084-o4",
+          "text": "浪费财物",
+          "explanation": "“浪费财物”与本句语境不符。过度。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a084-o1",
+      "explanation": "过度。",
+      "definition": "过度。",
+      "sourceNoteTerm": "放辟邪侈，无不为已",
+      "sourceNoteDefinition": "不遵守礼义法度，无所不为。放，放纵。辟，不正。侈，过度。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "l",
+      "sourceHash": "0669bc1e5c586d863838b57b85b67299aad989c794b465e90896cd0fe32193e1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q085",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a085",
+      "noteId": "qihuan-jinwen-p7-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "然后从而刑之，是罔民也。",
+      "target": {
+        "text": "刑",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a085-o2",
+          "text": "榜样",
+          "explanation": "“榜样”与本句语境不符。处罚。"
+        },
+        {
+          "id": "qihuan-jinwen-a085-o3",
+          "text": "效法",
+          "explanation": "“效法”与本句语境不符。处罚。"
+        },
+        {
+          "id": "qihuan-jinwen-a085-o4",
+          "text": "法令",
+          "explanation": "“法令”与本句语境不符。处罚。"
+        },
+        {
+          "id": "qihuan-jinwen-a085-o1",
+          "text": "处罚",
+          "explanation": "处罚。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a085-o1",
+      "explanation": "处罚。",
+      "definition": "处罚。",
+      "sourceNoteTerm": "从而刑之",
+      "sourceNoteDefinition": "接着就处罚他们。刑，处罚。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "m",
+      "sourceHash": "25ac5e1300a135b0ae88f140a29b87b0d3e17cbc8d32eb0df47a9b6c2e42dec5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q086",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a086",
+      "noteId": "qihuan-jinwen-p7-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "然后从而刑之，是罔民也。",
+      "target": {
+        "text": "罔",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a086-o3",
+          "text": "没有",
+          "explanation": "“没有”与本句语境不符。同“网”，张网捕捉，比喻陷害。"
+        },
+        {
+          "id": "qihuan-jinwen-a086-o4",
+          "text": "迷惑",
+          "explanation": "“迷惑”与本句语境不符。同“网”，张网捕捉，比喻陷害。"
+        },
+        {
+          "id": "qihuan-jinwen-a086-o1",
+          "text": "陷害",
+          "explanation": "同“网”，张网捕捉，比喻陷害。"
+        },
+        {
+          "id": "qihuan-jinwen-a086-o2",
+          "text": "欺骗自己",
+          "explanation": "“欺骗自己”与本句语境不符。同“网”，张网捕捉，比喻陷害。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a086-o1",
+      "explanation": "同“网”，张网捕捉，比喻陷害。",
+      "definition": "同“网”，张网捕捉，比喻陷害。",
+      "sourceNoteTerm": "罔民",
+      "sourceNoteDefinition": "陷害百姓。罔，同“网”，张网捕捉，比喻陷害。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "n",
+      "sourceHash": "674a27051fd233ccde67021aa104fc9a76cc1ab83a62bccd5528a1b5ac7c9d83",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q087",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a087",
+      "noteId": "qihuan-jinwen-p7-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "是故明君制民之产，必使仰足以事父母",
+      "target": {
+        "text": "制",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a087-o4",
+          "text": "制度",
+          "explanation": "“制度”与本句语境不符。规定。"
+        },
+        {
+          "id": "qihuan-jinwen-a087-o1",
+          "text": "规定",
+          "explanation": "规定。"
+        },
+        {
+          "id": "qihuan-jinwen-a087-o2",
+          "text": "制造",
+          "explanation": "“制造”与本句语境不符。规定。"
+        },
+        {
+          "id": "qihuan-jinwen-a087-o3",
+          "text": "控制",
+          "explanation": "“控制”与本句语境不符。规定。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a087-o1",
+      "explanation": "规定。",
+      "definition": "规定。",
+      "sourceNoteTerm": "制",
+      "sourceNoteDefinition": "规定。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "o",
+      "sourceHash": "d7ba0653e4209514b505f5685c68a9a365c1bbf5ba6481d75255e2ebc64916ee",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q088",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a088",
+      "noteId": "qihuan-jinwen-p7-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "俯足以畜妻子，乐岁终身饱",
+      "target": {
+        "text": "畜",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a088-o1",
+          "text": "养活",
+          "explanation": "养活。"
+        },
+        {
+          "id": "qihuan-jinwen-a088-o2",
+          "text": "储藏",
+          "explanation": "“储藏”与本句语境不符。养活。"
+        },
+        {
+          "id": "qihuan-jinwen-a088-o3",
+          "text": "牲畜",
+          "explanation": "“牲畜”与本句语境不符。养活。"
+        },
+        {
+          "id": "qihuan-jinwen-a088-o4",
+          "text": "繁殖",
+          "explanation": "“繁殖”与本句语境不符。养活。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a088-o1",
+      "explanation": "养活。",
+      "definition": "养活。",
+      "sourceNoteTerm": "畜",
+      "sourceNoteDefinition": "养活。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "p",
+      "sourceHash": "fb2ca513d480b3eaf4a87c8c16736ce16a975d76ea54480f3656c8b9a3b39d00",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q089",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a089",
+      "noteId": "qihuan-jinwen-p7-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "乐岁终身饱，凶年免于死亡",
+      "target": {
+        "text": "乐岁",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a089-o2",
+          "text": "节日",
+          "explanation": "“节日”与本句语境不符。丰年。"
+        },
+        {
+          "id": "qihuan-jinwen-a089-o3",
+          "text": "平年",
+          "explanation": "“平年”与本句语境不符。丰年。"
+        },
+        {
+          "id": "qihuan-jinwen-a089-o4",
+          "text": "少年",
+          "explanation": "“少年”与本句语境不符。丰年。"
+        },
+        {
+          "id": "qihuan-jinwen-a089-o1",
+          "text": "丰年",
+          "explanation": "丰年。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a089-o1",
+      "explanation": "丰年。",
+      "definition": "丰年。",
+      "sourceNoteTerm": "乐岁",
+      "sourceNoteDefinition": "丰年。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "q",
+      "sourceHash": "592451c16abb0a897a4c5dc184a41d6b910d52b12222e71bc5ee09433d9be713",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q090",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a090",
+      "noteId": "qihuan-jinwen-p7-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "乐岁终身饱，凶年免于死亡",
+      "target": {
+        "text": "凶年",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a090-o3",
+          "text": "丰年",
+          "explanation": "“丰年”与本句语境不符。荒年。与“乐岁”相对。"
+        },
+        {
+          "id": "qihuan-jinwen-a090-o4",
+          "text": "晚年",
+          "explanation": "“晚年”与本句语境不符。荒年。与“乐岁”相对。"
+        },
+        {
+          "id": "qihuan-jinwen-a090-o1",
+          "text": "荒年",
+          "explanation": "荒年。与“乐岁”相对。"
+        },
+        {
+          "id": "qihuan-jinwen-a090-o2",
+          "text": "战乱之年",
+          "explanation": "“战乱之年”与本句语境不符。荒年。与“乐岁”相对。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a090-o1",
+      "explanation": "荒年。与“乐岁”相对。",
+      "definition": "荒年。与“乐岁”相对。",
+      "sourceNoteTerm": "凶年",
+      "sourceNoteDefinition": "荒年。与“乐岁”相对。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "r",
+      "sourceHash": "a50cd04d4e2bebc5db977e0878db0841e02246e8db16dbe3bdb39c05d57b5dc1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q091",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a091",
+      "noteId": "qihuan-jinwen-p7-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "然后驱而之善，故民之从之也轻。",
+      "target": {
+        "text": "驱而之善",
+        "start": 2,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a091-o4",
+          "text": "赶着他们去谋利",
+          "explanation": "“赶着他们去谋利”与本句语境不符。驱使他们向善。"
+        },
+        {
+          "id": "qihuan-jinwen-a091-o1",
+          "text": "引导他们向善",
+          "explanation": "驱使他们向善。"
+        },
+        {
+          "id": "qihuan-jinwen-a091-o2",
+          "text": "驱逐善良的人",
+          "explanation": "“驱逐善良的人”与本句语境不符。驱使他们向善。"
+        },
+        {
+          "id": "qihuan-jinwen-a091-o3",
+          "text": "让他们离开善地",
+          "explanation": "“让他们离开善地”与本句语境不符。驱使他们向善。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a091-o1",
+      "explanation": "驱使他们向善。",
+      "definition": "驱使他们向善。",
+      "sourceNoteTerm": "驱而之善",
+      "sourceNoteDefinition": "驱使他们向善。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "s",
+      "sourceHash": "7836c73f50cb79b13e9b8f1f32d31994b0e59e682f3a6a575a55c0346df423a8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q092",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a092",
+      "noteId": "qihuan-jinwen-p7-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "然后驱而之善，故民之从之也轻。",
+      "target": {
+        "text": "轻",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a092-o1",
+          "text": "容易",
+          "explanation": "容易。"
+        },
+        {
+          "id": "qihuan-jinwen-a092-o2",
+          "text": "轻视",
+          "explanation": "“轻视”与本句语境不符。容易。"
+        },
+        {
+          "id": "qihuan-jinwen-a092-o3",
+          "text": "轻微",
+          "explanation": "“轻微”与本句语境不符。容易。"
+        },
+        {
+          "id": "qihuan-jinwen-a092-o4",
+          "text": "轻率",
+          "explanation": "“轻率”与本句语境不符。容易。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a092-o1",
+      "explanation": "容易。",
+      "definition": "容易。",
+      "sourceNoteTerm": "从之也轻",
+      "sourceNoteDefinition": "很容易地跟着国君走。轻，容易。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "t",
+      "sourceHash": "789bec4102e61d147e8ed9f6ff4d8702a37eef5c386c47bf1310b1b35c6631cb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q093",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a093",
+      "noteId": "qihuan-jinwen-p7-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "此惟救死而恐不赡，奚暇治礼义哉？",
+      "target": {
+        "text": "惟",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a093-o2",
+          "text": "思考",
+          "explanation": "“思考”与本句语境不符。只是。"
+        },
+        {
+          "id": "qihuan-jinwen-a093-o3",
+          "text": "希望",
+          "explanation": "“希望”与本句语境不符。只是。"
+        },
+        {
+          "id": "qihuan-jinwen-a093-o4",
+          "text": "因为",
+          "explanation": "“因为”与本句语境不符。只是。"
+        },
+        {
+          "id": "qihuan-jinwen-a093-o1",
+          "text": "只是",
+          "explanation": "只是。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a093-o1",
+      "explanation": "只是。",
+      "definition": "只是。",
+      "sourceNoteTerm": "此惟救死而恐不赡",
+      "sourceNoteDefinition": "这样，只是使自己摆脱死亡还怕不足。惟，只是。赡，足。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "u",
+      "sourceHash": "0063859c48b8b2e6434ef2a149ceb03f5dde7571d97a9b7502e00871e5585470",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q094",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a094",
+      "noteId": "qihuan-jinwen-p7-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "此惟救死而恐不赡，奚暇治礼义哉？",
+      "target": {
+        "text": "赡",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a094-o3",
+          "text": "多余",
+          "explanation": "“多余”与本句语境不符。足。"
+        },
+        {
+          "id": "qihuan-jinwen-a094-o4",
+          "text": "救济",
+          "explanation": "“救济”与本句语境不符。足。"
+        },
+        {
+          "id": "qihuan-jinwen-a094-o1",
+          "text": "足",
+          "explanation": "足。"
+        },
+        {
+          "id": "qihuan-jinwen-a094-o2",
+          "text": "供养父母",
+          "explanation": "“供养父母”与本句语境不符。足。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a094-o1",
+      "explanation": "足。",
+      "definition": "足。",
+      "sourceNoteTerm": "此惟救死而恐不赡",
+      "sourceNoteDefinition": "这样，只是使自己摆脱死亡还怕不足。惟，只是。赡，足。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "u",
+      "sourceHash": "aca123971541644a6dc425a2d7ba17fd5854009141550e033f3d66e0948c059b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q095",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a095",
+      "noteId": "qihuan-jinwen-p7-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "此惟救死而恐不赡，奚暇治礼义哉？",
+      "target": {
+        "text": "治",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a095-o4",
+          "text": "惩处",
+          "explanation": "“惩处”与本句语境不符。讲求。"
+        },
+        {
+          "id": "qihuan-jinwen-a095-o1",
+          "text": "讲求",
+          "explanation": "讲求。"
+        },
+        {
+          "id": "qihuan-jinwen-a095-o2",
+          "text": "治理",
+          "explanation": "“治理”与本句语境不符。讲求。"
+        },
+        {
+          "id": "qihuan-jinwen-a095-o3",
+          "text": "医治",
+          "explanation": "“医治”与本句语境不符。讲求。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a095-o1",
+      "explanation": "讲求。",
+      "definition": "讲求。",
+      "sourceNoteTerm": "奚暇治礼义哉",
+      "sourceNoteDefinition": "哪里还顾得上讲求礼义呢？奚，何。治，讲求。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "v",
+      "sourceHash": "a1de74b0858672393d2da3a2e6b460160ecbdf1f58d69655f92ebfdb773dea0a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q096",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a096",
+      "noteId": "qihuan-jinwen-p7-w",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "树之以桑，五十者可以衣帛矣",
+      "target": {
+        "text": "衣",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a096-o1",
+          "text": "穿",
+          "explanation": "穿。"
+        },
+        {
+          "id": "qihuan-jinwen-a096-o2",
+          "text": "衣服",
+          "explanation": "“衣服”与本句语境不符。穿。"
+        },
+        {
+          "id": "qihuan-jinwen-a096-o3",
+          "text": "缝制",
+          "explanation": "“缝制”与本句语境不符。穿。"
+        },
+        {
+          "id": "qihuan-jinwen-a096-o4",
+          "text": "赠衣",
+          "explanation": "“赠衣”与本句语境不符。穿。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a096-o1",
+      "explanation": "穿。",
+      "definition": "穿。",
+      "sourceNoteTerm": "衣帛",
+      "sourceNoteDefinition": "穿丝织的衣服。衣，穿。《孟子·尽心上》：“五十非帛不暖，七十非肉不饱。不暖不饱，谓之冻馁。”据说西伯（周文王）“善养老者”，教民“树畜”，使老人可衣帛食肉，不致冻馁。这里所说的冻馁，与无衣无食不同。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "w",
+      "sourceHash": "60ca1b11f6229a1d4aa3e92346396bed434184e1746269491c4689b059368cfc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q097",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a097",
+      "noteId": "qihuan-jinwen-p7-x",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "鸡、豚、狗、彘之畜，无失其时",
+      "target": {
+        "text": "彘",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a097-o2",
+          "text": "牛",
+          "explanation": "“牛”与本句语境不符。猪。"
+        },
+        {
+          "id": "qihuan-jinwen-a097-o3",
+          "text": "羊",
+          "explanation": "“羊”与本句语境不符。猪。"
+        },
+        {
+          "id": "qihuan-jinwen-a097-o4",
+          "text": "鸡",
+          "explanation": "“鸡”与本句语境不符。猪。"
+        },
+        {
+          "id": "qihuan-jinwen-a097-o1",
+          "text": "猪",
+          "explanation": "猪。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a097-o1",
+      "explanation": "猪。",
+      "definition": "猪。",
+      "sourceNoteTerm": "彘",
+      "sourceNoteDefinition": "猪。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "x",
+      "sourceHash": "e3c216e43b20a635d8d9310e0ecaef172ddc102915938ddb993a64d9a15e6452",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q098",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a098",
+      "noteId": "qihuan-jinwen-p7-y",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "鸡、豚、狗、彘之畜，无失其时",
+      "target": {
+        "text": "时",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a098-o3",
+          "text": "出兵作战的时机",
+          "explanation": "“出兵作战的时机”与本句语境不符。季节。这里指家禽家畜生长繁殖的时节。下文“勿夺其时”的“时”，指适宜种植、收获庄稼的时节。"
+        },
+        {
+          "id": "qihuan-jinwen-a098-o4",
+          "text": "举行祭典的日期",
+          "explanation": "“举行祭典的日期”与本句语境不符。季节。这里指家禽家畜生长繁殖的时节。下文“勿夺其时”的“时”，指适宜种植、收获庄稼的时节。"
+        },
+        {
+          "id": "qihuan-jinwen-a098-o1",
+          "text": "家禽家畜繁殖的时节",
+          "explanation": "季节。这里指家禽家畜生长繁殖的时节。下文“勿夺其时”的“时”，指适宜种植、收获庄稼的时节。"
+        },
+        {
+          "id": "qihuan-jinwen-a098-o2",
+          "text": "庄稼播种收获的时节",
+          "explanation": "“庄稼播种收获的时节”与本句语境不符。季节。这里指家禽家畜生长繁殖的时节。下文“勿夺其时”的“时”，指适宜种植、收获庄稼的时节。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a098-o1",
+      "explanation": "季节。这里指家禽家畜生长繁殖的时节。下文“勿夺其时”的“时”，指适宜种植、收获庄稼的时节。",
+      "definition": "季节。这里指家禽家畜生长繁殖的时节。下文“勿夺其时”的“时”，指适宜种植、收获庄稼的时节。",
+      "sourceNoteTerm": "时",
+      "sourceNoteDefinition": "季节。这里指家禽家畜生长繁殖的时节。下文“勿夺其时”的“时”，指适宜种植、收获庄稼的时节。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "y",
+      "sourceHash": "44f4b83d3e4201316d4e5b62f7b115e1fae536490505835cd56566c252cdd703",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q099",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a099",
+      "noteId": "qihuan-jinwen-p7-@7",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "谨庠序之教，申之以孝悌之义",
+      "target": {
+        "text": "谨",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a099-o4",
+          "text": "谨慎的态度",
+          "explanation": "“谨慎的态度”与本句语境不符。用作动词。"
+        },
+        {
+          "id": "qihuan-jinwen-a099-o1",
+          "text": "认真办好",
+          "explanation": "用作动词。"
+        },
+        {
+          "id": "qihuan-jinwen-a099-o2",
+          "text": "小心翼翼的样子",
+          "explanation": "“小心翼翼的样子”与本句语境不符。用作动词。"
+        },
+        {
+          "id": "qihuan-jinwen-a099-o3",
+          "text": "恭敬地请求",
+          "explanation": "“恭敬地请求”与本句语境不符。用作动词。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a099-o1",
+      "explanation": "用作动词。",
+      "definition": "用作动词。",
+      "sourceNoteTerm": "谨庠序之教",
+      "sourceNoteDefinition": "慎重办理学校教育。谨，用作动词。庠序，古代的地方学校，后泛指学校。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "c1f3447895a7e0cbfc6da0b318cf0100afce1bbc29f0628a413b23ec20f98c4c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q100",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a100",
+      "noteId": "qihuan-jinwen-p7-@7",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "谨庠序之教，申之以孝悌之义",
+      "target": {
+        "text": "庠序",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a100-o1",
+          "text": "学校",
+          "explanation": "古代的地方学校，后泛指学校。"
+        },
+        {
+          "id": "qihuan-jinwen-a100-o2",
+          "text": "养老机构",
+          "explanation": "“养老机构”与本句语境不符。古代的地方学校，后泛指学校。"
+        },
+        {
+          "id": "qihuan-jinwen-a100-o3",
+          "text": "地方官署",
+          "explanation": "“地方官署”与本句语境不符。古代的地方学校，后泛指学校。"
+        },
+        {
+          "id": "qihuan-jinwen-a100-o4",
+          "text": "乡间集市",
+          "explanation": "“乡间集市”与本句语境不符。古代的地方学校，后泛指学校。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a100-o1",
+      "explanation": "古代的地方学校，后泛指学校。",
+      "definition": "古代的地方学校，后泛指学校。",
+      "sourceNoteTerm": "谨庠序之教",
+      "sourceNoteDefinition": "慎重办理学校教育。谨，用作动词。庠序，古代的地方学校，后泛指学校。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "2865d8c7f8cbc0b90ef47f15679d520b934f4e1c86a6a654007e017eddbf64ac",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q101",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a101",
+      "noteId": "qihuan-jinwen-p7-@8",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "谨庠序之教，申之以孝悌之义",
+      "target": {
+        "text": "申",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a101-o2",
+          "text": "申请",
+          "explanation": "“申请”与本句语境不符。反复告诫。"
+        },
+        {
+          "id": "qihuan-jinwen-a101-o3",
+          "text": "陈述一次",
+          "explanation": "“陈述一次”与本句语境不符。反复告诫。"
+        },
+        {
+          "id": "qihuan-jinwen-a101-o4",
+          "text": "伸展",
+          "explanation": "“伸展”与本句语境不符。反复告诫。"
+        },
+        {
+          "id": "qihuan-jinwen-a101-o1",
+          "text": "反复告诫",
+          "explanation": "反复告诫。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a101-o1",
+      "explanation": "反复告诫。",
+      "definition": "反复告诫。",
+      "sourceNoteTerm": "申",
+      "sourceNoteDefinition": "反复告诫。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "@8",
+      "sourceHash": "180a3cad6ed93cf151c556c2017e6f758968ca68778d689c3f2fe903c05535e9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q102",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a102",
+      "noteId": "qihuan-jinwen-p7-@9",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "谨庠序之教，申之以孝悌之义",
+      "target": {
+        "text": "孝悌",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a102-o3",
+          "text": "爱护晚辈，善待朋友",
+          "explanation": "“爱护晚辈，善待朋友”与本句语境不符。善事父母为“孝”，敬爱兄长为“悌”。"
+        },
+        {
+          "id": "qihuan-jinwen-a102-o4",
+          "text": "敬爱兄长，爱护弟弟",
+          "explanation": "“敬爱兄长，爱护弟弟”与本句语境不符。善事父母为“孝”，敬爱兄长为“悌”。"
+        },
+        {
+          "id": "qihuan-jinwen-a102-o1",
+          "text": "孝敬父母，敬爱兄长",
+          "explanation": "善事父母为“孝”，敬爱兄长为“悌”。"
+        },
+        {
+          "id": "qihuan-jinwen-a102-o2",
+          "text": "忠于君主，尊敬老师",
+          "explanation": "“忠于君主，尊敬老师”与本句语境不符。善事父母为“孝”，敬爱兄长为“悌”。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a102-o1",
+      "explanation": "善事父母为“孝”，敬爱兄长为“悌”。",
+      "definition": "善事父母为“孝”，敬爱兄长为“悌”。",
+      "sourceNoteTerm": "孝悌",
+      "sourceNoteDefinition": "善事父母为“孝”，敬爱兄长为“悌”。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "@9",
+      "sourceHash": "3b7de04d52c90394dfaecfdb7931b2ff19fc68b3444d329407e71c017cdeee30",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q103",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a103",
+      "noteId": "qihuan-jinwen-p7-#0",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "颁白者不负戴于道路矣。",
+      "target": {
+        "text": "颁",
+        "start": 0,
+        "end": 1
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "qihuan-jinwen-a103-o4",
+          "text": "分",
+          "explanation": "“分”与本句语境不符。同“斑”。"
+        },
+        {
+          "id": "qihuan-jinwen-a103-o1",
+          "text": "斑",
+          "explanation": "同“斑”。"
+        },
+        {
+          "id": "qihuan-jinwen-a103-o2",
+          "text": "班",
+          "explanation": "“班”与本句语境不符。同“斑”。"
+        },
+        {
+          "id": "qihuan-jinwen-a103-o3",
+          "text": "颂",
+          "explanation": "“颂”与本句语境不符。同“斑”。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a103-o1",
+      "explanation": "同“斑”。",
+      "definition": "同“斑”。",
+      "sourceNoteTerm": "颁白者不负戴于道路",
+      "sourceNoteDefinition": "头发花白的老人不会在路上背着或顶着东西。意思是，年轻人懂得敬老，都来代劳。颁，同“斑”。戴，用头顶着物件。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "#0",
+      "sourceHash": "d625f7bd61110d3d371ee048186f61a331ee49ef602384442e5fcb8051aefb41",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "qihuan-jinwen-q104",
+      "revision": 1,
+      "annotationId": "qihuan-jinwen-a104",
+      "noteId": "qihuan-jinwen-p7-#0",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "qihuan-jinwen",
+      "title": "齐桓晋文之事",
+      "sentence": "颁白者不负戴于道路矣。",
+      "target": {
+        "text": "戴",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "qihuan-jinwen-a104-o1",
+          "text": "用头顶着物件",
+          "explanation": "用头顶着物件。"
+        },
+        {
+          "id": "qihuan-jinwen-a104-o2",
+          "text": "用手提着",
+          "explanation": "“用手提着”与本句语境不符。用头顶着物件。"
+        },
+        {
+          "id": "qihuan-jinwen-a104-o3",
+          "text": "用肩挑着",
+          "explanation": "“用肩挑着”与本句语境不符。用头顶着物件。"
+        },
+        {
+          "id": "qihuan-jinwen-a104-o4",
+          "text": "用背驮着",
+          "explanation": "“用背驮着”与本句语境不符。用头顶着物件。"
+        }
+      ],
+      "correctOptionId": "qihuan-jinwen-a104-o1",
+      "explanation": "用头顶着物件。",
+      "definition": "用头顶着物件。",
+      "sourceNoteTerm": "颁白者不负戴于道路",
+      "sourceNoteDefinition": "头发花白的老人不会在路上背着或顶着东西。意思是，年轻人懂得敬老，都来代劳。颁，同“斑”。戴，用头顶着物件。",
+      "textbookPage": 7,
+      "sourceNoteLabel": "#0",
+      "sourceHash": "ea61962d1c528939372a5e76fb42024746870fed118f6f4d4ac02bd4956edc66",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第7页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

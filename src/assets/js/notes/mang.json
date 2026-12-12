@@ -1,0 +1,2819 @@
+{
+  "schemaVersion": 1,
+  "id": "mang",
+  "version": 3,
+  "bookId": "selective-lower",
+  "book": "选必下",
+  "title": "氓",
+  "questions": [
+    {
+      "id": "mang-q001",
+      "revision": 1,
+      "annotationId": "mang-a001",
+      "noteId": "mang-p2-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "氓之蚩蚩，抱布贸丝。",
+      "target": {
+        "text": "蚩蚩",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "mang-a001-o2",
+          "text": "狡猾的样子",
+          "explanation": "“狡猾的样子”不符合此处语境。诗的开头写贸丝男子貌似忠厚。"
+        },
+        {
+          "id": "mang-a001-o3",
+          "text": "急躁的样子",
+          "explanation": "“急躁的样子”不符合此处语境。诗的开头写贸丝男子貌似忠厚。"
+        },
+        {
+          "id": "mang-a001-o4",
+          "text": "羞怯的样子",
+          "explanation": "“羞怯的样子”不符合此处语境。诗的开头写贸丝男子貌似忠厚。"
+        },
+        {
+          "id": "mang-a001-o1",
+          "text": "忠厚的样子",
+          "explanation": "诗的开头写贸丝男子貌似忠厚。"
+        }
+      ],
+      "correctOptionId": "mang-a001-o1",
+      "explanation": "诗的开头写贸丝男子貌似忠厚。",
+      "definition": "忠厚的样子。",
+      "sourceNoteTerm": "蚩蚩",
+      "sourceNoteDefinition": "忠厚的样子。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "b",
+      "sourceHash": "0bd0d5f0351ed44ed78ef81bacffdf1181876a12940b7138dbc45e3470039a62",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页（PDF第7页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q002",
+      "revision": 1,
+      "annotationId": "mang-a002",
+      "noteId": "mang-p2-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "氓之蚩蚩，抱布贸丝。",
+      "target": {
+        "text": "贸",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "mang-a002-o3",
+          "text": "赠送",
+          "explanation": "“赠送”与本句语境不符。交易，交换。"
+        },
+        {
+          "id": "mang-a002-o4",
+          "text": "索取",
+          "explanation": "“索取”与本句语境不符。交易，交换。"
+        },
+        {
+          "id": "mang-a002-o1",
+          "text": "交易，交换",
+          "explanation": "交易，交换。"
+        },
+        {
+          "id": "mang-a002-o2",
+          "text": "购买田地",
+          "explanation": "“购买田地”与本句语境不符。交易，交换。"
+        }
+      ],
+      "correctOptionId": "mang-a002-o1",
+      "explanation": "交易，交换。",
+      "definition": "交易，交换。",
+      "sourceNoteTerm": "贸",
+      "sourceNoteDefinition": "交易，交换。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "c",
+      "sourceHash": "689fb56d76fde0e9670b5c7118719248b9af3dfd38c9896b61ad7afdf3374bca",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q003",
+      "revision": 1,
+      "annotationId": "mang-a003",
+      "noteId": "mang-p2-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "匪来贸丝，来即我谋。",
+      "target": {
+        "text": "匪",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "mang-a003-o4",
+          "text": "希望",
+          "explanation": "“希望”与本句语境不符。不是。"
+        },
+        {
+          "id": "mang-a003-o1",
+          "text": "不是",
+          "explanation": "不是。"
+        },
+        {
+          "id": "mang-a003-o2",
+          "text": "强盗",
+          "explanation": "“强盗”与本句语境不符。不是。"
+        },
+        {
+          "id": "mang-a003-o3",
+          "text": "一定",
+          "explanation": "“一定”与本句语境不符。不是。"
+        }
+      ],
+      "correctOptionId": "mang-a003-o1",
+      "explanation": "不是。",
+      "definition": "不是。",
+      "sourceNoteTerm": "匪",
+      "sourceNoteDefinition": "不是。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "d",
+      "sourceHash": "3facade33d44ee043250652d9e38290a909dc7353a531223427d3605cfa79250",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q004",
+      "revision": 1,
+      "annotationId": "mang-a004",
+      "noteId": "mang-p2-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "匪来贸丝，来即我谋。",
+      "target": {
+        "text": "即",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "mang-a004-o1",
+          "text": "就、靠近",
+          "explanation": "就、靠近。"
+        },
+        {
+          "id": "mang-a004-o2",
+          "text": "立即",
+          "explanation": "“立即”与本句语境不符。就、靠近。"
+        },
+        {
+          "id": "mang-a004-o3",
+          "text": "即使",
+          "explanation": "“即使”与本句语境不符。就、靠近。"
+        },
+        {
+          "id": "mang-a004-o4",
+          "text": "就是",
+          "explanation": "“就是”与本句语境不符。就、靠近。"
+        }
+      ],
+      "correctOptionId": "mang-a004-o1",
+      "explanation": "就、靠近。",
+      "definition": "就、靠近。",
+      "sourceNoteTerm": "来即我谋",
+      "sourceNoteDefinition": "到我这里来商量（婚事）。即，就、靠近。谋，谋划、商量。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "e",
+      "sourceHash": "f2b59030874a86035ac74938f5ca6031539540e618a8224ad96764714d580040",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q005",
+      "revision": 1,
+      "annotationId": "mang-a005",
+      "noteId": "mang-p2-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "匪来贸丝，来即我谋。",
+      "target": {
+        "text": "谋",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "mang-a005-o2",
+          "text": "谋害",
+          "explanation": "“谋害”与本句语境不符。谋划、商量。"
+        },
+        {
+          "id": "mang-a005-o3",
+          "text": "计谋",
+          "explanation": "“计谋”与本句语境不符。谋划、商量。"
+        },
+        {
+          "id": "mang-a005-o4",
+          "text": "猜测",
+          "explanation": "“猜测”与本句语境不符。谋划、商量。"
+        },
+        {
+          "id": "mang-a005-o1",
+          "text": "谋划、商量",
+          "explanation": "谋划、商量。"
+        }
+      ],
+      "correctOptionId": "mang-a005-o1",
+      "explanation": "谋划、商量。",
+      "definition": "谋划、商量。",
+      "sourceNoteTerm": "来即我谋",
+      "sourceNoteDefinition": "到我这里来商量（婚事）。即，就、靠近。谋，谋划、商量。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "e",
+      "sourceHash": "dcda8694586bf638dae8f40e28080621bbd430117a321d3e0f430df986bcb37c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q006",
+      "revision": 1,
+      "annotationId": "mang-a006",
+      "noteId": "mang-p2-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "匪我愆期，子无良媒。",
+      "target": {
+        "text": "愆",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "mang-a006-o3",
+          "text": "算错",
+          "explanation": "“算错”不符合此处语境。女主人公说明延缓婚期缘于对方没有好媒人。"
+        },
+        {
+          "id": "mang-a006-o4",
+          "text": "隐瞒",
+          "explanation": "“隐瞒”不符合此处语境。女主人公说明延缓婚期缘于对方没有好媒人。"
+        },
+        {
+          "id": "mang-a006-o1",
+          "text": "拖延",
+          "explanation": "女主人公说明延缓婚期缘于对方没有好媒人。"
+        },
+        {
+          "id": "mang-a006-o2",
+          "text": "提前",
+          "explanation": "“提前”不符合此处语境。女主人公说明延缓婚期缘于对方没有好媒人。"
+        }
+      ],
+      "correctOptionId": "mang-a006-o1",
+      "explanation": "女主人公说明延缓婚期缘于对方没有好媒人。",
+      "definition": "拖延。",
+      "sourceNoteTerm": "愆期",
+      "sourceNoteDefinition": "拖延婚期。愆，拖延。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "h",
+      "sourceHash": "1b7bcbccda76ebb4de31ae85307f353347ffea09febfc305ca33b105be2a0d2a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页（PDF第7页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q007",
+      "revision": 1,
+      "annotationId": "mang-a007",
+      "noteId": "mang-p2-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "将子无怒，秋以为期。",
+      "target": {
+        "text": "将",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "mang-a007-o4",
+          "text": "扶持",
+          "explanation": "“扶持”与本句语境不符。愿，请。"
+        },
+        {
+          "id": "mang-a007-o1",
+          "text": "愿，请",
+          "explanation": "愿，请。"
+        },
+        {
+          "id": "mang-a007-o2",
+          "text": "将要",
+          "explanation": "“将要”与本句语境不符。愿，请。"
+        },
+        {
+          "id": "mang-a007-o3",
+          "text": "带领",
+          "explanation": "“带领”与本句语境不符。愿，请。"
+        }
+      ],
+      "correctOptionId": "mang-a007-o1",
+      "explanation": "愿，请。",
+      "definition": "愿，请。",
+      "sourceNoteTerm": "将",
+      "sourceNoteDefinition": "愿，请。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "i",
+      "sourceHash": "063ddedfb0a2be8cb62ef0e944fc827388f6c11d1c0b1f8bb9a1701065601d94",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q008",
+      "revision": 1,
+      "annotationId": "mang-a008",
+      "noteId": "mang-p2-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "乘彼垝垣，以望复关。",
+      "target": {
+        "text": "乘",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "mang-a008-o1",
+          "text": "登上",
+          "explanation": "登上。"
+        },
+        {
+          "id": "mang-a008-o2",
+          "text": "乘车",
+          "explanation": "“乘车”与本句语境不符。登上。"
+        },
+        {
+          "id": "mang-a008-o3",
+          "text": "趁机",
+          "explanation": "“趁机”与本句语境不符。登上。"
+        },
+        {
+          "id": "mang-a008-o4",
+          "text": "计算",
+          "explanation": "“计算”与本句语境不符。登上。"
+        }
+      ],
+      "correctOptionId": "mang-a008-o1",
+      "explanation": "登上。",
+      "definition": "登上。",
+      "sourceNoteTerm": "乘",
+      "sourceNoteDefinition": "登上。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "j",
+      "sourceHash": "7d9950657ea0bcc7801a333dab003214c0499932a377d4362580473199c64cb3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q009",
+      "revision": 1,
+      "annotationId": "mang-a009",
+      "noteId": "mang-p2-k",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "乘彼垝垣，以望复关。",
+      "target": {
+        "text": "垝",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "mang-a009-o2",
+          "text": "高耸",
+          "explanation": "“高耸”不符合此处语境。“垝垣”是受损的墙垣。"
+        },
+        {
+          "id": "mang-a009-o3",
+          "text": "曲折",
+          "explanation": "“曲折”不符合此处语境。“垝垣”是受损的墙垣。"
+        },
+        {
+          "id": "mang-a009-o4",
+          "text": "坚固",
+          "explanation": "“坚固”不符合此处语境。“垝垣”是受损的墙垣。"
+        },
+        {
+          "id": "mang-a009-o1",
+          "text": "毁坏",
+          "explanation": "“垝垣”是受损的墙垣。"
+        }
+      ],
+      "correctOptionId": "mang-a009-o1",
+      "explanation": "“垝垣”是受损的墙垣。",
+      "definition": "毁坏。",
+      "sourceNoteTerm": "垝垣",
+      "sourceNoteDefinition": "残破的墙。垝，毁坏。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "k",
+      "sourceHash": "fd70cbe875cd0bdecc7399a02a97738177af4c85650bbacac997ff20759e26bc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页（PDF第7页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q010",
+      "revision": 1,
+      "annotationId": "mang-a010",
+      "noteId": "mang-p2-m",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "既见复关，载笑载言。",
+      "target": {
+        "text": "载",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "mang-a010-o3",
+          "text": "装载",
+          "explanation": "“装载”与本句语境不符。助词，用在句首或句中，起加强语气的作用。"
+        },
+        {
+          "id": "mang-a010-o4",
+          "text": "记载",
+          "explanation": "“记载”与本句语境不符。助词，用在句首或句中，起加强语气的作用。"
+        },
+        {
+          "id": "mang-a010-o1",
+          "text": "语气助词",
+          "explanation": "助词，用在句首或句中，起加强语气的作用。"
+        },
+        {
+          "id": "mang-a010-o2",
+          "text": "乘坐",
+          "explanation": "“乘坐”与本句语境不符。助词，用在句首或句中，起加强语气的作用。"
+        }
+      ],
+      "correctOptionId": "mang-a010-o1",
+      "explanation": "助词，用在句首或句中，起加强语气的作用。",
+      "definition": "助词，用在句首或句中，起加强语气的作用。",
+      "sourceNoteTerm": "载",
+      "sourceNoteDefinition": "助词，用在句首或句中，起加强语气的作用。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "m",
+      "sourceHash": "f6997ddc5a67b5ed6262daaab761980a2da4a99851f8817e2a5eb025f15a5924",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q011",
+      "revision": 1,
+      "annotationId": "mang-a011",
+      "noteId": "mang-p2-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "尔卜尔筮，体无咎言。",
+      "target": {
+        "text": "卜",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "mang-a011-o4",
+          "text": "用梦境预测吉凶",
+          "explanation": "“用梦境预测吉凶”与本句语境不符。用火烧龟板，根据龟板上的裂纹推断吉凶祸福。"
+        },
+        {
+          "id": "mang-a011-o1",
+          "text": "烧龟板看裂纹推断吉凶",
+          "explanation": "用火烧龟板，根据龟板上的裂纹推断吉凶祸福。"
+        },
+        {
+          "id": "mang-a011-o2",
+          "text": "用蓍草占卦",
+          "explanation": "“用蓍草占卦”与本句语境不符。用火烧龟板，根据龟板上的裂纹推断吉凶祸福。"
+        },
+        {
+          "id": "mang-a011-o3",
+          "text": "根据星象推算日期",
+          "explanation": "“根据星象推算日期”与本句语境不符。用火烧龟板，根据龟板上的裂纹推断吉凶祸福。"
+        }
+      ],
+      "correctOptionId": "mang-a011-o1",
+      "explanation": "用火烧龟板，根据龟板上的裂纹推断吉凶祸福。",
+      "definition": "用火烧龟板，根据龟板上的裂纹推断吉凶祸福。",
+      "sourceNoteTerm": "尔卜尔筮",
+      "sourceNoteDefinition": "你用龟板占卜，用蓍（shī）草占卦。卜，用火烧龟板，根据龟板上的裂纹推断吉凶祸福。筮，用蓍草的茎占卦。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "n",
+      "sourceHash": "75c421b4166dae0ae760168d14ff18ffc3c85ef26bca9249b898f5d2dd83f097",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q012",
+      "revision": 1,
+      "annotationId": "mang-a012",
+      "noteId": "mang-p2-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "尔卜尔筮，体无咎言。",
+      "target": {
+        "text": "筮",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "mang-a012-o1",
+          "text": "用蓍草茎占卦",
+          "explanation": "用蓍草的茎占卦。"
+        },
+        {
+          "id": "mang-a012-o2",
+          "text": "烧龟板占卜",
+          "explanation": "“烧龟板占卜”与本句语境不符。用蓍草的茎占卦。"
+        },
+        {
+          "id": "mang-a012-o3",
+          "text": "观察鸟兽行踪",
+          "explanation": "“观察鸟兽行踪”与本句语境不符。用蓍草的茎占卦。"
+        },
+        {
+          "id": "mang-a012-o4",
+          "text": "用铜镜占卜",
+          "explanation": "“用铜镜占卜”与本句语境不符。用蓍草的茎占卦。"
+        }
+      ],
+      "correctOptionId": "mang-a012-o1",
+      "explanation": "用蓍草的茎占卦。",
+      "definition": "用蓍草的茎占卦。",
+      "sourceNoteTerm": "尔卜尔筮",
+      "sourceNoteDefinition": "你用龟板占卜，用蓍（shī）草占卦。卜，用火烧龟板，根据龟板上的裂纹推断吉凶祸福。筮，用蓍草的茎占卦。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "n",
+      "sourceHash": "ec2f5d6f1eee891c3ad67f6f6ac05e4f1fdb78b6fc8fc4fc6491c81d59556805",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q013",
+      "revision": 1,
+      "annotationId": "mang-a013",
+      "noteId": "mang-p2-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "尔卜尔筮，体无咎言。",
+      "target": {
+        "text": "体",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "mang-a013-o2",
+          "text": "身体形态",
+          "explanation": "“身体形态”与本句语境不符。占卜显示的兆象。"
+        },
+        {
+          "id": "mang-a013-o3",
+          "text": "礼仪规矩",
+          "explanation": "“礼仪规矩”与本句语境不符。占卜显示的兆象。"
+        },
+        {
+          "id": "mang-a013-o4",
+          "text": "占卜工具",
+          "explanation": "“占卜工具”与本句语境不符。占卜显示的兆象。"
+        },
+        {
+          "id": "mang-a013-o1",
+          "text": "占卜的兆象",
+          "explanation": "占卜显示的兆象。"
+        }
+      ],
+      "correctOptionId": "mang-a013-o1",
+      "explanation": "占卜显示的兆象。",
+      "definition": "占卜显示的兆象。",
+      "sourceNoteTerm": "体",
+      "sourceNoteDefinition": "占卜显示的兆象。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "o",
+      "sourceHash": "afc9cdc8d668f3e199653df9c31dbabb39271eee14ae4606c94a54f857474358",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q014",
+      "revision": 1,
+      "annotationId": "mang-a014",
+      "noteId": "mang-p2-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "尔卜尔筮，体无咎言。",
+      "target": {
+        "text": "咎",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "mang-a014-o3",
+          "text": "原因",
+          "explanation": "“原因”与本句语境不符。灾祸。"
+        },
+        {
+          "id": "mang-a014-o4",
+          "text": "过失",
+          "explanation": "“过失”与本句语境不符。灾祸。"
+        },
+        {
+          "id": "mang-a014-o1",
+          "text": "灾祸",
+          "explanation": "灾祸。"
+        },
+        {
+          "id": "mang-a014-o2",
+          "text": "责怪",
+          "explanation": "“责怪”与本句语境不符。灾祸。"
+        }
+      ],
+      "correctOptionId": "mang-a014-o1",
+      "explanation": "灾祸。",
+      "definition": "灾祸。",
+      "sourceNoteTerm": "咎言",
+      "sourceNoteDefinition": "不祥之语。咎，灾祸。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "p",
+      "sourceHash": "9b14868a27aa28ab39f1f0c0e820e6038df3ff3d35724ac7f81d2c29b6f50bce",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q015",
+      "revision": 1,
+      "annotationId": "mang-a015",
+      "noteId": "mang-p2-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "以尔车来，以我贿迁。",
+      "target": {
+        "text": "贿",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "mang-a015-o4",
+          "text": "旅费",
+          "explanation": "“旅费”与本句语境不符。财物。这里指嫁妆。"
+        },
+        {
+          "id": "mang-a015-o1",
+          "text": "嫁妆",
+          "explanation": "财物。这里指嫁妆。"
+        },
+        {
+          "id": "mang-a015-o2",
+          "text": "贿赂",
+          "explanation": "“贿赂”与本句语境不符。财物。这里指嫁妆。"
+        },
+        {
+          "id": "mang-a015-o3",
+          "text": "聘礼",
+          "explanation": "“聘礼”与本句语境不符。财物。这里指嫁妆。"
+        }
+      ],
+      "correctOptionId": "mang-a015-o1",
+      "explanation": "财物。这里指嫁妆。",
+      "definition": "财物。这里指嫁妆。",
+      "sourceNoteTerm": "贿",
+      "sourceNoteDefinition": "财物。这里指嫁妆。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "q",
+      "sourceHash": "1b8553329acb1502ed9fa27871067ad6e9cf40e2274e07fb7dc5e5f92a0c891e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q016",
+      "revision": 1,
+      "annotationId": "mang-a016",
+      "noteId": "mang-p2-r",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "桑之未落，其叶沃若。",
+      "target": {
+        "text": "沃若",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "mang-a016-o1",
+          "text": "润泽的样子",
+          "explanation": "润泽的样子。"
+        },
+        {
+          "id": "mang-a016-o2",
+          "text": "干枯的样子",
+          "explanation": "“干枯的样子”与本句语境不符。润泽的样子。"
+        },
+        {
+          "id": "mang-a016-o3",
+          "text": "繁多的样子",
+          "explanation": "“繁多的样子”与本句语境不符。润泽的样子。"
+        },
+        {
+          "id": "mang-a016-o4",
+          "text": "飘落的样子",
+          "explanation": "“飘落的样子”与本句语境不符。润泽的样子。"
+        }
+      ],
+      "correctOptionId": "mang-a016-o1",
+      "explanation": "润泽的样子。",
+      "definition": "润泽的样子。",
+      "sourceNoteTerm": "沃若",
+      "sourceNoteDefinition": "润泽的样子。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "r",
+      "sourceHash": "058661731d933a5a497091bea47ff390906fcb56bc43167892bfd72625aecd2d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q017",
+      "revision": 1,
+      "annotationId": "mang-a017",
+      "noteId": "mang-p2-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "于嗟鸠兮，无食桑葚！",
+      "target": {
+        "text": "于嗟",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "mang-a017-o2",
+          "text": "表示疑问",
+          "explanation": "“表示疑问”与本句语境不符。感叹词。"
+        },
+        {
+          "id": "mang-a017-o3",
+          "text": "表示否定",
+          "explanation": "“表示否定”与本句语境不符。感叹词。"
+        },
+        {
+          "id": "mang-a017-o4",
+          "text": "表示转折",
+          "explanation": "“表示转折”与本句语境不符。感叹词。"
+        },
+        {
+          "id": "mang-a017-o1",
+          "text": "感叹词",
+          "explanation": "感叹词。"
+        }
+      ],
+      "correctOptionId": "mang-a017-o1",
+      "explanation": "感叹词。",
+      "definition": "感叹词。",
+      "sourceNoteTerm": "于嗟鸠兮，无食桑葚",
+      "sourceNoteDefinition": "唉，斑鸠啊，你不要贪吃桑葚（旧说斑鸠吃多了桑葚会昏醉）。于嗟，感叹词。无，同“毋”，不要。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "s",
+      "sourceHash": "591dd3d4a2026f86d938cfbb6d2c48a2c6063c13de3435fce21a255653166f78",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q018",
+      "revision": 1,
+      "annotationId": "mang-a018",
+      "noteId": "mang-p2-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "于嗟鸠兮，无食桑葚！",
+      "target": {
+        "text": "无",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "mang-a018-o3",
+          "text": "不曾",
+          "explanation": "“不曾”与本句语境不符。同“毋”，不要。"
+        },
+        {
+          "id": "mang-a018-o4",
+          "text": "不如",
+          "explanation": "“不如”与本句语境不符。同“毋”，不要。"
+        },
+        {
+          "id": "mang-a018-o1",
+          "text": "不要",
+          "explanation": "同“毋”，不要。"
+        },
+        {
+          "id": "mang-a018-o2",
+          "text": "没有",
+          "explanation": "“没有”与本句语境不符。同“毋”，不要。"
+        }
+      ],
+      "correctOptionId": "mang-a018-o1",
+      "explanation": "同“毋”，不要。",
+      "definition": "同“毋”，不要。",
+      "sourceNoteTerm": "于嗟鸠兮，无食桑葚",
+      "sourceNoteDefinition": "唉，斑鸠啊，你不要贪吃桑葚（旧说斑鸠吃多了桑葚会昏醉）。于嗟，感叹词。无，同“毋”，不要。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "s",
+      "sourceHash": "444738cc2d9ce5ed9e949642fcd37cb8e48021faa2b2b41e7fa8c5826aae8da5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q019",
+      "revision": 1,
+      "annotationId": "mang-a019",
+      "noteId": "mang-p2-t",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "于嗟女兮，无与士耽！",
+      "target": {
+        "text": "士",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "mang-a019-o4",
+          "text": "读书人",
+          "explanation": "“读书人”与本句语境不符。指未婚男子。"
+        },
+        {
+          "id": "mang-a019-o1",
+          "text": "未婚男子",
+          "explanation": "指未婚男子。"
+        },
+        {
+          "id": "mang-a019-o2",
+          "text": "士兵",
+          "explanation": "“士兵”与本句语境不符。指未婚男子。"
+        },
+        {
+          "id": "mang-a019-o3",
+          "text": "官员",
+          "explanation": "“官员”与本句语境不符。指未婚男子。"
+        }
+      ],
+      "correctOptionId": "mang-a019-o1",
+      "explanation": "指未婚男子。",
+      "definition": "指未婚男子。",
+      "sourceNoteTerm": "无与士耽",
+      "sourceNoteDefinition": "不要同男子沉溺于爱情中。士，指未婚男子。耽，沉溺、沉醉。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "t",
+      "sourceHash": "cde3e49f6f71c36ba9d793aaad6d457aa851df87ec438e42ad988f041c8915f3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q020",
+      "revision": 1,
+      "annotationId": "mang-a020",
+      "noteId": "mang-p2-t",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "于嗟女兮，无与士耽！",
+      "target": {
+        "text": "耽",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "mang-a020-o1",
+          "text": "沉溺、沉醉",
+          "explanation": "沉溺、沉醉。"
+        },
+        {
+          "id": "mang-a020-o2",
+          "text": "拖延",
+          "explanation": "“拖延”与本句语境不符。沉溺、沉醉。"
+        },
+        {
+          "id": "mang-a020-o3",
+          "text": "担忧",
+          "explanation": "“担忧”与本句语境不符。沉溺、沉醉。"
+        },
+        {
+          "id": "mang-a020-o4",
+          "text": "承诺",
+          "explanation": "“承诺”与本句语境不符。沉溺、沉醉。"
+        }
+      ],
+      "correctOptionId": "mang-a020-o1",
+      "explanation": "沉溺、沉醉。",
+      "definition": "沉溺、沉醉。",
+      "sourceNoteTerm": "无与士耽",
+      "sourceNoteDefinition": "不要同男子沉溺于爱情中。士，指未婚男子。耽，沉溺、沉醉。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "t",
+      "sourceHash": "e8789eadabb4d7a6ac8bc9db6f96c0fb3a47325fd2ab70b265216ae05b506898",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q021",
+      "revision": 1,
+      "annotationId": "mang-a021",
+      "noteId": "mang-p2-u",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "士之耽兮，犹可说也。女之耽兮，不可说也！",
+      "target": {
+        "text": "说",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "mang-a021-o2",
+          "text": "言说",
+          "explanation": "“言说”与本句语境不符。同“脱”，摆脱、脱身。"
+        },
+        {
+          "id": "mang-a021-o3",
+          "text": "喜悦",
+          "explanation": "“喜悦”与本句语境不符。同“脱”，摆脱、脱身。"
+        },
+        {
+          "id": "mang-a021-o4",
+          "text": "劝说",
+          "explanation": "“劝说”与本句语境不符。同“脱”，摆脱、脱身。"
+        },
+        {
+          "id": "mang-a021-o1",
+          "text": "摆脱",
+          "explanation": "同“脱”，摆脱、脱身。"
+        }
+      ],
+      "correctOptionId": "mang-a021-o1",
+      "explanation": "同“脱”，摆脱、脱身。",
+      "definition": "同“脱”，摆脱、脱身。",
+      "sourceNoteTerm": "说",
+      "sourceNoteDefinition": "同“脱”，摆脱、脱身。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "u",
+      "sourceHash": "b597b6d01be33394511fd4da17de7bb441fb6a0bc945c7e65c120ffe470ca475",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q022",
+      "revision": 1,
+      "annotationId": "mang-a022",
+      "noteId": "mang-p2-v",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "桑之落矣，其黄而陨。",
+      "target": {
+        "text": "陨",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "mang-a022-o3",
+          "text": "消散",
+          "explanation": "“消散”与本句语境不符。陨落，坠下。"
+        },
+        {
+          "id": "mang-a022-o4",
+          "text": "下雨",
+          "explanation": "“下雨”与本句语境不符。陨落，坠下。"
+        },
+        {
+          "id": "mang-a022-o1",
+          "text": "陨落，坠下",
+          "explanation": "陨落，坠下。"
+        },
+        {
+          "id": "mang-a022-o2",
+          "text": "死亡",
+          "explanation": "“死亡”与本句语境不符。陨落，坠下。"
+        }
+      ],
+      "correctOptionId": "mang-a022-o1",
+      "explanation": "陨落，坠下。",
+      "definition": "陨落，坠下。",
+      "sourceNoteTerm": "陨",
+      "sourceNoteDefinition": "陨落，坠下。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "v",
+      "sourceHash": "9b8b26f5df52cddc5c96bcb1995997a8c3b41315c49b2a9bdb463936d2db6e5e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q023",
+      "revision": 1,
+      "annotationId": "mang-a023",
+      "noteId": "mang-p2-w",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "自我徂尔，三岁食贫。",
+      "target": {
+        "text": "徂",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "mang-a023-o4",
+          "text": "逃亡",
+          "explanation": "“逃亡”与本句语境不符。往。"
+        },
+        {
+          "id": "mang-a023-o1",
+          "text": "往",
+          "explanation": "往。"
+        },
+        {
+          "id": "mang-a023-o2",
+          "text": "过去的岁月",
+          "explanation": "“过去的岁月”与本句语境不符。往。"
+        },
+        {
+          "id": "mang-a023-o3",
+          "text": "停留",
+          "explanation": "“停留”与本句语境不符。往。"
+        }
+      ],
+      "correctOptionId": "mang-a023-o1",
+      "explanation": "往。",
+      "definition": "往。",
+      "sourceNoteTerm": "徂",
+      "sourceNoteDefinition": "往。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "w",
+      "sourceHash": "e9844c3e896090138ef25ce6278daee6168ec80a794135246f42ce7a5584ebc0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q024",
+      "revision": 1,
+      "annotationId": "mang-a024",
+      "noteId": "mang-p2-x",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "自我徂尔，三岁食贫。",
+      "target": {
+        "text": "三岁",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "mang-a024-o1",
+          "text": "多年",
+          "explanation": "指多年。"
+        },
+        {
+          "id": "mang-a024-o2",
+          "text": "三岁年龄",
+          "explanation": "“三岁年龄”与本句语境不符。指多年。"
+        },
+        {
+          "id": "mang-a024-o3",
+          "text": "三个季度",
+          "explanation": "“三个季度”与本句语境不符。指多年。"
+        },
+        {
+          "id": "mang-a024-o4",
+          "text": "第三年年初",
+          "explanation": "“第三年年初”与本句语境不符。指多年。"
+        }
+      ],
+      "correctOptionId": "mang-a024-o1",
+      "explanation": "指多年。",
+      "definition": "指多年。",
+      "sourceNoteTerm": "三岁食贫",
+      "sourceNoteDefinition": "多年来吃苦受贫。三岁，指多年。食贫，过贫苦的生活。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "x",
+      "sourceHash": "3e06515ac15b5d6f59cb6e77bbc9e75bcce65560c37ad30d6fb0ca699c2d73ab",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q025",
+      "revision": 1,
+      "annotationId": "mang-a025",
+      "noteId": "mang-p2-x",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "自我徂尔，三岁食贫。",
+      "target": {
+        "text": "食贫",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "mang-a025-o2",
+          "text": "吃光家产",
+          "explanation": "“吃光家产”与本句语境不符。过贫苦的生活。"
+        },
+        {
+          "id": "mang-a025-o3",
+          "text": "忍饥赶路",
+          "explanation": "“忍饥赶路”与本句语境不符。过贫苦的生活。"
+        },
+        {
+          "id": "mang-a025-o4",
+          "text": "讨饭度日",
+          "explanation": "“讨饭度日”与本句语境不符。过贫苦的生活。"
+        },
+        {
+          "id": "mang-a025-o1",
+          "text": "过贫苦的生活",
+          "explanation": "过贫苦的生活。"
+        }
+      ],
+      "correctOptionId": "mang-a025-o1",
+      "explanation": "过贫苦的生活。",
+      "definition": "过贫苦的生活。",
+      "sourceNoteTerm": "三岁食贫",
+      "sourceNoteDefinition": "多年来吃苦受贫。三岁，指多年。食贫，过贫苦的生活。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "x",
+      "sourceHash": "a40677a1beca73a57d3c875b7f2d3e7c0ce982afa4dba698bcf72bec36ab9287",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q026",
+      "revision": 1,
+      "annotationId": "mang-a026",
+      "noteId": "mang-p2-y",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "淇水汤汤，渐车帷裳。",
+      "target": {
+        "text": "汤汤",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "mang-a026-o3",
+          "text": "流水缓慢的样子",
+          "explanation": "“流水缓慢的样子”与本句语境不符。水流盛大的样子。"
+        },
+        {
+          "id": "mang-a026-o4",
+          "text": "道路漫长的样子",
+          "explanation": "“道路漫长的样子”与本句语境不符。水流盛大的样子。"
+        },
+        {
+          "id": "mang-a026-o1",
+          "text": "水流盛大的样子",
+          "explanation": "水流盛大的样子。"
+        },
+        {
+          "id": "mang-a026-o2",
+          "text": "热水沸腾的样子",
+          "explanation": "“热水沸腾的样子”与本句语境不符。水流盛大的样子。"
+        }
+      ],
+      "correctOptionId": "mang-a026-o1",
+      "explanation": "水流盛大的样子。",
+      "definition": "水流盛大的样子。",
+      "sourceNoteTerm": "汤汤",
+      "sourceNoteDefinition": "水流盛大的样子。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "y",
+      "sourceHash": "b7900c10feab82be82e9124f28b4f0427d0d4fe4e4e7095eb5fb412c0a0949cd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q027",
+      "revision": 1,
+      "annotationId": "mang-a027",
+      "noteId": "mang-p2-z",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "淇水汤汤，渐车帷裳。",
+      "target": {
+        "text": "渐",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "mang-a027-o4",
+          "text": "洗净",
+          "explanation": "“洗净”与本句语境不符。浸湿。"
+        },
+        {
+          "id": "mang-a027-o1",
+          "text": "浸湿",
+          "explanation": "浸湿。"
+        },
+        {
+          "id": "mang-a027-o2",
+          "text": "逐渐",
+          "explanation": "“逐渐”与本句语境不符。浸湿。"
+        },
+        {
+          "id": "mang-a027-o3",
+          "text": "流入",
+          "explanation": "“流入”与本句语境不符。浸湿。"
+        }
+      ],
+      "correctOptionId": "mang-a027-o1",
+      "explanation": "浸湿。",
+      "definition": "浸湿。",
+      "sourceNoteTerm": "渐",
+      "sourceNoteDefinition": "浸湿。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "z",
+      "sourceHash": "e17938bc63e3e114c6c7a546c26dde94aca47c74c32b6ca1da74bd369b0de11e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q028",
+      "revision": 1,
+      "annotationId": "mang-a028",
+      "noteId": "mang-p2-@7",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "淇水汤汤，渐车帷裳。",
+      "target": {
+        "text": "帷裳",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "mang-a028-o1",
+          "text": "车两旁的布幔",
+          "explanation": "车两旁的布幔。"
+        },
+        {
+          "id": "mang-a028-o2",
+          "text": "身上的裙子",
+          "explanation": "“身上的裙子”与本句语境不符。车两旁的布幔。"
+        },
+        {
+          "id": "mang-a028-o3",
+          "text": "房内的帘幕",
+          "explanation": "“房内的帘幕”与本句语境不符。车两旁的布幔。"
+        },
+        {
+          "id": "mang-a028-o4",
+          "text": "车上的顶篷",
+          "explanation": "“车上的顶篷”与本句语境不符。车两旁的布幔。"
+        }
+      ],
+      "correctOptionId": "mang-a028-o1",
+      "explanation": "车两旁的布幔。",
+      "definition": "车两旁的布幔。",
+      "sourceNoteTerm": "帷裳",
+      "sourceNoteDefinition": "车两旁的布幔。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "c3add68250a0a1c14d98c492627889fc1bd1286c9f9ad4172f99c86c35dee522",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q029",
+      "revision": 1,
+      "annotationId": "mang-a029",
+      "noteId": "mang-p2-@8",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "女也不爽，士贰其行。",
+      "target": {
+        "text": "爽",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "mang-a029-o2",
+          "text": "舒畅",
+          "explanation": "“舒畅”与本句语境不符。差错、过失。"
+        },
+        {
+          "id": "mang-a029-o3",
+          "text": "明亮",
+          "explanation": "“明亮”与本句语境不符。差错、过失。"
+        },
+        {
+          "id": "mang-a029-o4",
+          "text": "爽朗",
+          "explanation": "“爽朗”与本句语境不符。差错、过失。"
+        },
+        {
+          "id": "mang-a029-o1",
+          "text": "差错、过失",
+          "explanation": "差错、过失。"
+        }
+      ],
+      "correctOptionId": "mang-a029-o1",
+      "explanation": "差错、过失。",
+      "definition": "差错、过失。",
+      "sourceNoteTerm": "不爽",
+      "sourceNoteDefinition": "没有过错。爽，差错、过失。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "@8",
+      "sourceHash": "30971fb9885f41f3418862d57eea7773249fca3beb36f3ffb9a58c4a382aaba3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q030",
+      "revision": 1,
+      "annotationId": "mang-a030",
+      "noteId": "mang-p2-@9",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "女也不爽，士贰其行。",
+      "target": {
+        "text": "贰",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "mang-a030-o3",
+          "text": "再次成婚",
+          "explanation": "“再次成婚”与本句语境不符。不专一、有二心，跟“壹”相对。"
+        },
+        {
+          "id": "mang-a030-o4",
+          "text": "加倍",
+          "explanation": "“加倍”与本句语境不符。不专一、有二心，跟“壹”相对。"
+        },
+        {
+          "id": "mang-a030-o1",
+          "text": "不专一，有二心",
+          "explanation": "不专一、有二心，跟“壹”相对。"
+        },
+        {
+          "id": "mang-a030-o2",
+          "text": "两个人",
+          "explanation": "“两个人”与本句语境不符。不专一、有二心，跟“壹”相对。"
+        }
+      ],
+      "correctOptionId": "mang-a030-o1",
+      "explanation": "不专一、有二心，跟“壹”相对。",
+      "definition": "不专一、有二心，跟“壹”相对。",
+      "sourceNoteTerm": "贰",
+      "sourceNoteDefinition": "不专一、有二心，跟“壹”相对。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "@9",
+      "sourceHash": "b2853d4f9b44cf315d5c6a4e211157a891d99b15d203eb9569b9b51c74f9b668",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q031",
+      "revision": 1,
+      "annotationId": "mang-a031",
+      "noteId": "mang-p2-#0",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "士也罔极，二三其德。",
+      "target": {
+        "text": "罔",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "mang-a031-o4",
+          "text": "网罗",
+          "explanation": "“网罗”与本句语境不符。无。"
+        },
+        {
+          "id": "mang-a031-o1",
+          "text": "没有",
+          "explanation": "无。"
+        },
+        {
+          "id": "mang-a031-o2",
+          "text": "欺骗",
+          "explanation": "“欺骗”与本句语境不符。无。"
+        },
+        {
+          "id": "mang-a031-o3",
+          "text": "迷惘",
+          "explanation": "“迷惘”与本句语境不符。无。"
+        }
+      ],
+      "correctOptionId": "mang-a031-o1",
+      "explanation": "无。",
+      "definition": "无。",
+      "sourceNoteTerm": "罔极",
+      "sourceNoteDefinition": "没有定准。罔，无。极，准则。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "#0",
+      "sourceHash": "81615fe49192474105f175584a786e0f420d2f4e8cc0232cf0de651293d82c40",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q032",
+      "revision": 1,
+      "annotationId": "mang-a032",
+      "noteId": "mang-p2-#0",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "士也罔极，二三其德。",
+      "target": {
+        "text": "极",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "mang-a032-o1",
+          "text": "准则",
+          "explanation": "准则。"
+        },
+        {
+          "id": "mang-a032-o2",
+          "text": "尽头",
+          "explanation": "“尽头”与本句语境不符。准则。"
+        },
+        {
+          "id": "mang-a032-o3",
+          "text": "极点",
+          "explanation": "“极点”与本句语境不符。准则。"
+        },
+        {
+          "id": "mang-a032-o4",
+          "text": "极为",
+          "explanation": "“极为”与本句语境不符。准则。"
+        }
+      ],
+      "correctOptionId": "mang-a032-o1",
+      "explanation": "准则。",
+      "definition": "准则。",
+      "sourceNoteTerm": "罔极",
+      "sourceNoteDefinition": "没有定准。罔，无。极，准则。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "#0",
+      "sourceHash": "f8ae08064942173c585163a3d510b935f0ee2c73f9c6de7e74b415180fd9fb40",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q033",
+      "revision": 1,
+      "annotationId": "mang-a033",
+      "noteId": "mang-p2-#1",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "士也罔极，二三其德。",
+      "target": {
+        "text": "二三",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "mang-a033-o2",
+          "text": "两三次相见",
+          "explanation": "“两三次相见”与本句语境不符。意思是反复无常，感情不专一。"
+        },
+        {
+          "id": "mang-a033-o3",
+          "text": "两三年时间",
+          "explanation": "“两三年时间”与本句语境不符。意思是反复无常，感情不专一。"
+        },
+        {
+          "id": "mang-a033-o4",
+          "text": "几个兄弟",
+          "explanation": "“几个兄弟”与本句语境不符。意思是反复无常，感情不专一。"
+        },
+        {
+          "id": "mang-a033-o1",
+          "text": "感情反复无常",
+          "explanation": "意思是反复无常，感情不专一。"
+        }
+      ],
+      "correctOptionId": "mang-a033-o1",
+      "explanation": "意思是反复无常，感情不专一。",
+      "definition": "意思是反复无常，感情不专一。",
+      "sourceNoteTerm": "二三其德",
+      "sourceNoteDefinition": "负德变心。二三，意思是反复无常，感情不专一。德，心意。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "#1",
+      "sourceHash": "d364275b8547fcbd98cf255accdaaf4eccf1b61a35ba83acaf2a4cebec241a75",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q034",
+      "revision": 1,
+      "annotationId": "mang-a034",
+      "noteId": "mang-p2-#1",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "士也罔极，二三其德。",
+      "target": {
+        "text": "德",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "mang-a034-o3",
+          "text": "恩惠",
+          "explanation": "“恩惠”与本句语境不符。心意。"
+        },
+        {
+          "id": "mang-a034-o4",
+          "text": "功劳",
+          "explanation": "“功劳”与本句语境不符。心意。"
+        },
+        {
+          "id": "mang-a034-o1",
+          "text": "心意",
+          "explanation": "心意。"
+        },
+        {
+          "id": "mang-a034-o2",
+          "text": "品德的教化",
+          "explanation": "“品德的教化”与本句语境不符。心意。"
+        }
+      ],
+      "correctOptionId": "mang-a034-o1",
+      "explanation": "心意。",
+      "definition": "心意。",
+      "sourceNoteTerm": "二三其德",
+      "sourceNoteDefinition": "负德变心。二三，意思是反复无常，感情不专一。德，心意。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "#1",
+      "sourceHash": "87b1dcf6bbd1c2e5a550cec22f7bed3673af98bdc542b52c74f2fc9b1f252db4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q035",
+      "revision": 1,
+      "annotationId": "mang-a035",
+      "noteId": "mang-p3-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "三岁为妇，靡室劳矣。",
+      "target": {
+        "text": "靡",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "mang-a035-o4",
+          "text": "浪费",
+          "explanation": "“浪费”与本句语境不符。无、没有。"
+        },
+        {
+          "id": "mang-a035-o1",
+          "text": "无、没有",
+          "explanation": "无、没有。"
+        },
+        {
+          "id": "mang-a035-o2",
+          "text": "奢侈",
+          "explanation": "“奢侈”与本句语境不符。无、没有。"
+        },
+        {
+          "id": "mang-a035-o3",
+          "text": "倒下",
+          "explanation": "“倒下”与本句语境不符。无、没有。"
+        }
+      ],
+      "correctOptionId": "mang-a035-o1",
+      "explanation": "无、没有。",
+      "definition": "无、没有。",
+      "sourceNoteTerm": "靡室劳矣",
+      "sourceNoteDefinition": "家里的劳苦事没有一样不做的。靡，无、没有。室劳，家务劳动。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "a",
+      "sourceHash": "037de6f0937d58bd93262ce87a28f5ec283a1973d8e738f97b33f15352a65d92",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q036",
+      "revision": 1,
+      "annotationId": "mang-a036",
+      "noteId": "mang-p3-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "三岁为妇，靡室劳矣。",
+      "target": {
+        "text": "室劳",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "mang-a036-o1",
+          "text": "家务劳动",
+          "explanation": "家务劳动。"
+        },
+        {
+          "id": "mang-a036-o2",
+          "text": "在外服役",
+          "explanation": "“在外服役”与本句语境不符。家务劳动。"
+        },
+        {
+          "id": "mang-a036-o3",
+          "text": "修建房屋",
+          "explanation": "“修建房屋”与本句语境不符。家务劳动。"
+        },
+        {
+          "id": "mang-a036-o4",
+          "text": "纺织成品",
+          "explanation": "“纺织成品”与本句语境不符。家务劳动。"
+        }
+      ],
+      "correctOptionId": "mang-a036-o1",
+      "explanation": "家务劳动。",
+      "definition": "家务劳动。",
+      "sourceNoteTerm": "靡室劳矣",
+      "sourceNoteDefinition": "家里的劳苦事没有一样不做的。靡，无、没有。室劳，家务劳动。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "a",
+      "sourceHash": "0532af6a885fb876b57de303dffb2674d269571a16211891abf0e339c8fd3c7e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q037",
+      "revision": 1,
+      "annotationId": "mang-a037",
+      "noteId": "mang-p3-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "夙兴夜寐，靡有朝矣。",
+      "target": {
+        "text": "朝",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "mang-a037-o2",
+          "text": "朝廷",
+          "explanation": "“朝廷”与本句语境不符。日、天。"
+        },
+        {
+          "id": "mang-a037-o3",
+          "text": "朝见",
+          "explanation": "“朝见”与本句语境不符。日、天。"
+        },
+        {
+          "id": "mang-a037-o4",
+          "text": "早晨时分",
+          "explanation": "“早晨时分”与本句语境不符。日、天。"
+        },
+        {
+          "id": "mang-a037-o1",
+          "text": "日、天",
+          "explanation": "日、天。"
+        }
+      ],
+      "correctOptionId": "mang-a037-o1",
+      "explanation": "日、天。",
+      "definition": "日、天。",
+      "sourceNoteTerm": "靡有朝矣",
+      "sourceNoteDefinition": "没有一天不是如此。朝，日、天。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "b",
+      "sourceHash": "4dd2fc3bbfafef03cca30bd2a1bbd7ce8aa2cf49fd881c4566ce45bbee00aed1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q038",
+      "revision": 1,
+      "annotationId": "mang-a038",
+      "noteId": "mang-p3-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "言既遂矣，至于暴矣。",
+      "target": {
+        "text": "言",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "mang-a038-o3",
+          "text": "诺言",
+          "explanation": "“诺言”与本句语境不符。助词，无实义。下文“静言思之”中的“言”用法与此相同。"
+        },
+        {
+          "id": "mang-a038-o4",
+          "text": "告诉",
+          "explanation": "“告诉”与本句语境不符。助词，无实义。下文“静言思之”中的“言”用法与此相同。"
+        },
+        {
+          "id": "mang-a038-o1",
+          "text": "助词，无实义",
+          "explanation": "助词，无实义。下文“静言思之”中的“言”用法与此相同。"
+        },
+        {
+          "id": "mang-a038-o2",
+          "text": "说话",
+          "explanation": "“说话”与本句语境不符。助词，无实义。下文“静言思之”中的“言”用法与此相同。"
+        }
+      ],
+      "correctOptionId": "mang-a038-o1",
+      "explanation": "助词，无实义。下文“静言思之”中的“言”用法与此相同。",
+      "definition": "助词，无实义。下文“静言思之”中的“言”用法与此相同。",
+      "sourceNoteTerm": "言",
+      "sourceNoteDefinition": "助词，无实义。下文“静言思之”中的“言”用法与此相同。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "c",
+      "sourceHash": "b31898b53a0b8eea9c7506aa8d7a3b1138a999e00bcc200583f28915e9c99f37",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q039",
+      "revision": 1,
+      "annotationId": "mang-a039",
+      "noteId": "mang-p3-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "言既遂矣，至于暴矣。",
+      "target": {
+        "text": "遂",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "mang-a039-o4",
+          "text": "完成家务",
+          "explanation": "“完成家务”与本句语境不符。如愿。"
+        },
+        {
+          "id": "mang-a039-o1",
+          "text": "如愿",
+          "explanation": "如愿。"
+        },
+        {
+          "id": "mang-a039-o2",
+          "text": "于是",
+          "explanation": "“于是”与本句语境不符。如愿。"
+        },
+        {
+          "id": "mang-a039-o3",
+          "text": "前往",
+          "explanation": "“前往”与本句语境不符。如愿。"
+        }
+      ],
+      "correctOptionId": "mang-a039-o1",
+      "explanation": "如愿。",
+      "definition": "如愿。",
+      "sourceNoteTerm": "遂",
+      "sourceNoteDefinition": "如愿。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "d",
+      "sourceHash": "b0ada67f989ce76bd4814d12d92dc950ea1bb4bd27b2ea755274b86ba7ae6ad1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q040",
+      "revision": 1,
+      "annotationId": "mang-a040",
+      "noteId": "mang-p3-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "兄弟不知，咥其笑矣。",
+      "target": {
+        "text": "咥",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "mang-a040-o1",
+          "text": "讥笑",
+          "explanation": "讥笑。"
+        },
+        {
+          "id": "mang-a040-o2",
+          "text": "责骂",
+          "explanation": "“责骂”与本句语境不符。讥笑。"
+        },
+        {
+          "id": "mang-a040-o3",
+          "text": "惊叹",
+          "explanation": "“惊叹”与本句语境不符。讥笑。"
+        },
+        {
+          "id": "mang-a040-o4",
+          "text": "哭泣",
+          "explanation": "“哭泣”与本句语境不符。讥笑。"
+        }
+      ],
+      "correctOptionId": "mang-a040-o1",
+      "explanation": "讥笑。",
+      "definition": "讥笑。",
+      "sourceNoteTerm": "咥",
+      "sourceNoteDefinition": "讥笑。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "e",
+      "sourceHash": "26e8c65a97b54bfa8eca6ba2da979441ea1efa7491ed25ad001b152a14d9518d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q041",
+      "revision": 1,
+      "annotationId": "mang-a041",
+      "noteId": "mang-p3-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "静言思之，躬自悼矣。",
+      "target": {
+        "text": "悼",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "mang-a041-o2",
+          "text": "害怕",
+          "explanation": "“害怕”与本句语境不符。伤感，哀伤。"
+        },
+        {
+          "id": "mang-a041-o3",
+          "text": "悔改",
+          "explanation": "“悔改”与本句语境不符。伤感，哀伤。"
+        },
+        {
+          "id": "mang-a041-o4",
+          "text": "思考",
+          "explanation": "“思考”与本句语境不符。伤感，哀伤。"
+        },
+        {
+          "id": "mang-a041-o1",
+          "text": "伤感，哀伤",
+          "explanation": "伤感，哀伤。"
+        }
+      ],
+      "correctOptionId": "mang-a041-o1",
+      "explanation": "伤感，哀伤。",
+      "definition": "伤感，哀伤。",
+      "sourceNoteTerm": "悼",
+      "sourceNoteDefinition": "伤感，哀伤。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "f",
+      "sourceHash": "06d5262fe5b33c697e69f8a92942014ba4593dd4cf8e52633c1dbc4bb2b7e50f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q042",
+      "revision": 1,
+      "annotationId": "mang-a042",
+      "noteId": "mang-p3-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "及尔偕老，老使我怨。",
+      "target": {
+        "text": "及",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "mang-a042-o3",
+          "text": "达到",
+          "explanation": "“达到”与本句语境不符。和。"
+        },
+        {
+          "id": "mang-a042-o4",
+          "text": "等到",
+          "explanation": "“等到”与本句语境不符。和。"
+        },
+        {
+          "id": "mang-a042-o1",
+          "text": "和",
+          "explanation": "和。"
+        },
+        {
+          "id": "mang-a042-o2",
+          "text": "赶上",
+          "explanation": "“赶上”与本句语境不符。和。"
+        }
+      ],
+      "correctOptionId": "mang-a042-o1",
+      "explanation": "和。",
+      "definition": "和。",
+      "sourceNoteTerm": "及",
+      "sourceNoteDefinition": "和。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "g",
+      "sourceHash": "7fee4469213cb8e1f8164000b481936653dae6eed68ab431398ca06d14314953",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q043",
+      "revision": 1,
+      "annotationId": "mang-a043",
+      "noteId": "mang-p3-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "及尔偕老，老使我怨。",
+      "target": {
+        "text": "老",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "mang-a043-o4",
+          "text": "年老时的贫困生活",
+          "explanation": "“年老时的贫困生活”与本句语境不符。这里指上句二人盟誓相约“偕老”一事。"
+        },
+        {
+          "id": "mang-a043-o1",
+          "text": "二人相约偕老的誓言",
+          "explanation": "这里指上句二人盟誓相约“偕老”一事。"
+        },
+        {
+          "id": "mang-a043-o2",
+          "text": "女子年老后的容貌",
+          "explanation": "“女子年老后的容貌”与本句语境不符。这里指上句二人盟誓相约“偕老”一事。"
+        },
+        {
+          "id": "mang-a043-o3",
+          "text": "男子的年迈父母",
+          "explanation": "“男子的年迈父母”与本句语境不符。这里指上句二人盟誓相约“偕老”一事。"
+        }
+      ],
+      "correctOptionId": "mang-a043-o1",
+      "explanation": "这里指上句二人盟誓相约“偕老”一事。",
+      "definition": "这里指上句二人盟誓相约“偕老”一事。",
+      "sourceNoteTerm": "老使我怨",
+      "sourceNoteDefinition": "这样只能使我怨恨不已。老，这里指上句二人盟誓相约“偕老”一事。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "h",
+      "sourceHash": "ff9969d8bc7b5236f048cb0f07c599b9e8b417d87071098d304cb11f4b592c9e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q044",
+      "revision": 1,
+      "annotationId": "mang-a044",
+      "noteId": "mang-p3-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "淇则有岸，隰则有泮。",
+      "target": {
+        "text": "隰",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "mang-a044-o1",
+          "text": "低湿的地方",
+          "explanation": "低湿的地方。"
+        },
+        {
+          "id": "mang-a044-o2",
+          "text": "高旱的山坡",
+          "explanation": "“高旱的山坡”与本句语境不符。低湿的地方。"
+        },
+        {
+          "id": "mang-a044-o3",
+          "text": "干涸的河床",
+          "explanation": "“干涸的河床”与本句语境不符。低湿的地方。"
+        },
+        {
+          "id": "mang-a044-o4",
+          "text": "水中的沙洲",
+          "explanation": "“水中的沙洲”与本句语境不符。低湿的地方。"
+        }
+      ],
+      "correctOptionId": "mang-a044-o1",
+      "explanation": "低湿的地方。",
+      "definition": "低湿的地方。",
+      "sourceNoteTerm": "淇则有岸，隰则有泮",
+      "sourceNoteDefinition": "淇水有岸，池沼有边。隰，低湿的地方。一说指濕（tà）水，即漯水。泮，同“畔”，边、岸。这两句诗用淇水、池沼有岸，反衬男子心意无常，没有拘束限制。一说，这两句诗用淇水、池沼有岸，反衬妇人认为自己如与男子“偕老”，就会有无边的怨苦。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "i",
+      "sourceHash": "e13c8938cc6cf525dbf0866e7740dd3cdb01f8fa1443d08d085baad361001dcc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q045",
+      "revision": 1,
+      "annotationId": "mang-a045",
+      "noteId": "mang-p3-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "淇则有岸，隰则有泮。",
+      "target": {
+        "text": "泮",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "mang-a045-o2",
+          "text": "融化",
+          "explanation": "“融化”与本句语境不符。同“畔”，边、岸。"
+        },
+        {
+          "id": "mang-a045-o3",
+          "text": "分开",
+          "explanation": "“分开”与本句语境不符。同“畔”，边、岸。"
+        },
+        {
+          "id": "mang-a045-o4",
+          "text": "水流",
+          "explanation": "“水流”与本句语境不符。同“畔”，边、岸。"
+        },
+        {
+          "id": "mang-a045-o1",
+          "text": "岸边",
+          "explanation": "同“畔”，边、岸。"
+        }
+      ],
+      "correctOptionId": "mang-a045-o1",
+      "explanation": "同“畔”，边、岸。",
+      "definition": "同“畔”，边、岸。",
+      "sourceNoteTerm": "淇则有岸，隰则有泮",
+      "sourceNoteDefinition": "淇水有岸，池沼有边。隰，低湿的地方。一说指濕（tà）水，即漯水。泮，同“畔”，边、岸。这两句诗用淇水、池沼有岸，反衬男子心意无常，没有拘束限制。一说，这两句诗用淇水、池沼有岸，反衬妇人认为自己如与男子“偕老”，就会有无边的怨苦。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "i",
+      "sourceHash": "8999b86268522431dd14a1e0ffc283c7d71d17c76a9ea1fc3d5e771ca02d302a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q046",
+      "revision": 1,
+      "annotationId": "mang-a046",
+      "noteId": "mang-p3-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "总角之宴，言笑晏晏。",
+      "target": {
+        "text": "总角",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "mang-a046-o3",
+          "text": "新婚时期",
+          "explanation": "“新婚时期”与本句语境不符。古代少年男女把头发扎成丫髻，叫“总角”，后用以指代少年时代。"
+        },
+        {
+          "id": "mang-a046-o4",
+          "text": "晚年",
+          "explanation": "“晚年”与本句语境不符。古代少年男女把头发扎成丫髻，叫“总角”，后用以指代少年时代。"
+        },
+        {
+          "id": "mang-a046-o1",
+          "text": "少年时代",
+          "explanation": "古代少年男女把头发扎成丫髻，叫“总角”，后用以指代少年时代。"
+        },
+        {
+          "id": "mang-a046-o2",
+          "text": "成年礼",
+          "explanation": "“成年礼”与本句语境不符。古代少年男女把头发扎成丫髻，叫“总角”，后用以指代少年时代。"
+        }
+      ],
+      "correctOptionId": "mang-a046-o1",
+      "explanation": "古代少年男女把头发扎成丫髻，叫“总角”，后用以指代少年时代。",
+      "definition": "古代少年男女把头发扎成丫髻，叫“总角”，后用以指代少年时代。",
+      "sourceNoteTerm": "总角之宴",
+      "sourceNoteDefinition": "少年时我和你一起愉快地玩耍。总角，古代少年男女把头发扎成丫髻，叫“总角”，后用以指代少年时代。宴，快乐。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "j",
+      "sourceHash": "19e2405d537f1338178312cad172fc83ac84773b53ec33d549f170b439715d4e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q047",
+      "revision": 1,
+      "annotationId": "mang-a047",
+      "noteId": "mang-p3-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "总角之宴，言笑晏晏。",
+      "target": {
+        "text": "宴",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "mang-a047-o4",
+          "text": "天晚",
+          "explanation": "“天晚”与本句语境不符。快乐。"
+        },
+        {
+          "id": "mang-a047-o1",
+          "text": "快乐",
+          "explanation": "快乐。"
+        },
+        {
+          "id": "mang-a047-o2",
+          "text": "设宴",
+          "explanation": "“设宴”与本句语境不符。快乐。"
+        },
+        {
+          "id": "mang-a047-o3",
+          "text": "安静",
+          "explanation": "“安静”与本句语境不符。快乐。"
+        }
+      ],
+      "correctOptionId": "mang-a047-o1",
+      "explanation": "快乐。",
+      "definition": "快乐。",
+      "sourceNoteTerm": "总角之宴",
+      "sourceNoteDefinition": "少年时我和你一起愉快地玩耍。总角，古代少年男女把头发扎成丫髻，叫“总角”，后用以指代少年时代。宴，快乐。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "j",
+      "sourceHash": "64eba41ed86a5b515105f60ff143caac52782ff926138a3b2ff32323a53f7b1a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q048",
+      "revision": 1,
+      "annotationId": "mang-a048",
+      "noteId": "mang-p3-k",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "总角之宴，言笑晏晏。",
+      "target": {
+        "text": "晏晏",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "mang-a048-o1",
+          "text": "和悦的样子",
+          "explanation": "和悦的样子。"
+        },
+        {
+          "id": "mang-a048-o2",
+          "text": "迟缓的样子",
+          "explanation": "“迟缓的样子”与本句语境不符。和悦的样子。"
+        },
+        {
+          "id": "mang-a048-o3",
+          "text": "忧愁的样子",
+          "explanation": "“忧愁的样子”与本句语境不符。和悦的样子。"
+        },
+        {
+          "id": "mang-a048-o4",
+          "text": "安静无声的样子",
+          "explanation": "“安静无声的样子”与本句语境不符。和悦的样子。"
+        }
+      ],
+      "correctOptionId": "mang-a048-o1",
+      "explanation": "和悦的样子。",
+      "definition": "和悦的样子。",
+      "sourceNoteTerm": "晏晏",
+      "sourceNoteDefinition": "和悦的样子。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "k",
+      "sourceHash": "770b4ab13eb1b1031132e00c25498668e0d2358ebdd05e78d79e582bf0888733",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q049",
+      "revision": 1,
+      "annotationId": "mang-a049",
+      "noteId": "mang-p3-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "信誓旦旦，不思其反。",
+      "target": {
+        "text": "旦旦",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "mang-a049-o2",
+          "text": "天天如此",
+          "explanation": "“天天如此”与本句语境不符。诚恳的样子。"
+        },
+        {
+          "id": "mang-a049-o3",
+          "text": "天刚亮的样子",
+          "explanation": "“天刚亮的样子”与本句语境不符。诚恳的样子。"
+        },
+        {
+          "id": "mang-a049-o4",
+          "text": "明亮的样子",
+          "explanation": "“明亮的样子”与本句语境不符。诚恳的样子。"
+        },
+        {
+          "id": "mang-a049-o1",
+          "text": "诚恳的样子",
+          "explanation": "诚恳的样子。"
+        }
+      ],
+      "correctOptionId": "mang-a049-o1",
+      "explanation": "诚恳的样子。",
+      "definition": "诚恳的样子。",
+      "sourceNoteTerm": "旦旦",
+      "sourceNoteDefinition": "诚恳的样子。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "l",
+      "sourceHash": "79516fc4cc20d2c881dadbe769c5626a23eec27c07808a5697ac14c579b6df4e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q050",
+      "revision": 1,
+      "annotationId": "mang-a050",
+      "noteId": "mang-p3-m",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "信誓旦旦，不思其反。",
+      "target": {
+        "text": "反",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "mang-a050-o3",
+          "text": "反省",
+          "explanation": "“反省”与本句语境不符。违背。"
+        },
+        {
+          "id": "mang-a050-o4",
+          "text": "反复思考",
+          "explanation": "“反复思考”与本句语境不符。违背。"
+        },
+        {
+          "id": "mang-a050-o1",
+          "text": "违背",
+          "explanation": "违背。"
+        },
+        {
+          "id": "mang-a050-o2",
+          "text": "返回",
+          "explanation": "“返回”与本句语境不符。违背。"
+        }
+      ],
+      "correctOptionId": "mang-a050-o1",
+      "explanation": "违背。",
+      "definition": "违背。",
+      "sourceNoteTerm": "反",
+      "sourceNoteDefinition": "违背。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "m",
+      "sourceHash": "75763d0bb977e3651b8eb2757baed3bea1fa0f3412f3da58d3e524384928827f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q051",
+      "revision": 1,
+      "annotationId": "mang-a051",
+      "noteId": "mang-p3-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "反是不思，亦已焉哉！",
+      "target": {
+        "text": "是",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "mang-a051-o4",
+          "text": "渡河的经历",
+          "explanation": "“渡河的经历”与本句语境不符。指代二人的誓言。"
+        },
+        {
+          "id": "mang-a051-o1",
+          "text": "二人的誓言",
+          "explanation": "指代二人的誓言。"
+        },
+        {
+          "id": "mang-a051-o2",
+          "text": "女子的家务",
+          "explanation": "“女子的家务”与本句语境不符。指代二人的誓言。"
+        },
+        {
+          "id": "mang-a051-o3",
+          "text": "兄弟的嘲笑",
+          "explanation": "“兄弟的嘲笑”与本句语境不符。指代二人的誓言。"
+        }
+      ],
+      "correctOptionId": "mang-a051-o1",
+      "explanation": "指代二人的誓言。",
+      "definition": "指代二人的誓言。",
+      "sourceNoteTerm": "反是不思",
+      "sourceNoteDefinition": "违背誓言而不再顾及。是，指代二人的誓言。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "n",
+      "sourceHash": "50f2704fd7003822a5673456a0cd35f30926f334ab3f779c4dc0f43f73684819",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q052",
+      "revision": 1,
+      "annotationId": "mang-a052",
+      "noteId": "mang-p3-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "反是不思，亦已焉哉！",
+      "target": {
+        "text": "已",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "mang-a052-o1",
+          "text": "止、了结",
+          "explanation": "止、了结。"
+        },
+        {
+          "id": "mang-a052-o2",
+          "text": "已经",
+          "explanation": "“已经”与本句语境不符。止、了结。"
+        },
+        {
+          "id": "mang-a052-o3",
+          "text": "后来",
+          "explanation": "“后来”与本句语境不符。止、了结。"
+        },
+        {
+          "id": "mang-a052-o4",
+          "text": "过分",
+          "explanation": "“过分”与本句语境不符。止、了结。"
+        }
+      ],
+      "correctOptionId": "mang-a052-o1",
+      "explanation": "止、了结。",
+      "definition": "止、了结。",
+      "sourceNoteTerm": "亦已焉哉",
+      "sourceNoteDefinition": "那就算了吧！已，止、了结。焉、哉，均为语气助词，连用以强化语气。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "o",
+      "sourceHash": "d84587835246d352a5ada81b072660e3f72ba3acb4f46149ee0938e4a5342b5f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "mang-q053",
+      "revision": 1,
+      "annotationId": "mang-a053",
+      "noteId": "mang-p2-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "mang",
+      "title": "氓",
+      "sentence": "氓",
+      "target": {
+        "text": "氓",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "mang-a053-o2",
+          "text": "女主人公的哥哥",
+          "explanation": "“女主人公的哥哥”与本句语境不符。民，这里指诗中的男主人公。"
+        },
+        {
+          "id": "mang-a053-o3",
+          "text": "过路的商人",
+          "explanation": "“过路的商人”与本句语境不符。民，这里指诗中的男主人公。"
+        },
+        {
+          "id": "mang-a053-o4",
+          "text": "主持婚事的媒人",
+          "explanation": "“主持婚事的媒人”与本句语境不符。民，这里指诗中的男主人公。"
+        },
+        {
+          "id": "mang-a053-o1",
+          "text": "诗中的男主人公",
+          "explanation": "民，这里指诗中的男主人公。"
+        }
+      ],
+      "correctOptionId": "mang-a053-o1",
+      "explanation": "民，这里指诗中的男主人公。",
+      "definition": "民，这里指诗中的男主人公。",
+      "sourceNoteTerm": "氓",
+      "sourceNoteDefinition": "选自《诗经注析》（中华书局1991年版）。氓，民，这里指诗中的男主人公。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "a",
+      "sourceHash": "1f1f27c02c31d89a99aa24e75d1b72598d86812d6d17212e6c05032dd2544ba0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

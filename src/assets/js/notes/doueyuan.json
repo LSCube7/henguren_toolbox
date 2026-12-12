@@ -1,0 +1,2767 @@
+{
+  "schemaVersion": 1,
+  "id": "doueyuan",
+  "version": 3,
+  "bookId": "required-lower",
+  "book": "必修下",
+  "title": "窦娥冤（节选）",
+  "questions": [
+    {
+      "id": "doueyuan-q001",
+      "revision": 1,
+      "annotationId": "doueyuan-a001",
+      "noteId": "doueyuan-p22-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "第三折（外扮监斩官上，云）下官监斩官是也。",
+      "target": {
+        "text": "外",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "doueyuan-a001-o2",
+          "text": "主要的女性角色",
+          "explanation": "“主要的女性角色”与本句语境不符。“外末”的简称，传统戏曲中男性角色名。意思是正角之外的次要角色。"
+        },
+        {
+          "id": "doueyuan-a001-o3",
+          "text": "扮演老妇的角色",
+          "explanation": "“扮演老妇的角色”与本句语境不符。“外末”的简称，传统戏曲中男性角色名。意思是正角之外的次要角色。"
+        },
+        {
+          "id": "doueyuan-a001-o4",
+          "text": "舞台外的观众",
+          "explanation": "“舞台外的观众”与本句语境不符。“外末”的简称，传统戏曲中男性角色名。意思是正角之外的次要角色。"
+        },
+        {
+          "id": "doueyuan-a001-o1",
+          "text": "次要的男性角色",
+          "explanation": "“外末”的简称，传统戏曲中男性角色名。意思是正角之外的次要角色。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a001-o1",
+      "explanation": "“外末”的简称，传统戏曲中男性角色名。意思是正角之外的次要角色。",
+      "definition": "“外末”的简称，传统戏曲中男性角色名。意思是正角之外的次要角色。",
+      "sourceNoteTerm": "外",
+      "sourceNoteDefinition": "“外末”的简称，传统戏曲中男性角色名。意思是正角之外的次要角色。",
+      "textbookPage": 22,
+      "sourceNoteLabel": "b",
+      "sourceHash": "caf4286058503974708e19dbc7a0222364a239860a06bf1cb108ba7701a42280",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第22页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q002",
+      "revision": 1,
+      "annotationId": "doueyuan-a002",
+      "noteId": "doueyuan-p22-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "今日处决犯人，着做公的把住巷口，休放往来人闲走。",
+      "target": {
+        "text": "着",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "doueyuan-a002-o3",
+          "text": "附着",
+          "explanation": "“附着”与本句语境不符。命令。"
+        },
+        {
+          "id": "doueyuan-a002-o4",
+          "text": "接触",
+          "explanation": "“接触”与本句语境不符。命令。"
+        },
+        {
+          "id": "doueyuan-a002-o1",
+          "text": "命令",
+          "explanation": "命令。"
+        },
+        {
+          "id": "doueyuan-a002-o2",
+          "text": "穿着",
+          "explanation": "“穿着”与本句语境不符。命令。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a002-o1",
+      "explanation": "命令。",
+      "definition": "命令。",
+      "sourceNoteTerm": "着",
+      "sourceNoteDefinition": "命令。",
+      "textbookPage": 22,
+      "sourceNoteLabel": "c",
+      "sourceHash": "6851f5a071e683fa6b1ce6562a6914aeeb47cb102b52e1c6f179a9c95b34ebfe",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第22页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q003",
+      "revision": 1,
+      "annotationId": "doueyuan-a003",
+      "noteId": "doueyuan-p22-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "今日处决犯人，着做公的把住巷口，休放往来人闲走。",
+      "target": {
+        "text": "做公的",
+        "start": 8,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "doueyuan-a003-o4",
+          "text": "演戏的艺人",
+          "explanation": "“演戏的艺人”与本句语境不符。公人，官府里的公差。"
+        },
+        {
+          "id": "doueyuan-a003-o1",
+          "text": "官府公差",
+          "explanation": "公人，官府里的公差。"
+        },
+        {
+          "id": "doueyuan-a003-o2",
+          "text": "审案的长官",
+          "explanation": "“审案的长官”与本句语境不符。公人，官府里的公差。"
+        },
+        {
+          "id": "doueyuan-a003-o3",
+          "text": "围观的百姓",
+          "explanation": "“围观的百姓”与本句语境不符。公人，官府里的公差。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a003-o1",
+      "explanation": "公人，官府里的公差。",
+      "definition": "公人，官府里的公差。",
+      "sourceNoteTerm": "做公的",
+      "sourceNoteDefinition": "公人，官府里的公差。",
+      "textbookPage": 22,
+      "sourceNoteLabel": "d",
+      "sourceHash": "dcc7008008e8ffe2454a17adeeccc6284f419acb8b9af26eb9bad2d19249f526",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第22页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q004",
+      "revision": 1,
+      "annotationId": "doueyuan-a004",
+      "noteId": "doueyuan-p22-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（净扮公人，鼓三通、锣三下科。",
+      "target": {
+        "text": "净",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "doueyuan-a004-o1",
+          "text": "传统戏曲角色“花脸”",
+          "explanation": "舞台提示“净扮公人”用的是戏曲行当。"
+        },
+        {
+          "id": "doueyuan-a004-o2",
+          "text": "传统戏曲的女主角",
+          "explanation": "“传统戏曲的女主角”不符合此处语境。舞台提示“净扮公人”用的是戏曲行当。"
+        },
+        {
+          "id": "doueyuan-a004-o3",
+          "text": "年轻文雅的男主角",
+          "explanation": "“年轻文雅的男主角”不符合此处语境。舞台提示“净扮公人”用的是戏曲行当。"
+        },
+        {
+          "id": "doueyuan-a004-o4",
+          "text": "插科打诨的丑角",
+          "explanation": "“插科打诨的丑角”不符合此处语境。舞台提示“净扮公人”用的是戏曲行当。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a004-o1",
+      "explanation": "舞台提示“净扮公人”用的是戏曲行当。",
+      "definition": "角色名，俗称“花脸”。",
+      "sourceNoteTerm": "净",
+      "sourceNoteDefinition": "角色名，俗称“花脸”。",
+      "textbookPage": 22,
+      "sourceNoteLabel": "e",
+      "sourceHash": "449b65b97dd34c572e5e4c0a8d727cd6474a27107f170275f06945777cc12b95",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第22页（PDF第29页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q005",
+      "revision": 1,
+      "annotationId": "doueyuan-a005",
+      "noteId": "doueyuan-p22-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（净扮公人，鼓三通、锣三下科。",
+      "target": {
+        "text": "科",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "doueyuan-a005-o2",
+          "text": "奏乐时的曲牌名称",
+          "explanation": "“奏乐时的曲牌名称”不符合此处语境。“鼓三通、锣三下”是要求演员执行的动作。"
+        },
+        {
+          "id": "doueyuan-a005-o3",
+          "text": "人物独唱的唱词",
+          "explanation": "“人物独唱的唱词”不符合此处语境。“鼓三通、锣三下”是要求演员执行的动作。"
+        },
+        {
+          "id": "doueyuan-a005-o4",
+          "text": "官府审讯的程序",
+          "explanation": "“官府审讯的程序”不符合此处语境。“鼓三通、锣三下”是要求演员执行的动作。"
+        },
+        {
+          "id": "doueyuan-a005-o1",
+          "text": "剧本中指示动作、表情的用语",
+          "explanation": "“鼓三通、锣三下”是要求演员执行的动作。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a005-o1",
+      "explanation": "“鼓三通、锣三下”是要求演员执行的动作。",
+      "definition": "古代戏曲剧本中指示角色动作、表情的用语。",
+      "sourceNoteTerm": "科",
+      "sourceNoteDefinition": "古代戏曲剧本中指示角色动作、表情的用语。",
+      "textbookPage": 22,
+      "sourceNoteLabel": "f",
+      "sourceHash": "5d2ccc21276fca141a11923110234e81b44b2a2198b6dfd8c3d700f9a42cfe04",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第22页（PDF第29页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q006",
+      "revision": 1,
+      "annotationId": "doueyuan-a006",
+      "noteId": "doueyuan-p22-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "刽子磨旗、提刀，押正旦带枷上。",
+      "target": {
+        "text": "磨旗",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "doueyuan-a006-o3",
+          "text": "收起旗帜",
+          "explanation": "“收起旗帜”与本句语境不符。摇旗。"
+        },
+        {
+          "id": "doueyuan-a006-o4",
+          "text": "制作旗帜",
+          "explanation": "“制作旗帜”与本句语境不符。摇旗。"
+        },
+        {
+          "id": "doueyuan-a006-o1",
+          "text": "摇旗",
+          "explanation": "摇旗。"
+        },
+        {
+          "id": "doueyuan-a006-o2",
+          "text": "磨亮旗杆",
+          "explanation": "“磨亮旗杆”与本句语境不符。摇旗。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a006-o1",
+      "explanation": "摇旗。",
+      "definition": "摇旗。",
+      "sourceNoteTerm": "磨旗",
+      "sourceNoteDefinition": "摇旗。",
+      "textbookPage": 22,
+      "sourceNoteLabel": "g",
+      "sourceHash": "f58cab02310947e1956b9e15c1c1ea569bf40f8c42e9fd4b49a9019bcddffc8e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第22页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q007",
+      "revision": 1,
+      "annotationId": "doueyuan-a007",
+      "noteId": "doueyuan-p22-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "刽子磨旗、提刀，押正旦带枷上。",
+      "target": {
+        "text": "正旦",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "doueyuan-a007-o4",
+          "text": "报幕的人",
+          "explanation": "“报幕的人”与本句语境不符。传统戏曲中的女主角。"
+        },
+        {
+          "id": "doueyuan-a007-o1",
+          "text": "女主角",
+          "explanation": "传统戏曲中的女主角。"
+        },
+        {
+          "id": "doueyuan-a007-o2",
+          "text": "男主角",
+          "explanation": "“男主角”与本句语境不符。传统戏曲中的女主角。"
+        },
+        {
+          "id": "doueyuan-a007-o3",
+          "text": "老年妇女角色",
+          "explanation": "“老年妇女角色”与本句语境不符。传统戏曲中的女主角。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a007-o1",
+      "explanation": "传统戏曲中的女主角。",
+      "definition": "传统戏曲中的女主角。",
+      "sourceNoteTerm": "正旦",
+      "sourceNoteDefinition": "传统戏曲中的女主角。",
+      "textbookPage": 22,
+      "sourceNoteLabel": "h",
+      "sourceHash": "9376fde5f572f83ca363196d3b54aa9223768e8145911b49a639e41d0dc85168",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第22页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q008",
+      "revision": 1,
+      "annotationId": "doueyuan-a008",
+      "noteId": "doueyuan-p22-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "刽子云）行动些，行动些，监斩官去法场上多时了。",
+      "target": {
+        "text": "行动些",
+        "start": 4,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "doueyuan-a008-o1",
+          "text": "走快些",
+          "explanation": "走快些。"
+        },
+        {
+          "id": "doueyuan-a008-o2",
+          "text": "动手快些",
+          "explanation": "“动手快些”与本句语境不符。走快些。"
+        },
+        {
+          "id": "doueyuan-a008-o3",
+          "text": "小心些",
+          "explanation": "“小心些”与本句语境不符。走快些。"
+        },
+        {
+          "id": "doueyuan-a008-o4",
+          "text": "站稳些",
+          "explanation": "“站稳些”与本句语境不符。走快些。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a008-o1",
+      "explanation": "走快些。",
+      "definition": "走快些。",
+      "sourceNoteTerm": "行动些",
+      "sourceNoteDefinition": "走快些。",
+      "textbookPage": 22,
+      "sourceNoteLabel": "i",
+      "sourceHash": "e413e9cc72807be695f1a3b92d88482852a1526864adf4229ba9a59e1f6ad552",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第22页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q009",
+      "revision": 1,
+      "annotationId": "doueyuan-a009",
+      "noteId": "doueyuan-p22-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（正旦唱）【正宫】【端正好】没来由犯王法，不提防遭刑宪，叫声屈动地惊天。",
+      "target": {
+        "text": "端正好",
+        "start": 10,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "doueyuan-a009-o2",
+          "text": "宫调名",
+          "explanation": "“宫调名”与本句语境不符。和下文的“滚绣球”“倘秀才”等都是曲牌名。"
+        },
+        {
+          "id": "doueyuan-a009-o3",
+          "text": "角色名",
+          "explanation": "“角色名”与本句语境不符。和下文的“滚绣球”“倘秀才”等都是曲牌名。"
+        },
+        {
+          "id": "doueyuan-a009-o4",
+          "text": "剧目名",
+          "explanation": "“剧目名”与本句语境不符。和下文的“滚绣球”“倘秀才”等都是曲牌名。"
+        },
+        {
+          "id": "doueyuan-a009-o1",
+          "text": "曲牌名",
+          "explanation": "和下文的“滚绣球”“倘秀才”等都是曲牌名。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a009-o1",
+      "explanation": "和下文的“滚绣球”“倘秀才”等都是曲牌名。",
+      "definition": "和下文的“滚绣球”“倘秀才”等都是曲牌名。",
+      "sourceNoteTerm": "端正好",
+      "sourceNoteDefinition": "和下文的“滚绣球”“倘秀才”等都是曲牌名。",
+      "textbookPage": 22,
+      "sourceNoteLabel": "k",
+      "sourceHash": "5b71fd4b3a79b1d625b3fb15b1229fedda389800bedf5300d3aa350c61505b56",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第22页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q010",
+      "revision": 1,
+      "annotationId": "doueyuan-a010",
+      "noteId": "doueyuan-p22-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "没来由犯王法，不提防遭刑宪，叫声屈动地惊天。",
+      "target": {
+        "text": "不提防遭刑宪",
+        "start": 7,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "doueyuan-a010-o3",
+          "text": "没有提防官府追赶",
+          "explanation": "“没有提防官府追赶”与本句语境不符。没防备触犯刑律。"
+        },
+        {
+          "id": "doueyuan-a010-o4",
+          "text": "不小心损坏了刑具",
+          "explanation": "“不小心损坏了刑具”与本句语境不符。没防备触犯刑律。"
+        },
+        {
+          "id": "doueyuan-a010-o1",
+          "text": "没防备触犯刑律",
+          "explanation": "没防备触犯刑律。"
+        },
+        {
+          "id": "doueyuan-a010-o2",
+          "text": "来不及预防刑罚加重",
+          "explanation": "“来不及预防刑罚加重”与本句语境不符。没防备触犯刑律。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a010-o1",
+      "explanation": "没防备触犯刑律。",
+      "definition": "没防备触犯刑律。",
+      "sourceNoteTerm": "不提防遭刑宪",
+      "sourceNoteDefinition": "没防备触犯刑律。",
+      "textbookPage": 22,
+      "sourceNoteLabel": "l",
+      "sourceHash": "ca47a82129ddee9f840925323da43dc0cd28a39e979f606cdd4996abcb94ab7d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第22页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q011",
+      "revision": 1,
+      "annotationId": "doueyuan-a011",
+      "noteId": "doueyuan-p23-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "顷刻间游魂先赴森罗殿，怎不将天地也生埋怨。",
+      "target": {
+        "text": "生",
+        "start": 17,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "doueyuan-a011-o4",
+          "text": "生疏",
+          "explanation": "“生疏”与本句语境不符。甚、深。"
+        },
+        {
+          "id": "doueyuan-a011-o1",
+          "text": "甚、深",
+          "explanation": "甚、深。"
+        },
+        {
+          "id": "doueyuan-a011-o2",
+          "text": "活着",
+          "explanation": "“活着”与本句语境不符。甚、深。"
+        },
+        {
+          "id": "doueyuan-a011-o3",
+          "text": "生来",
+          "explanation": "“生来”与本句语境不符。甚、深。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a011-o1",
+      "explanation": "甚、深。",
+      "definition": "甚、深。",
+      "sourceNoteTerm": "怎不将天地也生埋怨",
+      "sourceNoteDefinition": "怎么不把天地呀深深地埋怨。生，甚、深。",
+      "textbookPage": 23,
+      "sourceNoteLabel": "a",
+      "sourceHash": "dbbf48a14daeee625bb75cebe6d6095ef7389a401394e17c713e0d36ea008e2f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第23页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q012",
+      "revision": 1,
+      "annotationId": "doueyuan-a012",
+      "noteId": "doueyuan-p23-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "只合把清浊分辨，可怎生糊突了盗跖、颜渊？",
+      "target": {
+        "text": "颜渊",
+        "start": 17,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "doueyuan-a012-o1",
+          "text": "孔子的弟子",
+          "explanation": "孔子弟子，被推崇为“复圣”。"
+        },
+        {
+          "id": "doueyuan-a012-o2",
+          "text": "孔子的老师",
+          "explanation": "“孔子的老师”与本句语境不符。孔子弟子，被推崇为“复圣”。"
+        },
+        {
+          "id": "doueyuan-a012-o3",
+          "text": "孟子的弟子",
+          "explanation": "“孟子的弟子”与本句语境不符。孔子弟子，被推崇为“复圣”。"
+        },
+        {
+          "id": "doueyuan-a012-o4",
+          "text": "战国的国君",
+          "explanation": "“战国的国君”与本句语境不符。孔子弟子，被推崇为“复圣”。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a012-o1",
+      "explanation": "孔子弟子，被推崇为“复圣”。",
+      "definition": "孔子弟子，被推崇为“复圣”。",
+      "sourceNoteTerm": "可怎生糊突了盗跖、颜渊",
+      "sourceNoteDefinition": "可是怎么混淆了坏人和好人？糊突，同“糊涂”，这里是“混淆”的意思。跖，传说是春秋末年奴隶起义的首领，过去被诬称为“盗跖”。颜渊，孔子弟子，被推崇为“复圣”。盗跖、颜渊，这里泛指坏人和好人。",
+      "textbookPage": 23,
+      "sourceNoteLabel": "b",
+      "sourceHash": "a895bfd3c421b9f08db95d981f14055599f4f6f63c5c2c8cf7bdbe6b0dabba58",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第23页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q013",
+      "revision": 1,
+      "annotationId": "doueyuan-a013",
+      "noteId": "doueyuan-p23-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "天也，你错勘贤愚枉做天！",
+      "target": {
+        "text": "勘",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "doueyuan-a013-o2",
+          "text": "看望",
+          "explanation": "“看望”不符合此处语境。窦娥痛责“天”错误审断贤愚。"
+        },
+        {
+          "id": "doueyuan-a013-o3",
+          "text": "称赞",
+          "explanation": "“称赞”不符合此处语境。窦娥痛责“天”错误审断贤愚。"
+        },
+        {
+          "id": "doueyuan-a013-o4",
+          "text": "释放",
+          "explanation": "“释放”不符合此处语境。窦娥痛责“天”错误审断贤愚。"
+        },
+        {
+          "id": "doueyuan-a013-o1",
+          "text": "审问",
+          "explanation": "窦娥痛责“天”错误审断贤愚。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a013-o1",
+      "explanation": "窦娥痛责“天”错误审断贤愚。",
+      "definition": "审问。",
+      "sourceNoteTerm": "错勘",
+      "sourceNoteDefinition": "错误地判断。勘，审问。",
+      "textbookPage": 23,
+      "sourceNoteLabel": "c",
+      "sourceHash": "751f3c31b9d6620ddd00200535d6e003eb862c73a17483cc6f3b401c38b01685",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第23页（PDF第30页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q014",
+      "revision": 1,
+      "annotationId": "doueyuan-a014",
+      "noteId": "doueyuan-p23-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（正旦唱）【倘秀才】则被这枷纽的我左侧右偏，人拥的我前合后偃。",
+      "target": {
+        "text": "纽",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "doueyuan-a014-o3",
+          "text": "挽留",
+          "explanation": "“挽留”与本句语境不符。同“扭”。这里是“拘束”的意思。"
+        },
+        {
+          "id": "doueyuan-a014-o4",
+          "text": "连接",
+          "explanation": "“连接”与本句语境不符。同“扭”。这里是“拘束”的意思。"
+        },
+        {
+          "id": "doueyuan-a014-o1",
+          "text": "拘束",
+          "explanation": "同“扭”。这里是“拘束”的意思。"
+        },
+        {
+          "id": "doueyuan-a014-o2",
+          "text": "纽扣",
+          "explanation": "“纽扣”与本句语境不符。同“扭”。这里是“拘束”的意思。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a014-o1",
+      "explanation": "同“扭”。这里是“拘束”的意思。",
+      "definition": "同“扭”。这里是“拘束”的意思。",
+      "sourceNoteTerm": "纽",
+      "sourceNoteDefinition": "同“扭”。这里是“拘束”的意思。",
+      "textbookPage": 23,
+      "sourceNoteLabel": "d",
+      "sourceHash": "a82a7e5ed6f3a90f9379d918d655c17bfb77ff64dcc285eae0cce7dfd52f46cb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第23页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q015",
+      "revision": 1,
+      "annotationId": "doueyuan-a015",
+      "noteId": "doueyuan-p23-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（正旦唱）【倘秀才】则被这枷纽的我左侧右偏，人拥的我前合后偃。",
+      "target": {
+        "text": "前合后偃",
+        "start": 26,
+        "end": 30
+      },
+      "options": [
+        {
+          "id": "doueyuan-a015-o4",
+          "text": "前后相随，缓慢行走",
+          "explanation": "“前后相随，缓慢行走”与本句语境不符。意思是前倾后仰，站不稳。"
+        },
+        {
+          "id": "doueyuan-a015-o1",
+          "text": "前后摇晃，站立不稳",
+          "explanation": "意思是前倾后仰，站不稳。"
+        },
+        {
+          "id": "doueyuan-a015-o2",
+          "text": "前后呼应，一齐呐喊",
+          "explanation": "“前后呼应，一齐呐喊”与本句语境不符。意思是前倾后仰，站不稳。"
+        },
+        {
+          "id": "doueyuan-a015-o3",
+          "text": "先弯腰再行礼",
+          "explanation": "“先弯腰再行礼”与本句语境不符。意思是前倾后仰，站不稳。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a015-o1",
+      "explanation": "意思是前倾后仰，站不稳。",
+      "definition": "意思是前倾后仰，站不稳。",
+      "sourceNoteTerm": "前合后偃",
+      "sourceNoteDefinition": "意思是前倾后仰，站不稳。",
+      "textbookPage": 23,
+      "sourceNoteLabel": "e",
+      "sourceHash": "142cfbc1cbd8a13bdae0dcf6350c550f7ac5fad46b5596aaf5f9053ffb4cedba",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第23页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q016",
+      "revision": 1,
+      "annotationId": "doueyuan-a016",
+      "noteId": "doueyuan-p23-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "我窦娥向哥哥行有句言。",
+      "target": {
+        "text": "哥哥",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "doueyuan-a016-o1",
+          "text": "对一般男子的客气称呼",
+          "explanation": "对一般男子的客气称呼。"
+        },
+        {
+          "id": "doueyuan-a016-o2",
+          "text": "对亲兄长的专称",
+          "explanation": "“对亲兄长的专称”与本句语境不符。对一般男子的客气称呼。"
+        },
+        {
+          "id": "doueyuan-a016-o3",
+          "text": "对年长官员的尊称",
+          "explanation": "“对年长官员的尊称”与本句语境不符。对一般男子的客气称呼。"
+        },
+        {
+          "id": "doueyuan-a016-o4",
+          "text": "对客人的自称",
+          "explanation": "“对客人的自称”与本句语境不符。对一般男子的客气称呼。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a016-o1",
+      "explanation": "对一般男子的客气称呼。",
+      "definition": "对一般男子的客气称呼。",
+      "sourceNoteTerm": "哥哥行",
+      "sourceNoteDefinition": "哥哥那边。哥哥，对一般男子的客气称呼。行，表示处所。宋代和元代口语里自称或者称呼别人的词的后边，有时加“行”字，意思大致相当于“这边”“那边”或者“这里”“那里”。",
+      "textbookPage": 23,
+      "sourceNoteLabel": "f",
+      "sourceHash": "b6b920f4b246cee881ac7b70a0c7aeb97d2c4a7b8653e16d96ffd043ee1b8df2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第23页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q017",
+      "revision": 1,
+      "annotationId": "doueyuan-a017",
+      "noteId": "doueyuan-p23-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "我窦娥向哥哥行有句言。",
+      "target": {
+        "text": "行",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "doueyuan-a017-o2",
+          "text": "表示行业",
+          "explanation": "“表示行业”与本句语境不符。表示处所。"
+        },
+        {
+          "id": "doueyuan-a017-o3",
+          "text": "表示行走",
+          "explanation": "“表示行走”与本句语境不符。表示处所。"
+        },
+        {
+          "id": "doueyuan-a017-o4",
+          "text": "表示次序",
+          "explanation": "“表示次序”与本句语境不符。表示处所。"
+        },
+        {
+          "id": "doueyuan-a017-o1",
+          "text": "表示处所",
+          "explanation": "表示处所。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a017-o1",
+      "explanation": "表示处所。",
+      "definition": "表示处所。",
+      "sourceNoteTerm": "哥哥行",
+      "sourceNoteDefinition": "哥哥那边。哥哥，对一般男子的客气称呼。行，表示处所。宋代和元代口语里自称或者称呼别人的词的后边，有时加“行”字，意思大致相当于“这边”“那边”或者“这里”“那里”。",
+      "textbookPage": 23,
+      "sourceNoteLabel": "f",
+      "sourceHash": "72a18152c9b0abd3aaf9407d19c2c69f436ffa3efd5b2dabc7679ba04dba7762",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第23页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q018",
+      "revision": 1,
+      "annotationId": "doueyuan-a018",
+      "noteId": "doueyuan-p23-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（正旦云）止有个爹爹，十三年前上朝取应去了，至今杳无音信。",
+      "target": {
+        "text": "取应",
+        "start": 17,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "doueyuan-a018-o3",
+          "text": "应征入伍",
+          "explanation": "“应征入伍”与本句语境不符。参加科举考试。"
+        },
+        {
+          "id": "doueyuan-a018-o4",
+          "text": "领取公文",
+          "explanation": "“领取公文”与本句语境不符。参加科举考试。"
+        },
+        {
+          "id": "doueyuan-a018-o1",
+          "text": "参加科举考试",
+          "explanation": "参加科举考试。"
+        },
+        {
+          "id": "doueyuan-a018-o2",
+          "text": "考试录取",
+          "explanation": "“考试录取”与本句语境不符。参加科举考试。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a018-o1",
+      "explanation": "参加科举考试。",
+      "definition": "参加科举考试。",
+      "sourceNoteTerm": "上朝取应",
+      "sourceNoteDefinition": "进京考试。取应，参加科举考试。",
+      "textbookPage": 23,
+      "sourceNoteLabel": "g",
+      "sourceHash": "c42a74d31d77318cf404659008c873899ff04779b48f6659f7972d595b6be8ae",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第23页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q019",
+      "revision": 1,
+      "annotationId": "doueyuan-a019",
+      "noteId": "doueyuan-p23-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（正旦云）俺婆婆若见我披枷带锁赴法场餐刀去呵，（唱）枉将他气杀也么哥，枉将他气杀也么哥。",
+      "target": {
+        "text": "餐刀",
+        "start": 18,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "doueyuan-a019-o4",
+          "text": "收起刀具",
+          "explanation": "“收起刀具”与本句语境不符。吃刀，挨刀。"
+        },
+        {
+          "id": "doueyuan-a019-o1",
+          "text": "挨刀",
+          "explanation": "吃刀，挨刀。"
+        },
+        {
+          "id": "doueyuan-a019-o2",
+          "text": "拿刀吃饭",
+          "explanation": "“拿刀吃饭”与本句语境不符。吃刀，挨刀。"
+        },
+        {
+          "id": "doueyuan-a019-o3",
+          "text": "磨快刀刃",
+          "explanation": "“磨快刀刃”与本句语境不符。吃刀，挨刀。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a019-o1",
+      "explanation": "吃刀，挨刀。",
+      "definition": "吃刀，挨刀。",
+      "sourceNoteTerm": "餐刀",
+      "sourceNoteDefinition": "吃刀，挨刀。",
+      "textbookPage": 23,
+      "sourceNoteLabel": "h",
+      "sourceHash": "6eb4d8e92adbbda2fc62bee57ed8370b732782a3f969da0ab260f4e0e0df82ad",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第23页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q020",
+      "revision": 1,
+      "annotationId": "doueyuan-a020",
+      "noteId": "doueyuan-p23-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（正旦云）俺婆婆若见我披枷带锁赴法场餐刀去呵，（唱）枉将他气杀也么哥，枉将他气杀也么哥。",
+      "target": {
+        "text": "也么哥",
+        "start": 31,
+        "end": 34
+      },
+      "options": [
+        {
+          "id": "doueyuan-a020-o1",
+          "text": "唱曲中的衬词",
+          "explanation": "元明戏曲中常用“也么哥”作衬词，没有实义。"
+        },
+        {
+          "id": "doueyuan-a020-o2",
+          "text": "询问方式的疑问词",
+          "explanation": "“询问方式的疑问词”与本句语境不符。元明戏曲中常用“也么哥”作衬词，没有实义。"
+        },
+        {
+          "id": "doueyuan-a020-o3",
+          "text": "指代窦娥的称谓",
+          "explanation": "“指代窦娥的称谓”与本句语境不符。元明戏曲中常用“也么哥”作衬词，没有实义。"
+        },
+        {
+          "id": "doueyuan-a020-o4",
+          "text": "表示因果的连词",
+          "explanation": "“表示因果的连词”与本句语境不符。元明戏曲中常用“也么哥”作衬词，没有实义。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a020-o1",
+      "explanation": "元明戏曲中常用“也么哥”作衬词，没有实义。",
+      "definition": "元明戏曲中常用的衬词，无义。",
+      "sourceNoteTerm": "也么哥",
+      "sourceNoteDefinition": "元明戏曲中常用的衬词，无义。",
+      "textbookPage": 23,
+      "sourceNoteLabel": "i",
+      "sourceHash": "7a75cd39255315518436a34e44baf27b7d4966619aee6230500fca4cff363553",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第23页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q021",
+      "revision": 1,
+      "annotationId": "doueyuan-a021",
+      "noteId": "doueyuan-p23-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（卜儿哭上科，云）天那，兀的不是我媳妇儿！",
+      "target": {
+        "text": "卜儿",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "doueyuan-a021-o2",
+          "text": "年轻女子角色",
+          "explanation": "“年轻女子角色”与本句语境不符。元杂剧中的老年妇女角色。"
+        },
+        {
+          "id": "doueyuan-a021-o3",
+          "text": "卜卦的男子",
+          "explanation": "“卜卦的男子”与本句语境不符。元杂剧中的老年妇女角色。"
+        },
+        {
+          "id": "doueyuan-a021-o4",
+          "text": "年幼的孩子",
+          "explanation": "“年幼的孩子”与本句语境不符。元杂剧中的老年妇女角色。"
+        },
+        {
+          "id": "doueyuan-a021-o1",
+          "text": "老年妇女角色",
+          "explanation": "元杂剧中的老年妇女角色。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a021-o1",
+      "explanation": "元杂剧中的老年妇女角色。",
+      "definition": "元杂剧中的老年妇女角色。",
+      "sourceNoteTerm": "卜儿",
+      "sourceNoteDefinition": "元杂剧中的老年妇女角色。",
+      "textbookPage": 23,
+      "sourceNoteLabel": "j",
+      "sourceHash": "46a0c3ed50bf3c66925dcefafadb1bcc3c8d224e903e9600721b7665987764d5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第23页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q022",
+      "revision": 1,
+      "annotationId": "doueyuan-a022",
+      "noteId": "doueyuan-p23-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（卜儿哭上科，云）天那，兀的不是我媳妇儿！",
+      "target": {
+        "text": "兀的",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "doueyuan-a022-o3",
+          "text": "那里",
+          "explanation": "“那里”与本句语境不符。这，这个。与“不”连用，表示反问，如同说“这岂不”“怎的不”。"
+        },
+        {
+          "id": "doueyuan-a022-o4",
+          "text": "谁的",
+          "explanation": "“谁的”与本句语境不符。这，这个。与“不”连用，表示反问，如同说“这岂不”“怎的不”。"
+        },
+        {
+          "id": "doueyuan-a022-o1",
+          "text": "这个",
+          "explanation": "这，这个。与“不”连用，表示反问，如同说“这岂不”“怎的不”。"
+        },
+        {
+          "id": "doueyuan-a022-o2",
+          "text": "哪个",
+          "explanation": "“哪个”与本句语境不符。这，这个。与“不”连用，表示反问，如同说“这岂不”“怎的不”。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a022-o1",
+      "explanation": "这，这个。与“不”连用，表示反问，如同说“这岂不”“怎的不”。",
+      "definition": "这，这个。与“不”连用，表示反问，如同说“这岂不”“怎的不”。",
+      "sourceNoteTerm": "兀的",
+      "sourceNoteDefinition": "这，这个。与“不”连用，表示反问，如同说“这岂不”“怎的不”。",
+      "textbookPage": 23,
+      "sourceNoteLabel": "k",
+      "sourceHash": "e4a2c7659fe95911dae0bc4d0a526fe5cf3ee242e895a9789c1a6a227b09f317",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第23页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q023",
+      "revision": 1,
+      "annotationId": "doueyuan-a023",
+      "noteId": "doueyuan-p23-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（正旦云）既是俺婆婆来了，叫他来，待我嘱咐他几句话咱。",
+      "target": {
+        "text": "咱",
+        "start": 25,
+        "end": 26
+      },
+      "options": [
+        {
+          "id": "doueyuan-a023-o4",
+          "text": "表示复数",
+          "explanation": "“表示复数”与本句语境不符。语气助词，表示祈使。"
+        },
+        {
+          "id": "doueyuan-a023-o1",
+          "text": "表示祈使",
+          "explanation": "语气助词，表示祈使。"
+        },
+        {
+          "id": "doueyuan-a023-o2",
+          "text": "表示疑问",
+          "explanation": "“表示疑问”与本句语境不符。语气助词，表示祈使。"
+        },
+        {
+          "id": "doueyuan-a023-o3",
+          "text": "表示感叹",
+          "explanation": "“表示感叹”与本句语境不符。语气助词，表示祈使。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a023-o1",
+      "explanation": "语气助词，表示祈使。",
+      "definition": "语气助词，表示祈使。",
+      "sourceNoteTerm": "咱",
+      "sourceNoteDefinition": "语气助词，表示祈使。",
+      "textbookPage": 23,
+      "sourceNoteLabel": "l",
+      "sourceHash": "ce6e5974817045fab120004ae37d6ccdcfc695d41a41160ae977de59e975d34b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第23页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q024",
+      "revision": 1,
+      "annotationId": "doueyuan-a024",
+      "noteId": "doueyuan-p23-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "婆婆，此后遇着冬时年节，月一十五，有瀽不了的浆水饭，瀽半碗儿与我吃；烧不了的纸钱，与窦娥烧一陌儿。",
+      "target": {
+        "text": "冬时年节，月一十五",
+        "start": 7,
+        "end": 16
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "doueyuan-a024-o1",
+          "text": "冬至和过年，初一和十五",
+          "explanation": "冬至和过年，初一和十五。"
+        },
+        {
+          "id": "doueyuan-a024-o2",
+          "text": "冬天过节，每月十五日",
+          "explanation": "“冬天过节，每月十五日”与本句语境不符。冬至和过年，初一和十五。"
+        },
+        {
+          "id": "doueyuan-a024-o3",
+          "text": "过年时正月十五日",
+          "explanation": "“过年时正月十五日”与本句语境不符。冬至和过年，初一和十五。"
+        },
+        {
+          "id": "doueyuan-a024-o4",
+          "text": "每年冬季的十五天",
+          "explanation": "“每年冬季的十五天”与本句语境不符。冬至和过年，初一和十五。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a024-o1",
+      "explanation": "冬至和过年，初一和十五。",
+      "definition": "冬至和过年，初一和十五。",
+      "sourceNoteTerm": "冬时年节，月一十五",
+      "sourceNoteDefinition": "冬至和过年，初一和十五。",
+      "textbookPage": 23,
+      "sourceNoteLabel": "m",
+      "sourceHash": "c8b7bfe8aee98e026fcd3ec0b76566a9404d65751d5abc49ea11931f2a334e34",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第23页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q025",
+      "revision": 1,
+      "annotationId": "doueyuan-a025",
+      "noteId": "doueyuan-p24-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "有瀽不了的浆水饭，瀽半碗儿与我吃；烧不了的纸钱，与窦娥烧一陌儿。",
+      "target": {
+        "text": "瀽",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "doueyuan-a025-o2",
+          "text": "舀取",
+          "explanation": "“舀取”与本句语境不符。泼，倒。"
+        },
+        {
+          "id": "doueyuan-a025-o3",
+          "text": "煮沸",
+          "explanation": "“煮沸”与本句语境不符。泼，倒。"
+        },
+        {
+          "id": "doueyuan-a025-o4",
+          "text": "饮用",
+          "explanation": "“饮用”与本句语境不符。泼，倒。"
+        },
+        {
+          "id": "doueyuan-a025-o1",
+          "text": "泼，倒",
+          "explanation": "泼，倒。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a025-o1",
+      "explanation": "泼，倒。",
+      "definition": "泼，倒。",
+      "sourceNoteTerm": "瀽",
+      "sourceNoteDefinition": "泼，倒。",
+      "textbookPage": 24,
+      "sourceNoteLabel": "a",
+      "sourceHash": "366d1f31b10c5a163e984c5946c395210e2df7268924a8b3d7d01e94fe3c1089",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第24页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q026",
+      "revision": 1,
+      "annotationId": "doueyuan-a026",
+      "noteId": "doueyuan-p24-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "有瀽不了的浆水饭，瀽半碗儿与我吃；烧不了的纸钱，与窦娥烧一陌儿。",
+      "target": {
+        "text": "陌",
+        "start": 29,
+        "end": 30
+      },
+      "options": [
+        {
+          "id": "doueyuan-a026-o3",
+          "text": "陌生的人",
+          "explanation": "“陌生的人”与本句语境不符。量词，用于祭奠时所烧的纸钱，相当于“叠”。"
+        },
+        {
+          "id": "doueyuan-a026-o4",
+          "text": "纸钱的面值",
+          "explanation": "“纸钱的面值”与本句语境不符。量词，用于祭奠时所烧的纸钱，相当于“叠”。"
+        },
+        {
+          "id": "doueyuan-a026-o1",
+          "text": "计量纸钱的叠",
+          "explanation": "量词，用于祭奠时所烧的纸钱，相当于“叠”。"
+        },
+        {
+          "id": "doueyuan-a026-o2",
+          "text": "田间的小路",
+          "explanation": "“田间的小路”与本句语境不符。量词，用于祭奠时所烧的纸钱，相当于“叠”。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a026-o1",
+      "explanation": "量词，用于祭奠时所烧的纸钱，相当于“叠”。",
+      "definition": "量词，用于祭奠时所烧的纸钱，相当于“叠”。",
+      "sourceNoteTerm": "陌",
+      "sourceNoteDefinition": "量词，用于祭奠时所烧的纸钱，相当于“叠”。",
+      "textbookPage": 24,
+      "sourceNoteLabel": "b",
+      "sourceHash": "a26785b268ed8e3f970e91acb758292c9b05c087e5ef861c7f313a3ff4e04a52",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第24页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q027",
+      "revision": 1,
+      "annotationId": "doueyuan-a027",
+      "noteId": "doueyuan-p24-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "则是看你死的孩儿面上！",
+      "target": {
+        "text": "则是",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "doueyuan-a027-o4",
+          "text": "原来是",
+          "explanation": "“原来是”与本句语境不符。只当是。"
+        },
+        {
+          "id": "doueyuan-a027-o1",
+          "text": "只当是",
+          "explanation": "只当是。"
+        },
+        {
+          "id": "doueyuan-a027-o2",
+          "text": "于是",
+          "explanation": "“于是”与本句语境不符。只当是。"
+        },
+        {
+          "id": "doueyuan-a027-o3",
+          "text": "但是",
+          "explanation": "“但是”与本句语境不符。只当是。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a027-o1",
+      "explanation": "只当是。",
+      "definition": "只当是。",
+      "sourceNoteTerm": "则是",
+      "sourceNoteDefinition": "只当是。",
+      "textbookPage": 24,
+      "sourceNoteLabel": "c",
+      "sourceHash": "179703ef2c9afa73bc0082a71b435c64ffecf254b0b6ed9e314f86f82ff3cde7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第24页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q028",
+      "revision": 1,
+      "annotationId": "doueyuan-a028",
+      "noteId": "doueyuan-p24-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（唱）【快活三】念窦娥葫芦提当罪愆，念窦娥身首不完全，念窦娥从前已往干家缘；婆婆也，你只看窦娥少爷无娘面。",
+      "target": {
+        "text": "葫芦提",
+        "start": 11,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "doueyuan-a028-o1",
+          "text": "糊里糊涂",
+          "explanation": "当时的口语，“糊里糊涂”的意思。"
+        },
+        {
+          "id": "doueyuan-a028-o2",
+          "text": "提着葫芦",
+          "explanation": "“提着葫芦”与本句语境不符。当时的口语，“糊里糊涂”的意思。"
+        },
+        {
+          "id": "doueyuan-a028-o3",
+          "text": "匆匆忙忙",
+          "explanation": "“匆匆忙忙”与本句语境不符。当时的口语，“糊里糊涂”的意思。"
+        },
+        {
+          "id": "doueyuan-a028-o4",
+          "text": "清清楚楚",
+          "explanation": "“清清楚楚”与本句语境不符。当时的口语，“糊里糊涂”的意思。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a028-o1",
+      "explanation": "当时的口语，“糊里糊涂”的意思。",
+      "definition": "当时的口语，“糊里糊涂”的意思。",
+      "sourceNoteTerm": "念窦娥葫芦提当罪愆",
+      "sourceNoteDefinition": "可怜我窦娥被官府糊里糊涂地判了死罪。葫芦提，当时的口语，“糊里糊涂”的意思。愆，罪过。",
+      "textbookPage": 24,
+      "sourceNoteLabel": "d",
+      "sourceHash": "ae9008d55808577cdd23165bd961e8e651c420048e3ea06490d381ffc4864ab1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第24页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q029",
+      "revision": 1,
+      "annotationId": "doueyuan-a029",
+      "noteId": "doueyuan-p24-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（唱）【快活三】念窦娥葫芦提当罪愆，念窦娥身首不完全，念窦娥从前已往干家缘；婆婆也，你只看窦娥少爷无娘面。",
+      "target": {
+        "text": "愆",
+        "start": 16,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "doueyuan-a029-o2",
+          "text": "期限",
+          "explanation": "“期限”与本句语境不符。罪过。"
+        },
+        {
+          "id": "doueyuan-a029-o3",
+          "text": "耽搁",
+          "explanation": "“耽搁”与本句语境不符。罪过。"
+        },
+        {
+          "id": "doueyuan-a029-o4",
+          "text": "怨恨",
+          "explanation": "“怨恨”与本句语境不符。罪过。"
+        },
+        {
+          "id": "doueyuan-a029-o1",
+          "text": "罪过",
+          "explanation": "罪过。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a029-o1",
+      "explanation": "罪过。",
+      "definition": "罪过。",
+      "sourceNoteTerm": "念窦娥葫芦提当罪愆",
+      "sourceNoteDefinition": "可怜我窦娥被官府糊里糊涂地判了死罪。葫芦提，当时的口语，“糊里糊涂”的意思。愆，罪过。",
+      "textbookPage": 24,
+      "sourceNoteLabel": "d",
+      "sourceHash": "5fc5499e0f827a7e5333b31d50859eaa2c8e54bce0828c58633a53e38f64d75e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第24页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q030",
+      "revision": 1,
+      "annotationId": "doueyuan-a030",
+      "noteId": "doueyuan-p24-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（唱）【快活三】念窦娥葫芦提当罪愆，念窦娥身首不完全，念窦娥从前已往干家缘；婆婆也，你只看窦娥少爷无娘面。",
+      "target": {
+        "text": "家缘",
+        "start": 35,
+        "end": 37
+      },
+      "options": [
+        {
+          "id": "doueyuan-a030-o3",
+          "text": "亲戚",
+          "explanation": "“亲戚”与本句语境不符。家务。"
+        },
+        {
+          "id": "doueyuan-a030-o4",
+          "text": "姻缘",
+          "explanation": "“姻缘”与本句语境不符。家务。"
+        },
+        {
+          "id": "doueyuan-a030-o1",
+          "text": "家务",
+          "explanation": "家务。"
+        },
+        {
+          "id": "doueyuan-a030-o2",
+          "text": "家产",
+          "explanation": "“家产”与本句语境不符。家务。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a030-o1",
+      "explanation": "家务。",
+      "definition": "家务。",
+      "sourceNoteTerm": "干家缘",
+      "sourceNoteDefinition": "操劳家务。家缘，家务。",
+      "textbookPage": 24,
+      "sourceNoteLabel": "e",
+      "sourceHash": "6e4d48595ddfaabaf8fd0b124d5f34f80df681bf8cddc2851723f493f98ba5c4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第24页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q031",
+      "revision": 1,
+      "annotationId": "doueyuan-a031",
+      "noteId": "doueyuan-p24-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "【鲍老儿】念窦娥伏侍婆婆这几年，遇时节将碗凉浆奠；你去那受刑法尸骸上烈些纸钱，只当把你亡化的孩儿荐。",
+      "target": {
+        "text": "烈",
+        "start": 34,
+        "end": 35
+      },
+      "options": [
+        {
+          "id": "doueyuan-a031-o4",
+          "text": "破裂",
+          "explanation": "“破裂”与本句语境不符。烧。"
+        },
+        {
+          "id": "doueyuan-a031-o1",
+          "text": "烧",
+          "explanation": "烧。"
+        },
+        {
+          "id": "doueyuan-a031-o2",
+          "text": "猛烈",
+          "explanation": "“猛烈”与本句语境不符。烧。"
+        },
+        {
+          "id": "doueyuan-a031-o3",
+          "text": "坚贞",
+          "explanation": "“坚贞”与本句语境不符。烧。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a031-o1",
+      "explanation": "烧。",
+      "definition": "烧。",
+      "sourceNoteTerm": "烈",
+      "sourceNoteDefinition": "烧。",
+      "textbookPage": 24,
+      "sourceNoteLabel": "f",
+      "sourceHash": "1f30c5ea328c1225cafb32a5169edd0704f88b80c61494b054b498741c42646d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第24页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q032",
+      "revision": 1,
+      "annotationId": "doueyuan-a032",
+      "noteId": "doueyuan-p24-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "【鲍老儿】念窦娥伏侍婆婆这几年，遇时节将碗凉浆奠；你去那受刑法尸骸上烈些纸钱，只当把你亡化的孩儿荐。",
+      "target": {
+        "text": "荐",
+        "start": 48,
+        "end": 49
+      },
+      "options": [
+        {
+          "id": "doueyuan-a032-o1",
+          "text": "祭奠",
+          "explanation": "祭奠。"
+        },
+        {
+          "id": "doueyuan-a032-o2",
+          "text": "推荐",
+          "explanation": "“推荐”与本句语境不符。祭奠。"
+        },
+        {
+          "id": "doueyuan-a032-o3",
+          "text": "献上奏章",
+          "explanation": "“献上奏章”与本句语境不符。祭奠。"
+        },
+        {
+          "id": "doueyuan-a032-o4",
+          "text": "接连",
+          "explanation": "“接连”与本句语境不符。祭奠。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a032-o1",
+      "explanation": "祭奠。",
+      "definition": "祭奠。",
+      "sourceNoteTerm": "荐",
+      "sourceNoteDefinition": "祭奠。",
+      "textbookPage": 24,
+      "sourceNoteLabel": "g",
+      "sourceHash": "535fddca14b0486b79b383bdef452c2dcb660a23b9f757a2b9f7f75fa347f7e8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第24页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q033",
+      "revision": 1,
+      "annotationId": "doueyuan-a033",
+      "noteId": "doueyuan-p24-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "这都是我做窦娥的没时没运，不明不暗，负屈衔冤。",
+      "target": {
+        "text": "不明不暗",
+        "start": 13,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "doueyuan-a033-o2",
+          "text": "不分昼夜",
+          "explanation": "“不分昼夜”与本句语境不符。糊里糊涂。"
+        },
+        {
+          "id": "doueyuan-a033-o3",
+          "text": "不露声色",
+          "explanation": "“不露声色”与本句语境不符。糊里糊涂。"
+        },
+        {
+          "id": "doueyuan-a033-o4",
+          "text": "光线昏暗",
+          "explanation": "“光线昏暗”与本句语境不符。糊里糊涂。"
+        },
+        {
+          "id": "doueyuan-a033-o1",
+          "text": "糊里糊涂",
+          "explanation": "糊里糊涂。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a033-o1",
+      "explanation": "糊里糊涂。",
+      "definition": "糊里糊涂。",
+      "sourceNoteTerm": "不明不暗",
+      "sourceNoteDefinition": "糊里糊涂。",
+      "textbookPage": 24,
+      "sourceNoteLabel": "h",
+      "sourceHash": "42bf6b049de04756f1f8d4e566cc97e678e97ad41d1bc16f65f48b9c10aa6711",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第24页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q034",
+      "revision": 1,
+      "annotationId": "doueyuan-a034",
+      "noteId": "doueyuan-p24-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（正旦云）要一领净席，等我窦娥站立；又要丈二白练，挂在旗枪上。",
+      "target": {
+        "text": "白练",
+        "start": 22,
+        "end": 24
+      },
+      "options": [
+        {
+          "id": "doueyuan-a034-o3",
+          "text": "白色的衣服",
+          "explanation": "“白色的衣服”与本句语境不符。白色熟绢。"
+        },
+        {
+          "id": "doueyuan-a034-o4",
+          "text": "白色的丝线",
+          "explanation": "“白色的丝线”与本句语境不符。白色熟绢。"
+        },
+        {
+          "id": "doueyuan-a034-o1",
+          "text": "白色熟绢",
+          "explanation": "白色熟绢。"
+        },
+        {
+          "id": "doueyuan-a034-o2",
+          "text": "白色的纸",
+          "explanation": "“白色的纸”与本句语境不符。白色熟绢。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a034-o1",
+      "explanation": "白色熟绢。",
+      "definition": "白色熟绢。",
+      "sourceNoteTerm": "白练",
+      "sourceNoteDefinition": "白色熟绢。",
+      "textbookPage": 24,
+      "sourceNoteLabel": "i",
+      "sourceHash": "685e7d5d0d8585c2dd72f4ff38038da40d58daf6b9b39fe273d81da1ac242e71",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第24页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q035",
+      "revision": 1,
+      "annotationId": "doueyuan-a035",
+      "noteId": "doueyuan-p24-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（正旦云）要一领净席，等我窦娥站立；又要丈二白练，挂在旗枪上。",
+      "target": {
+        "text": "旗枪",
+        "start": 27,
+        "end": 29
+      },
+      "options": [
+        {
+          "id": "doueyuan-a035-o4",
+          "text": "军旗",
+          "explanation": "“军旗”与本句语境不符。旗杆头。"
+        },
+        {
+          "id": "doueyuan-a035-o1",
+          "text": "旗杆头",
+          "explanation": "旗杆头。"
+        },
+        {
+          "id": "doueyuan-a035-o2",
+          "text": "旗面",
+          "explanation": "“旗面”与本句语境不符。旗杆头。"
+        },
+        {
+          "id": "doueyuan-a035-o3",
+          "text": "旗杆底座",
+          "explanation": "“旗杆底座”与本句语境不符。旗杆头。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a035-o1",
+      "explanation": "旗杆头。",
+      "definition": "旗杆头。",
+      "sourceNoteTerm": "旗枪",
+      "sourceNoteDefinition": "旗杆头。",
+      "textbookPage": 24,
+      "sourceNoteLabel": "j",
+      "sourceHash": "92060086da173192d8aaddc6129276307d6145b15f3fc39cfab6070f795291b2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第24页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q036",
+      "revision": 1,
+      "annotationId": "doueyuan-a036",
+      "noteId": "doueyuan-p24-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "若是我窦娥委实冤枉，刀过处头落，一腔热血休半点儿沾在地下，都飞在白练上者。",
+      "target": {
+        "text": "者",
+        "start": 35,
+        "end": 36
+      },
+      "options": [
+        {
+          "id": "doueyuan-a036-o1",
+          "text": "表示祈使",
+          "explanation": "语气助词，用于句末，表示祈使。"
+        },
+        {
+          "id": "doueyuan-a036-o2",
+          "text": "表示停顿",
+          "explanation": "“表示停顿”与本句语境不符。语气助词，用于句末，表示祈使。"
+        },
+        {
+          "id": "doueyuan-a036-o3",
+          "text": "表示推测",
+          "explanation": "“表示推测”与本句语境不符。语气助词，用于句末，表示祈使。"
+        },
+        {
+          "id": "doueyuan-a036-o4",
+          "text": "表示疑问",
+          "explanation": "“表示疑问”与本句语境不符。语气助词，用于句末，表示祈使。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a036-o1",
+      "explanation": "语气助词，用于句末，表示祈使。",
+      "definition": "语气助词，用于句末，表示祈使。",
+      "sourceNoteTerm": "者",
+      "sourceNoteDefinition": "语气助词，用于句末，表示祈使。",
+      "textbookPage": 24,
+      "sourceNoteLabel": "k",
+      "sourceHash": "56d7070eb57aa75df66039508e10ff4413a4a71734ab8efdc1e5ddc04f87e846",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第24页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q037",
+      "revision": 1,
+      "annotationId": "doueyuan-a037",
+      "noteId": "doueyuan-p24-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（监斩官云）这个就依你，打甚么不紧。",
+      "target": {
+        "text": "打甚么不紧",
+        "start": 12,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "doueyuan-a037-o2",
+          "text": "为什么不绑紧",
+          "explanation": "“为什么不绑紧”与本句语境不符。有什么要紧。"
+        },
+        {
+          "id": "doueyuan-a037-o3",
+          "text": "打什么东西",
+          "explanation": "“打什么东西”与本句语境不符。有什么要紧。"
+        },
+        {
+          "id": "doueyuan-a037-o4",
+          "text": "何时才要紧",
+          "explanation": "“何时才要紧”与本句语境不符。有什么要紧。"
+        },
+        {
+          "id": "doueyuan-a037-o1",
+          "text": "有什么要紧",
+          "explanation": "有什么要紧。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a037-o1",
+      "explanation": "有什么要紧。",
+      "definition": "有什么要紧。",
+      "sourceNoteTerm": "打甚么不紧",
+      "sourceNoteDefinition": "有什么要紧。",
+      "textbookPage": 24,
+      "sourceNoteLabel": "l",
+      "sourceHash": "65f9fd8ae85d38755e8420d435d22f2676a243f7a1c13a06e08b8fdee443e63f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第24页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q038",
+      "revision": 1,
+      "annotationId": "doueyuan-a038",
+      "noteId": "doueyuan-p24-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（刽子做取席站科，又取白练挂旗上科）（正旦唱）【耍孩儿】不是我窦娥罚下这等无头愿，委实的冤情不浅；若没些儿灵圣与世人传，也不见得湛湛青天。",
+      "target": {
+        "text": "站",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "doueyuan-a038-o3",
+          "text": "摆设驿站",
+          "explanation": "“摆设驿站”与本句语境不符。这里指让窦娥站着。"
+        },
+        {
+          "id": "doueyuan-a038-o4",
+          "text": "守在原地",
+          "explanation": "“守在原地”与本句语境不符。这里指让窦娥站着。"
+        },
+        {
+          "id": "doueyuan-a038-o1",
+          "text": "让窦娥站着",
+          "explanation": "这里指让窦娥站着。"
+        },
+        {
+          "id": "doueyuan-a038-o2",
+          "text": "停下脚步",
+          "explanation": "“停下脚步”与本句语境不符。这里指让窦娥站着。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a038-o1",
+      "explanation": "这里指让窦娥站着。",
+      "definition": "这里指让窦娥站着。",
+      "sourceNoteTerm": "站",
+      "sourceNoteDefinition": "这里指让窦娥站着。",
+      "textbookPage": 24,
+      "sourceNoteLabel": "m",
+      "sourceHash": "32c23929a40828c57807d19ba1494469ecb22c13a8560d19e9a78a9abd9e9ffc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第24页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q039",
+      "revision": 1,
+      "annotationId": "doueyuan-a039",
+      "noteId": "doueyuan-p24-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（刽子做取席站科，又取白练挂旗上科）（正旦唱）【耍孩儿】不是我窦娥罚下这等无头愿，委实的冤情不浅；若没些儿灵圣与世人传，也不见得湛湛青天。",
+      "target": {
+        "text": "罚",
+        "start": 33,
+        "end": 34
+      },
+      "options": [
+        {
+          "id": "doueyuan-a039-o4",
+          "text": "罚款",
+          "explanation": "“罚款”与本句语境不符。这里是“发”的意思。"
+        },
+        {
+          "id": "doueyuan-a039-o1",
+          "text": "发",
+          "explanation": "这里是“发”的意思。"
+        },
+        {
+          "id": "doueyuan-a039-o2",
+          "text": "惩处",
+          "explanation": "“惩处”与本句语境不符。这里是“发”的意思。"
+        },
+        {
+          "id": "doueyuan-a039-o3",
+          "text": "责骂",
+          "explanation": "“责骂”与本句语境不符。这里是“发”的意思。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a039-o1",
+      "explanation": "这里是“发”的意思。",
+      "definition": "这里是“发”的意思。",
+      "sourceNoteTerm": "罚",
+      "sourceNoteDefinition": "这里是“发”的意思。",
+      "textbookPage": 24,
+      "sourceNoteLabel": "n",
+      "sourceHash": "4dd2b3ae0ffa4d63d24b7403b03ae0b88d78c247e6011921049d2d5945f77c77",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第24页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q040",
+      "revision": 1,
+      "annotationId": "doueyuan-a040",
+      "noteId": "doueyuan-p24-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（刽子做取席站科，又取白练挂旗上科）（正旦唱）【耍孩儿】不是我窦娥罚下这等无头愿，委实的冤情不浅；若没些儿灵圣与世人传，也不见得湛湛青天。",
+      "target": {
+        "text": "湛湛",
+        "start": 64,
+        "end": 66
+      },
+      "options": [
+        {
+          "id": "doueyuan-a040-o1",
+          "text": "清明澄澈",
+          "explanation": "清明澄澈。"
+        },
+        {
+          "id": "doueyuan-a040-o2",
+          "text": "深沉昏暗",
+          "explanation": "“深沉昏暗”与本句语境不符。清明澄澈。"
+        },
+        {
+          "id": "doueyuan-a040-o3",
+          "text": "波涛汹涌",
+          "explanation": "“波涛汹涌”与本句语境不符。清明澄澈。"
+        },
+        {
+          "id": "doueyuan-a040-o4",
+          "text": "遥远无边",
+          "explanation": "“遥远无边”与本句语境不符。清明澄澈。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a040-o1",
+      "explanation": "清明澄澈。",
+      "definition": "清明澄澈。",
+      "sourceNoteTerm": "也不见得湛湛青天",
+      "sourceNoteDefinition": "也显不出天理昭彰。湛湛，清明澄澈。",
+      "textbookPage": 24,
+      "sourceNoteLabel": "o",
+      "sourceHash": "89e59fcbd509553bdc642e880014a851ae429e240074840a566f44d863c73096",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第24页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q041",
+      "revision": 1,
+      "annotationId": "doueyuan-a041",
+      "noteId": "doueyuan-p24-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "我不要半星热血红尘洒，都只在八尺旗枪素练悬。",
+      "target": {
+        "text": "红尘",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "doueyuan-a041-o2",
+          "text": "人世",
+          "explanation": "“人世”与本句语境不符。土地。"
+        },
+        {
+          "id": "doueyuan-a041-o3",
+          "text": "尘雾",
+          "explanation": "“尘雾”与本句语境不符。土地。"
+        },
+        {
+          "id": "doueyuan-a041-o4",
+          "text": "闹市",
+          "explanation": "“闹市”与本句语境不符。土地。"
+        },
+        {
+          "id": "doueyuan-a041-o1",
+          "text": "土地",
+          "explanation": "土地。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a041-o1",
+      "explanation": "土地。",
+      "definition": "土地。",
+      "sourceNoteTerm": "红尘洒",
+      "sourceNoteDefinition": "洒在土地上。红尘，土地。",
+      "textbookPage": 24,
+      "sourceNoteLabel": "p",
+      "sourceHash": "908235836dae7843fd5b15e324c7dc7dcec1c70fa5de97c8790f3c39e283ca76",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第24页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q042",
+      "revision": 1,
+      "annotationId": "doueyuan-a042",
+      "noteId": "doueyuan-p24-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "等他四下里皆瞧见，这就是咱苌弘化碧，望帝啼鹃。",
+      "target": {
+        "text": "碧",
+        "start": 16,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "doueyuan-a042-o3",
+          "text": "碧绿的水",
+          "explanation": "“碧绿的水”与本句语境不符。青绿色的美玉。"
+        },
+        {
+          "id": "doueyuan-a042-o4",
+          "text": "绿色的树叶",
+          "explanation": "“绿色的树叶”与本句语境不符。青绿色的美玉。"
+        },
+        {
+          "id": "doueyuan-a042-o1",
+          "text": "青绿色的美玉",
+          "explanation": "青绿色的美玉。"
+        },
+        {
+          "id": "doueyuan-a042-o2",
+          "text": "青色的天空",
+          "explanation": "“青色的天空”与本句语境不符。青绿色的美玉。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a042-o1",
+      "explanation": "青绿色的美玉。",
+      "definition": "青绿色的美玉。",
+      "sourceNoteTerm": "苌弘化碧",
+      "sourceNoteDefinition": "苌弘是周朝的贤臣。相传他无罪被杀，他的血被蜀人藏起来，三年后变成了碧玉。碧，青绿色的美玉。",
+      "textbookPage": 24,
+      "sourceNoteLabel": "q",
+      "sourceHash": "2aa8f951e56aa77c586f94d28c686cc4255f94c606b48a3a79d65734f3a60ac3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第24页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q043",
+      "revision": 1,
+      "annotationId": "doueyuan-a043",
+      "noteId": "doueyuan-p24-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（正旦再跪科，云）大人，如今是三伏天道，若窦娥委实冤枉，身死之后，天降三尺瑞雪，遮掩了窦娥尸首。",
+      "target": {
+        "text": "天道",
+        "start": 17,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "doueyuan-a043-o4",
+          "text": "天空",
+          "explanation": "“天空”与本句语境不符。天气。"
+        },
+        {
+          "id": "doueyuan-a043-o1",
+          "text": "天气",
+          "explanation": "天气。"
+        },
+        {
+          "id": "doueyuan-a043-o2",
+          "text": "天理",
+          "explanation": "“天理”与本句语境不符。天气。"
+        },
+        {
+          "id": "doueyuan-a043-o3",
+          "text": "命运",
+          "explanation": "“命运”与本句语境不符。天气。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a043-o1",
+      "explanation": "天气。",
+      "definition": "天气。",
+      "sourceNoteTerm": "天道",
+      "sourceNoteDefinition": "天气。",
+      "textbookPage": 24,
+      "sourceNoteLabel": "s",
+      "sourceHash": "83544425ca399323f711c274ce15852ea255529d253cb2d44552cbec627243d7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第24页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q044",
+      "revision": 1,
+      "annotationId": "doueyuan-a044",
+      "noteId": "doueyuan-p25-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "【二煞】你道是暑气暄，不是那下雪天；岂不闻飞霜六月因邹衍？",
+      "target": {
+        "text": "暄",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "doueyuan-a044-o1",
+          "text": "炎热",
+          "explanation": "炎热。"
+        },
+        {
+          "id": "doueyuan-a044-o2",
+          "text": "温和",
+          "explanation": "“温和”与本句语境不符。炎热。"
+        },
+        {
+          "id": "doueyuan-a044-o3",
+          "text": "寒冷",
+          "explanation": "“寒冷”与本句语境不符。炎热。"
+        },
+        {
+          "id": "doueyuan-a044-o4",
+          "text": "干燥",
+          "explanation": "“干燥”与本句语境不符。炎热。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a044-o1",
+      "explanation": "炎热。",
+      "definition": "炎热。",
+      "sourceNoteTerm": "暄",
+      "sourceNoteDefinition": "炎热。",
+      "textbookPage": 25,
+      "sourceNoteLabel": "a",
+      "sourceHash": "d758f727245a608523fb0f27abc42729071772a8fb90af0735e74fb1491072a9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第25页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q045",
+      "revision": 1,
+      "annotationId": "doueyuan-a045",
+      "noteId": "doueyuan-p25-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "若果有一腔怨气喷如火，定要感的六出冰花滚似绵，免着我尸骸现；要甚么素车白马，断送出古陌荒阡？",
+      "target": {
+        "text": "六出冰花",
+        "start": 15,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "doueyuan-a045-o2",
+          "text": "冰雹",
+          "explanation": "“冰雹”与本句语境不符。指雪花。雪的结晶体一般有六瓣，所以说“六出”。"
+        },
+        {
+          "id": "doueyuan-a045-o3",
+          "text": "白霜",
+          "explanation": "“白霜”与本句语境不符。指雪花。雪的结晶体一般有六瓣，所以说“六出”。"
+        },
+        {
+          "id": "doueyuan-a045-o4",
+          "text": "梅花",
+          "explanation": "“梅花”与本句语境不符。指雪花。雪的结晶体一般有六瓣，所以说“六出”。"
+        },
+        {
+          "id": "doueyuan-a045-o1",
+          "text": "雪花",
+          "explanation": "指雪花。雪的结晶体一般有六瓣，所以说“六出”。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a045-o1",
+      "explanation": "指雪花。雪的结晶体一般有六瓣，所以说“六出”。",
+      "definition": "指雪花。雪的结晶体一般有六瓣，所以说“六出”。",
+      "sourceNoteTerm": "六出冰花",
+      "sourceNoteDefinition": "指雪花。雪的结晶体一般有六瓣，所以说“六出”。",
+      "textbookPage": 25,
+      "sourceNoteLabel": "c",
+      "sourceHash": "a31079787b938adf08f0c028ecd51992ae9806eab13581b67b06f02659355e3b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第25页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q046",
+      "revision": 1,
+      "annotationId": "doueyuan-a046",
+      "noteId": "doueyuan-p25-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "若果有一腔怨气喷如火，定要感的六出冰花滚似绵，免着我尸骸现；要甚么素车白马，断送出古陌荒阡？",
+      "target": {
+        "text": "素车白马",
+        "start": 33,
+        "end": 37
+      },
+      "options": [
+        {
+          "id": "doueyuan-a046-o3",
+          "text": "出征的车马",
+          "explanation": "“出征的车马”与本句语境不符。指送葬的车马。"
+        },
+        {
+          "id": "doueyuan-a046-o4",
+          "text": "接驾的车马",
+          "explanation": "“接驾的车马”与本句语境不符。指送葬的车马。"
+        },
+        {
+          "id": "doueyuan-a046-o1",
+          "text": "送葬的车马",
+          "explanation": "指送葬的车马。"
+        },
+        {
+          "id": "doueyuan-a046-o2",
+          "text": "迎亲的车马",
+          "explanation": "“迎亲的车马”与本句语境不符。指送葬的车马。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a046-o1",
+      "explanation": "指送葬的车马。",
+      "definition": "指送葬的车马。",
+      "sourceNoteTerm": "素车白马",
+      "sourceNoteDefinition": "指送葬的车马。",
+      "textbookPage": 25,
+      "sourceNoteLabel": "d",
+      "sourceHash": "493f08aaa4cb62791626413678cf86b24de9d25ff683af8a5980a47a553900e2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第25页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q047",
+      "revision": 1,
+      "annotationId": "doueyuan-a047",
+      "noteId": "doueyuan-p25-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "若果有一腔怨气喷如火，定要感的六出冰花滚似绵，免着我尸骸现；要甚么素车白马，断送出古陌荒阡？",
+      "target": {
+        "text": "断送",
+        "start": 38,
+        "end": 40
+      },
+      "options": [
+        {
+          "id": "doueyuan-a047-o4",
+          "text": "赠送",
+          "explanation": "“赠送”与本句语境不符。发送，指殡葬。"
+        },
+        {
+          "id": "doueyuan-a047-o1",
+          "text": "殡葬",
+          "explanation": "发送，指殡葬。"
+        },
+        {
+          "id": "doueyuan-a047-o2",
+          "text": "毁掉",
+          "explanation": "“毁掉”与本句语境不符。发送，指殡葬。"
+        },
+        {
+          "id": "doueyuan-a047-o3",
+          "text": "押解",
+          "explanation": "“押解”与本句语境不符。发送，指殡葬。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a047-o1",
+      "explanation": "发送，指殡葬。",
+      "definition": "发送，指殡葬。",
+      "sourceNoteTerm": "断送出",
+      "sourceNoteDefinition": "发送往。断送，发送，指殡葬。",
+      "textbookPage": 25,
+      "sourceNoteLabel": "e",
+      "sourceHash": "90bee04e0f9bbff798ce0ee2188e046ce704fc18e0e595bd7778ce1614103449",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第25页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q048",
+      "revision": 1,
+      "annotationId": "doueyuan-a048",
+      "noteId": "doueyuan-p25-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（正旦再跪科，云）大人，我窦娥死的委实冤枉，从今以后，着这楚州亢旱三年！",
+      "target": {
+        "text": "亢",
+        "start": 31,
+        "end": 32
+      },
+      "options": [
+        {
+          "id": "doueyuan-a048-o1",
+          "text": "极",
+          "explanation": "极。"
+        },
+        {
+          "id": "doueyuan-a048-o2",
+          "text": "高昂",
+          "explanation": "“高昂”与本句语境不符。极。"
+        },
+        {
+          "id": "doueyuan-a048-o3",
+          "text": "干旱",
+          "explanation": "“干旱”与本句语境不符。极。"
+        },
+        {
+          "id": "doueyuan-a048-o4",
+          "text": "抵御",
+          "explanation": "“抵御”与本句语境不符。极。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a048-o1",
+      "explanation": "极。",
+      "definition": "极。",
+      "sourceNoteTerm": "亢旱",
+      "sourceNoteDefinition": "大旱。亢，极。",
+      "textbookPage": 25,
+      "sourceNoteLabel": "g",
+      "sourceHash": "3ba3dedbf51fcca3d98d8ccb5be49947cc493d5d4ee78f96f433b366c6562138",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第25页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q049",
+      "revision": 1,
+      "annotationId": "doueyuan-a049",
+      "noteId": "doueyuan-p25-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "也只为东海曾经孝妇冤。",
+      "target": {
+        "text": "东海曾经孝妇冤",
+        "start": 3,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "doueyuan-a049-o2",
+          "text": "东海孝妇获赦后连降大雨",
+          "explanation": "“东海孝妇获赦后连降大雨”与本句语境不符。此事见于《说苑·贵德》《汉书·于定国传》等，记东海孝妇蒙冤被杀，郡中大旱三年。"
+        },
+        {
+          "id": "doueyuan-a049-o3",
+          "text": "东海孝妇死后六月降雪",
+          "explanation": "“东海孝妇死后六月降雪”与本句语境不符。此事见于《说苑·贵德》《汉书·于定国传》等，记东海孝妇蒙冤被杀，郡中大旱三年。"
+        },
+        {
+          "id": "doueyuan-a049-o4",
+          "text": "东海孝妇因久旱而蒙冤",
+          "explanation": "“东海孝妇因久旱而蒙冤”与本句语境不符。此事见于《说苑·贵德》《汉书·于定国传》等，记东海孝妇蒙冤被杀，郡中大旱三年。"
+        },
+        {
+          "id": "doueyuan-a049-o1",
+          "text": "东海孝妇被冤杀后大旱三年",
+          "explanation": "此事见于《说苑·贵德》《汉书·于定国传》等，记东海孝妇蒙冤被杀，郡中大旱三年。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a049-o1",
+      "explanation": "此事见于《说苑·贵德》《汉书·于定国传》等，记东海孝妇蒙冤被杀，郡中大旱三年。",
+      "definition": "此事见于《说苑·贵德》《汉书·于定国传》等，记东海孝妇蒙冤被杀，郡中大旱三年。",
+      "sourceNoteTerm": "东海曾经孝妇冤",
+      "sourceNoteDefinition": "此事见于《说苑·贵德》《汉书·于定国传》等，记东海孝妇蒙冤被杀，郡中大旱三年。",
+      "textbookPage": 25,
+      "sourceNoteLabel": "h",
+      "sourceHash": "32ef621530168472083d7911925035e6700fed3550a9c314dea7dfb6624d95e2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第25页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q050",
+      "revision": 1,
+      "annotationId": "doueyuan-a050",
+      "noteId": "doueyuan-p25-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "这都是官吏每无心正法，使百姓有口难言。",
+      "target": {
+        "text": "每",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "doueyuan-a050-o3",
+          "text": "常常",
+          "explanation": "“常常”与本句语境不符。表示复数，相当于“们”。"
+        },
+        {
+          "id": "doueyuan-a050-o4",
+          "text": "各自",
+          "explanation": "“各自”与本句语境不符。表示复数，相当于“们”。"
+        },
+        {
+          "id": "doueyuan-a050-o1",
+          "text": "们",
+          "explanation": "表示复数，相当于“们”。"
+        },
+        {
+          "id": "doueyuan-a050-o2",
+          "text": "每次",
+          "explanation": "“每次”与本句语境不符。表示复数，相当于“们”。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a050-o1",
+      "explanation": "表示复数，相当于“们”。",
+      "definition": "表示复数，相当于“们”。",
+      "sourceNoteTerm": "每",
+      "sourceNoteDefinition": "表示复数，相当于“们”。",
+      "textbookPage": 25,
+      "sourceNoteLabel": "i",
+      "sourceHash": "2fabfc4f54352d29231f1101c9f0af72654edf86e1af004c4d92e9375cf4f071",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第25页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q051",
+      "revision": 1,
+      "annotationId": "doueyuan-a051",
+      "noteId": "doueyuan-p25-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（内做风科，刽子云）好冷风也！",
+      "target": {
+        "text": "内",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "doueyuan-a051-o4",
+          "text": "内心",
+          "explanation": "“内心”与本句语境不符。指后台。"
+        },
+        {
+          "id": "doueyuan-a051-o1",
+          "text": "指后台",
+          "explanation": "指后台。"
+        },
+        {
+          "id": "doueyuan-a051-o2",
+          "text": "庭院",
+          "explanation": "“庭院”与本句语境不符。指后台。"
+        },
+        {
+          "id": "doueyuan-a051-o3",
+          "text": "牢房",
+          "explanation": "“牢房”与本句语境不符。指后台。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a051-o1",
+      "explanation": "指后台。",
+      "definition": "指后台。",
+      "sourceNoteTerm": "内",
+      "sourceNoteDefinition": "指后台。",
+      "textbookPage": 25,
+      "sourceNoteLabel": "j",
+      "sourceHash": "a1315442cb1b4ef7a41fba823addb4c2e9fba90015cff0af8d7367442df3b703",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第25页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "doueyuan-q052",
+      "revision": 1,
+      "annotationId": "doueyuan-a052",
+      "noteId": "doueyuan-p25-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "doueyuan",
+      "title": "窦娥冤（节选）",
+      "sentence": "（正旦唱）【煞尾】浮云为我阴，悲风为我旋，三桩儿誓愿明题遍。",
+      "target": {
+        "text": "题",
+        "start": 27,
+        "end": 28
+      },
+      "options": [
+        {
+          "id": "doueyuan-a052-o1",
+          "text": "提",
+          "explanation": "提。"
+        },
+        {
+          "id": "doueyuan-a052-o2",
+          "text": "书写",
+          "explanation": "“书写”与本句语境不符。提。"
+        },
+        {
+          "id": "doueyuan-a052-o3",
+          "text": "题目",
+          "explanation": "“题目”与本句语境不符。提。"
+        },
+        {
+          "id": "doueyuan-a052-o4",
+          "text": "评判",
+          "explanation": "“评判”与本句语境不符。提。"
+        }
+      ],
+      "correctOptionId": "doueyuan-a052-o1",
+      "explanation": "提。",
+      "definition": "提。",
+      "sourceNoteTerm": "题",
+      "sourceNoteDefinition": "提。",
+      "textbookPage": 25,
+      "sourceNoteLabel": "k",
+      "sourceHash": "caebb4c97a840eff7b33f2fd283cebc37e19e52d6a0755f2232234e93afe2dca",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第25页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

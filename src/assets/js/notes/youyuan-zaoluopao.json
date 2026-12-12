@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "id": "youyuan-zaoluopao",
+  "version": 3,
+  "bookId": "required-lower",
+  "book": "必修下",
+  "title": "游园（【皂罗袍】）",
+  "questions": [
+    {
+      "id": "youyuan-zaoluopao-q001",
+      "revision": 1,
+      "annotationId": "youyuan-zaoluopao-a001",
+      "noteId": "youyuan-zaoluopao-p158-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "youyuan-zaoluopao",
+      "title": "游园（【皂罗袍】）",
+      "sentence": "良辰美景奈何天，赏心乐事谁家院！",
+      "target": {
+        "text": "奈何天",
+        "start": 4,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "youyuan-zaoluopao-a001-o2",
+          "text": "难以预测的天气",
+          "explanation": "“难以预测的天气”与本句语境不符。令人无可奈何的时光。多表示百无聊赖的思绪。"
+        },
+        {
+          "id": "youyuan-zaoluopao-a001-o3",
+          "text": "令人向往的仙境",
+          "explanation": "“令人向往的仙境”与本句语境不符。令人无可奈何的时光。多表示百无聊赖的思绪。"
+        },
+        {
+          "id": "youyuan-zaoluopao-a001-o4",
+          "text": "久旱不雨的天空",
+          "explanation": "“久旱不雨的天空”与本句语境不符。令人无可奈何的时光。多表示百无聊赖的思绪。"
+        },
+        {
+          "id": "youyuan-zaoluopao-a001-o1",
+          "text": "令人无可奈何的时光",
+          "explanation": "令人无可奈何的时光。多表示百无聊赖的思绪。"
+        }
+      ],
+      "correctOptionId": "youyuan-zaoluopao-a001-o1",
+      "explanation": "令人无可奈何的时光。多表示百无聊赖的思绪。",
+      "definition": "令人无可奈何的时光。多表示百无聊赖的思绪。",
+      "sourceNoteTerm": "奈何天",
+      "sourceNoteDefinition": "令人无可奈何的时光。多表示百无聊赖的思绪。",
+      "textbookPage": 158,
+      "sourceNoteLabel": "b",
+      "sourceHash": "72eae75f631c196560351becc09a127bde269dae909e4112679dc5c8e1c9adbf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第158页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "youyuan-zaoluopao-q002",
+      "revision": 1,
+      "annotationId": "youyuan-zaoluopao-a002",
+      "noteId": "youyuan-zaoluopao-p158-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "youyuan-zaoluopao",
+      "title": "游园（【皂罗袍】）",
+      "sentence": "良辰美景奈何天，赏心乐事谁家院！",
+      "target": {
+        "text": "谁家",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "youyuan-zaoluopao-a002-o3",
+          "text": "谁将回到家中",
+          "explanation": "“谁将回到家中”不符合此处语境。“谁家”修饰“院”，不是单问某个人。"
+        },
+        {
+          "id": "youyuan-zaoluopao-a002-o4",
+          "text": "询问谁姓什么",
+          "explanation": "“询问谁姓什么”不符合此处语境。“谁家”修饰“院”，不是单问某个人。"
+        },
+        {
+          "id": "youyuan-zaoluopao-a002-o1",
+          "text": "哪一家，一说作“什么”解",
+          "explanation": "“谁家”修饰“院”，不是单问某个人。"
+        },
+        {
+          "id": "youyuan-zaoluopao-a002-o2",
+          "text": "哪一位主人",
+          "explanation": "“哪一位主人”不符合此处语境。“谁家”修饰“院”，不是单问某个人。"
+        }
+      ],
+      "correctOptionId": "youyuan-zaoluopao-a002-o1",
+      "explanation": "“谁家”修饰“院”，不是单问某个人。",
+      "definition": "哪一家。一说作“什么”解。",
+      "sourceNoteTerm": "谁家",
+      "sourceNoteDefinition": "哪一家。一说作“什么”解。",
+      "textbookPage": 158,
+      "sourceNoteLabel": "c",
+      "sourceHash": "41a25779b01e349971993f34140cb46ee1ff4aa1cfff41d573984bd99331b862",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第158页（PDF第165页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "youyuan-zaoluopao-q003",
+      "revision": 1,
+      "annotationId": "youyuan-zaoluopao-a003",
+      "noteId": "youyuan-zaoluopao-p158-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "youyuan-zaoluopao",
+      "title": "游园（【皂罗袍】）",
+      "sentence": "朝飞暮卷，云霞翠轩；雨丝风片，烟波画船——锦屏人忒看的这韶光贱！",
+      "target": {
+        "text": "锦屏人",
+        "start": 21,
+        "end": 24
+      },
+      "options": [
+        {
+          "id": "youyuan-zaoluopao-a003-o4",
+          "text": "在外远游的人",
+          "explanation": "“在外远游的人”不符合此处语境。锦屏是闺中用具，借指居于深闺的人。"
+        },
+        {
+          "id": "youyuan-zaoluopao-a003-o1",
+          "text": "深闺中人",
+          "explanation": "锦屏是闺中用具，借指居于深闺的人。"
+        },
+        {
+          "id": "youyuan-zaoluopao-a003-o2",
+          "text": "把守宫门的人",
+          "explanation": "“把守宫门的人”不符合此处语境。锦屏是闺中用具，借指居于深闺的人。"
+        },
+        {
+          "id": "youyuan-zaoluopao-a003-o3",
+          "text": "打理画船的人",
+          "explanation": "“打理画船的人”不符合此处语境。锦屏是闺中用具，借指居于深闺的人。"
+        }
+      ],
+      "correctOptionId": "youyuan-zaoluopao-a003-o1",
+      "explanation": "锦屏是闺中用具，借指居于深闺的人。",
+      "definition": "深闺中人。",
+      "sourceNoteTerm": "锦屏人忒看的这韶光贱",
+      "sourceNoteDefinition": "意思是，我这深闺女子太辜负这美好春光。锦屏人，深闺中人。忒，过于。看的……贱，把……看轻。韶光，美好的时光，多指春光。",
+      "textbookPage": 158,
+      "sourceNoteLabel": "e",
+      "sourceHash": "32cd7d1cdfba1e480bede3570b60a3ab46afdc7d3dbc0b8b7efaf07d6490b59c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第158页（PDF第165页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "youyuan-zaoluopao-q004",
+      "revision": 1,
+      "annotationId": "youyuan-zaoluopao-a004",
+      "noteId": "youyuan-zaoluopao-p158-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "youyuan-zaoluopao",
+      "title": "游园（【皂罗袍】）",
+      "sentence": "朝飞暮卷，云霞翠轩；雨丝风片，烟波画船——锦屏人忒看的这韶光贱！",
+      "target": {
+        "text": "忒",
+        "start": 24,
+        "end": 25
+      },
+      "options": [
+        {
+          "id": "youyuan-zaoluopao-a004-o1",
+          "text": "过于",
+          "explanation": "修饰轻看韶光的程度，表明对春光看得太轻。"
+        },
+        {
+          "id": "youyuan-zaoluopao-a004-o2",
+          "text": "偶尔",
+          "explanation": "“偶尔”不符合此处语境。修饰轻看韶光的程度，表明对春光看得太轻。"
+        },
+        {
+          "id": "youyuan-zaoluopao-a004-o3",
+          "text": "很少",
+          "explanation": "“很少”不符合此处语境。修饰轻看韶光的程度，表明对春光看得太轻。"
+        },
+        {
+          "id": "youyuan-zaoluopao-a004-o4",
+          "text": "暂时",
+          "explanation": "“暂时”不符合此处语境。修饰轻看韶光的程度，表明对春光看得太轻。"
+        }
+      ],
+      "correctOptionId": "youyuan-zaoluopao-a004-o1",
+      "explanation": "修饰轻看韶光的程度，表明对春光看得太轻。",
+      "definition": "过于。",
+      "sourceNoteTerm": "锦屏人忒看的这韶光贱",
+      "sourceNoteDefinition": "意思是，我这深闺女子太辜负这美好春光。锦屏人，深闺中人。忒，过于。看的……贱，把……看轻。韶光，美好的时光，多指春光。",
+      "textbookPage": 158,
+      "sourceNoteLabel": "e",
+      "sourceHash": "3afcd63702069ffbc2fe1b82a10d10a1cce36500a967d446242f1af02ae1bd71",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第158页（PDF第165页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "youyuan-zaoluopao-q005",
+      "revision": 1,
+      "annotationId": "youyuan-zaoluopao-a005",
+      "noteId": "youyuan-zaoluopao-p158-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "youyuan-zaoluopao",
+      "title": "游园（【皂罗袍】）",
+      "sentence": "朝飞暮卷，云霞翠轩；雨丝风片，烟波画船——锦屏人忒看的这韶光贱！",
+      "target": {
+        "text": "韶光",
+        "start": 28,
+        "end": 30
+      },
+      "options": [
+        {
+          "id": "youyuan-zaoluopao-a005-o2",
+          "text": "清冷月光",
+          "explanation": "“清冷月光”与本句语境不符。美好的时光，多指春光。"
+        },
+        {
+          "id": "youyuan-zaoluopao-a005-o3",
+          "text": "傍晚霞光",
+          "explanation": "“傍晚霞光”与本句语境不符。美好的时光，多指春光。"
+        },
+        {
+          "id": "youyuan-zaoluopao-a005-o4",
+          "text": "晨曦微光",
+          "explanation": "“晨曦微光”与本句语境不符。美好的时光，多指春光。"
+        },
+        {
+          "id": "youyuan-zaoluopao-a005-o1",
+          "text": "美好春光",
+          "explanation": "美好的时光，多指春光。"
+        }
+      ],
+      "correctOptionId": "youyuan-zaoluopao-a005-o1",
+      "explanation": "美好的时光，多指春光。",
+      "definition": "美好的时光，多指春光。",
+      "sourceNoteTerm": "锦屏人忒看的这韶光贱",
+      "sourceNoteDefinition": "意思是，我这深闺女子太辜负这美好春光。锦屏人，深闺中人。忒，过于。看的……贱，把……看轻。韶光，美好的时光，多指春光。",
+      "textbookPage": 158,
+      "sourceNoteLabel": "e",
+      "sourceHash": "10ba415f1bf7e4819c46b9d8560f45e5fa17d2792c49060b4ab32c700d1fa422",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第158页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

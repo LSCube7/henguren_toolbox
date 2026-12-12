@@ -1,0 +1,913 @@
+{
+  "schemaVersion": 1,
+  "id": "jianai",
+  "version": 3,
+  "bookId": "selective-upper",
+  "book": "选必上",
+  "title": "兼爱",
+  "questions": [
+    {
+      "id": "jianai-q001",
+      "revision": 1,
+      "annotationId": "jianai-a001",
+      "noteId": "jianai-p51-b",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jianai",
+      "title": "兼爱",
+      "sentence": "圣人以治天下为事者也",
+      "target": {
+        "text": "以治天下为事",
+        "start": 2,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "jianai-a001-o2",
+          "text": "将国事交由天下人处理",
+          "explanation": "“将国事交由天下人处理”与本句语境不符。把治理天下作为（自己的）事务。"
+        },
+        {
+          "id": "jianai-a001-o3",
+          "text": "以天下安定为已经实现的事",
+          "explanation": "“以天下安定为已经实现的事”与本句语境不符。把治理天下作为（自己的）事务。"
+        },
+        {
+          "id": "jianai-a001-o4",
+          "text": "把个人事务看得比天下重要",
+          "explanation": "“把个人事务看得比天下重要”与本句语境不符。把治理天下作为（自己的）事务。"
+        },
+        {
+          "id": "jianai-a001-o1",
+          "text": "把治理天下作为自己的职责",
+          "explanation": "把治理天下作为（自己的）事务。"
+        }
+      ],
+      "correctOptionId": "jianai-a001-o1",
+      "explanation": "把治理天下作为（自己的）事务。",
+      "definition": "把治理天下作为（自己的）事务。",
+      "sourceNoteTerm": "以治天下为事",
+      "sourceNoteDefinition": "把治理天下作为（自己的）事务。",
+      "textbookPage": 51,
+      "sourceNoteLabel": "b",
+      "sourceHash": "8cc91d11c813048349b036e850c97584be04e33c317e0a3a80f2c166046fd065",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第51页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianai-q002",
+      "revision": 1,
+      "annotationId": "jianai-a002",
+      "noteId": "jianai-p51-c",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jianai",
+      "title": "兼爱",
+      "sentence": "圣人以治天下为事者也，必知乱之所自起，焉能治之",
+      "target": {
+        "text": "焉",
+        "start": 19,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "jianai-a002-o3",
+          "text": "他们",
+          "explanation": "“他们”与本句语境不符。于是。"
+        },
+        {
+          "id": "jianai-a002-o4",
+          "text": "语气助词",
+          "explanation": "“语气助词”与本句语境不符。于是。"
+        },
+        {
+          "id": "jianai-a002-o1",
+          "text": "于是",
+          "explanation": "于是。"
+        },
+        {
+          "id": "jianai-a002-o2",
+          "text": "哪里",
+          "explanation": "“哪里”与本句语境不符。于是。"
+        }
+      ],
+      "correctOptionId": "jianai-a002-o1",
+      "explanation": "于是。",
+      "definition": "于是。",
+      "sourceNoteTerm": "焉",
+      "sourceNoteDefinition": "于是。",
+      "textbookPage": 51,
+      "sourceNoteLabel": "c",
+      "sourceHash": "eadb86057c28a44d2370ae9fa3d3a79e2d02a9ac76aa9e8cab1593539fef0caf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第51页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianai-q003",
+      "revision": 1,
+      "annotationId": "jianai-a003",
+      "noteId": "jianai-p51-d",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jianai",
+      "title": "兼爱",
+      "sentence": "譬之如医之攻人之疾者然，必知疾之所自起，焉能攻之",
+      "target": {
+        "text": "攻",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "jianai-a003-o4",
+          "text": "防御",
+          "explanation": "“防御”与本句语境不符。“攻人之疾”的施事是医者，此处指治疗。"
+        },
+        {
+          "id": "jianai-a003-o1",
+          "text": "治疗",
+          "explanation": "“攻人之疾”的施事是医者，此处指治疗。"
+        },
+        {
+          "id": "jianai-a003-o2",
+          "text": "攻击",
+          "explanation": "“攻击”与本句语境不符。“攻人之疾”的施事是医者，此处指治疗。"
+        },
+        {
+          "id": "jianai-a003-o3",
+          "text": "传授",
+          "explanation": "“传授”与本句语境不符。“攻人之疾”的施事是医者，此处指治疗。"
+        }
+      ],
+      "correctOptionId": "jianai-a003-o1",
+      "explanation": "“攻人之疾”的施事是医者，此处指治疗。",
+      "definition": "治疗。",
+      "sourceNoteTerm": "攻",
+      "sourceNoteDefinition": "治疗。",
+      "textbookPage": 51,
+      "sourceNoteLabel": "d",
+      "sourceHash": "3b688fdd242c284e0be95de8d0f5aa678908b57bde26d394f44a0f6dcf14cc2a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第51页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianai-q004",
+      "revision": 1,
+      "annotationId": "jianai-a004",
+      "noteId": "jianai-p51-e",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jianai",
+      "title": "兼爱",
+      "sentence": "当察乱何自起？起不相爱。",
+      "target": {
+        "text": "当",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "jianai-a004-o1",
+          "text": "同“尝”，尝试",
+          "explanation": "“当察”是说试着查究祸乱起因。"
+        },
+        {
+          "id": "jianai-a004-o2",
+          "text": "应该",
+          "explanation": "“应该”不符合此处语境。“当察”是说试着查究祸乱起因。"
+        },
+        {
+          "id": "jianai-a004-o3",
+          "text": "抵挡",
+          "explanation": "“抵挡”不符合此处语境。“当察”是说试着查究祸乱起因。"
+        },
+        {
+          "id": "jianai-a004-o4",
+          "text": "在……当中",
+          "explanation": "“在……当中”不符合此处语境。“当察”是说试着查究祸乱起因。"
+        }
+      ],
+      "correctOptionId": "jianai-a004-o1",
+      "explanation": "“当察”是说试着查究祸乱起因。",
+      "definition": "同“尝”，尝试。",
+      "sourceNoteTerm": "当",
+      "sourceNoteDefinition": "同“尝”，尝试。",
+      "textbookPage": 51,
+      "sourceNoteLabel": "e",
+      "sourceHash": "7c21077d506ee89e9b71983f7f9af68526525b1f8b3822a29bf43acbcefc9c5e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第51页（PDF第56页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "jianai-q005",
+      "revision": 1,
+      "annotationId": "jianai-a005",
+      "noteId": "jianai-p51-f",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jianai",
+      "title": "兼爱",
+      "sentence": "子自爱，不爱父，故亏父而自利",
+      "target": {
+        "text": "亏",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "jianai-a005-o2",
+          "text": "缺少某物",
+          "explanation": "“缺少某物”不符合此处语境。“亏父而自利”说牺牲父亲的利益来自利。"
+        },
+        {
+          "id": "jianai-a005-o3",
+          "text": "感念恩情",
+          "explanation": "“感念恩情”不符合此处语境。“亏父而自利”说牺牲父亲的利益来自利。"
+        },
+        {
+          "id": "jianai-a005-o4",
+          "text": "保护",
+          "explanation": "“保护”不符合此处语境。“亏父而自利”说牺牲父亲的利益来自利。"
+        },
+        {
+          "id": "jianai-a005-o1",
+          "text": "使受到损失",
+          "explanation": "“亏父而自利”说牺牲父亲的利益来自利。"
+        }
+      ],
+      "correctOptionId": "jianai-a005-o1",
+      "explanation": "“亏父而自利”说牺牲父亲的利益来自利。",
+      "definition": "使受损失。",
+      "sourceNoteTerm": "亏",
+      "sourceNoteDefinition": "使受损失。",
+      "textbookPage": 51,
+      "sourceNoteLabel": "f",
+      "sourceHash": "57778c6eede3d4d912c057a4bb7f4ca11446fff2b0f5db39023a618f13b6ea09",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第51页（PDF第56页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "jianai-q006",
+      "revision": 1,
+      "annotationId": "jianai-a006",
+      "noteId": "jianai-p51-g",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jianai",
+      "title": "兼爱",
+      "sentence": "虽父之不慈子，兄之不慈弟，君之不慈臣，此亦天下之所谓乱也。",
+      "target": {
+        "text": "虽",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "jianai-a006-o3",
+          "text": "只有",
+          "explanation": "“只有”与本句语境不符。即使。"
+        },
+        {
+          "id": "jianai-a006-o4",
+          "text": "因为",
+          "explanation": "“因为”与本句语境不符。即使。"
+        },
+        {
+          "id": "jianai-a006-o1",
+          "text": "即使",
+          "explanation": "即使。"
+        },
+        {
+          "id": "jianai-a006-o2",
+          "text": "虽然已经",
+          "explanation": "“虽然已经”与本句语境不符。即使。"
+        }
+      ],
+      "correctOptionId": "jianai-a006-o1",
+      "explanation": "即使。",
+      "definition": "即使。",
+      "sourceNoteTerm": "虽",
+      "sourceNoteDefinition": "即使。",
+      "textbookPage": 51,
+      "sourceNoteLabel": "g",
+      "sourceHash": "f824b2b4d99e8a991f50e077f5ffb7aecbfad86cf7f5b2a4ce26e4f905ef88c2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第51页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianai-q007",
+      "revision": 1,
+      "annotationId": "jianai-a007",
+      "noteId": "jianai-p51-h",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jianai",
+      "title": "兼爱",
+      "sentence": "虽父之不慈子，兄之不慈弟，君之不慈臣，此亦天下之所谓乱也。",
+      "target": {
+        "text": "慈",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "jianai-a007-o4",
+          "text": "尊敬",
+          "explanation": "“尊敬”与本句语境不符。慈爱。"
+        },
+        {
+          "id": "jianai-a007-o1",
+          "text": "慈爱",
+          "explanation": "慈爱。"
+        },
+        {
+          "id": "jianai-a007-o2",
+          "text": "孝顺",
+          "explanation": "“孝顺”与本句语境不符。慈爱。"
+        },
+        {
+          "id": "jianai-a007-o3",
+          "text": "同情",
+          "explanation": "“同情”与本句语境不符。慈爱。"
+        }
+      ],
+      "correctOptionId": "jianai-a007-o1",
+      "explanation": "慈爱。",
+      "definition": "慈爱。",
+      "sourceNoteTerm": "慈",
+      "sourceNoteDefinition": "慈爱。",
+      "textbookPage": 51,
+      "sourceNoteLabel": "h",
+      "sourceHash": "221374ab73215bc97be2c2a142f8afbfea361c9a49bc4ef65118df1588110cc0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第51页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianai-q008",
+      "revision": 1,
+      "annotationId": "jianai-a008",
+      "noteId": "jianai-p51-i",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jianai",
+      "title": "兼爱",
+      "sentence": "虽至天下之为盗贼者，亦然。",
+      "target": {
+        "text": "盗贼",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "jianai-a008-o1",
+          "text": "偷窃和劫夺财物的人",
+          "explanation": "偷窃和劫夺财物的人。"
+        },
+        {
+          "id": "jianai-a008-o2",
+          "text": "叛国的人",
+          "explanation": "“叛国的人”与本句语境不符。偷窃和劫夺财物的人。"
+        },
+        {
+          "id": "jianai-a008-o3",
+          "text": "受害的百姓",
+          "explanation": "“受害的百姓”与本句语境不符。偷窃和劫夺财物的人。"
+        },
+        {
+          "id": "jianai-a008-o4",
+          "text": "管理财物的官员",
+          "explanation": "“管理财物的官员”与本句语境不符。偷窃和劫夺财物的人。"
+        }
+      ],
+      "correctOptionId": "jianai-a008-o1",
+      "explanation": "偷窃和劫夺财物的人。",
+      "definition": "偷窃和劫夺财物的人。",
+      "sourceNoteTerm": "盗贼",
+      "sourceNoteDefinition": "偷窃和劫夺财物的人。",
+      "textbookPage": 51,
+      "sourceNoteLabel": "i",
+      "sourceHash": "28c3e7be6b8df9eef7689da3a42d77a7e0263b9094b803be2f596698bd49911d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第51页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianai-q009",
+      "revision": 1,
+      "annotationId": "jianai-a009",
+      "noteId": "jianai-p51-j",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jianai",
+      "title": "兼爱",
+      "sentence": "盗爱其室，不爱异室，故窃异室以利其室",
+      "target": {
+        "text": "室",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "jianai-a009-o2",
+          "text": "王室",
+          "explanation": "“王室”与本句语境不符。家。"
+        },
+        {
+          "id": "jianai-a009-o3",
+          "text": "卧室",
+          "explanation": "“卧室”与本句语境不符。家。"
+        },
+        {
+          "id": "jianai-a009-o4",
+          "text": "妻子",
+          "explanation": "“妻子”与本句语境不符。家。"
+        },
+        {
+          "id": "jianai-a009-o1",
+          "text": "家",
+          "explanation": "家。"
+        }
+      ],
+      "correctOptionId": "jianai-a009-o1",
+      "explanation": "家。",
+      "definition": "家。",
+      "sourceNoteTerm": "室",
+      "sourceNoteDefinition": "家。",
+      "textbookPage": 51,
+      "sourceNoteLabel": "j",
+      "sourceHash": "ea29327f9e5fb6fe26cbaed9306af30859d4de4ad5538cb055d9fe1a4cb3bfaa",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第51页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianai-q010",
+      "revision": 1,
+      "annotationId": "jianai-a010",
+      "noteId": "jianai-p51-k",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jianai",
+      "title": "兼爱",
+      "sentence": "虽至大夫之相乱家、诸侯之相攻国者，亦然。",
+      "target": {
+        "text": "家",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "jianai-a010-o3",
+          "text": "卿大夫的亲人",
+          "explanation": "“卿大夫的亲人”不符合此处语境。“大夫之相乱家”与“诸侯之相攻国”相对。"
+        },
+        {
+          "id": "jianai-a010-o4",
+          "text": "一户登记人口",
+          "explanation": "“一户登记人口”不符合此处语境。“大夫之相乱家”与“诸侯之相攻国”相对。"
+        },
+        {
+          "id": "jianai-a010-o1",
+          "text": "卿大夫的封地",
+          "explanation": "“大夫之相乱家”与“诸侯之相攻国”相对。"
+        },
+        {
+          "id": "jianai-a010-o2",
+          "text": "私人住宅",
+          "explanation": "“私人住宅”不符合此处语境。“大夫之相乱家”与“诸侯之相攻国”相对。"
+        }
+      ],
+      "correctOptionId": "jianai-a010-o1",
+      "explanation": "“大夫之相乱家”与“诸侯之相攻国”相对。",
+      "definition": "卿大夫的封地。",
+      "sourceNoteTerm": "家",
+      "sourceNoteDefinition": "卿大夫的封地。",
+      "textbookPage": 51,
+      "sourceNoteLabel": "k",
+      "sourceHash": "0f701d8ce6e87b9f8d625b4c314d8fc2dd336e66696d0f591d94150a6aae5a32",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第51页（PDF第56页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "jianai-q011",
+      "revision": 1,
+      "annotationId": "jianai-a011",
+      "noteId": "jianai-p51-l",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jianai",
+      "title": "兼爱",
+      "sentence": "天下之乱物，具此而已矣。",
+      "target": {
+        "text": "乱物",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "jianai-a011-o4",
+          "text": "外来的东西",
+          "explanation": "“外来的东西”与本句语境不符。纷乱之事。"
+        },
+        {
+          "id": "jianai-a011-o1",
+          "text": "纷乱之事",
+          "explanation": "纷乱之事。"
+        },
+        {
+          "id": "jianai-a011-o2",
+          "text": "散乱的物品",
+          "explanation": "“散乱的物品”与本句语境不符。纷乱之事。"
+        },
+        {
+          "id": "jianai-a011-o3",
+          "text": "引发混乱的人",
+          "explanation": "“引发混乱的人”与本句语境不符。纷乱之事。"
+        }
+      ],
+      "correctOptionId": "jianai-a011-o1",
+      "explanation": "纷乱之事。",
+      "definition": "纷乱之事。",
+      "sourceNoteTerm": "乱物",
+      "sourceNoteDefinition": "纷乱之事。",
+      "textbookPage": 51,
+      "sourceNoteLabel": "l",
+      "sourceHash": "c8bae3d24c74c8d9241d648e12c5db9f82a55b0f73df0001e924b1b574c34ae5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第51页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianai-q012",
+      "revision": 1,
+      "annotationId": "jianai-a012",
+      "noteId": "jianai-p51-m",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jianai",
+      "title": "兼爱",
+      "sentence": "天下之乱物，具此而已矣。",
+      "target": {
+        "text": "具",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "jianai-a012-o1",
+          "text": "完备、齐全",
+          "explanation": "完备、齐全。"
+        },
+        {
+          "id": "jianai-a012-o2",
+          "text": "准备",
+          "explanation": "“准备”与本句语境不符。完备、齐全。"
+        },
+        {
+          "id": "jianai-a012-o3",
+          "text": "器具",
+          "explanation": "“器具”与本句语境不符。完备、齐全。"
+        },
+        {
+          "id": "jianai-a012-o4",
+          "text": "具体地",
+          "explanation": "“具体地”与本句语境不符。完备、齐全。"
+        }
+      ],
+      "correctOptionId": "jianai-a012-o1",
+      "explanation": "完备、齐全。",
+      "definition": "完备、齐全。",
+      "sourceNoteTerm": "具此",
+      "sourceNoteDefinition": "全都在这里。具，完备、齐全。",
+      "textbookPage": 51,
+      "sourceNoteLabel": "m",
+      "sourceHash": "552bdd1d5e69eb7bd831a9ea8892e3ac467d1f9c65cdaa3c59f4208676318cb8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第51页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianai-q013",
+      "revision": 1,
+      "annotationId": "jianai-a013",
+      "noteId": "jianai-p51-n",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jianai",
+      "title": "兼爱",
+      "sentence": "视父兄与君若其身，恶施不孝？",
+      "target": {
+        "text": "恶",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "jianai-a013-o2",
+          "text": "厌恶",
+          "explanation": "“厌恶”与本句语境不符。相当于“何”“怎么”。"
+        },
+        {
+          "id": "jianai-a013-o3",
+          "text": "邪恶",
+          "explanation": "“邪恶”与本句语境不符。相当于“何”“怎么”。"
+        },
+        {
+          "id": "jianai-a013-o4",
+          "text": "丑陋",
+          "explanation": "“丑陋”与本句语境不符。相当于“何”“怎么”。"
+        },
+        {
+          "id": "jianai-a013-o1",
+          "text": "怎么",
+          "explanation": "相当于“何”“怎么”。"
+        }
+      ],
+      "correctOptionId": "jianai-a013-o1",
+      "explanation": "相当于“何”“怎么”。",
+      "definition": "相当于“何”“怎么”。",
+      "sourceNoteTerm": "恶施",
+      "sourceNoteDefinition": "怎么实行。恶，相当于“何”“怎么”。",
+      "textbookPage": 51,
+      "sourceNoteLabel": "n",
+      "sourceHash": "3c55858b652c73fb68e20ead1d7ad5011743908da906dc2fbf03e9f83e2ae033",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第51页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianai-q014",
+      "revision": 1,
+      "annotationId": "jianai-a014",
+      "noteId": "jianai-p51-o",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jianai",
+      "title": "兼爱",
+      "sentence": "故不孝不慈亡。",
+      "target": {
+        "text": "亡",
+        "start": 5,
+        "end": 6
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "jianai-a014-o3",
+          "text": "妄",
+          "explanation": "“妄”与本句语境不符。同“无”。"
+        },
+        {
+          "id": "jianai-a014-o4",
+          "text": "望",
+          "explanation": "“望”与本句语境不符。同“无”。"
+        },
+        {
+          "id": "jianai-a014-o1",
+          "text": "无",
+          "explanation": "同“无”。"
+        },
+        {
+          "id": "jianai-a014-o2",
+          "text": "忘",
+          "explanation": "“忘”与本句语境不符。同“无”。"
+        }
+      ],
+      "correctOptionId": "jianai-a014-o1",
+      "explanation": "同“无”。",
+      "definition": "同“无”。",
+      "sourceNoteTerm": "亡",
+      "sourceNoteDefinition": "同“无”。",
+      "textbookPage": 51,
+      "sourceNoteLabel": "o",
+      "sourceHash": "d00d767b08280e833ff72feb9f0ef9c5212325eed5f846d175e48e19ca90f5fa",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第51页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianai-q015",
+      "revision": 1,
+      "annotationId": "jianai-a015",
+      "noteId": "jianai-p51-p",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jianai",
+      "title": "兼爱",
+      "sentence": "故盗贼有亡。",
+      "target": {
+        "text": "有",
+        "start": 3,
+        "end": 4
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "jianai-a015-o4",
+          "text": "佑",
+          "explanation": "“佑”与本句语境不符。同“又”。"
+        },
+        {
+          "id": "jianai-a015-o1",
+          "text": "又",
+          "explanation": "同“又”。"
+        },
+        {
+          "id": "jianai-a015-o2",
+          "text": "右",
+          "explanation": "“右”与本句语境不符。同“又”。"
+        },
+        {
+          "id": "jianai-a015-o3",
+          "text": "友",
+          "explanation": "“友”与本句语境不符。同“又”。"
+        }
+      ],
+      "correctOptionId": "jianai-a015-o1",
+      "explanation": "同“又”。",
+      "definition": "同“又”。",
+      "sourceNoteTerm": "有",
+      "sourceNoteDefinition": "同“又”。",
+      "textbookPage": 51,
+      "sourceNoteLabel": "p",
+      "sourceHash": "22f1804563851feb87766786f89dcc241c5cbef1589a44fd5fd89446e5f319c0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第51页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianai-q016",
+      "revision": 1,
+      "annotationId": "jianai-a016",
+      "noteId": "jianai-p52-a",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jianai",
+      "title": "兼爱",
+      "sentence": "故圣人以治天下为事者，恶得不禁恶而劝爱？",
+      "target": {
+        "text": "劝",
+        "start": 17,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "jianai-a016-o1",
+          "text": "鼓励",
+          "explanation": "鼓励。"
+        },
+        {
+          "id": "jianai-a016-o2",
+          "text": "劝阻",
+          "explanation": "“劝阻”与本句语境不符。鼓励。"
+        },
+        {
+          "id": "jianai-a016-o3",
+          "text": "责备",
+          "explanation": "“责备”与本句语境不符。鼓励。"
+        },
+        {
+          "id": "jianai-a016-o4",
+          "text": "制止",
+          "explanation": "“制止”与本句语境不符。鼓励。"
+        }
+      ],
+      "correctOptionId": "jianai-a016-o1",
+      "explanation": "鼓励。",
+      "definition": "鼓励。",
+      "sourceNoteTerm": "劝",
+      "sourceNoteDefinition": "鼓励。",
+      "textbookPage": 52,
+      "sourceNoteLabel": "a",
+      "sourceHash": "bf50cdf8a130a98aa25072b66c6bba90291c299c01b83e9b2cb10be6b25ab629",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第52页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jianai-q017",
+      "revision": 1,
+      "annotationId": "jianai-a017",
+      "noteId": "jianai-p52-b",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jianai",
+      "title": "兼爱",
+      "sentence": "故天下兼相爱则治，交相恶则乱。",
+      "target": {
+        "text": "交相",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "jianai-a017-o2",
+          "text": "先后",
+          "explanation": "“先后”与本句语境不符。互相。"
+        },
+        {
+          "id": "jianai-a017-o3",
+          "text": "交付",
+          "explanation": "“交付”与本句语境不符。互相。"
+        },
+        {
+          "id": "jianai-a017-o4",
+          "text": "一同前往",
+          "explanation": "“一同前往”与本句语境不符。互相。"
+        },
+        {
+          "id": "jianai-a017-o1",
+          "text": "互相",
+          "explanation": "互相。"
+        }
+      ],
+      "correctOptionId": "jianai-a017-o1",
+      "explanation": "互相。",
+      "definition": "互相。",
+      "sourceNoteTerm": "交相",
+      "sourceNoteDefinition": "互相。",
+      "textbookPage": 52,
+      "sourceNoteLabel": "b",
+      "sourceHash": "4dacff5e09149ea74b608c0e2c914e868cdf1862aceb4c3df74aa3a6b80fb040",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第52页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

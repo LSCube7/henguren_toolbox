@@ -1,0 +1,1123 @@
+{
+  "schemaVersion": 1,
+  "id": "duan-ge-xing",
+  "version": 3,
+  "bookId": "required-upper",
+  "book": "必修上",
+  "title": "短歌行",
+  "questions": [
+    {
+      "id": "duan-ge-xing-q001",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a001",
+      "noteId": "duan-ge-xing-p58-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "对酒当歌，人生几何！",
+      "target": {
+        "text": "当",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a001-o2",
+          "text": "应当",
+          "explanation": "“应当”与本句语境不符。也是“对”的意思。"
+        },
+        {
+          "id": "duan-ge-xing-a001-o3",
+          "text": "抵挡",
+          "explanation": "“抵挡”与本句语境不符。也是“对”的意思。"
+        },
+        {
+          "id": "duan-ge-xing-a001-o4",
+          "text": "正值",
+          "explanation": "“正值”与本句语境不符。也是“对”的意思。"
+        },
+        {
+          "id": "duan-ge-xing-a001-o1",
+          "text": "对着",
+          "explanation": "也是“对”的意思。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a001-o1",
+      "explanation": "也是“对”的意思。",
+      "definition": "也是“对”的意思。",
+      "sourceNoteTerm": "对酒当歌",
+      "sourceNoteDefinition": "面对着酒与歌，即饮酒听歌。当，也是“对”的意思。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "b",
+      "sourceHash": "8bd1808ae7a83bfeab39b67aaeabf1d5234d1d1f1ffe5b66f25869204eb35067",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "duan-ge-xing-q002",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a002",
+      "noteId": "duan-ge-xing-p58-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "对酒当歌，人生几何！",
+      "target": {
+        "text": "几何",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a002-o3",
+          "text": "多高",
+          "explanation": "“多高”不符合此处语境。诗人感叹人生短促，问人生有多少时日。"
+        },
+        {
+          "id": "duan-ge-xing-a002-o4",
+          "text": "多久之后",
+          "explanation": "“多久之后”不符合此处语境。诗人感叹人生短促，问人生有多少时日。"
+        },
+        {
+          "id": "duan-ge-xing-a002-o1",
+          "text": "多少",
+          "explanation": "诗人感叹人生短促，问人生有多少时日。"
+        },
+        {
+          "id": "duan-ge-xing-a002-o2",
+          "text": "多重",
+          "explanation": "“多重”不符合此处语境。诗人感叹人生短促，问人生有多少时日。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a002-o1",
+      "explanation": "诗人感叹人生短促，问人生有多少时日。",
+      "definition": "多少。",
+      "sourceNoteTerm": "几何",
+      "sourceNoteDefinition": "多少。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "c",
+      "sourceHash": "6169ab0e950d3761cd172d7ee0472a1ff64a70a0920cb459c39c8c1c0694ccb5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页（PDF第65页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "duan-ge-xing-q003",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a003",
+      "noteId": "duan-ge-xing-p58-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "譬如朝露，去日苦多。",
+      "target": {
+        "text": "去日苦多",
+        "start": 5,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a003-o4",
+          "text": "感慨离别时日太久",
+          "explanation": "“感慨离别时日太久”与本句语境不符。可悲的是逝去的日子太多了。这是慨叹人生短暂。"
+        },
+        {
+          "id": "duan-ge-xing-a003-o1",
+          "text": "慨叹逝去的日子太多",
+          "explanation": "可悲的是逝去的日子太多了。这是慨叹人生短暂。"
+        },
+        {
+          "id": "duan-ge-xing-a003-o2",
+          "text": "抱怨路途太远",
+          "explanation": "“抱怨路途太远”与本句语境不符。可悲的是逝去的日子太多了。这是慨叹人生短暂。"
+        },
+        {
+          "id": "duan-ge-xing-a003-o3",
+          "text": "担心未来苦日子多",
+          "explanation": "“担心未来苦日子多”与本句语境不符。可悲的是逝去的日子太多了。这是慨叹人生短暂。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a003-o1",
+      "explanation": "可悲的是逝去的日子太多了。这是慨叹人生短暂。",
+      "definition": "可悲的是逝去的日子太多了。这是慨叹人生短暂。",
+      "sourceNoteTerm": "去日苦多",
+      "sourceNoteDefinition": "可悲的是逝去的日子太多了。这是慨叹人生短暂。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "d",
+      "sourceHash": "55bde67aab72ba4f1ce9bada043f98052e3b15933a4653debde2a3b13856c6f7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "duan-ge-xing-q004",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a004",
+      "noteId": "duan-ge-xing-p58-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "慨当以慷，忧思难忘。",
+      "target": {
+        "text": "当以",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a004-o1",
+          "text": "没有实义",
+          "explanation": "没有实义。"
+        },
+        {
+          "id": "duan-ge-xing-a004-o2",
+          "text": "表示应当",
+          "explanation": "“表示应当”与本句语境不符。没有实义。"
+        },
+        {
+          "id": "duan-ge-xing-a004-o3",
+          "text": "表示凭借",
+          "explanation": "“表示凭借”与本句语境不符。没有实义。"
+        },
+        {
+          "id": "duan-ge-xing-a004-o4",
+          "text": "表示因果",
+          "explanation": "“表示因果”与本句语境不符。没有实义。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a004-o1",
+      "explanation": "没有实义。",
+      "definition": "没有实义。",
+      "sourceNoteTerm": "慨当以慷",
+      "sourceNoteDefinition": "即“慷慨”。这里指宴会上的歌声激越不平。当以，没有实义。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "e",
+      "sourceHash": "e13e062a5229e17fa3914905863eb9fe75e50fa23209049720abcc0ccb3ef3b8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "duan-ge-xing-q005",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a005",
+      "noteId": "duan-ge-xing-p58-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "何以解忧？唯有杜康。",
+      "target": {
+        "text": "杜康",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a005-o2",
+          "text": "琴",
+          "explanation": "“琴”与本句语境不符。“杜康”在“何以解忧”一句中借指酒。"
+        },
+        {
+          "id": "duan-ge-xing-a005-o3",
+          "text": "茶",
+          "explanation": "“茶”与本句语境不符。“杜康”在“何以解忧”一句中借指酒。"
+        },
+        {
+          "id": "duan-ge-xing-a005-o4",
+          "text": "药",
+          "explanation": "“药”与本句语境不符。“杜康”在“何以解忧”一句中借指酒。"
+        },
+        {
+          "id": "duan-ge-xing-a005-o1",
+          "text": "酒",
+          "explanation": "“杜康”在“何以解忧”一句中借指酒。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a005-o1",
+      "explanation": "“杜康”在“何以解忧”一句中借指酒。",
+      "definition": "相传是最早造酒的人。这里代指酒。",
+      "sourceNoteTerm": "杜康",
+      "sourceNoteDefinition": "相传是最早造酒的人。这里代指酒。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "f",
+      "sourceHash": "46cbae93d59c20a320675427597cb792cbcdd9ffe5fa01e6ebfe1bc5a5573ebc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "duan-ge-xing-q006",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a006",
+      "noteId": "duan-ge-xing-p58-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "青青子衿，悠悠我心。",
+      "target": {
+        "text": "子",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a006-o3",
+          "text": "父亲对儿子的专称",
+          "explanation": "“父亲对儿子的专称”不符合此处语境。“子衿”里的“子”指被思念的对方。"
+        },
+        {
+          "id": "duan-ge-xing-a006-o4",
+          "text": "对自己的谦称",
+          "explanation": "“对自己的谦称”不符合此处语境。“子衿”里的“子”指被思念的对方。"
+        },
+        {
+          "id": "duan-ge-xing-a006-o1",
+          "text": "对对方的尊称",
+          "explanation": "“子衿”里的“子”指被思念的对方。"
+        },
+        {
+          "id": "duan-ge-xing-a006-o2",
+          "text": "对婴儿的称呼",
+          "explanation": "“对婴儿的称呼”不符合此处语境。“子衿”里的“子”指被思念的对方。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a006-o1",
+      "explanation": "“子衿”里的“子”指被思念的对方。",
+      "definition": "对对方的尊称。",
+      "sourceNoteTerm": "青青子衿，悠悠我心",
+      "sourceNoteDefinition": "语出《诗经·郑风·子衿》，原写姑娘思念情人，这里用来形容渴望得到贤才。子，对对方的尊称。青衿，指代周代读书人青色交领的服装。衿，衣服的交领。悠悠，长远的样子，形容思虑连绵不断。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "g",
+      "sourceHash": "a80574bcee459f13503b5189e4357bb63d6d966803a37e9bd1dee0a3f9e86f6f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页（PDF第65页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "duan-ge-xing-q007",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a007",
+      "noteId": "duan-ge-xing-p58-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "青青子衿，悠悠我心。",
+      "target": {
+        "text": "衿",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a007-o4",
+          "text": "腰间的佩玉",
+          "explanation": "“腰间的佩玉”与本句语境不符。衣服的交领。"
+        },
+        {
+          "id": "duan-ge-xing-a007-o1",
+          "text": "衣服的交领",
+          "explanation": "衣服的交领。"
+        },
+        {
+          "id": "duan-ge-xing-a007-o2",
+          "text": "衣服的下摆",
+          "explanation": "“衣服的下摆”与本句语境不符。衣服的交领。"
+        },
+        {
+          "id": "duan-ge-xing-a007-o3",
+          "text": "帽子上的带子",
+          "explanation": "“帽子上的带子”与本句语境不符。衣服的交领。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a007-o1",
+      "explanation": "衣服的交领。",
+      "definition": "衣服的交领。",
+      "sourceNoteTerm": "青青子衿，悠悠我心",
+      "sourceNoteDefinition": "语出《诗经·郑风·子衿》，原写姑娘思念情人，这里用来形容渴望得到贤才。子，对对方的尊称。青衿，指代周代读书人青色交领的服装。衿，衣服的交领。悠悠，长远的样子，形容思虑连绵不断。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "g",
+      "sourceHash": "68069fc4a9c4a19861ee896284483d3b4cf4d82f1fbd9cd0a64286ed543f9dbd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "duan-ge-xing-q008",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a008",
+      "noteId": "duan-ge-xing-p58-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "青青子衿，悠悠我心。",
+      "target": {
+        "text": "悠悠",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a008-o1",
+          "text": "思虑连绵不断",
+          "explanation": "长远的样子，形容思虑连绵不断。"
+        },
+        {
+          "id": "duan-ge-xing-a008-o2",
+          "text": "心情悠闲自在",
+          "explanation": "“心情悠闲自在”与本句语境不符。长远的样子，形容思虑连绵不断。"
+        },
+        {
+          "id": "duan-ge-xing-a008-o3",
+          "text": "行动迟缓",
+          "explanation": "“行动迟缓”与本句语境不符。长远的样子，形容思虑连绵不断。"
+        },
+        {
+          "id": "duan-ge-xing-a008-o4",
+          "text": "声音遥远微弱",
+          "explanation": "“声音遥远微弱”与本句语境不符。长远的样子，形容思虑连绵不断。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a008-o1",
+      "explanation": "长远的样子，形容思虑连绵不断。",
+      "definition": "长远的样子，形容思虑连绵不断。",
+      "sourceNoteTerm": "青青子衿，悠悠我心",
+      "sourceNoteDefinition": "语出《诗经·郑风·子衿》，原写姑娘思念情人，这里用来形容渴望得到贤才。子，对对方的尊称。青衿，指代周代读书人青色交领的服装。衿，衣服的交领。悠悠，长远的样子，形容思虑连绵不断。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "g",
+      "sourceHash": "4d8ac92db87f52ce1bc1233355fdc8139f760aae4d12ddcbe25b6d47f7b1fe7d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "duan-ge-xing-q009",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a009",
+      "noteId": "duan-ge-xing-p58-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "但为君故，沉吟至今。",
+      "target": {
+        "text": "沉吟",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a009-o2",
+          "text": "低声抱怨自身境遇",
+          "explanation": "“低声抱怨自身境遇”不符合此处语境。“为君故”紧承思念之语，指向求贤。"
+        },
+        {
+          "id": "duan-ge-xing-a009-o3",
+          "text": "反复背诵旧作",
+          "explanation": "“反复背诵旧作”不符合此处语境。“为君故”紧承思念之语，指向求贤。"
+        },
+        {
+          "id": "duan-ge-xing-a009-o4",
+          "text": "自得地吟唱宴歌",
+          "explanation": "“自得地吟唱宴歌”不符合此处语境。“为君故”紧承思念之语，指向求贤。"
+        },
+        {
+          "id": "duan-ge-xing-a009-o1",
+          "text": "思念和倾慕贤人",
+          "explanation": "“为君故”紧承思念之语，指向求贤。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a009-o1",
+      "explanation": "“为君故”紧承思念之语，指向求贤。",
+      "definition": "沉思吟味。这里指思念和倾慕贤人。",
+      "sourceNoteTerm": "沉吟",
+      "sourceNoteDefinition": "沉思吟味。这里指思念和倾慕贤人。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "h",
+      "sourceHash": "f6e37f5de1e2b04089151253723802d9e2024b36232ebe97c6ed02bed37dd250",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页（PDF第65页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "duan-ge-xing-q010",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a010",
+      "noteId": "duan-ge-xing-p58-i",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "呦呦鹿鸣，食野之苹。",
+      "target": {
+        "text": "苹",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a010-o3",
+          "text": "芦苇",
+          "explanation": "“芦苇”与本句语境不符。艾蒿。"
+        },
+        {
+          "id": "duan-ge-xing-a010-o4",
+          "text": "兰草",
+          "explanation": "“兰草”与本句语境不符。艾蒿。"
+        },
+        {
+          "id": "duan-ge-xing-a010-o1",
+          "text": "艾蒿",
+          "explanation": "艾蒿。"
+        },
+        {
+          "id": "duan-ge-xing-a010-o2",
+          "text": "浮萍",
+          "explanation": "“浮萍”与本句语境不符。艾蒿。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a010-o1",
+      "explanation": "艾蒿。",
+      "definition": "艾蒿。",
+      "sourceNoteTerm": "呦呦鹿鸣，食野之苹。我有嘉宾，鼓瑟吹笙",
+      "sourceNoteDefinition": "语出《诗经·小雅·鹿鸣》。苹，艾蒿。《鹿鸣》是宴客的诗，这里用来表达招纳贤才的热情。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "i",
+      "sourceHash": "30fdb11025305c0f4ab60a4a24a1d6ae8cc6f4c9c15503685f513e7bcc268348",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "duan-ge-xing-q011",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a011",
+      "noteId": "duan-ge-xing-p58-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "明明如月，何时可掇？",
+      "target": {
+        "text": "掇",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a011-o4",
+          "text": "丢弃",
+          "explanation": "“丢弃”与本句语境不符。拾取，摘取。一说同“辍”，停止。"
+        },
+        {
+          "id": "duan-ge-xing-a011-o1",
+          "text": "拾取、摘取",
+          "explanation": "拾取，摘取。一说同“辍”，停止。"
+        },
+        {
+          "id": "duan-ge-xing-a011-o2",
+          "text": "举起",
+          "explanation": "“举起”与本句语境不符。拾取，摘取。一说同“辍”，停止。"
+        },
+        {
+          "id": "duan-ge-xing-a011-o3",
+          "text": "掩藏",
+          "explanation": "“掩藏”与本句语境不符。拾取，摘取。一说同“辍”，停止。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a011-o1",
+      "explanation": "拾取，摘取。一说同“辍”，停止。",
+      "definition": "拾取，摘取。一说同“辍”，停止。",
+      "sourceNoteTerm": "掇",
+      "sourceNoteDefinition": "拾取，摘取。一说同“辍”，停止。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "j",
+      "sourceHash": "9708a565f2fd27558615e1113ff7b8ab001a965164398e858929705e5864ac49",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "duan-ge-xing-q012",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a012",
+      "noteId": "duan-ge-xing-p58-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "越陌度阡，枉用相存。",
+      "target": {
+        "text": "陌",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a012-o1",
+          "text": "东西向的田间小路",
+          "explanation": "东西向的田间小路。"
+        },
+        {
+          "id": "duan-ge-xing-a012-o2",
+          "text": "南北向的田间小路",
+          "explanation": "“南北向的田间小路”与本句语境不符。东西向的田间小路。"
+        },
+        {
+          "id": "duan-ge-xing-a012-o3",
+          "text": "穿过城镇的大道",
+          "explanation": "“穿过城镇的大道”与本句语境不符。东西向的田间小路。"
+        },
+        {
+          "id": "duan-ge-xing-a012-o4",
+          "text": "沿着河岸的堤坝",
+          "explanation": "“沿着河岸的堤坝”与本句语境不符。东西向的田间小路。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a012-o1",
+      "explanation": "东西向的田间小路。",
+      "definition": "东西向的田间小路。",
+      "sourceNoteTerm": "越陌度阡",
+      "sourceNoteDefinition": "穿过纵横交错的小路。陌，东西向的田间小路。阡，南北向的田间小路。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "k",
+      "sourceHash": "5ddbb8720250f9306b6fd98090c0f74429c2514fcd6b65df541e2189fb48f792",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "duan-ge-xing-q013",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a013",
+      "noteId": "duan-ge-xing-p58-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "越陌度阡，枉用相存。",
+      "target": {
+        "text": "阡",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a013-o2",
+          "text": "东西向的田间小路",
+          "explanation": "“东西向的田间小路”与本句语境不符。南北向的田间小路。"
+        },
+        {
+          "id": "duan-ge-xing-a013-o3",
+          "text": "通向都城的大道",
+          "explanation": "“通向都城的大道”与本句语境不符。南北向的田间小路。"
+        },
+        {
+          "id": "duan-ge-xing-a013-o4",
+          "text": "横跨溪水的小桥",
+          "explanation": "“横跨溪水的小桥”与本句语境不符。南北向的田间小路。"
+        },
+        {
+          "id": "duan-ge-xing-a013-o1",
+          "text": "南北向的田间小路",
+          "explanation": "南北向的田间小路。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a013-o1",
+      "explanation": "南北向的田间小路。",
+      "definition": "南北向的田间小路。",
+      "sourceNoteTerm": "越陌度阡",
+      "sourceNoteDefinition": "穿过纵横交错的小路。陌，东西向的田间小路。阡，南北向的田间小路。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "k",
+      "sourceHash": "4bc65275b294dc713d2d1675391e143d253ac0acfea4bc6b36d62dfaa24a5401",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "duan-ge-xing-q014",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a014",
+      "noteId": "duan-ge-xing-p58-l",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "越陌度阡，枉用相存。",
+      "target": {
+        "text": "枉",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a014-o3",
+          "text": "委屈求全",
+          "explanation": "“委屈求全”与本句语境不符。这里是枉驾的意思。"
+        },
+        {
+          "id": "duan-ge-xing-a014-o4",
+          "text": "绕道而行",
+          "explanation": "“绕道而行”与本句语境不符。这里是枉驾的意思。"
+        },
+        {
+          "id": "duan-ge-xing-a014-o1",
+          "text": "枉驾，劳驾来访",
+          "explanation": "这里是枉驾的意思。"
+        },
+        {
+          "id": "duan-ge-xing-a014-o2",
+          "text": "白费力气",
+          "explanation": "“白费力气”与本句语境不符。这里是枉驾的意思。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a014-o1",
+      "explanation": "这里是枉驾的意思。",
+      "definition": "这里是枉驾的意思。",
+      "sourceNoteTerm": "枉用相存",
+      "sourceNoteDefinition": "屈驾来访。枉，这里是枉驾的意思。用，以。存，问候、探望。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "l",
+      "sourceHash": "71a32084d5f76e897924e7cbb6bb29725ac3a7272207707402aa50032a50e697",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "duan-ge-xing-q015",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a015",
+      "noteId": "duan-ge-xing-p58-l",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "越陌度阡，枉用相存。",
+      "target": {
+        "text": "用",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a015-o4",
+          "text": "需要",
+          "explanation": "“需要”与本句语境不符。以。"
+        },
+        {
+          "id": "duan-ge-xing-a015-o1",
+          "text": "以",
+          "explanation": "以。"
+        },
+        {
+          "id": "duan-ge-xing-a015-o2",
+          "text": "任用",
+          "explanation": "“任用”与本句语境不符。以。"
+        },
+        {
+          "id": "duan-ge-xing-a015-o3",
+          "text": "功用",
+          "explanation": "“功用”与本句语境不符。以。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a015-o1",
+      "explanation": "以。",
+      "definition": "以。",
+      "sourceNoteTerm": "枉用相存",
+      "sourceNoteDefinition": "屈驾来访。枉，这里是枉驾的意思。用，以。存，问候、探望。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "l",
+      "sourceHash": "d8201df7c9e59f5f9106925eacfc4b3d4b8418d5694879e4524d1885aa4c4f22",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "duan-ge-xing-q016",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a016",
+      "noteId": "duan-ge-xing-p58-l",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "越陌度阡，枉用相存。",
+      "target": {
+        "text": "存",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a016-o1",
+          "text": "问候、探望",
+          "explanation": "问候、探望。"
+        },
+        {
+          "id": "duan-ge-xing-a016-o2",
+          "text": "保存",
+          "explanation": "“保存”与本句语境不符。问候、探望。"
+        },
+        {
+          "id": "duan-ge-xing-a016-o3",
+          "text": "生存",
+          "explanation": "“生存”与本句语境不符。问候、探望。"
+        },
+        {
+          "id": "duan-ge-xing-a016-o4",
+          "text": "留住",
+          "explanation": "“留住”与本句语境不符。问候、探望。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a016-o1",
+      "explanation": "问候、探望。",
+      "definition": "问候、探望。",
+      "sourceNoteTerm": "枉用相存",
+      "sourceNoteDefinition": "屈驾来访。枉，这里是枉驾的意思。用，以。存，问候、探望。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "l",
+      "sourceHash": "ba3611f7edb4ceed61a61f11d19f258b12a1c84767ae0f46dea02ae940755de5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "duan-ge-xing-q017",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a017",
+      "noteId": "duan-ge-xing-p58-m",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "契阔谈宴，心念旧恩。",
+      "target": {
+        "text": "契阔",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a017-o2",
+          "text": "约定日期",
+          "explanation": "“约定日期”与本句语境不符。聚散，这里指久别重逢。"
+        },
+        {
+          "id": "duan-ge-xing-a017-o3",
+          "text": "结下盟约",
+          "explanation": "“结下盟约”与本句语境不符。聚散，这里指久别重逢。"
+        },
+        {
+          "id": "duan-ge-xing-a017-o4",
+          "text": "长久分离",
+          "explanation": "“长久分离”与本句语境不符。聚散，这里指久别重逢。"
+        },
+        {
+          "id": "duan-ge-xing-a017-o1",
+          "text": "久别重逢",
+          "explanation": "聚散，这里指久别重逢。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a017-o1",
+      "explanation": "聚散，这里指久别重逢。",
+      "definition": "聚散，这里指久别重逢。",
+      "sourceNoteTerm": "契阔谈宴",
+      "sourceNoteDefinition": "久别重逢，欢饮畅谈。契阔，聚散，这里指久别重逢。谈宴，边宴饮边叙谈。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "m",
+      "sourceHash": "a5bf238434bb6be66f8dd7dd9dc5f37709720af14d6a29b02849481eaad0fc15",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "duan-ge-xing-q018",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a018",
+      "noteId": "duan-ge-xing-p58-m",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "契阔谈宴，心念旧恩。",
+      "target": {
+        "text": "谈宴",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a018-o3",
+          "text": "举杯独饮",
+          "explanation": "“举杯独饮”与本句语境不符。边宴饮边叙谈。"
+        },
+        {
+          "id": "duan-ge-xing-a018-o4",
+          "text": "商议政事",
+          "explanation": "“商议政事”与本句语境不符。边宴饮边叙谈。"
+        },
+        {
+          "id": "duan-ge-xing-a018-o1",
+          "text": "边宴饮边叙谈",
+          "explanation": "边宴饮边叙谈。"
+        },
+        {
+          "id": "duan-ge-xing-a018-o2",
+          "text": "设宴送行",
+          "explanation": "“设宴送行”与本句语境不符。边宴饮边叙谈。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a018-o1",
+      "explanation": "边宴饮边叙谈。",
+      "definition": "边宴饮边叙谈。",
+      "sourceNoteTerm": "契阔谈宴",
+      "sourceNoteDefinition": "久别重逢，欢饮畅谈。契阔，聚散，这里指久别重逢。谈宴，边宴饮边叙谈。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "m",
+      "sourceHash": "079f4520b47f04709c368a1985bbbc6ea29359bc12f5055a038106f43a87810e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "duan-ge-xing-q019",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a019",
+      "noteId": "duan-ge-xing-p58-n",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "绕树三匝，何枝可依？",
+      "target": {
+        "text": "匝",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a019-o4",
+          "text": "层",
+          "explanation": "“层”与本句语境不符。周，圈。"
+        },
+        {
+          "id": "duan-ge-xing-a019-o1",
+          "text": "周，圈",
+          "explanation": "周，圈。"
+        },
+        {
+          "id": "duan-ge-xing-a019-o2",
+          "text": "遍布",
+          "explanation": "“遍布”与本句语境不符。周，圈。"
+        },
+        {
+          "id": "duan-ge-xing-a019-o3",
+          "text": "环绕",
+          "explanation": "“环绕”与本句语境不符。周，圈。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a019-o1",
+      "explanation": "周，圈。",
+      "definition": "周，圈。",
+      "sourceNoteTerm": "匝",
+      "sourceNoteDefinition": "周，圈。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "n",
+      "sourceHash": "ca509fea390e4b650e09e15a7ad3da1c3bde499891fe2a869d774c38edb5ddd2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "duan-ge-xing-q020",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a020",
+      "noteId": "duan-ge-xing-p58-o",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "山不厌高，海不厌深。",
+      "target": {
+        "text": "厌",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a020-o1",
+          "text": "满足",
+          "explanation": "满足。"
+        },
+        {
+          "id": "duan-ge-xing-a020-o2",
+          "text": "讨厌",
+          "explanation": "“讨厌”与本句语境不符。满足。"
+        },
+        {
+          "id": "duan-ge-xing-a020-o3",
+          "text": "厌倦",
+          "explanation": "“厌倦”与本句语境不符。满足。"
+        },
+        {
+          "id": "duan-ge-xing-a020-o4",
+          "text": "压制",
+          "explanation": "“压制”与本句语境不符。满足。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a020-o1",
+      "explanation": "满足。",
+      "definition": "满足。",
+      "sourceNoteTerm": "山不厌高，海不厌深",
+      "sourceNoteDefinition": "这里是仿用《管子·形势解》中的话：“海不辞水，故能成其大；山不辞土石，故能成其高；明主不厌人，故能成其众。”意思是表示希望尽可能多地接纳人才。厌，满足。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "o",
+      "sourceHash": "581ec1dab9824cb7197d99ddd4d628b31281f7fb1448824af1c0837dbf704234",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页。教材在“山不厌高”处标注；两处“厌”在该句的语境义相同。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "duan-ge-xing-q021",
+      "revision": 1,
+      "annotationId": "duan-ge-xing-a021",
+      "noteId": "duan-ge-xing-p58-p",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "duan-ge-xing",
+      "title": "短歌行",
+      "sentence": "周公吐哺，天下归心。",
+      "target": {
+        "text": "吐哺",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "duan-ge-xing-a021-o2",
+          "text": "吐露心事",
+          "explanation": "“吐露心事”与本句语境不符。吐出嘴里的食物。"
+        },
+        {
+          "id": "duan-ge-xing-a021-o3",
+          "text": "喂食幼鸟",
+          "explanation": "“喂食幼鸟”与本句语境不符。吐出嘴里的食物。"
+        },
+        {
+          "id": "duan-ge-xing-a021-o4",
+          "text": "拒绝进食",
+          "explanation": "“拒绝进食”与本句语境不符。吐出嘴里的食物。"
+        },
+        {
+          "id": "duan-ge-xing-a021-o1",
+          "text": "吐出嘴里的食物",
+          "explanation": "吐出嘴里的食物。"
+        }
+      ],
+      "correctOptionId": "duan-ge-xing-a021-o1",
+      "explanation": "吐出嘴里的食物。",
+      "definition": "吐出嘴里的食物。",
+      "sourceNoteTerm": "周公吐哺",
+      "sourceNoteDefinition": "《史记·鲁周公世家》记载，周公广纳贤才，正吃饭时，听到门外有士子求见，来不及咽下嘴里的食物，把食物一吐就赶紧去接见。这里借用这个典故，表示自己像周公一样热切殷勤地接待贤才。吐哺，吐出嘴里的食物。",
+      "textbookPage": 58,
+      "sourceNoteLabel": "p",
+      "sourceHash": "c8528ece71d7d75e6c1c8e6503c4fe5cf4c47b7c171cc272f22559e95eea311a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第58页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

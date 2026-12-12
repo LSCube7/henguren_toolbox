@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "id": "shejiang-furong",
+  "version": 3,
+  "bookId": "required-upper",
+  "book": "必修上",
+  "title": "涉江采芙蓉",
+  "questions": [
+    {
+      "id": "shejiang-furong-q001",
+      "revision": 1,
+      "annotationId": "shejiang-furong-a001",
+      "noteId": "shejiang-furong-p141-a",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shejiang-furong",
+      "title": "涉江采芙蓉",
+      "sentence": "涉江采芙蓉，兰泽多芳草。",
+      "target": {
+        "text": "芙蓉",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "shejiang-furong-a001-o2",
+          "text": "兰花",
+          "explanation": "“兰花”不符合此处语境。涉江所采的是水边荷花。"
+        },
+        {
+          "id": "shejiang-furong-a001-o3",
+          "text": "桂花",
+          "explanation": "“桂花”不符合此处语境。涉江所采的是水边荷花。"
+        },
+        {
+          "id": "shejiang-furong-a001-o4",
+          "text": "梅花",
+          "explanation": "“梅花”不符合此处语境。涉江所采的是水边荷花。"
+        },
+        {
+          "id": "shejiang-furong-a001-o1",
+          "text": "荷花",
+          "explanation": "涉江所采的是水边荷花。"
+        }
+      ],
+      "correctOptionId": "shejiang-furong-a001-o1",
+      "explanation": "涉江所采的是水边荷花。",
+      "definition": "荷花。",
+      "sourceNoteTerm": "芙蓉",
+      "sourceNoteDefinition": "选自《文选》卷二十九（上海古籍出版社1986年版）。芙蓉，荷花。",
+      "textbookPage": 141,
+      "sourceNoteLabel": "a",
+      "sourceHash": "9b85edc87cda91730f83a228a2f287337ec7e5c7146b3e7bfe2977d49ec8070c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第141页（PDF第148页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "shejiang-furong-q002",
+      "revision": 1,
+      "annotationId": "shejiang-furong-a002",
+      "noteId": "shejiang-furong-p141-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shejiang-furong",
+      "title": "涉江采芙蓉",
+      "sentence": "涉江采芙蓉，兰泽多芳草。",
+      "target": {
+        "text": "兰泽",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "shejiang-furong-a002-o3",
+          "text": "长满兰草的山顶",
+          "explanation": "“长满兰草的山顶”不符合此处语境。“泽”与涉江、采花吻合，指湿地。"
+        },
+        {
+          "id": "shejiang-furong-a002-o4",
+          "text": "盛有兰草的器皿",
+          "explanation": "“盛有兰草的器皿”不符合此处语境。“泽”与涉江、采花吻合，指湿地。"
+        },
+        {
+          "id": "shejiang-furong-a002-o1",
+          "text": "长着兰草的低湿之地",
+          "explanation": "“泽”与涉江、采花吻合，指湿地。"
+        },
+        {
+          "id": "shejiang-furong-a002-o2",
+          "text": "种着兰草的庭院",
+          "explanation": "“种着兰草的庭院”不符合此处语境。“泽”与涉江、采花吻合，指湿地。"
+        }
+      ],
+      "correctOptionId": "shejiang-furong-a002-o1",
+      "explanation": "“泽”与涉江、采花吻合，指湿地。",
+      "definition": "长着兰草的低湿之地。",
+      "sourceNoteTerm": "兰泽",
+      "sourceNoteDefinition": "长着兰草的低湿之地。",
+      "textbookPage": 141,
+      "sourceNoteLabel": "b",
+      "sourceHash": "9f01a318bd7e02bf43a0f493335b5dbfd33355a9df97209a67d9ecae88e58f7b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第141页（PDF第148页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "shejiang-furong-q003",
+      "revision": 1,
+      "annotationId": "shejiang-furong-a003",
+      "noteId": "shejiang-furong-p141-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shejiang-furong",
+      "title": "涉江采芙蓉",
+      "sentence": "采之欲遗谁？所思在远道。",
+      "target": {
+        "text": "遗",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "shejiang-furong-a003-o4",
+          "text": "留下遗物",
+          "explanation": "“留下遗物”不符合此处语境。下句点明要送给远方所思的人。"
+        },
+        {
+          "id": "shejiang-furong-a003-o1",
+          "text": "赠送",
+          "explanation": "下句点明要送给远方所思的人。"
+        },
+        {
+          "id": "shejiang-furong-a003-o2",
+          "text": "丢失",
+          "explanation": "“丢失”不符合此处语境。下句点明要送给远方所思的人。"
+        },
+        {
+          "id": "shejiang-furong-a003-o3",
+          "text": "忘记",
+          "explanation": "“忘记”不符合此处语境。下句点明要送给远方所思的人。"
+        }
+      ],
+      "correctOptionId": "shejiang-furong-a003-o1",
+      "explanation": "下句点明要送给远方所思的人。",
+      "definition": "赠送。",
+      "sourceNoteTerm": "遗",
+      "sourceNoteDefinition": "赠送。",
+      "textbookPage": 141,
+      "sourceNoteLabel": "c",
+      "sourceHash": "40c8bf89c95d5f34d3d9ec7798345a3c436bdbae872ec60c867afc8824716746",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第141页（PDF第148页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "shejiang-furong-q004",
+      "revision": 1,
+      "annotationId": "shejiang-furong-a004",
+      "noteId": "shejiang-furong-p141-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shejiang-furong",
+      "title": "涉江采芙蓉",
+      "sentence": "同心而离居，忧伤以终老。",
+      "target": {
+        "text": "以",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "shejiang-furong-a004-o1",
+          "text": "连词，表示结果",
+          "explanation": "连词，表示结果。"
+        },
+        {
+          "id": "shejiang-furong-a004-o2",
+          "text": "表示转折",
+          "explanation": "“表示转折”与本句语境不符。连词，表示结果。"
+        },
+        {
+          "id": "shejiang-furong-a004-o3",
+          "text": "表示假设",
+          "explanation": "“表示假设”与本句语境不符。连词，表示结果。"
+        },
+        {
+          "id": "shejiang-furong-a004-o4",
+          "text": "表示并列",
+          "explanation": "“表示并列”与本句语境不符。连词，表示结果。"
+        }
+      ],
+      "correctOptionId": "shejiang-furong-a004-o1",
+      "explanation": "连词，表示结果。",
+      "definition": "连词，表示结果。",
+      "sourceNoteTerm": "以",
+      "sourceNoteDefinition": "连词，表示结果。",
+      "textbookPage": 141,
+      "sourceNoteLabel": "d",
+      "sourceHash": "5c5028a07582d800a79bb576cca18dd3ca9840e30c963ce2a4c98e46c5a24e76",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第141页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

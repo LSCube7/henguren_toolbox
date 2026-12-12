@@ -1,0 +1,2662 @@
+{
+  "schemaVersion": 1,
+  "id": "shishuo",
+  "version": 3,
+  "bookId": "required-upper",
+  "book": "必修上",
+  "title": "师说",
+  "questions": [
+    {
+      "id": "shishuo-q001",
+      "revision": 1,
+      "annotationId": "shishuo-a001",
+      "noteId": "shishuo-p85-m",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "古之学者必有师。",
+      "target": {
+        "text": "学者",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "shishuo-a001-o2",
+          "text": "专门讲授的人",
+          "explanation": "“专门讲授的人”不符合此处语境。下文说求学者通过老师解惑。"
+        },
+        {
+          "id": "shishuo-a001-o3",
+          "text": "研究有成的专家",
+          "explanation": "“研究有成的专家”不符合此处语境。下文说求学者通过老师解惑。"
+        },
+        {
+          "id": "shishuo-a001-o4",
+          "text": "主管科举的人",
+          "explanation": "“主管科举的人”不符合此处语境。下文说求学者通过老师解惑。"
+        },
+        {
+          "id": "shishuo-a001-o1",
+          "text": "求学的人",
+          "explanation": "下文说求学者通过老师解惑。"
+        }
+      ],
+      "correctOptionId": "shishuo-a001-o1",
+      "explanation": "下文说求学者通过老师解惑。",
+      "definition": "求学的人。",
+      "sourceNoteTerm": "学者",
+      "sourceNoteDefinition": "求学的人。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "m",
+      "sourceHash": "7560a5becc2bebfd90d26ab5e12012e8cfd5e9dc8679c76073788065ee3cd83b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页（PDF第92页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q002",
+      "revision": 1,
+      "annotationId": "shishuo-a002",
+      "noteId": "shishuo-p85-n",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "师者，所以传道受业解惑也。",
+      "target": {
+        "text": "所以",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "shishuo-a002-o3",
+          "text": "原因",
+          "explanation": "“原因”与本句语境不符。用来……的、凭它（他）来……的。"
+        },
+        {
+          "id": "shishuo-a002-o4",
+          "text": "所处之地",
+          "explanation": "“所处之地”与本句语境不符。用来……的、凭它（他）来……的。"
+        },
+        {
+          "id": "shishuo-a002-o1",
+          "text": "用来……的",
+          "explanation": "用来……的、凭它（他）来……的。"
+        },
+        {
+          "id": "shishuo-a002-o2",
+          "text": "因此",
+          "explanation": "“因此”与本句语境不符。用来……的、凭它（他）来……的。"
+        }
+      ],
+      "correctOptionId": "shishuo-a002-o1",
+      "explanation": "用来……的、凭它（他）来……的。",
+      "definition": "用来……的、凭它（他）来……的。",
+      "sourceNoteTerm": "师者，所以传道受业解惑也",
+      "sourceNoteDefinition": "老师，是依靠他来传授道、教授学业、解除疑惑的人。所以，用来……的、凭它（他）来……的。受，同“授”，传授。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "n",
+      "sourceHash": "313e060f6094a74662ef19e3e94fc7a077d341549c40a642de53d24cb79c8a64",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q003",
+      "revision": 1,
+      "annotationId": "shishuo-a003",
+      "noteId": "shishuo-p85-n",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "师者，所以传道受业解惑也。",
+      "target": {
+        "text": "受",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "shishuo-a003-o4",
+          "text": "请教",
+          "explanation": "“请教”与本句语境不符。同“授”，传授。"
+        },
+        {
+          "id": "shishuo-a003-o1",
+          "text": "传授",
+          "explanation": "同“授”，传授。"
+        },
+        {
+          "id": "shishuo-a003-o2",
+          "text": "接受",
+          "explanation": "“接受”与本句语境不符。同“授”，传授。"
+        },
+        {
+          "id": "shishuo-a003-o3",
+          "text": "承受",
+          "explanation": "“承受”与本句语境不符。同“授”，传授。"
+        }
+      ],
+      "correctOptionId": "shishuo-a003-o1",
+      "explanation": "同“授”，传授。",
+      "definition": "同“授”，传授。",
+      "sourceNoteTerm": "师者，所以传道受业解惑也",
+      "sourceNoteDefinition": "老师，是依靠他来传授道、教授学业、解除疑惑的人。所以，用来……的、凭它（他）来……的。受，同“授”，传授。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "n",
+      "sourceHash": "cf4798dd2157cb994fbf48c470316275a0f6f6baf6adc3df990a1163bec7b615",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q004",
+      "revision": 1,
+      "annotationId": "shishuo-a004",
+      "noteId": "shishuo-p85-o",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "人非生而知之者，孰能无惑？",
+      "target": {
+        "text": "之",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "shishuo-a004-o1",
+          "text": "知识和道理",
+          "explanation": "指知识和道理。"
+        },
+        {
+          "id": "shishuo-a004-o2",
+          "text": "老师",
+          "explanation": "“老师”与本句语境不符。指知识和道理。"
+        },
+        {
+          "id": "shishuo-a004-o3",
+          "text": "学生",
+          "explanation": "“学生”与本句语境不符。指知识和道理。"
+        },
+        {
+          "id": "shishuo-a004-o4",
+          "text": "疑惑",
+          "explanation": "“疑惑”与本句语境不符。指知识和道理。"
+        }
+      ],
+      "correctOptionId": "shishuo-a004-o1",
+      "explanation": "指知识和道理。",
+      "definition": "指知识和道理。",
+      "sourceNoteTerm": "生而知之",
+      "sourceNoteDefinition": "生下来就懂得知识和道理。之，指知识和道理。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "o",
+      "sourceHash": "28d4811e3c7c9cba287eda993dbd0214f8b27319647931231e9d4769a731e6ce",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q005",
+      "revision": 1,
+      "annotationId": "shishuo-a005",
+      "noteId": "shishuo-p85-p",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "惑而不从师，其为惑也，终不解矣。",
+      "target": {
+        "text": "其",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "shishuo-a005-o2",
+          "text": "老师本人",
+          "explanation": "“老师本人”与本句语境不符。它们，指不跟从老师学习而遗留下的问题。"
+        },
+        {
+          "id": "shishuo-a005-o3",
+          "text": "学习的方法",
+          "explanation": "“学习的方法”与本句语境不符。它们，指不跟从老师学习而遗留下的问题。"
+        },
+        {
+          "id": "shishuo-a005-o4",
+          "text": "自己的年龄",
+          "explanation": "“自己的年龄”与本句语境不符。它们，指不跟从老师学习而遗留下的问题。"
+        },
+        {
+          "id": "shishuo-a005-o1",
+          "text": "未解决的问题",
+          "explanation": "它们，指不跟从老师学习而遗留下的问题。"
+        }
+      ],
+      "correctOptionId": "shishuo-a005-o1",
+      "explanation": "它们，指不跟从老师学习而遗留下的问题。",
+      "definition": "它们，指不跟从老师学习而遗留下的问题。",
+      "sourceNoteTerm": "其为惑也",
+      "sourceNoteDefinition": "它们作为疑惑。其，它们，指不跟从老师学习而遗留下的问题。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "p",
+      "sourceHash": "56a876454799987253f7a29aca15d765df8bbaab616bf3e227ff069774a9c4eb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q006",
+      "revision": 1,
+      "annotationId": "shishuo-a006",
+      "noteId": "shishuo-p85-q",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "生乎吾前，其闻道也固先乎吾，吾从而师之",
+      "target": {
+        "text": "闻",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "shishuo-a006-o3",
+          "text": "声望",
+          "explanation": "“声望”与本句语境不符。知道，懂得。"
+        },
+        {
+          "id": "shishuo-a006-o4",
+          "text": "闻到",
+          "explanation": "“闻到”与本句语境不符。知道，懂得。"
+        },
+        {
+          "id": "shishuo-a006-o1",
+          "text": "知道，懂得",
+          "explanation": "知道，懂得。"
+        },
+        {
+          "id": "shishuo-a006-o2",
+          "text": "听说传闻",
+          "explanation": "“听说传闻”与本句语境不符。知道，懂得。"
+        }
+      ],
+      "correctOptionId": "shishuo-a006-o1",
+      "explanation": "知道，懂得。",
+      "definition": "知道，懂得。",
+      "sourceNoteTerm": "闻",
+      "sourceNoteDefinition": "知道，懂得。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "q",
+      "sourceHash": "4d34e77bee8bdac524f8b272307d86deb43c916e69d9dc12555db0f1f5777107",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q007",
+      "revision": 1,
+      "annotationId": "shishuo-a007",
+      "noteId": "shishuo-p85-r",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "其闻道也固先乎吾，吾从而师之",
+      "target": {
+        "text": "从而师之",
+        "start": 10,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "shishuo-a007-o4",
+          "text": "于是自己当了老师",
+          "explanation": "“于是自己当了老师”与本句语境不符。跟随他学习，即以他为老师。"
+        },
+        {
+          "id": "shishuo-a007-o1",
+          "text": "跟随他学习，拜他为师",
+          "explanation": "跟随他学习，即以他为老师。"
+        },
+        {
+          "id": "shishuo-a007-o2",
+          "text": "跟随他去寻找老师",
+          "explanation": "“跟随他去寻找老师”与本句语境不符。跟随他学习，即以他为老师。"
+        },
+        {
+          "id": "shishuo-a007-o3",
+          "text": "使他跟我学习",
+          "explanation": "“使他跟我学习”与本句语境不符。跟随他学习，即以他为老师。"
+        }
+      ],
+      "correctOptionId": "shishuo-a007-o1",
+      "explanation": "跟随他学习，即以他为老师。",
+      "definition": "跟随他学习，即以他为老师。",
+      "sourceNoteTerm": "从而师之",
+      "sourceNoteDefinition": "跟随他学习，即以他为老师。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "r",
+      "sourceHash": "0f7b6556f62c949a74a385aac04c40caac373e9e9c0ac870185e2f3cff2ccc59",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q008",
+      "revision": 1,
+      "annotationId": "shishuo-a008",
+      "noteId": "shishuo-p85-s",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "吾师道也，夫庸知其年之先后生于吾乎？",
+      "target": {
+        "text": "师",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "shishuo-a008-o1",
+          "text": "学习",
+          "explanation": "“吾师道”所学的对象是“道”。"
+        },
+        {
+          "id": "shishuo-a008-o2",
+          "text": "教授",
+          "explanation": "“教授”不符合此处语境。“吾师道”所学的对象是“道”。"
+        },
+        {
+          "id": "shishuo-a008-o3",
+          "text": "率领军队",
+          "explanation": "“率领军队”不符合此处语境。“吾师道”所学的对象是“道”。"
+        },
+        {
+          "id": "shishuo-a008-o4",
+          "text": "聘请工匠",
+          "explanation": "“聘请工匠”不符合此处语境。“吾师道”所学的对象是“道”。"
+        }
+      ],
+      "correctOptionId": "shishuo-a008-o1",
+      "explanation": "“吾师道”所学的对象是“道”。",
+      "definition": "学习。",
+      "sourceNoteTerm": "吾师道也",
+      "sourceNoteDefinition": "我学习的是道。师，学习。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "s",
+      "sourceHash": "3aeee0fbd6b3074e2c29b503f96318df921817a825ff8b448c3cddb9503f8719",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页（PDF第92页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q009",
+      "revision": 1,
+      "annotationId": "shishuo-a009",
+      "noteId": "shishuo-p85-t",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "吾师道也，夫庸知其年之先后生于吾乎？",
+      "target": {
+        "text": "夫庸知其年之先后生于吾乎",
+        "start": 5,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "shishuo-a009-o2",
+          "text": "怎么知道他比我年长呢",
+          "explanation": "“怎么知道他比我年长呢”与本句语境不符。哪管他是生在我之前还是生在我之后呢？庸，表示反问语气。"
+        },
+        {
+          "id": "shishuo-a009-o3",
+          "text": "为何他生在我之后呢",
+          "explanation": "“为何他生在我之后呢”与本句语境不符。哪管他是生在我之前还是生在我之后呢？庸，表示反问语气。"
+        },
+        {
+          "id": "shishuo-a009-o4",
+          "text": "他哪里知道我的年纪呢",
+          "explanation": "“他哪里知道我的年纪呢”与本句语境不符。哪管他是生在我之前还是生在我之后呢？庸，表示反问语气。"
+        },
+        {
+          "id": "shishuo-a009-o1",
+          "text": "何必管他比我年长还是年幼",
+          "explanation": "哪管他是生在我之前还是生在我之后呢？庸，表示反问语气。"
+        }
+      ],
+      "correctOptionId": "shishuo-a009-o1",
+      "explanation": "哪管他是生在我之前还是生在我之后呢？庸，表示反问语气。",
+      "definition": "哪管他是生在我之前还是生在我之后呢？庸，表示反问语气。",
+      "sourceNoteTerm": "夫庸知其年之先后生于吾乎",
+      "sourceNoteDefinition": "哪管他是生在我之前还是生在我之后呢？庸，表示反问语气。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "t",
+      "sourceHash": "dfac903f0139386ebdb94c0de59c2f08f85b3a390352f65aa78a0dfafbc87099",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q010",
+      "revision": 1,
+      "annotationId": "shishuo-a010",
+      "noteId": "shishuo-p85-@1",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "是故无贵无贱，无长无少",
+      "target": {
+        "text": "无贵无贱",
+        "start": 2,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "shishuo-a010-o3",
+          "text": "富贵不能持久",
+          "explanation": "“富贵不能持久”与本句语境不符。意思是就从师问道来说，没有贵和贱的区分。"
+        },
+        {
+          "id": "shishuo-a010-o4",
+          "text": "不必看重财富",
+          "explanation": "“不必看重财富”与本句语境不符。意思是就从师问道来说，没有贵和贱的区分。"
+        },
+        {
+          "id": "shishuo-a010-o1",
+          "text": "从师不分贵贱",
+          "explanation": "意思是就从师问道来说，没有贵和贱的区分。"
+        },
+        {
+          "id": "shishuo-a010-o2",
+          "text": "天下没有贵人",
+          "explanation": "“天下没有贵人”与本句语境不符。意思是就从师问道来说，没有贵和贱的区分。"
+        }
+      ],
+      "correctOptionId": "shishuo-a010-o1",
+      "explanation": "意思是就从师问道来说，没有贵和贱的区分。",
+      "definition": "意思是就从师问道来说，没有贵和贱的区分。",
+      "sourceNoteTerm": "无贵无贱",
+      "sourceNoteDefinition": "意思是就从师问道来说，没有贵和贱的区分。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "@1",
+      "sourceHash": "72ff49cfefcd2914394c38406960e59dc42f6616dd38d271da5f989a7bde1fae",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q011",
+      "revision": 1,
+      "annotationId": "shishuo-a011",
+      "noteId": "shishuo-p85-@2",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "是故无贵无贱，无长无少，道之所存，师之所存也。",
+      "target": {
+        "text": "道之所存，师之所存也",
+        "start": 12,
+        "end": 22
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "shishuo-a011-o4",
+          "text": "道理只能在学校中学到",
+          "explanation": "“道理只能在学校中学到”与本句语境不符。道存在的地方，就是老师在的地方。意思是谁懂得道，谁就是自己的老师。"
+        },
+        {
+          "id": "shishuo-a011-o1",
+          "text": "谁懂得道谁就是老师",
+          "explanation": "道存在的地方，就是老师在的地方。意思是谁懂得道，谁就是自己的老师。"
+        },
+        {
+          "id": "shishuo-a011-o2",
+          "text": "只有老师才能拥有道",
+          "explanation": "“只有老师才能拥有道”与本句语境不符。道存在的地方，就是老师在的地方。意思是谁懂得道，谁就是自己的老师。"
+        },
+        {
+          "id": "shishuo-a011-o3",
+          "text": "老师所到之处都有学生",
+          "explanation": "“老师所到之处都有学生”与本句语境不符。道存在的地方，就是老师在的地方。意思是谁懂得道，谁就是自己的老师。"
+        }
+      ],
+      "correctOptionId": "shishuo-a011-o1",
+      "explanation": "道存在的地方，就是老师在的地方。意思是谁懂得道，谁就是自己的老师。",
+      "definition": "道存在的地方，就是老师在的地方。意思是谁懂得道，谁就是自己的老师。",
+      "sourceNoteTerm": "道之所存，师之所存也",
+      "sourceNoteDefinition": "道存在的地方，就是老师在的地方。意思是谁懂得道，谁就是自己的老师。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "@2",
+      "sourceHash": "66ad570d933e552c7ebc2640d62761abb748ec410a52102f9560d9bcdb3672e1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q012",
+      "revision": 1,
+      "annotationId": "shishuo-a012",
+      "noteId": "shishuo-p85-@3",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "吾师道也，夫庸知其年之先后生于吾乎？",
+      "target": {
+        "text": "师道",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "shishuo-a012-o1",
+          "text": "尊师学习的风尚",
+          "explanation": "文中感叹社会上的从师风气失传。"
+        },
+        {
+          "id": "shishuo-a012-o2",
+          "text": "老师传授的一门技艺",
+          "explanation": "“老师传授的一门技艺”不符合此处语境。文中感叹社会上的从师风气失传。"
+        },
+        {
+          "id": "shishuo-a012-o3",
+          "text": "师生的辈分次序",
+          "explanation": "“师生的辈分次序”不符合此处语境。文中感叹社会上的从师风气失传。"
+        },
+        {
+          "id": "shishuo-a012-o4",
+          "text": "求师所走的道路",
+          "explanation": "“求师所走的道路”不符合此处语境。文中感叹社会上的从师风气失传。"
+        }
+      ],
+      "correctOptionId": "shishuo-a012-o1",
+      "explanation": "文中感叹社会上的从师风气失传。",
+      "definition": "尊师学习的风尚。",
+      "sourceNoteTerm": "师道",
+      "sourceNoteDefinition": "尊师学习的风尚。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "@3",
+      "sourceHash": "c46e2b16e0706e580cac27816bba34da838627af19cf046ff9658c4dc94855fa",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页（PDF第92页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q013",
+      "revision": 1,
+      "annotationId": "shishuo-a013",
+      "noteId": "shishuo-p85-@4",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "古之圣人，其出人也远矣",
+      "target": {
+        "text": "出人",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "shishuo-a013-o2",
+          "text": "离开人群",
+          "explanation": "“离开人群”与本句语境不符。超出一般人。"
+        },
+        {
+          "id": "shishuo-a013-o3",
+          "text": "培养人才",
+          "explanation": "“培养人才”与本句语境不符。超出一般人。"
+        },
+        {
+          "id": "shishuo-a013-o4",
+          "text": "外出访人",
+          "explanation": "“外出访人”与本句语境不符。超出一般人。"
+        },
+        {
+          "id": "shishuo-a013-o1",
+          "text": "超出一般人",
+          "explanation": "超出一般人。"
+        }
+      ],
+      "correctOptionId": "shishuo-a013-o1",
+      "explanation": "超出一般人。",
+      "definition": "超出一般人。",
+      "sourceNoteTerm": "出人",
+      "sourceNoteDefinition": "超出一般人。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "@4",
+      "sourceHash": "e62cb8fd432d702317ef1992e1261a3794f061c5176889a7947697acbf615a24",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q014",
+      "revision": 1,
+      "annotationId": "shishuo-a014",
+      "noteId": "shishuo-p85-@5",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "古之圣人，其出人也远矣，犹且从师而问焉",
+      "target": {
+        "text": "犹且",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "shishuo-a014-o3",
+          "text": "况且",
+          "explanation": "“况且”与本句语境不符。尚且，还。"
+        },
+        {
+          "id": "shishuo-a014-o4",
+          "text": "好像",
+          "explanation": "“好像”与本句语境不符。尚且，还。"
+        },
+        {
+          "id": "shishuo-a014-o1",
+          "text": "尚且，还",
+          "explanation": "尚且，还。"
+        },
+        {
+          "id": "shishuo-a014-o2",
+          "text": "于是",
+          "explanation": "“于是”与本句语境不符。尚且，还。"
+        }
+      ],
+      "correctOptionId": "shishuo-a014-o1",
+      "explanation": "尚且，还。",
+      "definition": "尚且，还。",
+      "sourceNoteTerm": "犹且",
+      "sourceNoteDefinition": "尚且，还。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "@5",
+      "sourceHash": "25de4a4ad1fadfe1648e591c4d03a850ad63da0d418907032e5d66a4506c0226",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q015",
+      "revision": 1,
+      "annotationId": "shishuo-a015",
+      "noteId": "shishuo-p85-@6",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "今之众人，其下圣人也亦远矣",
+      "target": {
+        "text": "众人",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "shishuo-a015-o4",
+          "text": "各位老师",
+          "explanation": "“各位老师”与本句语境不符。一般人。"
+        },
+        {
+          "id": "shishuo-a015-o1",
+          "text": "一般人",
+          "explanation": "一般人。"
+        },
+        {
+          "id": "shishuo-a015-o2",
+          "text": "众多的人",
+          "explanation": "“众多的人”与本句语境不符。一般人。"
+        },
+        {
+          "id": "shishuo-a015-o3",
+          "text": "学生们",
+          "explanation": "“学生们”与本句语境不符。一般人。"
+        }
+      ],
+      "correctOptionId": "shishuo-a015-o1",
+      "explanation": "一般人。",
+      "definition": "一般人。",
+      "sourceNoteTerm": "众人",
+      "sourceNoteDefinition": "一般人。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "@6",
+      "sourceHash": "800da81da52d3efaa88114c31b1185328d7388124ede740b5237214f7134d7f2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q016",
+      "revision": 1,
+      "annotationId": "shishuo-a016",
+      "noteId": "shishuo-p85-@7",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "是故圣益圣，愚益愚。",
+      "target": {
+        "text": "益",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "shishuo-a016-o1",
+          "text": "更加、越发",
+          "explanation": "更加、越发。"
+        },
+        {
+          "id": "shishuo-a016-o2",
+          "text": "好处",
+          "explanation": "“好处”与本句语境不符。更加、越发。"
+        },
+        {
+          "id": "shishuo-a016-o3",
+          "text": "增加数量",
+          "explanation": "“增加数量”与本句语境不符。更加、越发。"
+        },
+        {
+          "id": "shishuo-a016-o4",
+          "text": "有益",
+          "explanation": "“有益”与本句语境不符。更加、越发。"
+        }
+      ],
+      "correctOptionId": "shishuo-a016-o1",
+      "explanation": "更加、越发。",
+      "definition": "更加、越发。",
+      "sourceNoteTerm": "圣益圣，愚益愚",
+      "sourceNoteDefinition": "圣人更加圣明，愚人更加愚昧。益，更加、越发。",
+      "textbookPage": 85,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "e7df2b6e979c4298bf014991e683e75235bb29ec03daa748011505fe565e3b43",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第85页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q017",
+      "revision": 1,
+      "annotationId": "shishuo-a017",
+      "noteId": "shishuo-p86-a",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "于其身也，则耻师焉，惑矣。",
+      "target": {
+        "text": "身",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "shishuo-a017-o2",
+          "text": "身体",
+          "explanation": "“身体”与本句语境不符。自己。"
+        },
+        {
+          "id": "shishuo-a017-o3",
+          "text": "身世",
+          "explanation": "“身世”与本句语境不符。自己。"
+        },
+        {
+          "id": "shishuo-a017-o4",
+          "text": "亲属",
+          "explanation": "“亲属”与本句语境不符。自己。"
+        },
+        {
+          "id": "shishuo-a017-o1",
+          "text": "自己",
+          "explanation": "自己。"
+        }
+      ],
+      "correctOptionId": "shishuo-a017-o1",
+      "explanation": "自己。",
+      "definition": "自己。",
+      "sourceNoteTerm": "身",
+      "sourceNoteDefinition": "自己。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "a",
+      "sourceHash": "efc02a3186ef8e31c5571021da2f0c0405552c47339db8e9e5c1963d04553dd3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q018",
+      "revision": 1,
+      "annotationId": "shishuo-a018",
+      "noteId": "shishuo-p86-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "于其身也，则耻师焉，惑矣。",
+      "target": {
+        "text": "耻师",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "shishuo-a018-o3",
+          "text": "以教人为耻",
+          "explanation": "“以教人为耻”与本句语境不符。以从师学习为耻。"
+        },
+        {
+          "id": "shishuo-a018-o4",
+          "text": "因老师而羞愧",
+          "explanation": "“因老师而羞愧”与本句语境不符。以从师学习为耻。"
+        },
+        {
+          "id": "shishuo-a018-o1",
+          "text": "以从师为耻",
+          "explanation": "以从师学习为耻。"
+        },
+        {
+          "id": "shishuo-a018-o2",
+          "text": "使老师蒙羞",
+          "explanation": "“使老师蒙羞”与本句语境不符。以从师学习为耻。"
+        }
+      ],
+      "correctOptionId": "shishuo-a018-o1",
+      "explanation": "以从师学习为耻。",
+      "definition": "以从师学习为耻。",
+      "sourceNoteTerm": "耻师",
+      "sourceNoteDefinition": "以从师学习为耻。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "b",
+      "sourceHash": "ab8e92a2032281a8d14e04ed46d4dd5b0a820cb6721f6ec375974b76717b4f93",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q019",
+      "revision": 1,
+      "annotationId": "shishuo-a019",
+      "noteId": "shishuo-p86-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "于其身也，则耻师焉，惑矣。",
+      "target": {
+        "text": "惑",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "shishuo-a019-o4",
+          "text": "诱惑",
+          "explanation": "“诱惑”与本句语境不符。糊涂。"
+        },
+        {
+          "id": "shishuo-a019-o1",
+          "text": "糊涂",
+          "explanation": "糊涂。"
+        },
+        {
+          "id": "shishuo-a019-o2",
+          "text": "迷惑别人",
+          "explanation": "“迷惑别人”与本句语境不符。糊涂。"
+        },
+        {
+          "id": "shishuo-a019-o3",
+          "text": "疑问",
+          "explanation": "“疑问”与本句语境不符。糊涂。"
+        }
+      ],
+      "correctOptionId": "shishuo-a019-o1",
+      "explanation": "糊涂。",
+      "definition": "糊涂。",
+      "sourceNoteTerm": "惑",
+      "sourceNoteDefinition": "糊涂。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "c",
+      "sourceHash": "0355f5e4621d9ced9ab0d6df1a4dcb74c98aefecd304ce67ff0e3e0601a961cf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q020",
+      "revision": 1,
+      "annotationId": "shishuo-a020",
+      "noteId": "shishuo-p86-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "彼童子之师，授之书而习其句读者，非吾所谓传其道解其惑者也。",
+      "target": {
+        "text": "童子",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "shishuo-a020-o1",
+          "text": "未成年的男子",
+          "explanation": "未成年的男子。"
+        },
+        {
+          "id": "shishuo-a020-o2",
+          "text": "年纪小的侍从",
+          "explanation": "“年纪小的侍从”与本句语境不符。未成年的男子。"
+        },
+        {
+          "id": "shishuo-a020-o3",
+          "text": "刚入学的学生",
+          "explanation": "“刚入学的学生”与本句语境不符。未成年的男子。"
+        },
+        {
+          "id": "shishuo-a020-o4",
+          "text": "老师的儿子",
+          "explanation": "“老师的儿子”与本句语境不符。未成年的男子。"
+        }
+      ],
+      "correctOptionId": "shishuo-a020-o1",
+      "explanation": "未成年的男子。",
+      "definition": "未成年的男子。",
+      "sourceNoteTerm": "童子",
+      "sourceNoteDefinition": "未成年的男子。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "d",
+      "sourceHash": "42ec4512d299a091d6fcdca1cfb7ce14d3cf99d950ecb87d337b82a2a5e46206",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q021",
+      "revision": 1,
+      "annotationId": "shishuo-a021",
+      "noteId": "shishuo-p86-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "授之书而习其句读者",
+      "target": {
+        "text": "句读",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "shishuo-a021-o2",
+          "text": "诵读的声音",
+          "explanation": "“诵读的声音”与本句语境不符。指断开句子的知识。"
+        },
+        {
+          "id": "shishuo-a021-o3",
+          "text": "文章的辞采",
+          "explanation": "“文章的辞采”与本句语境不符。指断开句子的知识。"
+        },
+        {
+          "id": "shishuo-a021-o4",
+          "text": "造句的方法",
+          "explanation": "“造句的方法”与本句语境不符。指断开句子的知识。"
+        },
+        {
+          "id": "shishuo-a021-o1",
+          "text": "断句的知识",
+          "explanation": "指断开句子的知识。"
+        }
+      ],
+      "correctOptionId": "shishuo-a021-o1",
+      "explanation": "指断开句子的知识。",
+      "definition": "指断开句子的知识。",
+      "sourceNoteTerm": "授之书而习其句读",
+      "sourceNoteDefinition": "教给他书本的文字，（帮助他）学习句读。句读，指断开句子的知识。一句话后面的停顿为句，一句话中间短暂的停顿为读。古书没有标点，所以要学习句读。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "e",
+      "sourceHash": "08f0f4ad13bc03c52200ba1795a862c317ba9cac3f3366dcf8c37cda6b2f4e7e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q022",
+      "revision": 1,
+      "annotationId": "shishuo-a022",
+      "noteId": "shishuo-p86-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "句读之不知，惑之不解，或师焉，或不焉，小学而大遗，吾未见其明也。",
+      "target": {
+        "text": "句读之不知",
+        "start": 0,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "shishuo-a022-o3",
+          "text": "读不出字音",
+          "explanation": "“读不出字音”与本句语境不符。不明句读。下文“惑之不解”结构同此。"
+        },
+        {
+          "id": "shishuo-a022-o4",
+          "text": "不明白整篇意思",
+          "explanation": "“不明白整篇意思”与本句语境不符。不明句读。下文“惑之不解”结构同此。"
+        },
+        {
+          "id": "shishuo-a022-o1",
+          "text": "不懂得断句",
+          "explanation": "不明句读。下文“惑之不解”结构同此。"
+        },
+        {
+          "id": "shishuo-a022-o2",
+          "text": "不知道句子的出处",
+          "explanation": "“不知道句子的出处”与本句语境不符。不明句读。下文“惑之不解”结构同此。"
+        }
+      ],
+      "correctOptionId": "shishuo-a022-o1",
+      "explanation": "不明句读。下文“惑之不解”结构同此。",
+      "definition": "不明句读。下文“惑之不解”结构同此。",
+      "sourceNoteTerm": "句读之不知",
+      "sourceNoteDefinition": "不明句读。下文“惑之不解”结构同此。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "f",
+      "sourceHash": "a197258b3241a701c6f78b24ec43a30aa242804f91bcd420c70f556a3d2a7b3b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q023",
+      "revision": 1,
+      "annotationId": "shishuo-a023",
+      "noteId": "shishuo-p86-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "句读之不知，惑之不解，或师焉，或不焉，小学而大遗，吾未见其明也。",
+      "target": {
+        "text": "不",
+        "start": 16,
+        "end": 17
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "shishuo-a023-o4",
+          "text": "毋",
+          "explanation": "“毋”与本句语境不符。“或不焉”之“不”读 fǒu，同“否”，说有的人遇到惑却不从师。"
+        },
+        {
+          "id": "shishuo-a023-o1",
+          "text": "否",
+          "explanation": "“或不焉”之“不”读 fǒu，同“否”，说有的人遇到惑却不从师。"
+        },
+        {
+          "id": "shishuo-a023-o2",
+          "text": "无",
+          "explanation": "“无”与本句语境不符。“或不焉”之“不”读 fǒu，同“否”，说有的人遇到惑却不从师。"
+        },
+        {
+          "id": "shishuo-a023-o3",
+          "text": "未",
+          "explanation": "“未”与本句语境不符。“或不焉”之“不”读 fǒu，同“否”，说有的人遇到惑却不从师。"
+        }
+      ],
+      "correctOptionId": "shishuo-a023-o1",
+      "explanation": "“或不焉”之“不”读 fǒu，同“否”，说有的人遇到惑却不从师。",
+      "definition": "同“否”。",
+      "sourceNoteTerm": "或师焉，或不焉",
+      "sourceNoteDefinition": "有的向老师学习，有的不向老师学习。前一个“或”指代“句读之不知”，后一个“或”指代“惑之不解”。不，同“否”。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "g",
+      "sourceHash": "c37f38d9431c2af7f3987a56560c1522215d4b267b52445c68b4907b360ff263",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q024",
+      "revision": 1,
+      "annotationId": "shishuo-a024",
+      "noteId": "shishuo-p86-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "句读之不知，惑之不解，或师焉，或不焉，小学而大遗，吾未见其明也。",
+      "target": {
+        "text": "小学而大遗",
+        "start": 19,
+        "end": 24
+      },
+      "options": [
+        {
+          "id": "shishuo-a024-o1",
+          "text": "学小的方面却放弃大的方面",
+          "explanation": "小的方面要学习，大的方面却放弃了。"
+        },
+        {
+          "id": "shishuo-a024-o2",
+          "text": "幼年学习成年遗忘",
+          "explanation": "“幼年学习成年遗忘”与本句语境不符。小的方面要学习，大的方面却放弃了。"
+        },
+        {
+          "id": "shishuo-a024-o3",
+          "text": "小学生把书遗失",
+          "explanation": "“小学生把书遗失”与本句语境不符。小的方面要学习，大的方面却放弃了。"
+        },
+        {
+          "id": "shishuo-a024-o4",
+          "text": "小学教的内容太少",
+          "explanation": "“小学教的内容太少”与本句语境不符。小的方面要学习，大的方面却放弃了。"
+        }
+      ],
+      "correctOptionId": "shishuo-a024-o1",
+      "explanation": "小的方面要学习，大的方面却放弃了。",
+      "definition": "小的方面要学习，大的方面却放弃了。",
+      "sourceNoteTerm": "小学而大遗",
+      "sourceNoteDefinition": "小的方面要学习，大的方面却放弃了。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "h",
+      "sourceHash": "f0e7cd1227bdea939e5fd42bbeaf0be36a26d6898f5ba55de1a2f52ec0fb537e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q025",
+      "revision": 1,
+      "annotationId": "shishuo-a025",
+      "noteId": "shishuo-p86-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "巫医乐师百工之人，不耻相师。",
+      "target": {
+        "text": "乐师",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "shishuo-a025-o2",
+          "text": "教授礼仪的人",
+          "explanation": "“教授礼仪的人”与本句语境不符。以演奏音乐为职业的人。"
+        },
+        {
+          "id": "shishuo-a025-o3",
+          "text": "制作乐器的人",
+          "explanation": "“制作乐器的人”与本句语境不符。以演奏音乐为职业的人。"
+        },
+        {
+          "id": "shishuo-a025-o4",
+          "text": "欣赏音乐的人",
+          "explanation": "“欣赏音乐的人”与本句语境不符。以演奏音乐为职业的人。"
+        },
+        {
+          "id": "shishuo-a025-o1",
+          "text": "演奏音乐为业的人",
+          "explanation": "以演奏音乐为职业的人。"
+        }
+      ],
+      "correctOptionId": "shishuo-a025-o1",
+      "explanation": "以演奏音乐为职业的人。",
+      "definition": "以演奏音乐为职业的人。",
+      "sourceNoteTerm": "乐师",
+      "sourceNoteDefinition": "以演奏音乐为职业的人。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "j",
+      "sourceHash": "efd13ffa50af3caebb95f033faa5e468e689fa78602ef2161164bd3f7ad5ebc8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q026",
+      "revision": 1,
+      "annotationId": "shishuo-a026",
+      "noteId": "shishuo-p86-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "巫医乐师百工之人，不耻相师。",
+      "target": {
+        "text": "百工",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "shishuo-a026-o3",
+          "text": "各级官吏",
+          "explanation": "“各级官吏”与本句语境不符。泛指各种工匠。"
+        },
+        {
+          "id": "shishuo-a026-o4",
+          "text": "做工百日",
+          "explanation": "“做工百日”与本句语境不符。泛指各种工匠。"
+        },
+        {
+          "id": "shishuo-a026-o1",
+          "text": "各种工匠",
+          "explanation": "泛指各种工匠。"
+        },
+        {
+          "id": "shishuo-a026-o2",
+          "text": "百位老师",
+          "explanation": "“百位老师”与本句语境不符。泛指各种工匠。"
+        }
+      ],
+      "correctOptionId": "shishuo-a026-o1",
+      "explanation": "泛指各种工匠。",
+      "definition": "泛指各种工匠。",
+      "sourceNoteTerm": "百工",
+      "sourceNoteDefinition": "泛指各种工匠。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "k",
+      "sourceHash": "9d03527913620179bc216027b52b23ce36bd9d4f53d5b0d770aba5aff3889f5b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q027",
+      "revision": 1,
+      "annotationId": "shishuo-a027",
+      "noteId": "shishuo-p86-l",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "巫医乐师百工之人，不耻相师。",
+      "target": {
+        "text": "不耻相师",
+        "start": 9,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "shishuo-a027-o4",
+          "text": "从不批评自己的老师",
+          "explanation": "“从不批评自己的老师”与本句语境不符。不以拜别人为师为耻。"
+        },
+        {
+          "id": "shishuo-a027-o1",
+          "text": "不以相互学习为耻",
+          "explanation": "不以拜别人为师为耻。"
+        },
+        {
+          "id": "shishuo-a027-o2",
+          "text": "以相互学习为耻",
+          "explanation": "“以相互学习为耻”与本句语境不符。不以拜别人为师为耻。"
+        },
+        {
+          "id": "shishuo-a027-o3",
+          "text": "不愿向别人求教",
+          "explanation": "“不愿向别人求教”与本句语境不符。不以拜别人为师为耻。"
+        }
+      ],
+      "correctOptionId": "shishuo-a027-o1",
+      "explanation": "不以拜别人为师为耻。",
+      "definition": "不以拜别人为师为耻。",
+      "sourceNoteTerm": "不耻相师",
+      "sourceNoteDefinition": "不以拜别人为师为耻。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "l",
+      "sourceHash": "3cca6b9337a482fab6025574f90a854f3aa0d62cd0d32b63f0a870a4b256128c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q028",
+      "revision": 1,
+      "annotationId": "shishuo-a028",
+      "noteId": "shishuo-p86-m",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "士大夫之族，曰师曰弟子云者，则群聚而笑之。",
+      "target": {
+        "text": "族",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "shishuo-a028-o1",
+          "text": "类",
+          "explanation": "类。"
+        },
+        {
+          "id": "shishuo-a028-o2",
+          "text": "家族",
+          "explanation": "“家族”与本句语境不符。类。"
+        },
+        {
+          "id": "shishuo-a028-o3",
+          "text": "聚居",
+          "explanation": "“聚居”与本句语境不符。类。"
+        },
+        {
+          "id": "shishuo-a028-o4",
+          "text": "宗族",
+          "explanation": "“宗族”与本句语境不符。类。"
+        }
+      ],
+      "correctOptionId": "shishuo-a028-o1",
+      "explanation": "类。",
+      "definition": "类。",
+      "sourceNoteTerm": "族",
+      "sourceNoteDefinition": "类。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "m",
+      "sourceHash": "9113273a7a930fbe2a9026cd56f05462763f814f963055a998ae40d73c718f36",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q029",
+      "revision": 1,
+      "annotationId": "shishuo-a029",
+      "noteId": "shishuo-p86-n",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "士大夫之族，曰师曰弟子云者，则群聚而笑之。",
+      "target": {
+        "text": "云者",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "shishuo-a029-o2",
+          "text": "谈话的人",
+          "explanation": "“谈话的人”与本句语境不符。如此之类。"
+        },
+        {
+          "id": "shishuo-a029-o3",
+          "text": "说话的人",
+          "explanation": "“说话的人”与本句语境不符。如此之类。"
+        },
+        {
+          "id": "shishuo-a029-o4",
+          "text": "人们说",
+          "explanation": "“人们说”与本句语境不符。如此之类。"
+        },
+        {
+          "id": "shishuo-a029-o1",
+          "text": "如此之类",
+          "explanation": "如此之类。"
+        }
+      ],
+      "correctOptionId": "shishuo-a029-o1",
+      "explanation": "如此之类。",
+      "definition": "如此之类。",
+      "sourceNoteTerm": "曰师曰弟子云者",
+      "sourceNoteDefinition": "说谁是谁的老师、谁是谁的学生之类的话。云者，如此之类。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "n",
+      "sourceHash": "3639dc4900f7a68b8c878aea9f3ed41796e281a08c7d559f7fe430105c024cb1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q030",
+      "revision": 1,
+      "annotationId": "shishuo-a030",
+      "noteId": "shishuo-p86-o",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "彼与彼年相若也，道相似也",
+      "target": {
+        "text": "年相若",
+        "start": 3,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "shishuo-a030-o3",
+          "text": "学习年限相同",
+          "explanation": "“学习年限相同”与本句语境不符。年龄差不多。"
+        },
+        {
+          "id": "shishuo-a030-o4",
+          "text": "资历相近",
+          "explanation": "“资历相近”与本句语境不符。年龄差不多。"
+        },
+        {
+          "id": "shishuo-a030-o1",
+          "text": "年龄差不多",
+          "explanation": "年龄差不多。"
+        },
+        {
+          "id": "shishuo-a030-o2",
+          "text": "年龄相差很大",
+          "explanation": "“年龄相差很大”与本句语境不符。年龄差不多。"
+        }
+      ],
+      "correctOptionId": "shishuo-a030-o1",
+      "explanation": "年龄差不多。",
+      "definition": "年龄差不多。",
+      "sourceNoteTerm": "年相若",
+      "sourceNoteDefinition": "年龄差不多。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "o",
+      "sourceHash": "12e28f9f4509927f76b4286b3a61bebeb2085ef9d5a4377ae7347e944a950b8e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q031",
+      "revision": 1,
+      "annotationId": "shishuo-a031",
+      "noteId": "shishuo-p86-p",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "彼与彼年相若也，道相似也，位卑则足羞，官盛则近谀。",
+      "target": {
+        "text": "谀",
+        "start": 23,
+        "end": 24
+      },
+      "options": [
+        {
+          "id": "shishuo-a031-o4",
+          "text": "批评",
+          "explanation": "“批评”与本句语境不符。谄媚奉承。"
+        },
+        {
+          "id": "shishuo-a031-o1",
+          "text": "谄媚奉承",
+          "explanation": "谄媚奉承。"
+        },
+        {
+          "id": "shishuo-a031-o2",
+          "text": "劝说",
+          "explanation": "“劝说”与本句语境不符。谄媚奉承。"
+        },
+        {
+          "id": "shishuo-a031-o3",
+          "text": "称赞其才德",
+          "explanation": "“称赞其才德”与本句语境不符。谄媚奉承。"
+        }
+      ],
+      "correctOptionId": "shishuo-a031-o1",
+      "explanation": "谄媚奉承。",
+      "definition": "谄媚奉承。",
+      "sourceNoteTerm": "位卑则足羞，官盛则近谀",
+      "sourceNoteDefinition": "以地位低者为师，就感到十分耻辱；以官职高者为师，就觉得是近乎谄媚。谀，谄媚奉承。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "p",
+      "sourceHash": "a7d21a829dd348ceab53460448f5871fa873564f6fcb1e184cc94a42dd2a6c75",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q032",
+      "revision": 1,
+      "annotationId": "shishuo-a032",
+      "noteId": "shishuo-p86-q",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "巫医乐师百工之人，君子不齿，今其智乃反不能及，其可怪也欤！",
+      "target": {
+        "text": "齿",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "shishuo-a032-o1",
+          "text": "并列、排列",
+          "explanation": "并列、排列。"
+        },
+        {
+          "id": "shishuo-a032-o2",
+          "text": "牙齿",
+          "explanation": "“牙齿”与本句语境不符。并列、排列。"
+        },
+        {
+          "id": "shishuo-a032-o3",
+          "text": "年龄",
+          "explanation": "“年龄”与本句语境不符。并列、排列。"
+        },
+        {
+          "id": "shishuo-a032-o4",
+          "text": "谈论",
+          "explanation": "“谈论”与本句语境不符。并列、排列。"
+        }
+      ],
+      "correctOptionId": "shishuo-a032-o1",
+      "explanation": "并列、排列。",
+      "definition": "并列、排列。",
+      "sourceNoteTerm": "不齿",
+      "sourceNoteDefinition": "不与同列，意思是看不起。齿，并列、排列。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "q",
+      "sourceHash": "a3b17392797fd4431be8da90bb50cd8cdbdfb92255fd68c9c042ca166e738cb5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q033",
+      "revision": 1,
+      "annotationId": "shishuo-a033",
+      "noteId": "shishuo-p86-r",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "巫医乐师百工之人，君子不齿，今其智乃反不能及，其可怪也欤！",
+      "target": {
+        "text": "乃",
+        "start": 17,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "shishuo-a033-o2",
+          "text": "才",
+          "explanation": "“才”与本句语境不符。竟。"
+        },
+        {
+          "id": "shishuo-a033-o3",
+          "text": "于是",
+          "explanation": "“于是”与本句语境不符。竟。"
+        },
+        {
+          "id": "shishuo-a033-o4",
+          "text": "就是",
+          "explanation": "“就是”与本句语境不符。竟。"
+        },
+        {
+          "id": "shishuo-a033-o1",
+          "text": "竟",
+          "explanation": "竟。"
+        }
+      ],
+      "correctOptionId": "shishuo-a033-o1",
+      "explanation": "竟。",
+      "definition": "竟。",
+      "sourceNoteTerm": "乃",
+      "sourceNoteDefinition": "竟。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "r",
+      "sourceHash": "f0b45b4dfb7b7ded626504e9b02773345a45df9402709c8eed19e0266ebbd330",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q034",
+      "revision": 1,
+      "annotationId": "shishuo-a034",
+      "noteId": "shishuo-p86-s",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "巫医乐师百工之人，君子不齿，今其智乃反不能及，其可怪也欤！",
+      "target": {
+        "text": "欤",
+        "start": 27,
+        "end": 28
+      },
+      "options": [
+        {
+          "id": "shishuo-a034-o3",
+          "text": "表示命令",
+          "explanation": "“表示命令”与本句语境不符。语气助词，表示感叹。"
+        },
+        {
+          "id": "shishuo-a034-o4",
+          "text": "表示停顿",
+          "explanation": "“表示停顿”与本句语境不符。语气助词，表示感叹。"
+        },
+        {
+          "id": "shishuo-a034-o1",
+          "text": "表示感叹",
+          "explanation": "语气助词，表示感叹。"
+        },
+        {
+          "id": "shishuo-a034-o2",
+          "text": "表示肯定",
+          "explanation": "“表示肯定”与本句语境不符。语气助词，表示感叹。"
+        }
+      ],
+      "correctOptionId": "shishuo-a034-o1",
+      "explanation": "语气助词，表示感叹。",
+      "definition": "语气助词，表示感叹。",
+      "sourceNoteTerm": "欤",
+      "sourceNoteDefinition": "语气助词，表示感叹。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "s",
+      "sourceHash": "b16dd4dcb38e027279231f94298eab976cd89bf1f13e1fe7f264b0201f1eed4b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q035",
+      "revision": 1,
+      "annotationId": "shishuo-a035",
+      "noteId": "shishuo-p86-t",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "圣人无常师。",
+      "target": {
+        "text": "常师",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "shishuo-a035-o4",
+          "text": "经常授课的老师",
+          "explanation": "“经常授课的老师”与本句语境不符。固定的老师。"
+        },
+        {
+          "id": "shishuo-a035-o1",
+          "text": "固定的老师",
+          "explanation": "固定的老师。"
+        },
+        {
+          "id": "shishuo-a035-o2",
+          "text": "普通的老师",
+          "explanation": "“普通的老师”与本句语境不符。固定的老师。"
+        },
+        {
+          "id": "shishuo-a035-o3",
+          "text": "年长的老师",
+          "explanation": "“年长的老师”与本句语境不符。固定的老师。"
+        }
+      ],
+      "correctOptionId": "shishuo-a035-o1",
+      "explanation": "固定的老师。",
+      "definition": "固定的老师。",
+      "sourceNoteTerm": "常师",
+      "sourceNoteDefinition": "固定的老师。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "t",
+      "sourceHash": "8c7171f6d7cf2cdbb0221548c18ff3fce633af472cc51d0c99a0ba7e1396b06a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q036",
+      "revision": 1,
+      "annotationId": "shishuo-a036",
+      "noteId": "shishuo-p86-x",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "孔子师郯子、苌弘、师襄、老聃。",
+      "target": {
+        "text": "老聃",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "shishuo-a036-o1",
+          "text": "老子",
+          "explanation": "即老子，孔子曾向他问过礼。"
+        },
+        {
+          "id": "shishuo-a036-o2",
+          "text": "庄子",
+          "explanation": "“庄子”与本句语境不符。即老子，孔子曾向他问过礼。"
+        },
+        {
+          "id": "shishuo-a036-o3",
+          "text": "孟子",
+          "explanation": "“孟子”与本句语境不符。即老子，孔子曾向他问过礼。"
+        },
+        {
+          "id": "shishuo-a036-o4",
+          "text": "荀子",
+          "explanation": "“荀子”与本句语境不符。即老子，孔子曾向他问过礼。"
+        }
+      ],
+      "correctOptionId": "shishuo-a036-o1",
+      "explanation": "即老子，孔子曾向他问过礼。",
+      "definition": "即老子，孔子曾向他问过礼。",
+      "sourceNoteTerm": "老聃",
+      "sourceNoteDefinition": "即老子，孔子曾向他问过礼。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "x",
+      "sourceHash": "a16642412af73bc81ae7905a0b58193b4c2e10830b870348e832988899d170d9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q037",
+      "revision": 1,
+      "annotationId": "shishuo-a037",
+      "noteId": "shishuo-p86-y",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "郯子之徒，其贤不及孔子。",
+      "target": {
+        "text": "徒",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "shishuo-a037-o2",
+          "text": "学生",
+          "explanation": "“学生”与本句语境不符。同类的人。"
+        },
+        {
+          "id": "shishuo-a037-o3",
+          "text": "空手",
+          "explanation": "“空手”与本句语境不符。同类的人。"
+        },
+        {
+          "id": "shishuo-a037-o4",
+          "text": "白白地",
+          "explanation": "“白白地”与本句语境不符。同类的人。"
+        },
+        {
+          "id": "shishuo-a037-o1",
+          "text": "同类的人",
+          "explanation": "同类的人。"
+        }
+      ],
+      "correctOptionId": "shishuo-a037-o1",
+      "explanation": "同类的人。",
+      "definition": "同类的人。",
+      "sourceNoteTerm": "郯子之徒",
+      "sourceNoteDefinition": "郯子那些人（指上面说的四个人）。徒，同类的人。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "y",
+      "sourceHash": "0558972d6c5da5fe197583ad46b9ed4679585f9ff3692d915ec661109298563b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q038",
+      "revision": 1,
+      "annotationId": "shishuo-a038",
+      "noteId": "shishuo-p86-z",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "郯子之徒，其贤不及孔子。",
+      "target": {
+        "text": "贤",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "shishuo-a038-o3",
+          "text": "官位高",
+          "explanation": "“官位高”与本句语境不符。才德优秀。"
+        },
+        {
+          "id": "shishuo-a038-o4",
+          "text": "名声大",
+          "explanation": "“名声大”与本句语境不符。才德优秀。"
+        },
+        {
+          "id": "shishuo-a038-o1",
+          "text": "才德优秀",
+          "explanation": "才德优秀。"
+        },
+        {
+          "id": "shishuo-a038-o2",
+          "text": "年长",
+          "explanation": "“年长”与本句语境不符。才德优秀。"
+        }
+      ],
+      "correctOptionId": "shishuo-a038-o1",
+      "explanation": "才德优秀。",
+      "definition": "才德优秀。",
+      "sourceNoteTerm": "贤",
+      "sourceNoteDefinition": "才德优秀。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "z",
+      "sourceHash": "2b7d707a90df11a6cc6a8e2401e11164beb294a07909001f410e59275a880696",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q039",
+      "revision": 1,
+      "annotationId": "shishuo-a039",
+      "noteId": "shishuo-p86-@8",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "是故弟子不必不如师，师不必贤于弟子。",
+      "target": {
+        "text": "不必",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "shishuo-a039-o4",
+          "text": "不值得",
+          "explanation": "“不值得”与本句语境不符。“不必不如师”说的是弟子未必比老师差。"
+        },
+        {
+          "id": "shishuo-a039-o1",
+          "text": "不一定",
+          "explanation": "“不必不如师”说的是弟子未必比老师差。"
+        },
+        {
+          "id": "shishuo-a039-o2",
+          "text": "不应当",
+          "explanation": "“不应当”与本句语境不符。“不必不如师”说的是弟子未必比老师差。"
+        },
+        {
+          "id": "shishuo-a039-o3",
+          "text": "不允许",
+          "explanation": "“不允许”与本句语境不符。“不必不如师”说的是弟子未必比老师差。"
+        }
+      ],
+      "correctOptionId": "shishuo-a039-o1",
+      "explanation": "“不必不如师”说的是弟子未必比老师差。",
+      "definition": "不一定。",
+      "sourceNoteTerm": "不必",
+      "sourceNoteDefinition": "不一定。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "@8",
+      "sourceHash": "f8215ac8875bf572d91aa32d5bc522b91c47b5a377ef8a2ca456d997914962a6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。教材第86页为“是故弟子”，原句夹入了插图题名。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q040",
+      "revision": 1,
+      "annotationId": "shishuo-a040",
+      "noteId": "shishuo-p86-@9",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "郯子之徒，其贤不及孔子。",
+      "target": {
+        "text": "贤",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "shishuo-a040-o1",
+          "text": "超过",
+          "explanation": "超过。"
+        },
+        {
+          "id": "shishuo-a040-o2",
+          "text": "善良",
+          "explanation": "“善良”与本句语境不符。超过。"
+        },
+        {
+          "id": "shishuo-a040-o3",
+          "text": "尊敬",
+          "explanation": "“尊敬”与本句语境不符。超过。"
+        },
+        {
+          "id": "shishuo-a040-o4",
+          "text": "推举",
+          "explanation": "“推举”与本句语境不符。超过。"
+        }
+      ],
+      "correctOptionId": "shishuo-a040-o1",
+      "explanation": "超过。",
+      "definition": "超过。",
+      "sourceNoteTerm": "贤",
+      "sourceNoteDefinition": "超过。",
+      "textbookPage": 86,
+      "sourceNoteLabel": "@9",
+      "sourceHash": "880878c06ae53e9bf816f5b4f391156fcbf98bbdbfce9288cda137bdc01fd77e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第86页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q041",
+      "revision": 1,
+      "annotationId": "shishuo-a041",
+      "noteId": "shishuo-p87-a",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "术业有专攻，如是而已。",
+      "target": {
+        "text": "术业",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "shishuo-a041-o2",
+          "text": "道德修养",
+          "explanation": "“道德修养”与本句语境不符。学术技艺。"
+        },
+        {
+          "id": "shishuo-a041-o3",
+          "text": "日常职业",
+          "explanation": "“日常职业”与本句语境不符。学术技艺。"
+        },
+        {
+          "id": "shishuo-a041-o4",
+          "text": "文章体裁",
+          "explanation": "“文章体裁”与本句语境不符。学术技艺。"
+        },
+        {
+          "id": "shishuo-a041-o1",
+          "text": "学术技艺",
+          "explanation": "学术技艺。"
+        }
+      ],
+      "correctOptionId": "shishuo-a041-o1",
+      "explanation": "学术技艺。",
+      "definition": "学术技艺。",
+      "sourceNoteTerm": "术业",
+      "sourceNoteDefinition": "学术技艺。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "a",
+      "sourceHash": "12fa4727f3c05fa9cb7359c1bedc1db76be6ddf393813f8a743a8f82009a1713",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q042",
+      "revision": 1,
+      "annotationId": "shishuo-a042",
+      "noteId": "shishuo-p87-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "术业有专攻，如是而已。",
+      "target": {
+        "text": "攻",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "shishuo-a042-o3",
+          "text": "指责",
+          "explanation": "“指责”与本句语境不符。学习、研究。"
+        },
+        {
+          "id": "shishuo-a042-o4",
+          "text": "治疗",
+          "explanation": "“治疗”与本句语境不符。学习、研究。"
+        },
+        {
+          "id": "shishuo-a042-o1",
+          "text": "学习、研究",
+          "explanation": "学习、研究。"
+        },
+        {
+          "id": "shishuo-a042-o2",
+          "text": "攻击",
+          "explanation": "“攻击”与本句语境不符。学习、研究。"
+        }
+      ],
+      "correctOptionId": "shishuo-a042-o1",
+      "explanation": "学习、研究。",
+      "definition": "学习、研究。",
+      "sourceNoteTerm": "专攻",
+      "sourceNoteDefinition": "专门学习或研究。攻，学习、研究。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "b",
+      "sourceHash": "99ef1ba04be908844c12b060b679b6ebbbf6e373e0c37a340fa0bc1ac22334a4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q043",
+      "revision": 1,
+      "annotationId": "shishuo-a043",
+      "noteId": "shishuo-p87-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "李氏子蟠，年十七，好古文，六艺经传皆通习之，不拘于时，学于余。",
+      "target": {
+        "text": "古文",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "shishuo-a043-o4",
+          "text": "专讲史事的诗歌",
+          "explanation": "“专讲史事的诗歌”与本句语境不符。指先秦两汉时期的散文，与骈文相对。"
+        },
+        {
+          "id": "shishuo-a043-o1",
+          "text": "先秦两汉的散文",
+          "explanation": "指先秦两汉时期的散文，与骈文相对。"
+        },
+        {
+          "id": "shishuo-a043-o2",
+          "text": "魏晋以来的骈文",
+          "explanation": "“魏晋以来的骈文”与本句语境不符。指先秦两汉时期的散文，与骈文相对。"
+        },
+        {
+          "id": "shishuo-a043-o3",
+          "text": "古代所有文字",
+          "explanation": "“古代所有文字”与本句语境不符。指先秦两汉时期的散文，与骈文相对。"
+        }
+      ],
+      "correctOptionId": "shishuo-a043-o1",
+      "explanation": "指先秦两汉时期的散文，与骈文相对。",
+      "definition": "指先秦两汉时期的散文，与骈文相对。",
+      "sourceNoteTerm": "古文",
+      "sourceNoteDefinition": "指先秦两汉时期的散文，与骈文相对。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "d",
+      "sourceHash": "0372a4bcff1ad00ea77a7a733c74d096f5073484552f8be5afd17a81ef1a0850",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q044",
+      "revision": 1,
+      "annotationId": "shishuo-a044",
+      "noteId": "shishuo-p87-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "好古文，六艺经传皆通习之",
+      "target": {
+        "text": "六艺",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "shishuo-a044-o1",
+          "text": "六种经书",
+          "explanation": "指《诗》《书》《礼》《乐》《易》《春秋》六种经书，其中《乐》久已失传。"
+        },
+        {
+          "id": "shishuo-a044-o2",
+          "text": "礼乐射御书数六种技能",
+          "explanation": "“礼乐射御书数六种技能”与本句语境不符。指《诗》《书》《礼》《乐》《易》《春秋》六种经书，其中《乐》久已失传。"
+        },
+        {
+          "id": "shishuo-a044-o3",
+          "text": "六种文字构造法",
+          "explanation": "“六种文字构造法”与本句语境不符。指《诗》《书》《礼》《乐》《易》《春秋》六种经书，其中《乐》久已失传。"
+        },
+        {
+          "id": "shishuo-a044-o4",
+          "text": "古代六种诗体",
+          "explanation": "“古代六种诗体”与本句语境不符。指《诗》《书》《礼》《乐》《易》《春秋》六种经书，其中《乐》久已失传。"
+        }
+      ],
+      "correctOptionId": "shishuo-a044-o1",
+      "explanation": "指《诗》《书》《礼》《乐》《易》《春秋》六种经书，其中《乐》久已失传。",
+      "definition": "指《诗》《书》《礼》《乐》《易》《春秋》六种经书，其中《乐》久已失传。",
+      "sourceNoteTerm": "六艺经传",
+      "sourceNoteDefinition": "六经的经文和传文。六艺，指《诗》《书》《礼》《乐》《易》《春秋》六种经书，其中《乐》久已失传。传，古代解释经书的著作。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "e",
+      "sourceHash": "3ce58253e49d1668fe6bf94173e8ccd07ea65829c92cc61ddf9fad9283edad17",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q045",
+      "revision": 1,
+      "annotationId": "shishuo-a045",
+      "noteId": "shishuo-p87-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "好古文，六艺经传皆通习之",
+      "target": {
+        "text": "传",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "shishuo-a045-o2",
+          "text": "记述生平的文章",
+          "explanation": "“记述生平的文章”与本句语境不符。古代解释经书的著作。"
+        },
+        {
+          "id": "shishuo-a045-o3",
+          "text": "民间流传的故事",
+          "explanation": "“民间流传的故事”与本句语境不符。古代解释经书的著作。"
+        },
+        {
+          "id": "shishuo-a045-o4",
+          "text": "老师传授的技艺",
+          "explanation": "“老师传授的技艺”与本句语境不符。古代解释经书的著作。"
+        },
+        {
+          "id": "shishuo-a045-o1",
+          "text": "解释经书的著作",
+          "explanation": "古代解释经书的著作。"
+        }
+      ],
+      "correctOptionId": "shishuo-a045-o1",
+      "explanation": "古代解释经书的著作。",
+      "definition": "古代解释经书的著作。",
+      "sourceNoteTerm": "六艺经传",
+      "sourceNoteDefinition": "六经的经文和传文。六艺，指《诗》《书》《礼》《乐》《易》《春秋》六种经书，其中《乐》久已失传。传，古代解释经书的著作。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "e",
+      "sourceHash": "39b7a7d83db79bb383468d607f2f767a54f8348ffdffb3f0b792c7e37db9d631",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q046",
+      "revision": 1,
+      "annotationId": "shishuo-a046",
+      "noteId": "shishuo-p87-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "好古文，六艺经传皆通习之",
+      "target": {
+        "text": "通",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "shishuo-a046-o3",
+          "text": "沟通",
+          "explanation": "“沟通”与本句语境不符。全面。"
+        },
+        {
+          "id": "shishuo-a046-o4",
+          "text": "流通",
+          "explanation": "“流通”与本句语境不符。全面。"
+        },
+        {
+          "id": "shishuo-a046-o1",
+          "text": "全面",
+          "explanation": "全面。"
+        },
+        {
+          "id": "shishuo-a046-o2",
+          "text": "通过",
+          "explanation": "“通过”与本句语境不符。全面。"
+        }
+      ],
+      "correctOptionId": "shishuo-a046-o1",
+      "explanation": "全面。",
+      "definition": "全面。",
+      "sourceNoteTerm": "通",
+      "sourceNoteDefinition": "全面。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "f",
+      "sourceHash": "3cf3da628c1c29e0bc910bd00bb885672fc0d5113f079f2015844e73e355c980",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q047",
+      "revision": 1,
+      "annotationId": "shishuo-a047",
+      "noteId": "shishuo-p87-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "不拘于时，学于余。",
+      "target": {
+        "text": "时",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "shishuo-a047-o4",
+          "text": "学习的时间",
+          "explanation": "“学习的时间”与本句语境不符。时俗，指当时士大夫中耻于从师的不良风气。"
+        },
+        {
+          "id": "shishuo-a047-o1",
+          "text": "当时耻于从师的风气",
+          "explanation": "时俗，指当时士大夫中耻于从师的不良风气。"
+        },
+        {
+          "id": "shishuo-a047-o2",
+          "text": "当时的政治局势",
+          "explanation": "“当时的政治局势”与本句语境不符。时俗，指当时士大夫中耻于从师的不良风气。"
+        },
+        {
+          "id": "shishuo-a047-o3",
+          "text": "合适的时机",
+          "explanation": "“合适的时机”与本句语境不符。时俗，指当时士大夫中耻于从师的不良风气。"
+        }
+      ],
+      "correctOptionId": "shishuo-a047-o1",
+      "explanation": "时俗，指当时士大夫中耻于从师的不良风气。",
+      "definition": "时俗，指当时士大夫中耻于从师的不良风气。",
+      "sourceNoteTerm": "不拘于时",
+      "sourceNoteDefinition": "不受时俗的限制。时，时俗，指当时士大夫中耻于从师的不良风气。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "g",
+      "sourceHash": "d4c6742d02a008da1568754eb66723538b153f6670fe72769cff6c9d0fe3a514",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q048",
+      "revision": 1,
+      "annotationId": "shishuo-a048",
+      "noteId": "shishuo-p87-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "余嘉其能行古道，作《师说》以贻之。",
+      "target": {
+        "text": "嘉",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "shishuo-a048-o1",
+          "text": "赞许",
+          "explanation": "赞许。"
+        },
+        {
+          "id": "shishuo-a048-o2",
+          "text": "嘉奖任用",
+          "explanation": "“嘉奖任用”与本句语境不符。赞许。"
+        },
+        {
+          "id": "shishuo-a048-o3",
+          "text": "劝诫",
+          "explanation": "“劝诫”与本句语境不符。赞许。"
+        },
+        {
+          "id": "shishuo-a048-o4",
+          "text": "勉强",
+          "explanation": "“勉强”与本句语境不符。赞许。"
+        }
+      ],
+      "correctOptionId": "shishuo-a048-o1",
+      "explanation": "赞许。",
+      "definition": "赞许。",
+      "sourceNoteTerm": "嘉",
+      "sourceNoteDefinition": "赞许。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "h",
+      "sourceHash": "034b505d5ebbb004f78b026b5c34e723b43ad97e1ba229d8462b4526feeb6e31",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q049",
+      "revision": 1,
+      "annotationId": "shishuo-a049",
+      "noteId": "shishuo-p87-i",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "余嘉其能行古道，作《师说》以贻之。",
+      "target": {
+        "text": "古道",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "shishuo-a049-o2",
+          "text": "古代的道路",
+          "explanation": "“古代的道路”与本句语境不符。指古人从师之道。"
+        },
+        {
+          "id": "shishuo-a049-o3",
+          "text": "古人的文章",
+          "explanation": "“古人的文章”与本句语境不符。指古人从师之道。"
+        },
+        {
+          "id": "shishuo-a049-o4",
+          "text": "古代的道家学说",
+          "explanation": "“古代的道家学说”与本句语境不符。指古人从师之道。"
+        },
+        {
+          "id": "shishuo-a049-o1",
+          "text": "古人从师之道",
+          "explanation": "指古人从师之道。"
+        }
+      ],
+      "correctOptionId": "shishuo-a049-o1",
+      "explanation": "指古人从师之道。",
+      "definition": "指古人从师之道。",
+      "sourceNoteTerm": "古道",
+      "sourceNoteDefinition": "指古人从师之道。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "i",
+      "sourceHash": "ebcc4a10e3cdbda094b67cd23ca53618d04676181ff87e72c501ec239543fa0b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shishuo-q050",
+      "revision": 1,
+      "annotationId": "shishuo-a050",
+      "noteId": "shishuo-p87-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shishuo",
+      "title": "师说",
+      "sentence": "余嘉其能行古道，作《师说》以贻之。",
+      "target": {
+        "text": "贻",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "shishuo-a050-o3",
+          "text": "留下祸患",
+          "explanation": "“留下祸患”与本句语境不符。赠送。"
+        },
+        {
+          "id": "shishuo-a050-o4",
+          "text": "索取",
+          "explanation": "“索取”与本句语境不符。赠送。"
+        },
+        {
+          "id": "shishuo-a050-o1",
+          "text": "赠送",
+          "explanation": "赠送。"
+        },
+        {
+          "id": "shishuo-a050-o2",
+          "text": "遗失",
+          "explanation": "“遗失”与本句语境不符。赠送。"
+        }
+      ],
+      "correctOptionId": "shishuo-a050-o1",
+      "explanation": "赠送。",
+      "definition": "赠送。",
+      "sourceNoteTerm": "贻",
+      "sourceNoteDefinition": "赠送。",
+      "textbookPage": 87,
+      "sourceNoteLabel": "j",
+      "sourceHash": "5066410440bb939b5e121824f73116eef7d083a92c10fc2d0632e469b4b1c128",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第87页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

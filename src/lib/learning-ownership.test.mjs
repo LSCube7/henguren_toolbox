@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { accountLearningOwner, guestLearningOwner, removeUploadedLearning, withLearningSyncDefaults } from "./learning-ownership.ts";
+import { accountLearningOwner, confirmLearningUpload, hasPendingLearning, trackNotesChange, guestLearningOwner, removeUploadedLearning, withLearningSyncDefaults } from "./learning-ownership.ts";
 
 const syncedAt = "2026-02-01T00:00:00.000Z";
 const nextReviewAt = "2026-02-02T00:00:00.000Z";
@@ -63,6 +63,33 @@ function partition(overrides = {}) {
     ...overrides
   };
 }
+
+test("only submitted attempts queue account sync and a words-only upload cannot confirm them", () => {
+  const before = { version: 2, rounds: [], session: null };
+  const local = partition({ sync: { enabled: true, localVersion: 2, confirmedVersion: 2 }, noteRounds: { ...before, session: { index: 1 } } });
+  trackNotesChange(before, local);
+  assert.equal(hasPendingLearning(local.sync), false);
+  const round = { id: "one", mode: "recall", events: [["lunyu-12-q001", 2, 1, "0123", 1, "uncertain"]] };
+  local.noteRounds = { ...before, rounds: [round] };
+  trackNotesChange(before, local);
+  assert.equal(local.sync.notesVersion, 1);
+  assert.equal(hasPendingLearning(local.sync), true);
+  const vocabOnly = confirmLearningUpload(local.sync, 2, undefined, "etag-word");
+  assert.equal(hasPendingLearning(vocabOnly), true);
+  assert.equal(vocabOnly.lastCloudVersion, undefined);
+  const submitted = local.noteRounds;
+  local.noteRounds = { ...before, rounds: [round, { ...round, id: "two" }] };
+  trackNotesChange(submitted, local);
+  const concurrent = confirmLearningUpload(local.sync, 2, 1, "etag-before-second");
+  assert.equal(hasPendingLearning(concurrent), true);
+  assert.equal(concurrent.notesVersion, 2);
+  const synced = confirmLearningUpload(concurrent, 2, 2, "etag-both");
+  assert.equal(hasPendingLearning(synced), false);
+  assert.equal(synced.lastCloudVersion, "etag-both");
+  const guest = partition({ owner: guestLearningOwner, noteRounds: submitted });
+  trackNotesChange(before, guest);
+  assert.equal(guest.sync, undefined);
+});
 
 test("does not clear local learning before an upload is confirmed", () => {
   const localRecord = wrongRecord();

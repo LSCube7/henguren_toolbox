@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 1,
+  "id": "chayang-ge",
+  "version": 3,
+  "bookId": "required-upper",
+  "book": "必修上",
+  "title": "插秧歌",
+  "questions": [
+    {
+      "id": "chayang-ge-q001",
+      "revision": 1,
+      "annotationId": "chayang-ge-a001",
+      "noteId": "chayang-ge-p53-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chayang-ge",
+      "title": "插秧歌",
+      "sentence": "笠是兜鍪蓑是甲，雨从头上湿到胛。",
+      "target": {
+        "text": "兜鍪",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "chayang-ge-a001-o2",
+          "text": "古代战士所穿的护甲",
+          "explanation": "“古代战士所穿的护甲”不符合此处语境。斗笠比作头部护具，下一分句才把蓑衣比作甲。"
+        },
+        {
+          "id": "chayang-ge-a001-o3",
+          "text": "古代将领所持的令旗",
+          "explanation": "“古代将领所持的令旗”不符合此处语境。斗笠比作头部护具，下一分句才把蓑衣比作甲。"
+        },
+        {
+          "id": "chayang-ge-a001-o4",
+          "text": "古代行军所带的干粮",
+          "explanation": "“古代行军所带的干粮”不符合此处语境。斗笠比作头部护具，下一分句才把蓑衣比作甲。"
+        },
+        {
+          "id": "chayang-ge-a001-o1",
+          "text": "古代战士所戴的头盔",
+          "explanation": "斗笠比作头部护具，下一分句才把蓑衣比作甲。"
+        }
+      ],
+      "correctOptionId": "chayang-ge-a001-o1",
+      "explanation": "斗笠比作头部护具，下一分句才把蓑衣比作甲。",
+      "definition": "古代打仗时战士所戴的头盔。",
+      "sourceNoteTerm": "兜鍪",
+      "sourceNoteDefinition": "古代打仗时战士所戴的头盔。",
+      "textbookPage": 53,
+      "sourceNoteLabel": "j",
+      "sourceHash": "47b370e3a85242f2dc2fc05480ce90720c5d9e79d8ed1571c5980e7c2344a3ae",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第53页（PDF第60页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "chayang-ge-q002",
+      "revision": 1,
+      "annotationId": "chayang-ge-a002",
+      "noteId": "chayang-ge-p53-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chayang-ge",
+      "title": "插秧歌",
+      "sentence": "笠是兜鍪蓑是甲，雨从头上湿到胛。",
+      "target": {
+        "text": "胛",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "chayang-ge-a002-o3",
+          "text": "后腰",
+          "explanation": "“后腰”与本句语境不符。肩胛。"
+        },
+        {
+          "id": "chayang-ge-a002-o4",
+          "text": "膝盖",
+          "explanation": "“膝盖”与本句语境不符。肩胛。"
+        },
+        {
+          "id": "chayang-ge-a002-o1",
+          "text": "肩胛",
+          "explanation": "肩胛。"
+        },
+        {
+          "id": "chayang-ge-a002-o2",
+          "text": "手腕",
+          "explanation": "“手腕”与本句语境不符。肩胛。"
+        }
+      ],
+      "correctOptionId": "chayang-ge-a002-o1",
+      "explanation": "肩胛。",
+      "definition": "肩胛。",
+      "sourceNoteTerm": "胛",
+      "sourceNoteDefinition": "肩胛。",
+      "textbookPage": 53,
+      "sourceNoteLabel": "k",
+      "sourceHash": "a180bbead7bb7d49a186ab1475c5707e8aa11f18510f6879467a8257333f8f6c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第53页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chayang-ge-q003",
+      "revision": 1,
+      "annotationId": "chayang-ge-a003",
+      "noteId": "chayang-ge-p53-l",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chayang-ge",
+      "title": "插秧歌",
+      "sentence": "唤渠朝餐歇半霎，低头折腰只不答：“秧根未牢莳未匝，照管鹅儿与雏鸭。”",
+      "target": {
+        "text": "渠",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "chayang-ge-a003-o4",
+          "text": "谁",
+          "explanation": "“谁”与本句语境不符。他。"
+        },
+        {
+          "id": "chayang-ge-a003-o1",
+          "text": "他",
+          "explanation": "他。"
+        },
+        {
+          "id": "chayang-ge-a003-o2",
+          "text": "我",
+          "explanation": "“我”与本句语境不符。他。"
+        },
+        {
+          "id": "chayang-ge-a003-o3",
+          "text": "你",
+          "explanation": "“你”与本句语境不符。他。"
+        }
+      ],
+      "correctOptionId": "chayang-ge-a003-o1",
+      "explanation": "他。",
+      "definition": "他。",
+      "sourceNoteTerm": "渠",
+      "sourceNoteDefinition": "他。",
+      "textbookPage": 53,
+      "sourceNoteLabel": "l",
+      "sourceHash": "9d86c6f76038acbda744ec583bbdb06ca279cabecd29018d03c44a18c8b7d5ba",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第53页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chayang-ge-q004",
+      "revision": 1,
+      "annotationId": "chayang-ge-a004",
+      "noteId": "chayang-ge-p53-m",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chayang-ge",
+      "title": "插秧歌",
+      "sentence": "唤渠朝餐歇半霎，低头折腰只不答：“秧根未牢莳未匝，照管鹅儿与雏鸭。”",
+      "target": {
+        "text": "半霎",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "chayang-ge-a004-o1",
+          "text": "极短的时间",
+          "explanation": "叫插秧者暂歇片刻。"
+        },
+        {
+          "id": "chayang-ge-a004-o2",
+          "text": "半天",
+          "explanation": "“半天”不符合此处语境。叫插秧者暂歇片刻。"
+        },
+        {
+          "id": "chayang-ge-a004-o3",
+          "text": "一顿饭的工夫",
+          "explanation": "“一顿饭的工夫”不符合此处语境。叫插秧者暂歇片刻。"
+        },
+        {
+          "id": "chayang-ge-a004-o4",
+          "text": "整整一个时辰",
+          "explanation": "“整整一个时辰”不符合此处语境。叫插秧者暂歇片刻。"
+        }
+      ],
+      "correctOptionId": "chayang-ge-a004-o1",
+      "explanation": "叫插秧者暂歇片刻。",
+      "definition": "极短的时间。",
+      "sourceNoteTerm": "半霎",
+      "sourceNoteDefinition": "极短的时间。",
+      "textbookPage": 53,
+      "sourceNoteLabel": "m",
+      "sourceHash": "71b5e4fbef51dbab6a7aecd3dfd787be79efdd8bf0babd95f367ad5edcf92fae",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第53页（PDF第60页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "chayang-ge-q005",
+      "revision": 1,
+      "annotationId": "chayang-ge-a005",
+      "noteId": "chayang-ge-p53-n",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chayang-ge",
+      "title": "插秧歌",
+      "sentence": "唤渠朝餐歇半霎，低头折腰只不答：“秧根未牢莳未匝，照管鹅儿与雏鸭。”",
+      "target": {
+        "text": "莳",
+        "start": 21,
+        "end": 22
+      },
+      "options": [
+        {
+          "id": "chayang-ge-a005-o2",
+          "text": "收割",
+          "explanation": "“收割”与本句语境不符。移栽、种植。"
+        },
+        {
+          "id": "chayang-ge-a005-o3",
+          "text": "除草",
+          "explanation": "“除草”与本句语境不符。移栽、种植。"
+        },
+        {
+          "id": "chayang-ge-a005-o4",
+          "text": "浇灌",
+          "explanation": "“浇灌”与本句语境不符。移栽、种植。"
+        },
+        {
+          "id": "chayang-ge-a005-o1",
+          "text": "移栽、种植",
+          "explanation": "移栽、种植。"
+        }
+      ],
+      "correctOptionId": "chayang-ge-a005-o1",
+      "explanation": "移栽、种植。",
+      "definition": "移栽、种植。",
+      "sourceNoteTerm": "莳未匝",
+      "sourceNoteDefinition": "意思是，这块田里还没有栽插完毕。莳，移栽、种植。匝，布满、遍及。",
+      "textbookPage": 53,
+      "sourceNoteLabel": "n",
+      "sourceHash": "fb194bc43111d2e672026f20b8966c0f953d24ebff1aea893f70888d33b40576",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第53页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chayang-ge-q006",
+      "revision": 1,
+      "annotationId": "chayang-ge-a006",
+      "noteId": "chayang-ge-p53-n",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chayang-ge",
+      "title": "插秧歌",
+      "sentence": "唤渠朝餐歇半霎，低头折腰只不答：“秧根未牢莳未匝，照管鹅儿与雏鸭。”",
+      "target": {
+        "text": "匝",
+        "start": 23,
+        "end": 24
+      },
+      "options": [
+        {
+          "id": "chayang-ge-a006-o3",
+          "text": "间隔",
+          "explanation": "“间隔”与本句语境不符。布满、遍及。"
+        },
+        {
+          "id": "chayang-ge-a006-o4",
+          "text": "聚集",
+          "explanation": "“聚集”与本句语境不符。布满、遍及。"
+        },
+        {
+          "id": "chayang-ge-a006-o1",
+          "text": "布满、遍及",
+          "explanation": "布满、遍及。"
+        },
+        {
+          "id": "chayang-ge-a006-o2",
+          "text": "环绕",
+          "explanation": "“环绕”与本句语境不符。布满、遍及。"
+        }
+      ],
+      "correctOptionId": "chayang-ge-a006-o1",
+      "explanation": "布满、遍及。",
+      "definition": "布满、遍及。",
+      "sourceNoteTerm": "莳未匝",
+      "sourceNoteDefinition": "意思是，这块田里还没有栽插完毕。莳，移栽、种植。匝，布满、遍及。",
+      "textbookPage": 53,
+      "sourceNoteLabel": "n",
+      "sourceHash": "b8d5c6ce0fded02013fe31f4ba25c8155c1f7ae6d2cd97fd2f07475a52d61fa6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第53页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chayang-ge-q007",
+      "revision": 1,
+      "annotationId": "chayang-ge-a007",
+      "noteId": "chayang-ge-p53-o",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chayang-ge",
+      "title": "插秧歌",
+      "sentence": "唤渠朝餐歇半霎，低头折腰只不答：“秧根未牢莳未匝，照管鹅儿与雏鸭。”",
+      "target": {
+        "text": "照管",
+        "start": 25,
+        "end": 27
+      },
+      "options": [
+        {
+          "id": "chayang-ge-a007-o4",
+          "text": "此处指驱赶",
+          "explanation": "“此处指驱赶”不符合此处语境。秧根未牢，须防鹅鸭损伤秧苗。"
+        },
+        {
+          "id": "chayang-ge-a007-o1",
+          "text": "此处指提防",
+          "explanation": "秧根未牢，须防鹅鸭损伤秧苗。"
+        },
+        {
+          "id": "chayang-ge-a007-o2",
+          "text": "此处指喂养",
+          "explanation": "“此处指喂养”不符合此处语境。秧根未牢，须防鹅鸭损伤秧苗。"
+        },
+        {
+          "id": "chayang-ge-a007-o3",
+          "text": "此处指清点",
+          "explanation": "“此处指清点”不符合此处语境。秧根未牢，须防鹅鸭损伤秧苗。"
+        }
+      ],
+      "correctOptionId": "chayang-ge-a007-o1",
+      "explanation": "秧根未牢，须防鹅鸭损伤秧苗。",
+      "definition": "照料，照看。这里是“提防”的意思。",
+      "sourceNoteTerm": "照管",
+      "sourceNoteDefinition": "照料，照看。这里是“提防”的意思。",
+      "textbookPage": 53,
+      "sourceNoteLabel": "o",
+      "sourceHash": "06221ed8aed30caa27eb001bf2cafcbd66a2162928a214bf368870ed56900184",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第53页（PDF第60页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    }
+  ]
+}

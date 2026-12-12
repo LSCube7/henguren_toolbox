@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 1,
+  "id": "niannujiao-dongting",
+  "version": 3,
+  "bookId": "required-lower",
+  "book": "必修下",
+  "title": "念奴娇·过洞庭",
+  "questions": [
+    {
+      "id": "niannujiao-dongting-q001",
+      "revision": 1,
+      "annotationId": "niannujiao-dongting-a001",
+      "noteId": "niannujiao-dongting-p157-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "niannujiao-dongting",
+      "title": "念奴娇·过洞庭",
+      "sentence": "洞庭青草，近中秋，更无一点风色。",
+      "target": {
+        "text": "风色",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "niannujiao-dongting-a001-o2",
+          "text": "风景",
+          "explanation": "“风景”与本句语境不符。风。"
+        },
+        {
+          "id": "niannujiao-dongting-a001-o3",
+          "text": "天色",
+          "explanation": "“天色”与本句语境不符。风。"
+        },
+        {
+          "id": "niannujiao-dongting-a001-o4",
+          "text": "水色",
+          "explanation": "“水色”与本句语境不符。风。"
+        },
+        {
+          "id": "niannujiao-dongting-a001-o1",
+          "text": "风",
+          "explanation": "风。"
+        }
+      ],
+      "correctOptionId": "niannujiao-dongting-a001-o1",
+      "explanation": "风。",
+      "definition": "风。",
+      "sourceNoteTerm": "风色",
+      "sourceNoteDefinition": "风。",
+      "textbookPage": 157,
+      "sourceNoteLabel": "c",
+      "sourceHash": "895d66dc7aa8196b85fafa4140dfb88119b121c69b0d6754b8dd14075635f1b3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第157页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "niannujiao-dongting-q002",
+      "revision": 1,
+      "annotationId": "niannujiao-dongting-a002",
+      "noteId": "niannujiao-dongting-p157-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "niannujiao-dongting",
+      "title": "念奴娇·过洞庭",
+      "sentence": "玉鉴琼田三万顷，着我扁舟一叶。",
+      "target": {
+        "text": "鉴",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "niannujiao-dongting-a002-o3",
+          "text": "审查",
+          "explanation": "“审查”不符合此处语境。湖面平明，词人将它比作碧玉般的镜子。"
+        },
+        {
+          "id": "niannujiao-dongting-a002-o4",
+          "text": "器皿",
+          "explanation": "“器皿”不符合此处语境。湖面平明，词人将它比作碧玉般的镜子。"
+        },
+        {
+          "id": "niannujiao-dongting-a002-o1",
+          "text": "镜子",
+          "explanation": "湖面平明，词人将它比作碧玉般的镜子。"
+        },
+        {
+          "id": "niannujiao-dongting-a002-o2",
+          "text": "鉴戒",
+          "explanation": "“鉴戒”不符合此处语境。湖面平明，词人将它比作碧玉般的镜子。"
+        }
+      ],
+      "correctOptionId": "niannujiao-dongting-a002-o1",
+      "explanation": "湖面平明，词人将它比作碧玉般的镜子。",
+      "definition": "镜子。",
+      "sourceNoteTerm": "玉鉴琼田",
+      "sourceNoteDefinition": "形容月光下洞庭湖皎洁的水面。鉴，镜子。",
+      "textbookPage": 157,
+      "sourceNoteLabel": "d",
+      "sourceHash": "30f2eb9a7ca7ec9ef8919350615f7015ca83aa9a8813625c0393e5a767bdf069",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第157页（PDF第164页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "niannujiao-dongting-q003",
+      "revision": 1,
+      "annotationId": "niannujiao-dongting-a003",
+      "noteId": "niannujiao-dongting-p157-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "niannujiao-dongting",
+      "title": "念奴娇·过洞庭",
+      "sentence": "素月分辉，明河共影，表里俱澄澈。",
+      "target": {
+        "text": "明河",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "niannujiao-dongting-a003-o4",
+          "text": "月光",
+          "explanation": "“月光”不符合此处语境。“素月”与“明河”并列，一为月，一为天河。"
+        },
+        {
+          "id": "niannujiao-dongting-a003-o1",
+          "text": "银河",
+          "explanation": "“素月”与“明河”并列，一为月，一为天河。"
+        },
+        {
+          "id": "niannujiao-dongting-a003-o2",
+          "text": "长江",
+          "explanation": "“长江”不符合此处语境。“素月”与“明河”并列，一为月，一为天河。"
+        },
+        {
+          "id": "niannujiao-dongting-a003-o3",
+          "text": "洞庭湖支流",
+          "explanation": "“洞庭湖支流”不符合此处语境。“素月”与“明河”并列，一为月，一为天河。"
+        }
+      ],
+      "correctOptionId": "niannujiao-dongting-a003-o1",
+      "explanation": "“素月”与“明河”并列，一为月，一为天河。",
+      "definition": "银河。",
+      "sourceNoteTerm": "素月分辉，明河共影，表里俱澄澈",
+      "sourceNoteDefinition": "意思是，明月光辉四射，银河与明月一同映入湖水之中，上上下下全都清亮明洁。明河，银河。",
+      "textbookPage": 157,
+      "sourceNoteLabel": "e",
+      "sourceHash": "58f2c645fd532d12cadb40adccde03643b6fa7c84541404281de918029e9704f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第157页（PDF第164页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "niannujiao-dongting-q004",
+      "revision": 1,
+      "annotationId": "niannujiao-dongting-a004",
+      "noteId": "niannujiao-dongting-p157-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "niannujiao-dongting",
+      "title": "念奴娇·过洞庭",
+      "sentence": "悠然心会，妙处难与君说。",
+      "target": {
+        "text": "悠然心会",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "niannujiao-dongting-a004-o1",
+          "text": "内心自在，与眼前景物相合",
+          "explanation": "“心会”是内心与景相契，妙处难以言说。"
+        },
+        {
+          "id": "niannujiao-dongting-a004-o2",
+          "text": "回忆旧游，忧伤难解",
+          "explanation": "“回忆旧游，忧伤难解”不符合此处语境。“心会”是内心与景相契，妙处难以言说。"
+        },
+        {
+          "id": "niannujiao-dongting-a004-o3",
+          "text": "想见故友，尚未得会",
+          "explanation": "“想见故友，尚未得会”不符合此处语境。“心会”是内心与景相契，妙处难以言说。"
+        },
+        {
+          "id": "niannujiao-dongting-a004-o4",
+          "text": "低声念诗，与友人同吟",
+          "explanation": "“低声念诗，与友人同吟”不符合此处语境。“心会”是内心与景相契，妙处难以言说。"
+        }
+      ],
+      "correctOptionId": "niannujiao-dongting-a004-o1",
+      "explanation": "“心会”是内心与景相契，妙处难以言说。",
+      "definition": "指内心优游自在，与眼前景物相合。",
+      "sourceNoteTerm": "悠然心会",
+      "sourceNoteDefinition": "指内心优游自在，与眼前景物相合。",
+      "textbookPage": 157,
+      "sourceNoteLabel": "f",
+      "sourceHash": "1ea72ec760ddaf2d9bf11fcf194f8d3bce943ae35c99c0b1e61aa52221e7b6b1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第157页（PDF第164页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "niannujiao-dongting-q005",
+      "revision": 1,
+      "annotationId": "niannujiao-dongting-a005",
+      "noteId": "niannujiao-dongting-p157-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "niannujiao-dongting",
+      "title": "念奴娇·过洞庭",
+      "sentence": "应念岭海经年，孤光自照，肝肺皆冰雪。",
+      "target": {
+        "text": "岭海",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "niannujiao-dongting-a005-o2",
+          "text": "长江下游",
+          "explanation": "“长江下游”与本句语境不符。五岭至南海之间的地域，指今两广一带。"
+        },
+        {
+          "id": "niannujiao-dongting-a005-o3",
+          "text": "洞庭湖畔",
+          "explanation": "“洞庭湖畔”与本句语境不符。五岭至南海之间的地域，指今两广一带。"
+        },
+        {
+          "id": "niannujiao-dongting-a005-o4",
+          "text": "岭北中原",
+          "explanation": "“岭北中原”与本句语境不符。五岭至南海之间的地域，指今两广一带。"
+        },
+        {
+          "id": "niannujiao-dongting-a005-o1",
+          "text": "两广一带",
+          "explanation": "五岭至南海之间的地域，指今两广一带。"
+        }
+      ],
+      "correctOptionId": "niannujiao-dongting-a005-o1",
+      "explanation": "五岭至南海之间的地域，指今两广一带。",
+      "definition": "五岭至南海之间的地域，指今两广一带。",
+      "sourceNoteTerm": "应念岭海经年，孤光自照，肝肺皆冰雪",
+      "sourceNoteDefinition": "意思是，应思量在岭外一年左右的官场生活中，月光本就在照耀陪伴，自己的心胸全部像冰雪一样明洁。岭海，五岭至南海之间的地域，指今两广一带。",
+      "textbookPage": 157,
+      "sourceNoteLabel": "g",
+      "sourceHash": "5b7c0dc93e9b1ee2208f5b5c37e716137deced155f1c079bbb301e6fa59ee83c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第157页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "niannujiao-dongting-q006",
+      "revision": 1,
+      "annotationId": "niannujiao-dongting-a006",
+      "noteId": "niannujiao-dongting-p157-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "niannujiao-dongting",
+      "title": "念奴娇·过洞庭",
+      "sentence": "短发萧骚襟袖冷，稳泛沧浪空阔。",
+      "target": {
+        "text": "萧骚",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "niannujiao-dongting-a006-o3",
+          "text": "浓密",
+          "explanation": "“浓密”与本句语境不符。稀疏。"
+        },
+        {
+          "id": "niannujiao-dongting-a006-o4",
+          "text": "清凉",
+          "explanation": "“清凉”与本句语境不符。稀疏。"
+        },
+        {
+          "id": "niannujiao-dongting-a006-o1",
+          "text": "稀疏",
+          "explanation": "稀疏。"
+        },
+        {
+          "id": "niannujiao-dongting-a006-o2",
+          "text": "喧闹",
+          "explanation": "“喧闹”与本句语境不符。稀疏。"
+        }
+      ],
+      "correctOptionId": "niannujiao-dongting-a006-o1",
+      "explanation": "稀疏。",
+      "definition": "稀疏。",
+      "sourceNoteTerm": "萧骚",
+      "sourceNoteDefinition": "稀疏。",
+      "textbookPage": 157,
+      "sourceNoteLabel": "h",
+      "sourceHash": "e4cdb9f740c7c51a1543778a9123178e95ed04e2e2afa98110344f131a4bd2d2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第157页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "niannujiao-dongting-q007",
+      "revision": 1,
+      "annotationId": "niannujiao-dongting-a007",
+      "noteId": "niannujiao-dongting-p157-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "niannujiao-dongting",
+      "title": "念奴娇·过洞庭",
+      "sentence": "尽挹西江，细斟北斗，万象为宾客。",
+      "target": {
+        "text": "挹",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "niannujiao-dongting-a007-o4",
+          "text": "饮尽",
+          "explanation": "“饮尽”与本句语境不符。舀（水）。"
+        },
+        {
+          "id": "niannujiao-dongting-a007-o1",
+          "text": "舀（水）",
+          "explanation": "舀（水）。"
+        },
+        {
+          "id": "niannujiao-dongting-a007-o2",
+          "text": "注入",
+          "explanation": "“注入”与本句语境不符。舀（水）。"
+        },
+        {
+          "id": "niannujiao-dongting-a007-o3",
+          "text": "作揖",
+          "explanation": "“作揖”与本句语境不符。舀（水）。"
+        }
+      ],
+      "correctOptionId": "niannujiao-dongting-a007-o1",
+      "explanation": "舀（水）。",
+      "definition": "舀（水）。",
+      "sourceNoteTerm": "挹",
+      "sourceNoteDefinition": "舀（水）。",
+      "textbookPage": 157,
+      "sourceNoteLabel": "i",
+      "sourceHash": "46ba6adba36a9aced72c88c70b369dd014601c8e3cbe1ed1bf33cd8ec7e526b0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第157页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "niannujiao-dongting-q008",
+      "revision": 1,
+      "annotationId": "niannujiao-dongting-a008",
+      "noteId": "niannujiao-dongting-p157-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "niannujiao-dongting",
+      "title": "念奴娇·过洞庭",
+      "sentence": "尽挹西江，细斟北斗，万象为宾客。",
+      "target": {
+        "text": "西江",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "niannujiao-dongting-a008-o1",
+          "text": "长江",
+          "explanation": "长江。"
+        },
+        {
+          "id": "niannujiao-dongting-a008-o2",
+          "text": "黄河",
+          "explanation": "“黄河”与本句语境不符。长江。"
+        },
+        {
+          "id": "niannujiao-dongting-a008-o3",
+          "text": "湘江",
+          "explanation": "“湘江”与本句语境不符。长江。"
+        },
+        {
+          "id": "niannujiao-dongting-a008-o4",
+          "text": "珠江",
+          "explanation": "“珠江”与本句语境不符。长江。"
+        }
+      ],
+      "correctOptionId": "niannujiao-dongting-a008-o1",
+      "explanation": "长江。",
+      "definition": "长江。",
+      "sourceNoteTerm": "西江",
+      "sourceNoteDefinition": "长江。",
+      "textbookPage": 157,
+      "sourceNoteLabel": "j",
+      "sourceHash": "98d0a54735b12234bb9668a03071c51c6198dc5f38c07a989fd20d5a9c0b0ac1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第157页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "niannujiao-dongting-q009",
+      "revision": 1,
+      "annotationId": "niannujiao-dongting-a009",
+      "noteId": "niannujiao-dongting-p157-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "niannujiao-dongting",
+      "title": "念奴娇·过洞庭",
+      "sentence": "尽挹西江，细斟北斗，万象为宾客。",
+      "target": {
+        "text": "北斗",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "niannujiao-dongting-a009-o2",
+          "text": "指示方向的北极星",
+          "explanation": "“指示方向的北极星”与本句语境不符。北斗七星，排列成斗勺形，比喻酒器。"
+        },
+        {
+          "id": "niannujiao-dongting-a009-o3",
+          "text": "北方的粮仓",
+          "explanation": "“北方的粮仓”与本句语境不符。北斗七星，排列成斗勺形，比喻酒器。"
+        },
+        {
+          "id": "niannujiao-dongting-a009-o4",
+          "text": "江上排列的渔船",
+          "explanation": "“江上排列的渔船”与本句语境不符。北斗七星，排列成斗勺形，比喻酒器。"
+        },
+        {
+          "id": "niannujiao-dongting-a009-o1",
+          "text": "比喻酒器的北斗七星",
+          "explanation": "北斗七星，排列成斗勺形，比喻酒器。"
+        }
+      ],
+      "correctOptionId": "niannujiao-dongting-a009-o1",
+      "explanation": "北斗七星，排列成斗勺形，比喻酒器。",
+      "definition": "北斗七星，排列成斗勺形，比喻酒器。",
+      "sourceNoteTerm": "细斟北斗",
+      "sourceNoteDefinition": "意思是，用天上的北斗舀取长江水细细品酌。北斗，北斗七星，排列成斗勺形，比喻酒器。",
+      "textbookPage": 157,
+      "sourceNoteLabel": "k",
+      "sourceHash": "5294792ee4cde5960fb734560802a3b4b555354fecd463a0777655497b3e904a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第157页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "niannujiao-dongting-q010",
+      "revision": 1,
+      "annotationId": "niannujiao-dongting-a010",
+      "noteId": "niannujiao-dongting-p157-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "niannujiao-dongting",
+      "title": "念奴娇·过洞庭",
+      "sentence": "扣舷独啸，不知今夕何夕！",
+      "target": {
+        "text": "不知今夕何夕",
+        "start": 5,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "niannujiao-dongting-a010-o3",
+          "text": "因离别感叹年华老去",
+          "explanation": "“因离别感叹年华老去”与本句语境不符。这里是极度赞叹此夜之美好。"
+        },
+        {
+          "id": "niannujiao-dongting-a010-o4",
+          "text": "因醉酒记不得时辰",
+          "explanation": "“因醉酒记不得时辰”与本句语境不符。这里是极度赞叹此夜之美好。"
+        },
+        {
+          "id": "niannujiao-dongting-a010-o1",
+          "text": "极力赞叹此夜美好",
+          "explanation": "这里是极度赞叹此夜之美好。"
+        },
+        {
+          "id": "niannujiao-dongting-a010-o2",
+          "text": "因迷路忘了日期",
+          "explanation": "“因迷路忘了日期”与本句语境不符。这里是极度赞叹此夜之美好。"
+        }
+      ],
+      "correctOptionId": "niannujiao-dongting-a010-o1",
+      "explanation": "这里是极度赞叹此夜之美好。",
+      "definition": "这里是极度赞叹此夜之美好。",
+      "sourceNoteTerm": "不知今夕何夕",
+      "sourceNoteDefinition": "这里是极度赞叹此夜之美好。",
+      "textbookPage": 157,
+      "sourceNoteLabel": "l",
+      "sourceHash": "2cabd0a15f3e28defc34535cdc659116bf666d6be327dd3b9b8266f14c7fff6a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第157页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

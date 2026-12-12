@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "id": "wuyi",
+  "version": 3,
+  "bookId": "selective-upper",
+  "book": "选必上",
+  "title": "无衣",
+  "questions": [
+    {
+      "id": "wuyi-q001",
+      "revision": 1,
+      "annotationId": "wuyi-a001",
+      "noteId": "wuyi-p102-b",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wuyi",
+      "title": "无衣",
+      "sentence": "岂曰无衣？与子同袍。",
+      "target": {
+        "text": "袍",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "wuyi-a001-o2",
+          "text": "战马披挂的铠甲",
+          "explanation": "“战马披挂的铠甲”与本句语境不符。长袍，类似于斗篷。行军者白天当衣服穿，晚上当被子盖。"
+        },
+        {
+          "id": "wuyi-a001-o3",
+          "text": "出征时穿的短裤",
+          "explanation": "“出征时穿的短裤”与本句语境不符。长袍，类似于斗篷。行军者白天当衣服穿，晚上当被子盖。"
+        },
+        {
+          "id": "wuyi-a001-o4",
+          "text": "专供夜晚使用的被褥",
+          "explanation": "“专供夜晚使用的被褥”与本句语境不符。长袍，类似于斗篷。行军者白天当衣服穿，晚上当被子盖。"
+        },
+        {
+          "id": "wuyi-a001-o1",
+          "text": "可昼穿夜盖的长袍",
+          "explanation": "长袍，类似于斗篷。行军者白天当衣服穿，晚上当被子盖。"
+        }
+      ],
+      "correctOptionId": "wuyi-a001-o1",
+      "explanation": "长袍，类似于斗篷。行军者白天当衣服穿，晚上当被子盖。",
+      "definition": "长袍，类似于斗篷。行军者白天当衣服穿，晚上当被子盖。",
+      "sourceNoteTerm": "袍",
+      "sourceNoteDefinition": "长袍，类似于斗篷。行军者白天当衣服穿，晚上当被子盖。",
+      "textbookPage": 102,
+      "sourceNoteLabel": "b",
+      "sourceHash": "28e57a33546e4b424c4b9fa26d03d4848cdb24fc399bf8778a84fd402b863e07",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第102页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wuyi-q002",
+      "revision": 1,
+      "annotationId": "wuyi-a002",
+      "noteId": "wuyi-p102-c",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wuyi",
+      "title": "无衣",
+      "sentence": "王于兴师，修我戈矛，与子同仇。",
+      "target": {
+        "text": "于",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "wuyi-a002-o3",
+          "text": "到",
+          "explanation": "“到”与本句语境不符。句中助词。"
+        },
+        {
+          "id": "wuyi-a002-o4",
+          "text": "对于",
+          "explanation": "“对于”与本句语境不符。句中助词。"
+        },
+        {
+          "id": "wuyi-a002-o1",
+          "text": "句中助词",
+          "explanation": "句中助词。"
+        },
+        {
+          "id": "wuyi-a002-o2",
+          "text": "在",
+          "explanation": "“在”与本句语境不符。句中助词。"
+        }
+      ],
+      "correctOptionId": "wuyi-a002-o1",
+      "explanation": "句中助词。",
+      "definition": "句中助词。",
+      "sourceNoteTerm": "王于兴师",
+      "sourceNoteDefinition": "周王出兵打仗。于，句中助词。",
+      "textbookPage": 102,
+      "sourceNoteLabel": "c",
+      "sourceHash": "fd0cf646631f944fd5b120d550d623ccfbdc7bda0c772376b8ed0c3bdb934d32",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第102页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wuyi-q003",
+      "revision": 1,
+      "annotationId": "wuyi-a003",
+      "noteId": "wuyi-p102-d",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wuyi",
+      "title": "无衣",
+      "sentence": "王于兴师，修我戈矛，与子同仇。",
+      "target": {
+        "text": "同仇",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "wuyi-a003-o4",
+          "text": "合力逃避战争",
+          "explanation": "“合力逃避战争”不符合此处语境。“兴师”“修我戈矛”是为一致对敌做准备。"
+        },
+        {
+          "id": "wuyi-a003-o1",
+          "text": "共同对付敌人",
+          "explanation": "“兴师”“修我戈矛”是为一致对敌做准备。"
+        },
+        {
+          "id": "wuyi-a003-o2",
+          "text": "同样厌恶某事",
+          "explanation": "“同样厌恶某事”不符合此处语境。“兴师”“修我戈矛”是为一致对敌做准备。"
+        },
+        {
+          "id": "wuyi-a003-o3",
+          "text": "与友军为敌",
+          "explanation": "“与友军为敌”不符合此处语境。“兴师”“修我戈矛”是为一致对敌做准备。"
+        }
+      ],
+      "correctOptionId": "wuyi-a003-o1",
+      "explanation": "“兴师”“修我戈矛”是为一致对敌做准备。",
+      "definition": "指共同对付敌人。",
+      "sourceNoteTerm": "同仇",
+      "sourceNoteDefinition": "指共同对付敌人。",
+      "textbookPage": 102,
+      "sourceNoteLabel": "d",
+      "sourceHash": "6368550995f907428ef52351f55db0f8ec5aa6c2e04bfff0aa1211ed856526b1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第102页（PDF第107页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "wuyi-q004",
+      "revision": 1,
+      "annotationId": "wuyi-a004",
+      "noteId": "wuyi-p102-e",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wuyi",
+      "title": "无衣",
+      "sentence": "岂曰无衣？与子同泽。",
+      "target": {
+        "text": "泽",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "wuyi-a004-o1",
+          "text": "贴身穿的衣服",
+          "explanation": "承上“与子同衣”的结构，指同穿贴身衣。"
+        },
+        {
+          "id": "wuyi-a004-o2",
+          "text": "潮湿的沼泽",
+          "explanation": "“潮湿的沼泽”不符合此处语境。承上“与子同衣”的结构，指同穿贴身衣。"
+        },
+        {
+          "id": "wuyi-a004-o3",
+          "text": "奖赏的物资",
+          "explanation": "“奖赏的物资”不符合此处语境。承上“与子同衣”的结构，指同穿贴身衣。"
+        },
+        {
+          "id": "wuyi-a004-o4",
+          "text": "迎战的盔甲",
+          "explanation": "“迎战的盔甲”不符合此处语境。承上“与子同衣”的结构，指同穿贴身衣。"
+        }
+      ],
+      "correctOptionId": "wuyi-a004-o1",
+      "explanation": "承上“与子同衣”的结构，指同穿贴身衣。",
+      "definition": "同“襗（zé）”，贴身穿的衣服。",
+      "sourceNoteTerm": "泽",
+      "sourceNoteDefinition": "同“襗（zé）”，贴身穿的衣服。",
+      "textbookPage": 102,
+      "sourceNoteLabel": "e",
+      "sourceHash": "6f8e983b10501620304bdae57ad7752b93d06753459e61d4f9e2b6cd7bf54ae6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第102页（PDF第107页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "wuyi-q005",
+      "revision": 1,
+      "annotationId": "wuyi-a005",
+      "noteId": "wuyi-p102-f",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wuyi",
+      "title": "无衣",
+      "sentence": "王于兴师，修我矛戟，与子偕作。",
+      "target": {
+        "text": "作",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "wuyi-a005-o2",
+          "text": "制作",
+          "explanation": "“制作”不符合此处语境。“偕作”呼应大军出征，意为一同起来。"
+        },
+        {
+          "id": "wuyi-a005-o3",
+          "text": "写作",
+          "explanation": "“写作”不符合此处语境。“偕作”呼应大军出征，意为一同起来。"
+        },
+        {
+          "id": "wuyi-a005-o4",
+          "text": "停歇",
+          "explanation": "“停歇”不符合此处语境。“偕作”呼应大军出征，意为一同起来。"
+        },
+        {
+          "id": "wuyi-a005-o1",
+          "text": "起，起身",
+          "explanation": "“偕作”呼应大军出征，意为一同起来。"
+        }
+      ],
+      "correctOptionId": "wuyi-a005-o1",
+      "explanation": "“偕作”呼应大军出征，意为一同起来。",
+      "definition": "起。",
+      "sourceNoteTerm": "偕作",
+      "sourceNoteDefinition": "一同起来，指共同行动。作，起。",
+      "textbookPage": 102,
+      "sourceNoteLabel": "f",
+      "sourceHash": "f82cb64d22a36a1b5ad652e73d5fe07cba9aac6a89c80857e141d46356c50976",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第102页（PDF第107页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "wuyi-q006",
+      "revision": 1,
+      "annotationId": "wuyi-a006",
+      "noteId": "wuyi-p102-g",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wuyi",
+      "title": "无衣",
+      "sentence": "王于兴师，修我甲兵，与子偕行。",
+      "target": {
+        "text": "甲兵",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "wuyi-a006-o3",
+          "text": "军旗和战鼓",
+          "explanation": "“军旗和战鼓”与本句语境不符。铠甲和兵器。"
+        },
+        {
+          "id": "wuyi-a006-o4",
+          "text": "车辆和马匹",
+          "explanation": "“车辆和马匹”与本句语境不符。铠甲和兵器。"
+        },
+        {
+          "id": "wuyi-a006-o1",
+          "text": "铠甲和兵器",
+          "explanation": "铠甲和兵器。"
+        },
+        {
+          "id": "wuyi-a006-o2",
+          "text": "士卒和将军",
+          "explanation": "“士卒和将军”与本句语境不符。铠甲和兵器。"
+        }
+      ],
+      "correctOptionId": "wuyi-a006-o1",
+      "explanation": "铠甲和兵器。",
+      "definition": "铠甲和兵器。",
+      "sourceNoteTerm": "甲兵",
+      "sourceNoteDefinition": "铠甲和兵器。",
+      "textbookPage": 102,
+      "sourceNoteLabel": "g",
+      "sourceHash": "1f84b44a016cb1ab996301be9b217a518767b9e13f57014c1a728b7784310897",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第102页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

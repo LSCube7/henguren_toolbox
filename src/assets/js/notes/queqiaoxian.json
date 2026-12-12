@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "id": "queqiaoxian",
+  "version": 3,
+  "bookId": "required-upper",
+  "book": "必修上",
+  "title": "鹊桥仙（纤云弄巧）",
+  "questions": [
+    {
+      "id": "queqiaoxian-q001",
+      "revision": 1,
+      "annotationId": "queqiaoxian-a001",
+      "noteId": "queqiaoxian-p143-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "queqiaoxian",
+      "title": "鹊桥仙（纤云弄巧）",
+      "sentence": "纤云弄巧，飞星传恨，银汉迢迢暗度。",
+      "target": {
+        "text": "纤云弄巧",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "queqiaoxian-a001-o2",
+          "text": "云层密布，遮住织女的身影",
+          "explanation": "“云层密布，遮住织女的身影”与本句语境不符。纤细的云编织出各种巧妙的图案样式，比喻织女制作云锦的手艺高超。"
+        },
+        {
+          "id": "queqiaoxian-a001-o3",
+          "text": "云霞变幻，暗示相会受阻",
+          "explanation": "“云霞变幻，暗示相会受阻”与本句语境不符。纤细的云编织出各种巧妙的图案样式，比喻织女制作云锦的手艺高超。"
+        },
+        {
+          "id": "queqiaoxian-a001-o4",
+          "text": "纤云飘散，比喻织女行色匆匆",
+          "explanation": "“纤云飘散，比喻织女行色匆匆”与本句语境不符。纤细的云编织出各种巧妙的图案样式，比喻织女制作云锦的手艺高超。"
+        },
+        {
+          "id": "queqiaoxian-a001-o1",
+          "text": "云彩织出巧妙图案，比喻织女手艺高超",
+          "explanation": "纤细的云编织出各种巧妙的图案样式，比喻织女制作云锦的手艺高超。"
+        }
+      ],
+      "correctOptionId": "queqiaoxian-a001-o1",
+      "explanation": "纤细的云编织出各种巧妙的图案样式，比喻织女制作云锦的手艺高超。",
+      "definition": "纤细的云编织出各种巧妙的图案样式，比喻织女制作云锦的手艺高超。",
+      "sourceNoteTerm": "纤云弄巧",
+      "sourceNoteDefinition": "纤细的云编织出各种巧妙的图案样式，比喻织女制作云锦的手艺高超。",
+      "textbookPage": 143,
+      "sourceNoteLabel": "b",
+      "sourceHash": "2f1a114aa87f29b6b562e4ab236b8443b8736bc0327daaaefd8c8c4c6200ce73",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第143页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "queqiaoxian-q002",
+      "revision": 1,
+      "annotationId": "queqiaoxian-a002",
+      "noteId": "queqiaoxian-p143-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "queqiaoxian",
+      "title": "鹊桥仙（纤云弄巧）",
+      "sentence": "纤云弄巧，飞星传恨，银汉迢迢暗度。",
+      "target": {
+        "text": "飞星传恨",
+        "start": 5,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "queqiaoxian-a002-o3",
+          "text": "星辰传来一次喜讯",
+          "explanation": "“星辰传来一次喜讯”不符合此处语境。“恨”是离别的愁情。"
+        },
+        {
+          "id": "queqiaoxian-a002-o4",
+          "text": "星辰为游人指路",
+          "explanation": "“星辰为游人指路”不符合此处语境。“恨”是离别的愁情。"
+        },
+        {
+          "id": "queqiaoxian-a002-o1",
+          "text": "流星传递分别的愁苦",
+          "explanation": "“恨”是离别的愁情。"
+        },
+        {
+          "id": "queqiaoxian-a002-o2",
+          "text": "流星预告秋雨将至",
+          "explanation": "“流星预告秋雨将至”不符合此处语境。“恨”是离别的愁情。"
+        }
+      ],
+      "correctOptionId": "queqiaoxian-a002-o1",
+      "explanation": "“恨”是离别的愁情。",
+      "definition": "流星传递分别的愁苦。",
+      "sourceNoteTerm": "飞星传恨",
+      "sourceNoteDefinition": "流星传递分别的愁苦。",
+      "textbookPage": 143,
+      "sourceNoteLabel": "c",
+      "sourceHash": "0267258e8c064bab8368bfe4be0cebfd4b7ab7d4d05e7a610b647749e8c3fd5b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第143页（PDF第150页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "queqiaoxian-q003",
+      "revision": 1,
+      "annotationId": "queqiaoxian-a003",
+      "noteId": "queqiaoxian-p143-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "queqiaoxian",
+      "title": "鹊桥仙（纤云弄巧）",
+      "sentence": "纤云弄巧，飞星传恨，银汉迢迢暗度。",
+      "target": {
+        "text": "银汉",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "queqiaoxian-a003-o4",
+          "text": "月亮",
+          "explanation": "“月亮”与本句语境不符。天河、银河。"
+        },
+        {
+          "id": "queqiaoxian-a003-o1",
+          "text": "天河、银河",
+          "explanation": "天河、银河。"
+        },
+        {
+          "id": "queqiaoxian-a003-o2",
+          "text": "人间江河",
+          "explanation": "“人间江河”与本句语境不符。天河、银河。"
+        },
+        {
+          "id": "queqiaoxian-a003-o3",
+          "text": "星光",
+          "explanation": "“星光”与本句语境不符。天河、银河。"
+        }
+      ],
+      "correctOptionId": "queqiaoxian-a003-o1",
+      "explanation": "天河、银河。",
+      "definition": "天河、银河。",
+      "sourceNoteTerm": "银汉迢迢暗度",
+      "sourceNoteDefinition": "夜里渡过辽阔的天河。传说每年农历七月七日夜，织女、牛郎借鹊桥越过天河相会。银汉，天河、银河。",
+      "textbookPage": 143,
+      "sourceNoteLabel": "d",
+      "sourceHash": "a2e3fdadb5c1223e3333ae2aaba02f8863262a44e8b7f41ac4e4f4aaad59290a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第143页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "queqiaoxian-q004",
+      "revision": 1,
+      "annotationId": "queqiaoxian-a004",
+      "noteId": "queqiaoxian-p143-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "queqiaoxian",
+      "title": "鹊桥仙（纤云弄巧）",
+      "sentence": "金风玉露一相逢，便胜却人间无数。",
+      "target": {
+        "text": "金风",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "queqiaoxian-a004-o1",
+          "text": "秋风",
+          "explanation": "教材按五行以金配秋来释。"
+        },
+        {
+          "id": "queqiaoxian-a004-o2",
+          "text": "春风",
+          "explanation": "“春风”不符合此处语境。教材按五行以金配秋来释。"
+        },
+        {
+          "id": "queqiaoxian-a004-o3",
+          "text": "夏夜的凉风",
+          "explanation": "“夏夜的凉风”不符合此处语境。教材按五行以金配秋来释。"
+        },
+        {
+          "id": "queqiaoxian-a004-o4",
+          "text": "冬日的北风",
+          "explanation": "“冬日的北风”不符合此处语境。教材按五行以金配秋来释。"
+        }
+      ],
+      "correctOptionId": "queqiaoxian-a004-o1",
+      "explanation": "教材按五行以金配秋来释。",
+      "definition": "秋风。五行学说以秋天与金相配。",
+      "sourceNoteTerm": "金风",
+      "sourceNoteDefinition": "秋风。五行学说以秋天与金相配。",
+      "textbookPage": 143,
+      "sourceNoteLabel": "e",
+      "sourceHash": "3ba0048197fbded127ef3adf39cd2d865fabcbfaedeef7bacd465bdbd0c5915b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第143页（PDF第150页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "queqiaoxian-q005",
+      "revision": 1,
+      "annotationId": "queqiaoxian-a005",
+      "noteId": "queqiaoxian-p143-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "queqiaoxian",
+      "title": "鹊桥仙（纤云弄巧）",
+      "sentence": "金风玉露一相逢，便胜却人间无数。",
+      "target": {
+        "text": "胜却",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "queqiaoxian-a005-o2",
+          "text": "击退",
+          "explanation": "“击退”与本句语境不符。胜过。"
+        },
+        {
+          "id": "queqiaoxian-a005-o3",
+          "text": "退让",
+          "explanation": "“退让”与本句语境不符。胜过。"
+        },
+        {
+          "id": "queqiaoxian-a005-o4",
+          "text": "忍受",
+          "explanation": "“忍受”与本句语境不符。胜过。"
+        },
+        {
+          "id": "queqiaoxian-a005-o1",
+          "text": "胜过",
+          "explanation": "胜过。"
+        }
+      ],
+      "correctOptionId": "queqiaoxian-a005-o1",
+      "explanation": "胜过。",
+      "definition": "胜过。",
+      "sourceNoteTerm": "胜却",
+      "sourceNoteDefinition": "胜过。",
+      "textbookPage": 143,
+      "sourceNoteLabel": "f",
+      "sourceHash": "e07277e326960f4dccf5820c85f0efbaf847f313abfead79f4e9ecf78da329ff",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第143页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "queqiaoxian-q006",
+      "revision": 1,
+      "annotationId": "queqiaoxian-a006",
+      "noteId": "queqiaoxian-p143-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "queqiaoxian",
+      "title": "鹊桥仙（纤云弄巧）",
+      "sentence": "柔情似水，佳期如梦，忍顾鹊桥归路！",
+      "target": {
+        "text": "佳期",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "queqiaoxian-a006-o3",
+          "text": "一年中的好季节",
+          "explanation": "“一年中的好季节”与本句语境不符。这里指重聚相守的美好时光。"
+        },
+        {
+          "id": "queqiaoxian-a006-o4",
+          "text": "初次相识的日子",
+          "explanation": "“初次相识的日子”与本句语境不符。这里指重聚相守的美好时光。"
+        },
+        {
+          "id": "queqiaoxian-a006-o1",
+          "text": "重聚相守的美好时光",
+          "explanation": "这里指重聚相守的美好时光。"
+        },
+        {
+          "id": "queqiaoxian-a006-o2",
+          "text": "约定归去的日期",
+          "explanation": "“约定归去的日期”与本句语境不符。这里指重聚相守的美好时光。"
+        }
+      ],
+      "correctOptionId": "queqiaoxian-a006-o1",
+      "explanation": "这里指重聚相守的美好时光。",
+      "definition": "这里指重聚相守的美好时光。",
+      "sourceNoteTerm": "佳期",
+      "sourceNoteDefinition": "这里指重聚相守的美好时光。",
+      "textbookPage": 143,
+      "sourceNoteLabel": "g",
+      "sourceHash": "f5a97c8f93f5ad9a4ec1b1eca448603a5ac41fa20b89ceb1a079cdfb88016dd2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第143页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "queqiaoxian-q007",
+      "revision": 1,
+      "annotationId": "queqiaoxian-a007",
+      "noteId": "queqiaoxian-p143-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "queqiaoxian",
+      "title": "鹊桥仙（纤云弄巧）",
+      "sentence": "柔情似水，佳期如梦，忍顾鹊桥归路！",
+      "target": {
+        "text": "忍顾鹊桥归路",
+        "start": 10,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "queqiaoxian-a007-o4",
+          "text": "只盼早些踏上鹊桥",
+          "explanation": "“只盼早些踏上鹊桥”与本句语境不符。怎么忍心回望由鹊桥回去的路。"
+        },
+        {
+          "id": "queqiaoxian-a007-o1",
+          "text": "怎忍心回望鹊桥归路",
+          "explanation": "怎么忍心回望由鹊桥回去的路。"
+        },
+        {
+          "id": "queqiaoxian-a007-o2",
+          "text": "忍痛回去寻找鹊桥",
+          "explanation": "“忍痛回去寻找鹊桥”与本句语境不符。怎么忍心回望由鹊桥回去的路。"
+        },
+        {
+          "id": "queqiaoxian-a007-o3",
+          "text": "怎么找得到归去的路",
+          "explanation": "“怎么找得到归去的路”与本句语境不符。怎么忍心回望由鹊桥回去的路。"
+        }
+      ],
+      "correctOptionId": "queqiaoxian-a007-o1",
+      "explanation": "怎么忍心回望由鹊桥回去的路。",
+      "definition": "怎么忍心回望由鹊桥回去的路。",
+      "sourceNoteTerm": "忍顾鹊桥归路",
+      "sourceNoteDefinition": "怎么忍心回望由鹊桥回去的路。",
+      "textbookPage": 143,
+      "sourceNoteLabel": "h",
+      "sourceHash": "8db85a0038df88c4f22968e61343982a5012f8e582d06568609dbdbc7212cb63",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第143页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "queqiaoxian-q008",
+      "revision": 1,
+      "annotationId": "queqiaoxian-a008",
+      "noteId": "queqiaoxian-p143-i",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "queqiaoxian",
+      "title": "鹊桥仙（纤云弄巧）",
+      "sentence": "两情若是久长时，又岂在朝朝暮暮。",
+      "target": {
+        "text": "朝朝暮暮",
+        "start": 11,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "queqiaoxian-a008-o1",
+          "text": "早晚相守",
+          "explanation": "这里相对于“两情久长”，说相守的频率。"
+        },
+        {
+          "id": "queqiaoxian-a008-o2",
+          "text": "从早到晚等候消息",
+          "explanation": "“从早到晚等候消息”不符合此处语境。这里相对于“两情久长”，说相守的频率。"
+        },
+        {
+          "id": "queqiaoxian-a008-o3",
+          "text": "每天清早分别",
+          "explanation": "“每天清早分别”不符合此处语境。这里相对于“两情久长”，说相守的频率。"
+        },
+        {
+          "id": "queqiaoxian-a008-o4",
+          "text": "夜里私下相会",
+          "explanation": "“夜里私下相会”不符合此处语境。这里相对于“两情久长”，说相守的频率。"
+        }
+      ],
+      "correctOptionId": "queqiaoxian-a008-o1",
+      "explanation": "这里相对于“两情久长”，说相守的频率。",
+      "definition": "指朝夕相守。",
+      "sourceNoteTerm": "朝朝暮暮",
+      "sourceNoteDefinition": "指朝夕相守。",
+      "textbookPage": 143,
+      "sourceNoteLabel": "i",
+      "sourceHash": "a47cfbde72649464925bead972fcf1f88a418bb147aae9e288235d569a856abb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第143页（PDF第150页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    }
+  ]
+}

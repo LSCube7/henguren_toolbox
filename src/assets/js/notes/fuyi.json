@@ -1,0 +1,487 @@
+{
+  "schemaVersion": 1,
+  "id": "fuyi",
+  "version": 3,
+  "bookId": "required-upper",
+  "book": "必修上",
+  "title": "芣苢",
+  "questions": [
+    {
+      "id": "fuyi-q001",
+      "revision": 1,
+      "annotationId": "fuyi-a001",
+      "noteId": "fuyi-p53-a",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "fuyi",
+      "title": "芣苢",
+      "sentence": "采采芣苢，薄言采之。",
+      "target": {
+        "text": "芣苢",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "fuyi-a001-o2",
+          "text": "野豌豆",
+          "explanation": "“野豌豆”与本句语境不符。车前草。"
+        },
+        {
+          "id": "fuyi-a001-o3",
+          "text": "艾蒿",
+          "explanation": "“艾蒿”与本句语境不符。车前草。"
+        },
+        {
+          "id": "fuyi-a001-o4",
+          "text": "荠菜",
+          "explanation": "“荠菜”与本句语境不符。车前草。"
+        },
+        {
+          "id": "fuyi-a001-o1",
+          "text": "车前草",
+          "explanation": "车前草。"
+        }
+      ],
+      "correctOptionId": "fuyi-a001-o1",
+      "explanation": "车前草。",
+      "definition": "车前草。",
+      "sourceNoteTerm": "芣苢",
+      "sourceNoteDefinition": "选自《诗经注析》（中华书局1991年版）。芣苢（fúyǐ），车前草。",
+      "textbookPage": 53,
+      "sourceNoteLabel": "a",
+      "sourceHash": "5e31fcd1816d03431546c8f86d69e676ebf9c594fe3cd5d0b39996596b432313",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第53页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "fuyi-q002",
+      "revision": 1,
+      "annotationId": "fuyi-a002",
+      "noteId": "fuyi-p53-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "fuyi",
+      "title": "芣苢",
+      "sentence": "采采芣苢，薄言采之。",
+      "target": {
+        "text": "采采",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "fuyi-a002-o3",
+          "text": "枯萎的样子",
+          "explanation": "“枯萎的样子”不符合此处语境。重叠词描写芣苢的长势。"
+        },
+        {
+          "id": "fuyi-a002-o4",
+          "text": "整齐排列的样子",
+          "explanation": "“整齐排列的样子”不符合此处语境。重叠词描写芣苢的长势。"
+        },
+        {
+          "id": "fuyi-a002-o1",
+          "text": "茂盛的样子",
+          "explanation": "重叠词描写芣苢的长势。"
+        },
+        {
+          "id": "fuyi-a002-o2",
+          "text": "稀疏的样子",
+          "explanation": "“稀疏的样子”不符合此处语境。重叠词描写芣苢的长势。"
+        }
+      ],
+      "correctOptionId": "fuyi-a002-o1",
+      "explanation": "重叠词描写芣苢的长势。",
+      "definition": "茂盛的样子。",
+      "sourceNoteTerm": "采采",
+      "sourceNoteDefinition": "茂盛的样子。",
+      "textbookPage": 53,
+      "sourceNoteLabel": "b",
+      "sourceHash": "dbe9b9ba430b64d1ea99805850a60d0cc51f9f6f9dc6958f7463127a26d4327e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第53页（PDF第60页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "fuyi-q003",
+      "revision": 1,
+      "annotationId": "fuyi-a003",
+      "noteId": "fuyi-p53-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "fuyi",
+      "title": "芣苢",
+      "sentence": "采采芣苢，薄言采之。",
+      "target": {
+        "text": "薄",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "fuyi-a003-o4",
+          "text": "稀少",
+          "explanation": "“稀少”与本句语境不符。是助词，无实义。"
+        },
+        {
+          "id": "fuyi-a003-o1",
+          "text": "助词，无实义",
+          "explanation": "是助词，无实义。"
+        },
+        {
+          "id": "fuyi-a003-o2",
+          "text": "轻微",
+          "explanation": "“轻微”与本句语境不符。是助词，无实义。"
+        },
+        {
+          "id": "fuyi-a003-o3",
+          "text": "靠近",
+          "explanation": "“靠近”与本句语境不符。是助词，无实义。"
+        }
+      ],
+      "correctOptionId": "fuyi-a003-o1",
+      "explanation": "是助词，无实义。",
+      "definition": "是助词，无实义。",
+      "sourceNoteTerm": "薄言",
+      "sourceNoteDefinition": "“薄”“言”都是助词，无实义。",
+      "textbookPage": 53,
+      "sourceNoteLabel": "c",
+      "sourceHash": "b5c0869a444d463ea61d3950e6c27cfb831370b7bdc0def66548955bbf506e47",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第53页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "fuyi-q004",
+      "revision": 1,
+      "annotationId": "fuyi-a004",
+      "noteId": "fuyi-p53-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "fuyi",
+      "title": "芣苢",
+      "sentence": "采采芣苢，薄言采之。",
+      "target": {
+        "text": "言",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "fuyi-a004-o1",
+          "text": "助词，无实义",
+          "explanation": "是助词，无实义。"
+        },
+        {
+          "id": "fuyi-a004-o2",
+          "text": "说话",
+          "explanation": "“说话”与本句语境不符。是助词，无实义。"
+        },
+        {
+          "id": "fuyi-a004-o3",
+          "text": "言辞",
+          "explanation": "“言辞”与本句语境不符。是助词，无实义。"
+        },
+        {
+          "id": "fuyi-a004-o4",
+          "text": "我",
+          "explanation": "“我”与本句语境不符。是助词，无实义。"
+        }
+      ],
+      "correctOptionId": "fuyi-a004-o1",
+      "explanation": "是助词，无实义。",
+      "definition": "是助词，无实义。",
+      "sourceNoteTerm": "薄言",
+      "sourceNoteDefinition": "“薄”“言”都是助词，无实义。",
+      "textbookPage": 53,
+      "sourceNoteLabel": "c",
+      "sourceHash": "8cba3bd22422eadc02bde7452ef89bef9f1e796a1a3aac78ac9c9b069b93682d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第53页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "fuyi-q005",
+      "revision": 1,
+      "annotationId": "fuyi-a005",
+      "noteId": "fuyi-p53-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "fuyi",
+      "title": "芣苢",
+      "sentence": "采采芣苢，薄言有之。",
+      "target": {
+        "text": "有",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "fuyi-a005-o2",
+          "text": "拥有田地",
+          "explanation": "“拥有田地”不符合此处语境。系列动作写采到芣苢，“有之”是把它采得。"
+        },
+        {
+          "id": "fuyi-a005-o3",
+          "text": "存在",
+          "explanation": "“存在”不符合此处语境。系列动作写采到芣苢，“有之”是把它采得。"
+        },
+        {
+          "id": "fuyi-a005-o4",
+          "text": "出现",
+          "explanation": "“出现”不符合此处语境。系列动作写采到芣苢，“有之”是把它采得。"
+        },
+        {
+          "id": "fuyi-a005-o1",
+          "text": "取得，获得",
+          "explanation": "系列动作写采到芣苢，“有之”是把它采得。"
+        }
+      ],
+      "correctOptionId": "fuyi-a005-o1",
+      "explanation": "系列动作写采到芣苢，“有之”是把它采得。",
+      "definition": "取得，获得。",
+      "sourceNoteTerm": "有",
+      "sourceNoteDefinition": "取得，获得。",
+      "textbookPage": 53,
+      "sourceNoteLabel": "d",
+      "sourceHash": "ef2d5c8b295b74e8116ad1d88b87033c7f95d64f9e4e556c3398767ccbebc5f4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第53页（PDF第60页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "fuyi-q006",
+      "revision": 1,
+      "annotationId": "fuyi-a006",
+      "noteId": "fuyi-p53-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "fuyi",
+      "title": "芣苢",
+      "sentence": "采采芣苢，薄言掇之。",
+      "target": {
+        "text": "掇",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "fuyi-a006-o3",
+          "text": "抛撒",
+          "explanation": "“抛撒”不符合此处语境。“掇之”的“之”是正在采拾的芣苢。"
+        },
+        {
+          "id": "fuyi-a006-o4",
+          "text": "分拣",
+          "explanation": "“分拣”不符合此处语境。“掇之”的“之”是正在采拾的芣苢。"
+        },
+        {
+          "id": "fuyi-a006-o1",
+          "text": "拾取，摘取",
+          "explanation": "“掇之”的“之”是正在采拾的芣苢。"
+        },
+        {
+          "id": "fuyi-a006-o2",
+          "text": "晾晒",
+          "explanation": "“晾晒”不符合此处语境。“掇之”的“之”是正在采拾的芣苢。"
+        }
+      ],
+      "correctOptionId": "fuyi-a006-o1",
+      "explanation": "“掇之”的“之”是正在采拾的芣苢。",
+      "definition": "拾取，摘取。",
+      "sourceNoteTerm": "掇",
+      "sourceNoteDefinition": "拾取，摘取。",
+      "textbookPage": 53,
+      "sourceNoteLabel": "e",
+      "sourceHash": "8303ea24e9c2bf447292ba70be4a540d2ad37c7dfdadf5876b6001e03dd0e770",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第53页（PDF第60页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "fuyi-q007",
+      "revision": 1,
+      "annotationId": "fuyi-a007",
+      "noteId": "fuyi-p53-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "fuyi",
+      "title": "芣苢",
+      "sentence": "采采芣苢，薄言捋之。",
+      "target": {
+        "text": "捋",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "fuyi-a007-o4",
+          "text": "用镰刀割断",
+          "explanation": "“用镰刀割断”与本句语境不符。从茎上成把地取下。"
+        },
+        {
+          "id": "fuyi-a007-o1",
+          "text": "从茎上成把地取下",
+          "explanation": "从茎上成把地取下。"
+        },
+        {
+          "id": "fuyi-a007-o2",
+          "text": "逐片摘下叶子",
+          "explanation": "“逐片摘下叶子”与本句语境不符。从茎上成把地取下。"
+        },
+        {
+          "id": "fuyi-a007-o3",
+          "text": "连根拔出",
+          "explanation": "“连根拔出”与本句语境不符。从茎上成把地取下。"
+        }
+      ],
+      "correctOptionId": "fuyi-a007-o1",
+      "explanation": "从茎上成把地取下。",
+      "definition": "从茎上成把地取下。",
+      "sourceNoteTerm": "捋",
+      "sourceNoteDefinition": "从茎上成把地取下。",
+      "textbookPage": 53,
+      "sourceNoteLabel": "f",
+      "sourceHash": "4f3fe5acc3d7a0e64344c2702f8fc924768f8aa82dede9843153802129769eb0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第53页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "fuyi-q008",
+      "revision": 1,
+      "annotationId": "fuyi-a008",
+      "noteId": "fuyi-p53-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "fuyi",
+      "title": "芣苢",
+      "sentence": "采采芣苢，薄言袺之。",
+      "target": {
+        "text": "袺",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "fuyi-a008-o1",
+          "text": "提起衣襟兜东西",
+          "explanation": "提起衣襟兜东西。"
+        },
+        {
+          "id": "fuyi-a008-o2",
+          "text": "用手握住茎秆",
+          "explanation": "“用手握住茎秆”与本句语境不符。提起衣襟兜东西。"
+        },
+        {
+          "id": "fuyi-a008-o3",
+          "text": "掖好衣襟兜取",
+          "explanation": "“掖好衣襟兜取”与本句语境不符。提起衣襟兜东西。"
+        },
+        {
+          "id": "fuyi-a008-o4",
+          "text": "挽起衣袖采摘",
+          "explanation": "“挽起衣袖采摘”与本句语境不符。提起衣襟兜东西。"
+        }
+      ],
+      "correctOptionId": "fuyi-a008-o1",
+      "explanation": "提起衣襟兜东西。",
+      "definition": "提起衣襟兜东西。",
+      "sourceNoteTerm": "袺",
+      "sourceNoteDefinition": "提起衣襟兜东西。",
+      "textbookPage": 53,
+      "sourceNoteLabel": "g",
+      "sourceHash": "21d3b37a0585b1675ec02a7c3b9ec623cc963a8f5d96fef2ba338e5860bb2f2e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第53页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "fuyi-q009",
+      "revision": 1,
+      "annotationId": "fuyi-a009",
+      "noteId": "fuyi-p53-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "fuyi",
+      "title": "芣苢",
+      "sentence": "采采芣苢，薄言襭之。",
+      "target": {
+        "text": "襭",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "fuyi-a009-o2",
+          "text": "用手提起衣襟兜取",
+          "explanation": "“用手提起衣襟兜取”与本句语境不符。把衣襟掖在腰带上兜东西。"
+        },
+        {
+          "id": "fuyi-a009-o3",
+          "text": "用绳捆扎草茎",
+          "explanation": "“用绳捆扎草茎”与本句语境不符。把衣襟掖在腰带上兜东西。"
+        },
+        {
+          "id": "fuyi-a009-o4",
+          "text": "把草装进竹筐",
+          "explanation": "“把草装进竹筐”与本句语境不符。把衣襟掖在腰带上兜东西。"
+        },
+        {
+          "id": "fuyi-a009-o1",
+          "text": "把衣襟掖在腰带上兜东西",
+          "explanation": "把衣襟掖在腰带上兜东西。"
+        }
+      ],
+      "correctOptionId": "fuyi-a009-o1",
+      "explanation": "把衣襟掖在腰带上兜东西。",
+      "definition": "把衣襟掖在腰带上兜东西。",
+      "sourceNoteTerm": "襭",
+      "sourceNoteDefinition": "把衣襟掖在腰带上兜东西。",
+      "textbookPage": 53,
+      "sourceNoteLabel": "h",
+      "sourceHash": "d8bd625d6baf9f75ca906b427c0d685cb01a97e566b65584822192e02b39d69f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第53页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

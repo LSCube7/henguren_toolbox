@@ -1,0 +1,912 @@
+{
+  "schemaVersion": 1,
+  "id": "wanghai-chao",
+  "version": 3,
+  "bookId": "selective-lower",
+  "book": "选必下",
+  "title": "望海潮（东南形胜）",
+  "questions": [
+    {
+      "id": "wanghai-chao-q001",
+      "revision": 1,
+      "annotationId": "wanghai-chao-a001",
+      "noteId": "wanghai-chao-p17-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "wanghai-chao",
+      "title": "望海潮（东南形胜）",
+      "sentence": "东南形胜，三吴都会，钱塘自古繁华。",
+      "target": {
+        "text": "形胜",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "wanghai-chao-a001-o2",
+          "text": "沿海风浪险恶之处",
+          "explanation": "“沿海风浪险恶之处”不符合此处语境。起笔称钱塘在东南地理条件优越。"
+        },
+        {
+          "id": "wanghai-chao-a001-o3",
+          "text": "城郭低洼狭小之处",
+          "explanation": "“城郭低洼狭小之处”不符合此处语境。起笔称钱塘在东南地理条件优越。"
+        },
+        {
+          "id": "wanghai-chao-a001-o4",
+          "text": "冬夏温差很大的地区",
+          "explanation": "“冬夏温差很大的地区”不符合此处语境。起笔称钱塘在东南地理条件优越。"
+        },
+        {
+          "id": "wanghai-chao-a001-o1",
+          "text": "山川壮美之地",
+          "explanation": "起笔称钱塘在东南地理条件优越。"
+        }
+      ],
+      "correctOptionId": "wanghai-chao-a001-o1",
+      "explanation": "起笔称钱塘在东南地理条件优越。",
+      "definition": "山川壮美之地。",
+      "sourceNoteTerm": "形胜",
+      "sourceNoteDefinition": "山川壮美之地。",
+      "textbookPage": 17,
+      "sourceNoteLabel": "b",
+      "sourceHash": "8308ae1b8116f4205eba9c6522764e3ec33a518c252d2d5b46aeefa18fa2f885",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第17页（PDF第22页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "wanghai-chao-q002",
+      "revision": 1,
+      "annotationId": "wanghai-chao-a002",
+      "noteId": "wanghai-chao-p17-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "wanghai-chao",
+      "title": "望海潮（东南形胜）",
+      "sentence": "烟柳画桥，风帘翠幕，参差十万人家。",
+      "target": {
+        "text": "烟柳画桥",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "wanghai-chao-a002-o3",
+          "text": "柳林深处新修的独木桥",
+          "explanation": "“柳林深处新修的独木桥”不符合此处语境。原句并列柳与桥两类景物。"
+        },
+        {
+          "id": "wanghai-chao-a002-o4",
+          "text": "在桥上绘制柳树图案",
+          "explanation": "“在桥上绘制柳树图案”不符合此处语境。原句并列柳与桥两类景物。"
+        },
+        {
+          "id": "wanghai-chao-a002-o1",
+          "text": "如烟的柳树和雕饰华美的桥",
+          "explanation": "原句并列柳与桥两类景物。"
+        },
+        {
+          "id": "wanghai-chao-a002-o2",
+          "text": "浓烟遮住河岸上的桥",
+          "explanation": "“浓烟遮住河岸上的桥”不符合此处语境。原句并列柳与桥两类景物。"
+        }
+      ],
+      "correctOptionId": "wanghai-chao-a002-o1",
+      "explanation": "原句并列柳与桥两类景物。",
+      "definition": "如烟的柳树，雕饰华丽的桥。",
+      "sourceNoteTerm": "烟柳画桥",
+      "sourceNoteDefinition": "如烟的柳树，雕饰华丽的桥。",
+      "textbookPage": 17,
+      "sourceNoteLabel": "e",
+      "sourceHash": "57934c8109559c05cd62f7f906bb2a8f84dd7b651f9ae41caace6a7e73a1e7a8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第17页（PDF第22页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "wanghai-chao-q003",
+      "revision": 1,
+      "annotationId": "wanghai-chao-a003",
+      "noteId": "wanghai-chao-p17-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "wanghai-chao",
+      "title": "望海潮（东南形胜）",
+      "sentence": "烟柳画桥，风帘翠幕，参差十万人家。",
+      "target": {
+        "text": "风帘翠幕",
+        "start": 5,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "wanghai-chao-a003-o4",
+          "text": "山间的云雾与树影",
+          "explanation": "“山间的云雾与树影”与本句语境不符。遮挡门窗的帘子与青绿色的帷幕。"
+        },
+        {
+          "id": "wanghai-chao-a003-o1",
+          "text": "门窗的帘子与青绿帷幕",
+          "explanation": "遮挡门窗的帘子与青绿色的帷幕。"
+        },
+        {
+          "id": "wanghai-chao-a003-o2",
+          "text": "迎风飘动的旗帜",
+          "explanation": "“迎风飘动的旗帜”与本句语境不符。遮挡门窗的帘子与青绿色的帷幕。"
+        },
+        {
+          "id": "wanghai-chao-a003-o3",
+          "text": "湖上的荷叶与水草",
+          "explanation": "“湖上的荷叶与水草”与本句语境不符。遮挡门窗的帘子与青绿色的帷幕。"
+        }
+      ],
+      "correctOptionId": "wanghai-chao-a003-o1",
+      "explanation": "遮挡门窗的帘子与青绿色的帷幕。",
+      "definition": "遮挡门窗的帘子与青绿色的帷幕。",
+      "sourceNoteTerm": "风帘翠幕",
+      "sourceNoteDefinition": "遮挡门窗的帘子与青绿色的帷幕。",
+      "textbookPage": 17,
+      "sourceNoteLabel": "f",
+      "sourceHash": "8c55d482d9933af6e188afe56a016b870f8d6b00e6440e4831d0e7f4719990b5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第17页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wanghai-chao-q004",
+      "revision": 1,
+      "annotationId": "wanghai-chao-a004",
+      "noteId": "wanghai-chao-p17-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "wanghai-chao",
+      "title": "望海潮（东南形胜）",
+      "sentence": "云树绕堤沙，怒涛卷霜雪，天堑无涯。",
+      "target": {
+        "text": "云树",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "wanghai-chao-a004-o1",
+          "text": "高耸入云的树木",
+          "explanation": "高耸入云的树木。"
+        },
+        {
+          "id": "wanghai-chao-a004-o2",
+          "text": "云雾里的倒影",
+          "explanation": "“云雾里的倒影”与本句语境不符。高耸入云的树木。"
+        },
+        {
+          "id": "wanghai-chao-a004-o3",
+          "text": "成片的树丛",
+          "explanation": "“成片的树丛”与本句语境不符。高耸入云的树木。"
+        },
+        {
+          "id": "wanghai-chao-a004-o4",
+          "text": "形似云彩的树",
+          "explanation": "“形似云彩的树”与本句语境不符。高耸入云的树木。"
+        }
+      ],
+      "correctOptionId": "wanghai-chao-a004-o1",
+      "explanation": "高耸入云的树木。",
+      "definition": "高耸入云的树木。",
+      "sourceNoteTerm": "云树",
+      "sourceNoteDefinition": "高耸入云的树木。",
+      "textbookPage": 17,
+      "sourceNoteLabel": "g",
+      "sourceHash": "ee45c7384f50b0e4fe4f09808ef8bdd14c5b34c771d605e7742afa1e73b738ea",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第17页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wanghai-chao-q005",
+      "revision": 1,
+      "annotationId": "wanghai-chao-a005",
+      "noteId": "wanghai-chao-p17-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "wanghai-chao",
+      "title": "望海潮（东南形胜）",
+      "sentence": "云树绕堤沙，怒涛卷霜雪，天堑无涯。",
+      "target": {
+        "text": "怒涛卷霜雪",
+        "start": 6,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "wanghai-chao-a005-o2",
+          "text": "风吹霜雪落入江面",
+          "explanation": "“风吹霜雪落入江面”与本句语境不符。指汹涌的波涛卷起如霜似雪的白色浪花。"
+        },
+        {
+          "id": "wanghai-chao-a005-o3",
+          "text": "浪潮冲走岸上的积雪",
+          "explanation": "“浪潮冲走岸上的积雪”与本句语境不符。指汹涌的波涛卷起如霜似雪的白色浪花。"
+        },
+        {
+          "id": "wanghai-chao-a005-o4",
+          "text": "江水结成霜雪",
+          "explanation": "“江水结成霜雪”与本句语境不符。指汹涌的波涛卷起如霜似雪的白色浪花。"
+        },
+        {
+          "id": "wanghai-chao-a005-o1",
+          "text": "汹涌的波涛卷起雪白浪花",
+          "explanation": "指汹涌的波涛卷起如霜似雪的白色浪花。"
+        }
+      ],
+      "correctOptionId": "wanghai-chao-a005-o1",
+      "explanation": "指汹涌的波涛卷起如霜似雪的白色浪花。",
+      "definition": "指汹涌的波涛卷起如霜似雪的白色浪花。",
+      "sourceNoteTerm": "怒涛卷霜雪",
+      "sourceNoteDefinition": "指汹涌的波涛卷起如霜似雪的白色浪花。",
+      "textbookPage": 17,
+      "sourceNoteLabel": "h",
+      "sourceHash": "809d89a25307b78c21ba06e81618eef16b547e1da308cacbb236c611f33c5a4c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第17页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wanghai-chao-q006",
+      "revision": 1,
+      "annotationId": "wanghai-chao-a006",
+      "noteId": "wanghai-chao-p17-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "wanghai-chao",
+      "title": "望海潮（东南形胜）",
+      "sentence": "云树绕堤沙，怒涛卷霜雪，天堑无涯。",
+      "target": {
+        "text": "天堑",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "wanghai-chao-a006-o3",
+          "text": "近岸堆沙的堤坝",
+          "explanation": "“近岸堆沙的堤坝”不符合此处语境。“怒涛”写钱塘潮，“天堑”比喻大江难越。"
+        },
+        {
+          "id": "wanghai-chao-a006-o4",
+          "text": "一道横跨江面的石桥",
+          "explanation": "“一道横跨江面的石桥”不符合此处语境。“怒涛”写钱塘潮，“天堑”比喻大江难越。"
+        },
+        {
+          "id": "wanghai-chao-a006-o1",
+          "text": "天然壕沟，这里指钱塘江",
+          "explanation": "“怒涛”写钱塘潮，“天堑”比喻大江难越。"
+        },
+        {
+          "id": "wanghai-chao-a006-o2",
+          "text": "新挖的护城河",
+          "explanation": "“新挖的护城河”不符合此处语境。“怒涛”写钱塘潮，“天堑”比喻大江难越。"
+        }
+      ],
+      "correctOptionId": "wanghai-chao-a006-o1",
+      "explanation": "“怒涛”写钱塘潮，“天堑”比喻大江难越。",
+      "definition": "天然壕沟。这里指钱塘江。",
+      "sourceNoteTerm": "天堑",
+      "sourceNoteDefinition": "天然壕沟。这里指钱塘江。",
+      "textbookPage": 17,
+      "sourceNoteLabel": "i",
+      "sourceHash": "478b41867e8484916800fc396c9f869c2b24539b1a646ff66d31b7d409b52fb7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第17页（PDF第22页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "wanghai-chao-q007",
+      "revision": 1,
+      "annotationId": "wanghai-chao-a007",
+      "noteId": "wanghai-chao-p17-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "wanghai-chao",
+      "title": "望海潮（东南形胜）",
+      "sentence": "市列珠玑，户盈罗绮，竞豪奢。",
+      "target": {
+        "text": "玑",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "wanghai-chao-a007-o4",
+          "text": "珊瑚",
+          "explanation": "“珊瑚”与本句语境不符。不圆的珠。"
+        },
+        {
+          "id": "wanghai-chao-a007-o1",
+          "text": "不圆的珠",
+          "explanation": "不圆的珠。"
+        },
+        {
+          "id": "wanghai-chao-a007-o2",
+          "text": "圆珠",
+          "explanation": "“圆珠”与本句语境不符。不圆的珠。"
+        },
+        {
+          "id": "wanghai-chao-a007-o3",
+          "text": "美玉",
+          "explanation": "“美玉”与本句语境不符。不圆的珠。"
+        }
+      ],
+      "correctOptionId": "wanghai-chao-a007-o1",
+      "explanation": "不圆的珠。",
+      "definition": "不圆的珠。",
+      "sourceNoteTerm": "珠玑",
+      "sourceNoteDefinition": "珠宝。玑，不圆的珠。",
+      "textbookPage": 17,
+      "sourceNoteLabel": "j",
+      "sourceHash": "98aa492c2ec20abbddc5c6832820433b88feab4822ab69d60f5e606d6cbe0730",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第17页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wanghai-chao-q008",
+      "revision": 1,
+      "annotationId": "wanghai-chao-a008",
+      "noteId": "wanghai-chao-p17-k",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "wanghai-chao",
+      "title": "望海潮（东南形胜）",
+      "sentence": "市列珠玑，户盈罗绮，竞豪奢。",
+      "target": {
+        "text": "罗绮",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "wanghai-chao-a008-o1",
+          "text": "绫罗绸缎",
+          "explanation": "绫罗绸缎。"
+        },
+        {
+          "id": "wanghai-chao-a008-o2",
+          "text": "珠宝首饰",
+          "explanation": "“珠宝首饰”与本句语境不符。绫罗绸缎。"
+        },
+        {
+          "id": "wanghai-chao-a008-o3",
+          "text": "楼阁亭台",
+          "explanation": "“楼阁亭台”与本句语境不符。绫罗绸缎。"
+        },
+        {
+          "id": "wanghai-chao-a008-o4",
+          "text": "罗列的窗帘",
+          "explanation": "“罗列的窗帘”与本句语境不符。绫罗绸缎。"
+        }
+      ],
+      "correctOptionId": "wanghai-chao-a008-o1",
+      "explanation": "绫罗绸缎。",
+      "definition": "绫罗绸缎。",
+      "sourceNoteTerm": "罗绮",
+      "sourceNoteDefinition": "绫罗绸缎。",
+      "textbookPage": 17,
+      "sourceNoteLabel": "k",
+      "sourceHash": "01dc914eb182a403d379da93bd79fc03bbf5db2d7c385270dda46bb43fd0b44e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第17页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wanghai-chao-q009",
+      "revision": 1,
+      "annotationId": "wanghai-chao-a009",
+      "noteId": "wanghai-chao-p17-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "wanghai-chao",
+      "title": "望海潮（东南形胜）",
+      "sentence": "重湖叠巘清嘉，有三秋桂子，十里荷花。",
+      "target": {
+        "text": "重湖",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "wanghai-chao-a009-o2",
+          "text": "钱塘江的上游和下游",
+          "explanation": "“钱塘江的上游和下游”与本句语境不符。“重湖”指西湖，分里湖、外湖。"
+        },
+        {
+          "id": "wanghai-chao-a009-o3",
+          "text": "杭州城的东湖和西湖",
+          "explanation": "“杭州城的东湖和西湖”与本句语境不符。“重湖”指西湖，分里湖、外湖。"
+        },
+        {
+          "id": "wanghai-chao-a009-o4",
+          "text": "远处相接的两座山",
+          "explanation": "“远处相接的两座山”与本句语境不符。“重湖”指西湖，分里湖、外湖。"
+        },
+        {
+          "id": "wanghai-chao-a009-o1",
+          "text": "西湖的里湖和外湖",
+          "explanation": "“重湖”指西湖，分里湖、外湖。"
+        }
+      ],
+      "correctOptionId": "wanghai-chao-a009-o1",
+      "explanation": "“重湖”指西湖，分里湖、外湖。",
+      "definition": "指西湖，分里湖、外湖。",
+      "sourceNoteTerm": "重湖",
+      "sourceNoteDefinition": "指西湖，分里湖、外湖。",
+      "textbookPage": 17,
+      "sourceNoteLabel": "l",
+      "sourceHash": "c1a6456b1d2e8fa78c5d7abe582fb59765478d604f23b0286d10a9ac1bbd359a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第17页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wanghai-chao-q010",
+      "revision": 1,
+      "annotationId": "wanghai-chao-a010",
+      "noteId": "wanghai-chao-p17-m",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "wanghai-chao",
+      "title": "望海潮（东南形胜）",
+      "sentence": "重湖叠巘清嘉，有三秋桂子，十里荷花。",
+      "target": {
+        "text": "三秋",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "wanghai-chao-a010-o3",
+          "text": "秋季三个月",
+          "explanation": "“秋季三个月”与本句语境不符。指农历九月。"
+        },
+        {
+          "id": "wanghai-chao-a010-o4",
+          "text": "第三个秋天",
+          "explanation": "“第三个秋天”与本句语境不符。指农历九月。"
+        },
+        {
+          "id": "wanghai-chao-a010-o1",
+          "text": "农历九月",
+          "explanation": "指农历九月。"
+        },
+        {
+          "id": "wanghai-chao-a010-o2",
+          "text": "三年",
+          "explanation": "“三年”与本句语境不符。指农历九月。"
+        }
+      ],
+      "correctOptionId": "wanghai-chao-a010-o1",
+      "explanation": "指农历九月。",
+      "definition": "指农历九月。",
+      "sourceNoteTerm": "三秋",
+      "sourceNoteDefinition": "指农历九月。",
+      "textbookPage": 17,
+      "sourceNoteLabel": "m",
+      "sourceHash": "69fc4b928c8f6ab513c103a3ea951799e98e18f1ac08afcfda4645189ecb9cc7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第17页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wanghai-chao-q011",
+      "revision": 1,
+      "annotationId": "wanghai-chao-a011",
+      "noteId": "wanghai-chao-p17-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "wanghai-chao",
+      "title": "望海潮（东南形胜）",
+      "sentence": "重湖叠巘清嘉，有三秋桂子，十里荷花。",
+      "target": {
+        "text": "桂子",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "wanghai-chao-a011-o4",
+          "text": "桂树枝条",
+          "explanation": "“桂树枝条”与本句语境不符。桂花。"
+        },
+        {
+          "id": "wanghai-chao-a011-o1",
+          "text": "桂花",
+          "explanation": "桂花。"
+        },
+        {
+          "id": "wanghai-chao-a011-o2",
+          "text": "桂树的种子",
+          "explanation": "“桂树的种子”与本句语境不符。桂花。"
+        },
+        {
+          "id": "wanghai-chao-a011-o3",
+          "text": "月亮",
+          "explanation": "“月亮”与本句语境不符。桂花。"
+        }
+      ],
+      "correctOptionId": "wanghai-chao-a011-o1",
+      "explanation": "桂花。",
+      "definition": "桂花。",
+      "sourceNoteTerm": "桂子",
+      "sourceNoteDefinition": "桂花。",
+      "textbookPage": 17,
+      "sourceNoteLabel": "n",
+      "sourceHash": "7a22debb4c0d7edba434dbbbfbb8ed7e0a8f70bcfacbf5830b7b77f59c9f76a6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第17页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wanghai-chao-q012",
+      "revision": 1,
+      "annotationId": "wanghai-chao-a012",
+      "noteId": "wanghai-chao-p17-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "wanghai-chao",
+      "title": "望海潮（东南形胜）",
+      "sentence": "羌管弄晴，菱歌泛夜，嬉嬉钓叟莲娃。",
+      "target": {
+        "text": "羌管弄晴，菱歌泛夜",
+        "start": 0,
+        "end": 9
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "wanghai-chao-a012-o1",
+          "text": "白天笛声悠扬，夜晚菱歌飘荡",
+          "explanation": "羌笛在晴空下吹奏，采菱的歌声在夜空中飘荡。意思是西湖上日夜飘荡着美妙的乐声。"
+        },
+        {
+          "id": "wanghai-chao-a012-o2",
+          "text": "夜晚笛声悠扬，白天菱歌飘荡",
+          "explanation": "“夜晚笛声悠扬，白天菱歌飘荡”与本句语境不符。羌笛在晴空下吹奏，采菱的歌声在夜空中飘荡。意思是西湖上日夜飘荡着美妙的乐声。"
+        },
+        {
+          "id": "wanghai-chao-a012-o3",
+          "text": "天晴时吹笛，雨中采菱",
+          "explanation": "“天晴时吹笛，雨中采菱”与本句语境不符。羌笛在晴空下吹奏，采菱的歌声在夜空中飘荡。意思是西湖上日夜飘荡着美妙的乐声。"
+        },
+        {
+          "id": "wanghai-chao-a012-o4",
+          "text": "白天吹笛采菱，入夜一片寂静",
+          "explanation": "“白天吹笛采菱，入夜一片寂静”与本句语境不符。羌笛在晴空下吹奏，采菱的歌声在夜空中飘荡。意思是西湖上日夜飘荡着美妙的乐声。"
+        }
+      ],
+      "correctOptionId": "wanghai-chao-a012-o1",
+      "explanation": "羌笛在晴空下吹奏，采菱的歌声在夜空中飘荡。意思是西湖上日夜飘荡着美妙的乐声。",
+      "definition": "羌笛在晴空下吹奏，采菱的歌声在夜空中飘荡。意思是西湖上日夜飘荡着美妙的乐声。",
+      "sourceNoteTerm": "羌管弄晴，菱歌泛夜",
+      "sourceNoteDefinition": "羌笛在晴空下吹奏，采菱的歌声在夜空中飘荡。意思是西湖上日夜飘荡着美妙的乐声。",
+      "textbookPage": 17,
+      "sourceNoteLabel": "o",
+      "sourceHash": "31c912ea7561249971de80d0d82f72815a2eb2c0d76956178780ac67e9f669b1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第17页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wanghai-chao-q013",
+      "revision": 1,
+      "annotationId": "wanghai-chao-a013",
+      "noteId": "wanghai-chao-p17-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "wanghai-chao",
+      "title": "望海潮（东南形胜）",
+      "sentence": "羌管弄晴，菱歌泛夜，嬉嬉钓叟莲娃。",
+      "target": {
+        "text": "嬉嬉",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "wanghai-chao-a013-o2",
+          "text": "忙碌",
+          "explanation": "“忙碌”与本句语境不符。戏乐的样子。"
+        },
+        {
+          "id": "wanghai-chao-a013-o3",
+          "text": "安静",
+          "explanation": "“安静”与本句语境不符。戏乐的样子。"
+        },
+        {
+          "id": "wanghai-chao-a013-o4",
+          "text": "拥挤",
+          "explanation": "“拥挤”与本句语境不符。戏乐的样子。"
+        },
+        {
+          "id": "wanghai-chao-a013-o1",
+          "text": "戏乐的样子",
+          "explanation": "戏乐的样子。"
+        }
+      ],
+      "correctOptionId": "wanghai-chao-a013-o1",
+      "explanation": "戏乐的样子。",
+      "definition": "戏乐的样子。",
+      "sourceNoteTerm": "嬉嬉",
+      "sourceNoteDefinition": "戏乐的样子。",
+      "textbookPage": 17,
+      "sourceNoteLabel": "p",
+      "sourceHash": "d0c372a2555f1f91bb29a5fa1dc1f4327a229165f88ce7155030d3ee6e80d12c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第17页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wanghai-chao-q014",
+      "revision": 1,
+      "annotationId": "wanghai-chao-a014",
+      "noteId": "wanghai-chao-p17-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "wanghai-chao",
+      "title": "望海潮（东南形胜）",
+      "sentence": "羌管弄晴，菱歌泛夜，嬉嬉钓叟莲娃。",
+      "target": {
+        "text": "莲娃",
+        "start": 14,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "wanghai-chao-a014-o3",
+          "text": "莲花",
+          "explanation": "“莲花”与本句语境不符。采莲女。"
+        },
+        {
+          "id": "wanghai-chao-a014-o4",
+          "text": "莲子",
+          "explanation": "“莲子”与本句语境不符。采莲女。"
+        },
+        {
+          "id": "wanghai-chao-a014-o1",
+          "text": "采莲女",
+          "explanation": "采莲女。"
+        },
+        {
+          "id": "wanghai-chao-a014-o2",
+          "text": "卖花郎",
+          "explanation": "“卖花郎”与本句语境不符。采莲女。"
+        }
+      ],
+      "correctOptionId": "wanghai-chao-a014-o1",
+      "explanation": "采莲女。",
+      "definition": "采莲女。",
+      "sourceNoteTerm": "莲娃",
+      "sourceNoteDefinition": "采莲女。",
+      "textbookPage": 17,
+      "sourceNoteLabel": "q",
+      "sourceHash": "8e81a3c14323192f36ffce26a0134903b45d4dafe888c17896a43d39d963d27d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第17页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wanghai-chao-q015",
+      "revision": 1,
+      "annotationId": "wanghai-chao-a015",
+      "noteId": "wanghai-chao-p17-r",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "wanghai-chao",
+      "title": "望海潮（东南形胜）",
+      "sentence": "千骑拥高牙，乘醉听箫鼓，吟赏烟霞。",
+      "target": {
+        "text": "高牙",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "wanghai-chao-a015-o4",
+          "text": "借指观潮百姓",
+          "explanation": "“借指观潮百姓”与本句语境不符。牙旗，将军之旗。这里借指孙何。"
+        },
+        {
+          "id": "wanghai-chao-a015-o1",
+          "text": "借指孙何",
+          "explanation": "牙旗，将军之旗。这里借指孙何。"
+        },
+        {
+          "id": "wanghai-chao-a015-o2",
+          "text": "借指歌女",
+          "explanation": "“借指歌女”与本句语境不符。牙旗，将军之旗。这里借指孙何。"
+        },
+        {
+          "id": "wanghai-chao-a015-o3",
+          "text": "借指高大楼阁",
+          "explanation": "“借指高大楼阁”与本句语境不符。牙旗，将军之旗。这里借指孙何。"
+        }
+      ],
+      "correctOptionId": "wanghai-chao-a015-o1",
+      "explanation": "牙旗，将军之旗。这里借指孙何。",
+      "definition": "牙旗，将军之旗。这里借指孙何。",
+      "sourceNoteTerm": "高牙",
+      "sourceNoteDefinition": "牙旗，将军之旗。这里借指孙何。",
+      "textbookPage": 17,
+      "sourceNoteLabel": "r",
+      "sourceHash": "8a5276cacef1b1636c31d4175601f5f3769fe22e5344c4ea207acdbf38e45210",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第17页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wanghai-chao-q016",
+      "revision": 1,
+      "annotationId": "wanghai-chao-a016",
+      "noteId": "wanghai-chao-p17-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "wanghai-chao",
+      "title": "望海潮（东南形胜）",
+      "sentence": "千骑拥高牙，乘醉听箫鼓，吟赏烟霞。",
+      "target": {
+        "text": "吟赏烟霞",
+        "start": 12,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "wanghai-chao-a016-o1",
+          "text": "吟咏欣赏山水",
+          "explanation": "指吟咏欣赏山水景色。"
+        },
+        {
+          "id": "wanghai-chao-a016-o2",
+          "text": "吟唱送别歌曲",
+          "explanation": "“吟唱送别歌曲”与本句语境不符。指吟咏欣赏山水景色。"
+        },
+        {
+          "id": "wanghai-chao-a016-o3",
+          "text": "欣赏烟火",
+          "explanation": "“欣赏烟火”与本句语境不符。指吟咏欣赏山水景色。"
+        },
+        {
+          "id": "wanghai-chao-a016-o4",
+          "text": "吟咏神仙故事",
+          "explanation": "“吟咏神仙故事”与本句语境不符。指吟咏欣赏山水景色。"
+        }
+      ],
+      "correctOptionId": "wanghai-chao-a016-o1",
+      "explanation": "指吟咏欣赏山水景色。",
+      "definition": "指吟咏欣赏山水景色。",
+      "sourceNoteTerm": "吟赏烟霞",
+      "sourceNoteDefinition": "指吟咏欣赏山水景色。",
+      "textbookPage": 17,
+      "sourceNoteLabel": "s",
+      "sourceHash": "69ab87cbda84178f554a4c47e87e845cba13f6aa128855c48bfe95589d5a6a65",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第17页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wanghai-chao-q017",
+      "revision": 1,
+      "annotationId": "wanghai-chao-a017",
+      "noteId": "wanghai-chao-p17-t",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "wanghai-chao",
+      "title": "望海潮（东南形胜）",
+      "sentence": "异日图将好景，归去凤池夸。",
+      "target": {
+        "text": "将",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "wanghai-chao-a017-o2",
+          "text": "将要",
+          "explanation": "“将要”与本句语境不符。助词，用于动词之后，无实义。"
+        },
+        {
+          "id": "wanghai-chao-a017-o3",
+          "text": "带领",
+          "explanation": "“带领”与本句语境不符。助词，用于动词之后，无实义。"
+        },
+        {
+          "id": "wanghai-chao-a017-o4",
+          "text": "拿取",
+          "explanation": "“拿取”与本句语境不符。助词，用于动词之后，无实义。"
+        },
+        {
+          "id": "wanghai-chao-a017-o1",
+          "text": "助词，无实义",
+          "explanation": "助词，用于动词之后，无实义。"
+        }
+      ],
+      "correctOptionId": "wanghai-chao-a017-o1",
+      "explanation": "助词，用于动词之后，无实义。",
+      "definition": "助词，用于动词之后，无实义。",
+      "sourceNoteTerm": "图将",
+      "sourceNoteDefinition": "描绘。将，助词，用于动词之后，无实义。",
+      "textbookPage": 17,
+      "sourceNoteLabel": "t",
+      "sourceHash": "2418ecbb0d8a4d16d7ad1411f43e7a52b0e318a78a85716636f611d5a5da6cbe",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第17页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

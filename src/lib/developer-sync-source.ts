@@ -66,6 +66,7 @@ export async function writeDeveloperWrongBook(source: DeveloperSyncSource, snaps
 export function developerVocabStore(source: DeveloperSyncSource): VocabSnapshotStore {
   let version: string | null = null;
   return {
+    clientReplica: true,
     read: async () => { const stored = await readVersionedDeveloperJson(source, developerWrongBookKey(source)); version = stored.etag; return stored; },
     write: async (snapshot, etag) => { version = await writeDeveloperJson(source, developerWrongBookKey(source), snapshot, etag); },
     backup: async (snapshot, id) => { await writeDeveloperJson(source, developerWrongBookBackupKey(source, id), snapshot, null); },

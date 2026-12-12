@@ -1,5 +1,6 @@
 export type LearningContent = {
   records: unknown[];
+  notes?: unknown;
   masteryRecords?: unknown[];
   deletedRecords?: unknown[];
   deletedBatches?: unknown[];
@@ -40,6 +41,7 @@ function stableJson(value: unknown, property?: string): string {
 export function learningContentKey(value: LearningContent): string {
   return stableJson({
     records: value.records,
+    notes: value.notes,
     masteryRecords: value.masteryRecords ?? [],
     deletedRecords: value.deletedRecords ?? [],
     deletedBatches: value.deletedBatches ?? []

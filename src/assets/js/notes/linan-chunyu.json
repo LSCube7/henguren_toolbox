@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "id": "linan-chunyu",
+  "version": 3,
+  "bookId": "selective-lower",
+  "book": "选必下",
+  "title": "临安春雨初霁",
+  "questions": [
+    {
+      "id": "linan-chunyu-q001",
+      "revision": 1,
+      "annotationId": "linan-chunyu-a001",
+      "noteId": "linan-chunyu-p118-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "linan-chunyu",
+      "title": "临安春雨初霁",
+      "sentence": "世味年来薄似纱，谁令骑马客京华。",
+      "target": {
+        "text": "世味",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "linan-chunyu-a001-o2",
+          "text": "人间的饭食滋味",
+          "explanation": "“人间的饭食滋味”不符合此处语境。“薄似纱”写近年人世情味淡薄。"
+        },
+        {
+          "id": "linan-chunyu-a001-o3",
+          "text": "仕途上所领俸禄",
+          "explanation": "“仕途上所领俸禄”不符合此处语境。“薄似纱”写近年人世情味淡薄。"
+        },
+        {
+          "id": "linan-chunyu-a001-o4",
+          "text": "四季各有的景致",
+          "explanation": "“四季各有的景致”不符合此处语境。“薄似纱”写近年人世情味淡薄。"
+        },
+        {
+          "id": "linan-chunyu-a001-o1",
+          "text": "人世情味",
+          "explanation": "“薄似纱”写近年人世情味淡薄。"
+        }
+      ],
+      "correctOptionId": "linan-chunyu-a001-o1",
+      "explanation": "“薄似纱”写近年人世情味淡薄。",
+      "definition": "人世情味。",
+      "sourceNoteTerm": "世味",
+      "sourceNoteDefinition": "人世情味。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "b",
+      "sourceHash": "7da751afc01bd38d418fe230d8ac59bbd990f6e125cfc5b7d17749c2d0b86cd5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第118页（PDF第123页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "linan-chunyu-q002",
+      "revision": 1,
+      "annotationId": "linan-chunyu-a002",
+      "noteId": "linan-chunyu-p118-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "linan-chunyu",
+      "title": "临安春雨初霁",
+      "sentence": "世味年来薄似纱，谁令骑马客京华。",
+      "target": {
+        "text": "年来",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "linan-chunyu-a002-o3",
+          "text": "新年到来",
+          "explanation": "“新年到来”与本句语境不符。近年以来。"
+        },
+        {
+          "id": "linan-chunyu-a002-o4",
+          "text": "来年",
+          "explanation": "“来年”与本句语境不符。近年以来。"
+        },
+        {
+          "id": "linan-chunyu-a002-o1",
+          "text": "近年以来",
+          "explanation": "近年以来。"
+        },
+        {
+          "id": "linan-chunyu-a002-o2",
+          "text": "今年以来",
+          "explanation": "“今年以来”与本句语境不符。近年以来。"
+        }
+      ],
+      "correctOptionId": "linan-chunyu-a002-o1",
+      "explanation": "近年以来。",
+      "definition": "近年以来。",
+      "sourceNoteTerm": "年来",
+      "sourceNoteDefinition": "近年以来。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "c",
+      "sourceHash": "69833ed37ba3afdbb1d477a31ad837de1a7e566bc7883f0d98c31e47906d06ba",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "linan-chunyu-q003",
+      "revision": 1,
+      "annotationId": "linan-chunyu-a003",
+      "noteId": "linan-chunyu-p118-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "linan-chunyu",
+      "title": "临安春雨初霁",
+      "sentence": "世味年来薄似纱，谁令骑马客京华。",
+      "target": {
+        "text": "京华",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "linan-chunyu-a003-o4",
+          "text": "故乡山阴",
+          "explanation": "“故乡山阴”与本句语境不符。京城的美称，这里指南宋行在临安。南宋称京城临安为行在，有不忘旧都汴京而认临安为行都之意。"
+        },
+        {
+          "id": "linan-chunyu-a003-o1",
+          "text": "南宋都城临安",
+          "explanation": "京城的美称，这里指南宋行在临安。南宋称京城临安为行在，有不忘旧都汴京而认临安为行都之意。"
+        },
+        {
+          "id": "linan-chunyu-a003-o2",
+          "text": "北宋旧都汴京",
+          "explanation": "“北宋旧都汴京”与本句语境不符。京城的美称，这里指南宋行在临安。南宋称京城临安为行在，有不忘旧都汴京而认临安为行都之意。"
+        },
+        {
+          "id": "linan-chunyu-a003-o3",
+          "text": "唐朝都城长安",
+          "explanation": "“唐朝都城长安”与本句语境不符。京城的美称，这里指南宋行在临安。南宋称京城临安为行在，有不忘旧都汴京而认临安为行都之意。"
+        }
+      ],
+      "correctOptionId": "linan-chunyu-a003-o1",
+      "explanation": "京城的美称，这里指南宋行在临安。南宋称京城临安为行在，有不忘旧都汴京而认临安为行都之意。",
+      "definition": "京城的美称，这里指南宋行在临安。南宋称京城临安为行在，有不忘旧都汴京而认临安为行都之意。",
+      "sourceNoteTerm": "京华",
+      "sourceNoteDefinition": "京城的美称，这里指南宋行在临安。南宋称京城临安为行在，有不忘旧都汴京而认临安为行都之意。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "d",
+      "sourceHash": "07e8902365de9c497027664568c84c7cd7dcff74ab69a1eb693148d4d7334222",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "linan-chunyu-q004",
+      "revision": 1,
+      "annotationId": "linan-chunyu-a004",
+      "noteId": "linan-chunyu-p118-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "linan-chunyu",
+      "title": "临安春雨初霁",
+      "sentence": "矮纸斜行闲作草，晴窗细乳戏分茶。",
+      "target": {
+        "text": "矮纸",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "linan-chunyu-a004-o1",
+          "text": "短纸",
+          "explanation": "“矮纸”是写字用的短纸。"
+        },
+        {
+          "id": "linan-chunyu-a004-o2",
+          "text": "矮桌",
+          "explanation": "“矮桌”不符合此处语境。“矮纸”是写字用的短纸。"
+        },
+        {
+          "id": "linan-chunyu-a004-o3",
+          "text": "薄纸",
+          "explanation": "“薄纸”不符合此处语境。“矮纸”是写字用的短纸。"
+        },
+        {
+          "id": "linan-chunyu-a004-o4",
+          "text": "彩纸",
+          "explanation": "“彩纸”不符合此处语境。“矮纸”是写字用的短纸。"
+        }
+      ],
+      "correctOptionId": "linan-chunyu-a004-o1",
+      "explanation": "“矮纸”是写字用的短纸。",
+      "definition": "短纸。",
+      "sourceNoteTerm": "矮纸",
+      "sourceNoteDefinition": "短纸。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "f",
+      "sourceHash": "2aa157cf0897ceb75dbbcd7d9c97365cd51f6759aa3a10f3c4b051c3462b882f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第118页（PDF第123页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "linan-chunyu-q005",
+      "revision": 1,
+      "annotationId": "linan-chunyu-a005",
+      "noteId": "linan-chunyu-p118-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "linan-chunyu",
+      "title": "临安春雨初霁",
+      "sentence": "矮纸斜行闲作草，晴窗细乳戏分茶。",
+      "target": {
+        "text": "草",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "linan-chunyu-a005-o2",
+          "text": "草稿",
+          "explanation": "“草稿”不符合此处语境。“闲作草”是在短纸上随意写草书。"
+        },
+        {
+          "id": "linan-chunyu-a005-o3",
+          "text": "绘画用的草木",
+          "explanation": "“绘画用的草木”不符合此处语境。“闲作草”是在短纸上随意写草书。"
+        },
+        {
+          "id": "linan-chunyu-a005-o4",
+          "text": "田间除草",
+          "explanation": "“田间除草”不符合此处语境。“闲作草”是在短纸上随意写草书。"
+        },
+        {
+          "id": "linan-chunyu-a005-o1",
+          "text": "草书",
+          "explanation": "“闲作草”是在短纸上随意写草书。"
+        }
+      ],
+      "correctOptionId": "linan-chunyu-a005-o1",
+      "explanation": "“闲作草”是在短纸上随意写草书。",
+      "definition": "草书。",
+      "sourceNoteTerm": "草",
+      "sourceNoteDefinition": "草书。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "g",
+      "sourceHash": "c0bf3b65e3188b1258ebe0f5ce6e3e212968337a510bf0e8b3cbdb8b1e0dfa99",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第118页（PDF第123页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "linan-chunyu-q006",
+      "revision": 1,
+      "annotationId": "linan-chunyu-a006",
+      "noteId": "linan-chunyu-p118-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "linan-chunyu",
+      "title": "临安春雨初霁",
+      "sentence": "矮纸斜行闲作草，晴窗细乳戏分茶。",
+      "target": {
+        "text": "细乳",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "linan-chunyu-a006-o3",
+          "text": "研碎的香料",
+          "explanation": "“研碎的香料”与本句语境不符。茶中的精品。一说指烹茶时浮起的乳白色泡沫。"
+        },
+        {
+          "id": "linan-chunyu-a006-o4",
+          "text": "浮在酒面的细沫",
+          "explanation": "“浮在酒面的细沫”与本句语境不符。茶中的精品。一说指烹茶时浮起的乳白色泡沫。"
+        },
+        {
+          "id": "linan-chunyu-a006-o1",
+          "text": "精品茶，一说茶面乳白色泡沫",
+          "explanation": "茶中的精品。一说指烹茶时浮起的乳白色泡沫。"
+        },
+        {
+          "id": "linan-chunyu-a006-o2",
+          "text": "牛奶制成的点心",
+          "explanation": "“牛奶制成的点心”与本句语境不符。茶中的精品。一说指烹茶时浮起的乳白色泡沫。"
+        }
+      ],
+      "correctOptionId": "linan-chunyu-a006-o1",
+      "explanation": "茶中的精品。一说指烹茶时浮起的乳白色泡沫。",
+      "definition": "茶中的精品。一说指烹茶时浮起的乳白色泡沫。",
+      "sourceNoteTerm": "细乳",
+      "sourceNoteDefinition": "茶中的精品。一说指烹茶时浮起的乳白色泡沫。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "h",
+      "sourceHash": "c90eef3461d20bdafc666eb0cb4e2ee8520e707ec184e7d82a16bb9701c67af9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "linan-chunyu-q007",
+      "revision": 1,
+      "annotationId": "linan-chunyu-a007",
+      "noteId": "linan-chunyu-p118-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "linan-chunyu",
+      "title": "临安春雨初霁",
+      "sentence": "素衣莫起风尘叹，犹及清明可到家。",
+      "target": {
+        "text": "素衣莫起风尘叹",
+        "start": 0,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "linan-chunyu-a007-o4",
+          "text": "不要为归乡路上风沙大而叹息",
+          "explanation": "“不要为归乡路上风沙大而叹息”与本句语境不符。不要有白衣被京城的风尘染黑之叹。陆机诗《为顾彦先赠妇》有“京洛多风尘，素衣化为缁”之语，这里即用其意。"
+        },
+        {
+          "id": "linan-chunyu-a007-o1",
+          "text": "不必为白衣被京城风尘染黑而叹息",
+          "explanation": "不要有白衣被京城的风尘染黑之叹。陆机诗《为顾彦先赠妇》有“京洛多风尘，素衣化为缁”之语，这里即用其意。"
+        },
+        {
+          "id": "linan-chunyu-a007-o2",
+          "text": "不要因穿着朴素而叹息",
+          "explanation": "“不要因穿着朴素而叹息”与本句语境不符。不要有白衣被京城的风尘染黑之叹。陆机诗《为顾彦先赠妇》有“京洛多风尘，素衣化为缁”之语，这里即用其意。"
+        },
+        {
+          "id": "linan-chunyu-a007-o3",
+          "text": "不要因京城春雨沾湿白衣而伤感",
+          "explanation": "“不要因京城春雨沾湿白衣而伤感”与本句语境不符。不要有白衣被京城的风尘染黑之叹。陆机诗《为顾彦先赠妇》有“京洛多风尘，素衣化为缁”之语，这里即用其意。"
+        }
+      ],
+      "correctOptionId": "linan-chunyu-a007-o1",
+      "explanation": "不要有白衣被京城的风尘染黑之叹。陆机诗《为顾彦先赠妇》有“京洛多风尘，素衣化为缁”之语，这里即用其意。",
+      "definition": "不要有白衣被京城的风尘染黑之叹。陆机诗《为顾彦先赠妇》有“京洛多风尘，素衣化为缁”之语，这里即用其意。",
+      "sourceNoteTerm": "素衣莫起风尘叹",
+      "sourceNoteDefinition": "不要有白衣被京城的风尘染黑之叹。陆机诗《为顾彦先赠妇》有“京洛多风尘，素衣化为缁”之语，这里即用其意。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "j",
+      "sourceHash": "7931235e031901445e7cf22235dd1a2ec9bf45af3bf878cd25f508f341d52acf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "linan-chunyu-q008",
+      "revision": 1,
+      "annotationId": "linan-chunyu-a008",
+      "noteId": "linan-chunyu-p118-k",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "linan-chunyu",
+      "title": "临安春雨初霁",
+      "sentence": "素衣莫起风尘叹，犹及清明可到家。",
+      "target": {
+        "text": "犹及清明可到家",
+        "start": 8,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "linan-chunyu-a008-o1",
+          "text": "办完事还来得及在清明节到家",
+          "explanation": "意思是，事毕后返回，还来得及在清明节到家。"
+        },
+        {
+          "id": "linan-chunyu-a008-o2",
+          "text": "清明以后才能启程回家",
+          "explanation": "“清明以后才能启程回家”与本句语境不符。意思是，事毕后返回，还来得及在清明节到家。"
+        },
+        {
+          "id": "linan-chunyu-a008-o3",
+          "text": "赶在清明前回到京城",
+          "explanation": "“赶在清明前回到京城”与本句语境不符。意思是，事毕后返回，还来得及在清明节到家。"
+        },
+        {
+          "id": "linan-chunyu-a008-o4",
+          "text": "还要等到天亮才能回家",
+          "explanation": "“还要等到天亮才能回家”与本句语境不符。意思是，事毕后返回，还来得及在清明节到家。"
+        }
+      ],
+      "correctOptionId": "linan-chunyu-a008-o1",
+      "explanation": "意思是，事毕后返回，还来得及在清明节到家。",
+      "definition": "意思是，事毕后返回，还来得及在清明节到家。",
+      "sourceNoteTerm": "犹及清明可到家",
+      "sourceNoteDefinition": "意思是，事毕后返回，还来得及在清明节到家。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "k",
+      "sourceHash": "05144996903fa20cfb731b2fae942fd770541ae33c10fd29b87aa8e7a3208399",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2077 @@
+{
+  "schemaVersion": 1,
+  "id": "da-sima",
+  "version": 3,
+  "bookId": "required-lower",
+  "book": "必修下",
+  "title": "答司马谏议书",
+  "questions": [
+    {
+      "id": "da-sima-q001",
+      "revision": 1,
+      "annotationId": "da-sima-a001",
+      "noteId": "da-sima-p146-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "某启：昨日蒙教，窃以为与君实游处相好之日久",
+      "target": {
+        "text": "某",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "da-sima-a001-o2",
+          "text": "收信人",
+          "explanation": "“收信人”与本句语境不符。草稿中用以代指本人名字。"
+        },
+        {
+          "id": "da-sima-a001-o3",
+          "text": "不知姓名的人",
+          "explanation": "“不知姓名的人”与本句语境不符。草稿中用以代指本人名字。"
+        },
+        {
+          "id": "da-sima-a001-o4",
+          "text": "某件事情",
+          "explanation": "“某件事情”与本句语境不符。草稿中用以代指本人名字。"
+        },
+        {
+          "id": "da-sima-a001-o1",
+          "text": "作者自称",
+          "explanation": "草稿中用以代指本人名字。"
+        }
+      ],
+      "correctOptionId": "da-sima-a001-o1",
+      "explanation": "草稿中用以代指本人名字。",
+      "definition": "草稿中用以代指本人名字。",
+      "sourceNoteTerm": "某",
+      "sourceNoteDefinition": "草稿中用以代指本人名字。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "b",
+      "sourceHash": "cfd3ae825cfaeacaec465e6bd87866d6e494b5af4765d285ea054903e94e59bb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q002",
+      "revision": 1,
+      "annotationId": "da-sima-a002",
+      "noteId": "da-sima-p146-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "昨日蒙教，窃以为与君实游处相好之日久",
+      "target": {
+        "text": "蒙教",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "da-sima-a002-o3",
+          "text": "依照口头命令办事",
+          "explanation": "“依照口头命令办事”不符合此处语境。“昨日蒙教”是对司马光来信的礼貌说法。"
+        },
+        {
+          "id": "da-sima-a002-o4",
+          "text": "受命查看学业",
+          "explanation": "“受命查看学业”不符合此处语境。“昨日蒙教”是对司马光来信的礼貌说法。"
+        },
+        {
+          "id": "da-sima-a002-o1",
+          "text": "承蒙赐教，这里指收到来信",
+          "explanation": "“昨日蒙教”是对司马光来信的礼貌说法。"
+        },
+        {
+          "id": "da-sima-a002-o2",
+          "text": "屈尊替人授课",
+          "explanation": "“屈尊替人授课”不符合此处语境。“昨日蒙教”是对司马光来信的礼貌说法。"
+        }
+      ],
+      "correctOptionId": "da-sima-a002-o1",
+      "explanation": "“昨日蒙教”是对司马光来信的礼貌说法。",
+      "definition": "承蒙您赐教（指来信）。",
+      "sourceNoteTerm": "蒙教",
+      "sourceNoteDefinition": "承蒙您赐教（指来信）。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "c",
+      "sourceHash": "758aea6e34970b2d066e5f71f41383f7736fab109099c1a0894f80cf91603d2d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页（PDF第153页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q003",
+      "revision": 1,
+      "annotationId": "da-sima-a003",
+      "noteId": "da-sima-p146-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "窃以为与君实游处相好之日久",
+      "target": {
+        "text": "游处",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "da-sima-a003-o4",
+          "text": "安置客人住宿",
+          "explanation": "“安置客人住宿”不符合此处语境。“与君实……相好之日久”在说长期交往。"
+        },
+        {
+          "id": "da-sima-a003-o1",
+          "text": "同游共处，交往",
+          "explanation": "“与君实……相好之日久”在说长期交往。"
+        },
+        {
+          "id": "da-sima-a003-o2",
+          "text": "游览外地",
+          "explanation": "“游览外地”不符合此处语境。“与君实……相好之日久”在说长期交往。"
+        },
+        {
+          "id": "da-sima-a003-o3",
+          "text": "隐居山林",
+          "explanation": "“隐居山林”不符合此处语境。“与君实……相好之日久”在说长期交往。"
+        }
+      ],
+      "correctOptionId": "da-sima-a003-o1",
+      "explanation": "“与君实……相好之日久”在说长期交往。",
+      "definition": "同游共处，交往。",
+      "sourceNoteTerm": "游处",
+      "sourceNoteDefinition": "同游共处，交往。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "d",
+      "sourceHash": "e1049a7455023a261f6b3be13b95822ee6df24bad4dee92f4aeb34dcbcf52dfb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页（PDF第153页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q004",
+      "revision": 1,
+      "annotationId": "da-sima-a004",
+      "noteId": "da-sima-p146-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "而议事每不合，所操之术多异故也。",
+      "target": {
+        "text": "每",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "da-sima-a004-o1",
+          "text": "常常",
+          "explanation": "常常。"
+        },
+        {
+          "id": "da-sima-a004-o2",
+          "text": "偶尔",
+          "explanation": "“偶尔”与本句语境不符。常常。"
+        },
+        {
+          "id": "da-sima-a004-o3",
+          "text": "将要",
+          "explanation": "“将要”与本句语境不符。常常。"
+        },
+        {
+          "id": "da-sima-a004-o4",
+          "text": "总共",
+          "explanation": "“总共”与本句语境不符。常常。"
+        }
+      ],
+      "correctOptionId": "da-sima-a004-o1",
+      "explanation": "常常。",
+      "definition": "常常。",
+      "sourceNoteTerm": "每",
+      "sourceNoteDefinition": "常常。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "e",
+      "sourceHash": "8573c461f443278df75a394a6abd1873e91234d8632c009fb4f8931088e281c2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q005",
+      "revision": 1,
+      "annotationId": "da-sima-a005",
+      "noteId": "da-sima-p146-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "而议事每不合，所操之术多异故也。",
+      "target": {
+        "text": "操",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "da-sima-a005-o2",
+          "text": "锻炼",
+          "explanation": "“锻炼”与本句语境不符。持。"
+        },
+        {
+          "id": "da-sima-a005-o3",
+          "text": "品德",
+          "explanation": "“品德”与本句语境不符。持。"
+        },
+        {
+          "id": "da-sima-a005-o4",
+          "text": "演奏",
+          "explanation": "“演奏”与本句语境不符。持。"
+        },
+        {
+          "id": "da-sima-a005-o1",
+          "text": "持",
+          "explanation": "持。"
+        }
+      ],
+      "correctOptionId": "da-sima-a005-o1",
+      "explanation": "持。",
+      "definition": "持。",
+      "sourceNoteTerm": "所操之术",
+      "sourceNoteDefinition": "指所持的政治主张。操，持。术，方法、主张。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "f",
+      "sourceHash": "c6de09a19096f612605252080566780991d309d00bdb17c04c156a925976d68e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q006",
+      "revision": 1,
+      "annotationId": "da-sima-a006",
+      "noteId": "da-sima-p146-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "而议事每不合，所操之术多异故也。",
+      "target": {
+        "text": "术",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "da-sima-a006-o3",
+          "text": "道路",
+          "explanation": "“道路”与本句语境不符。方法、主张。"
+        },
+        {
+          "id": "da-sima-a006-o4",
+          "text": "法令",
+          "explanation": "“法令”与本句语境不符。方法、主张。"
+        },
+        {
+          "id": "da-sima-a006-o1",
+          "text": "方法、主张",
+          "explanation": "方法、主张。"
+        },
+        {
+          "id": "da-sima-a006-o2",
+          "text": "技艺",
+          "explanation": "“技艺”与本句语境不符。方法、主张。"
+        }
+      ],
+      "correctOptionId": "da-sima-a006-o1",
+      "explanation": "方法、主张。",
+      "definition": "方法、主张。",
+      "sourceNoteTerm": "所操之术",
+      "sourceNoteDefinition": "指所持的政治主张。操，持。术，方法、主张。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "f",
+      "sourceHash": "cccdc260d2abec3ddc37a4cd4586798307f5c56169a9fbadbdd9b088a0d4498f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q007",
+      "revision": 1,
+      "annotationId": "da-sima-a007",
+      "noteId": "da-sima-p146-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "终必不蒙见察，故略上报",
+      "target": {
+        "text": "不蒙见察",
+        "start": 2,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "da-sima-a007-o4",
+          "text": "没有理解您的意思",
+          "explanation": "“没有理解您的意思”与本句语境不符。不能被（您）理解。"
+        },
+        {
+          "id": "da-sima-a007-o1",
+          "text": "不能被您理解",
+          "explanation": "不能被（您）理解。"
+        },
+        {
+          "id": "da-sima-a007-o2",
+          "text": "没有看清您的来信",
+          "explanation": "“没有看清您的来信”与本句语境不符。不能被（您）理解。"
+        },
+        {
+          "id": "da-sima-a007-o3",
+          "text": "不曾承蒙您的接见",
+          "explanation": "“不曾承蒙您的接见”与本句语境不符。不能被（您）理解。"
+        }
+      ],
+      "correctOptionId": "da-sima-a007-o1",
+      "explanation": "不能被（您）理解。",
+      "definition": "不能被（您）理解。",
+      "sourceNoteTerm": "不蒙见察",
+      "sourceNoteDefinition": "不能被（您）理解。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "g",
+      "sourceHash": "60b8b6820e67f94b82fd89fb2a693e63011e5fefba75e23f64c6fd45f17f0301",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q008",
+      "revision": 1,
+      "annotationId": "da-sima-a008",
+      "noteId": "da-sima-p146-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "故略上报，不复一一自辨。",
+      "target": {
+        "text": "故略上报",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "da-sima-a008-o1",
+          "text": "所以只简短地给您回信",
+          "explanation": "所以只简单地给您回信。司马光因反对新法，曾三次给王安石写信，其中第一封长达三千字。王安石收到信后曾写了一封短信回复，即此处说的“略上报”。"
+        },
+        {
+          "id": "da-sima-a008-o2",
+          "text": "所以向朝廷简略汇报",
+          "explanation": "“所以向朝廷简略汇报”与本句语境不符。所以只简单地给您回信。司马光因反对新法，曾三次给王安石写信，其中第一封长达三千字。王安石收到信后曾写了一封短信回复，即此处说的“略上报”。"
+        },
+        {
+          "id": "da-sima-a008-o3",
+          "text": "故意省略上次的报告",
+          "explanation": "“故意省略上次的报告”与本句语境不符。所以只简单地给您回信。司马光因反对新法，曾三次给王安石写信，其中第一封长达三千字。王安石收到信后曾写了一封短信回复，即此处说的“略上报”。"
+        },
+        {
+          "id": "da-sima-a008-o4",
+          "text": "所以没有及时回信",
+          "explanation": "“所以没有及时回信”与本句语境不符。所以只简单地给您回信。司马光因反对新法，曾三次给王安石写信，其中第一封长达三千字。王安石收到信后曾写了一封短信回复，即此处说的“略上报”。"
+        }
+      ],
+      "correctOptionId": "da-sima-a008-o1",
+      "explanation": "所以只简单地给您回信。司马光因反对新法，曾三次给王安石写信，其中第一封长达三千字。王安石收到信后曾写了一封短信回复，即此处说的“略上报”。",
+      "definition": "所以只简单地给您回信。司马光因反对新法，曾三次给王安石写信，其中第一封长达三千字。王安石收到信后曾写了一封短信回复，即此处说的“略上报”。",
+      "sourceNoteTerm": "故略上报",
+      "sourceNoteDefinition": "所以只简单地给您回信。司马光因反对新法，曾三次给王安石写信，其中第一封长达三千字。王安石收到信后曾写了一封短信回复，即此处说的“略上报”。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "h",
+      "sourceHash": "a202424a6f5b7ae1ad5b643cdd975072d52e2bde0381b39411b7bf208eb222c5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q009",
+      "revision": 1,
+      "annotationId": "da-sima-a009",
+      "noteId": "da-sima-p146-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "故略上报，不复一一自辨。",
+      "target": {
+        "text": "辨",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "da-sima-a009-o2",
+          "text": "区别、分清",
+          "explanation": "“区别、分清”不符合此处语境。“自辨”是为自己申辩。"
+        },
+        {
+          "id": "da-sima-a009-o3",
+          "text": "书写、记载",
+          "explanation": "“书写、记载”不符合此处语境。“自辨”是为自己申辩。"
+        },
+        {
+          "id": "da-sima-a009-o4",
+          "text": "校勘、订正",
+          "explanation": "“校勘、订正”不符合此处语境。“自辨”是为自己申辩。"
+        },
+        {
+          "id": "da-sima-a009-o1",
+          "text": "分辩",
+          "explanation": "“自辨”是为自己申辩。"
+        }
+      ],
+      "correctOptionId": "da-sima-a009-o1",
+      "explanation": "“自辨”是为自己申辩。",
+      "definition": "同“辩”，分辩。",
+      "sourceNoteTerm": "辨",
+      "sourceNoteDefinition": "同“辩”，分辩。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "i",
+      "sourceHash": "b04794034ddb55f644668fdd6f8ccaa4fab405371e9f33e29e08688c1224f151",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页（PDF第153页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q010",
+      "revision": 1,
+      "annotationId": "da-sima-a010",
+      "noteId": "da-sima-p146-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "重念蒙君实视遇厚，于反覆不宜卤莽",
+      "target": {
+        "text": "重念",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "da-sima-a010-o3",
+          "text": "反复诵读",
+          "explanation": "“反复诵读”与本句语境不符。又考虑到。"
+        },
+        {
+          "id": "da-sima-a010-o4",
+          "text": "深切怀念",
+          "explanation": "“深切怀念”与本句语境不符。又考虑到。"
+        },
+        {
+          "id": "da-sima-a010-o1",
+          "text": "又考虑到",
+          "explanation": "又考虑到。"
+        },
+        {
+          "id": "da-sima-a010-o2",
+          "text": "特别看重",
+          "explanation": "“特别看重”与本句语境不符。又考虑到。"
+        }
+      ],
+      "correctOptionId": "da-sima-a010-o1",
+      "explanation": "又考虑到。",
+      "definition": "又考虑到。",
+      "sourceNoteTerm": "重念",
+      "sourceNoteDefinition": "又考虑到。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "j",
+      "sourceHash": "c8c3f4cc6dd04676d03d222feacc31fbeb40e8ea30999ae7fa27a04470b68e4b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q011",
+      "revision": 1,
+      "annotationId": "da-sima-a011",
+      "noteId": "da-sima-p146-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "重念蒙君实视遇厚，于反覆不宜卤莽",
+      "target": {
+        "text": "视遇",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "da-sima-a011-o4",
+          "text": "拜访探望",
+          "explanation": "“拜访探望”与本句语境不符。看待，对待。"
+        },
+        {
+          "id": "da-sima-a011-o1",
+          "text": "看待，对待",
+          "explanation": "看待，对待。"
+        },
+        {
+          "id": "da-sima-a011-o2",
+          "text": "观察相貌",
+          "explanation": "“观察相貌”与本句语境不符。看待，对待。"
+        },
+        {
+          "id": "da-sima-a011-o3",
+          "text": "偶然遇见",
+          "explanation": "“偶然遇见”与本句语境不符。看待，对待。"
+        }
+      ],
+      "correctOptionId": "da-sima-a011-o1",
+      "explanation": "看待，对待。",
+      "definition": "看待，对待。",
+      "sourceNoteTerm": "视遇",
+      "sourceNoteDefinition": "看待，对待。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "k",
+      "sourceHash": "c1439ad9d52f73f15e3479a342cbb2c61dce897e6c2dbf3c2f55f043119b625a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q012",
+      "revision": 1,
+      "annotationId": "da-sima-a012",
+      "noteId": "da-sima-p146-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "于反覆不宜卤莽，故今具道所以",
+      "target": {
+        "text": "反覆",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "da-sima-a012-o1",
+          "text": "书信往返",
+          "explanation": "指书信往返。"
+        },
+        {
+          "id": "da-sima-a012-o2",
+          "text": "态度多变",
+          "explanation": "“态度多变”与本句语境不符。指书信往返。"
+        },
+        {
+          "id": "da-sima-a012-o3",
+          "text": "反复推敲",
+          "explanation": "“反复推敲”与本句语境不符。指书信往返。"
+        },
+        {
+          "id": "da-sima-a012-o4",
+          "text": "推翻旧案",
+          "explanation": "“推翻旧案”与本句语境不符。指书信往返。"
+        }
+      ],
+      "correctOptionId": "da-sima-a012-o1",
+      "explanation": "指书信往返。",
+      "definition": "指书信往返。",
+      "sourceNoteTerm": "反覆",
+      "sourceNoteDefinition": "指书信往返。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "l",
+      "sourceHash": "e0e5931f1e7e0b5fb62ebda301fcad6e82cf02b201d1ef7b503d623308864ac6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q013",
+      "revision": 1,
+      "annotationId": "da-sima-a013",
+      "noteId": "da-sima-p146-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "故今具道所以，冀君实或见恕也。",
+      "target": {
+        "text": "具道所以",
+        "start": 2,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "da-sima-a013-o2",
+          "text": "一并说出事情的结果",
+          "explanation": "“一并说出事情的结果”与本句语境不符。详细地说出我的理由。"
+        },
+        {
+          "id": "da-sima-a013-o3",
+          "text": "准备好应对的办法",
+          "explanation": "“准备好应对的办法”与本句语境不符。详细地说出我的理由。"
+        },
+        {
+          "id": "da-sima-a013-o4",
+          "text": "沿路叙说见闻",
+          "explanation": "“沿路叙说见闻”与本句语境不符。详细地说出我的理由。"
+        },
+        {
+          "id": "da-sima-a013-o1",
+          "text": "详细说明自己的理由",
+          "explanation": "详细地说出我的理由。"
+        }
+      ],
+      "correctOptionId": "da-sima-a013-o1",
+      "explanation": "详细地说出我的理由。",
+      "definition": "详细地说出我的理由。",
+      "sourceNoteTerm": "具道所以",
+      "sourceNoteDefinition": "详细地说出我的理由。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "m",
+      "sourceHash": "353af4cd4cee0dfc57889d34baad29d80e52c89fc2fcefe050d2ec516967fdc3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q014",
+      "revision": 1,
+      "annotationId": "da-sima-a014",
+      "noteId": "da-sima-p146-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "尤在于名实，名实已明",
+      "target": {
+        "text": "尤在于名实",
+        "start": 0,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "da-sima-a014-o3",
+          "text": "尤其在于追求实际利益",
+          "explanation": "“尤其在于追求实际利益”与本句语境不符。特别在于名和实（是否相符）。"
+        },
+        {
+          "id": "da-sima-a014-o4",
+          "text": "尤其重视文字的形式",
+          "explanation": "“尤其重视文字的形式”与本句语境不符。特别在于名和实（是否相符）。"
+        },
+        {
+          "id": "da-sima-a014-o1",
+          "text": "尤其在于名实是否相符",
+          "explanation": "特别在于名和实（是否相符）。"
+        },
+        {
+          "id": "da-sima-a014-o2",
+          "text": "尤其看重官职与名声",
+          "explanation": "“尤其看重官职与名声”与本句语境不符。特别在于名和实（是否相符）。"
+        }
+      ],
+      "correctOptionId": "da-sima-a014-o1",
+      "explanation": "特别在于名和实（是否相符）。",
+      "definition": "特别在于名和实（是否相符）。",
+      "sourceNoteTerm": "尤在于名实",
+      "sourceNoteDefinition": "特别在于名和实（是否相符）。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "n",
+      "sourceHash": "ae3a3de599e7db802129ea8a218af0d562b12928d9dc12fe5a1139a3dbc954bb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q015",
+      "revision": 1,
+      "annotationId": "da-sima-a015",
+      "noteId": "da-sima-p146-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "名实已明，而天下之理得矣。",
+      "target": {
+        "text": "天下之理得矣",
+        "start": 6,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "da-sima-a015-o4",
+          "text": "天下的利益都得到了",
+          "explanation": "“天下的利益都得到了”与本句语境不符。天下的根本道理就清楚了。"
+        },
+        {
+          "id": "da-sima-a015-o1",
+          "text": "天下的根本道理就清楚了",
+          "explanation": "天下的根本道理就清楚了。"
+        },
+        {
+          "id": "da-sima-a015-o2",
+          "text": "就能得到天下人的拥护",
+          "explanation": "“就能得到天下人的拥护”与本句语境不符。天下的根本道理就清楚了。"
+        },
+        {
+          "id": "da-sima-a015-o3",
+          "text": "天下的治理就完成了",
+          "explanation": "“天下的治理就完成了”与本句语境不符。天下的根本道理就清楚了。"
+        }
+      ],
+      "correctOptionId": "da-sima-a015-o1",
+      "explanation": "天下的根本道理就清楚了。",
+      "definition": "天下的根本道理就清楚了。",
+      "sourceNoteTerm": "天下之理得矣",
+      "sourceNoteDefinition": "天下的根本道理就清楚了。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "o",
+      "sourceHash": "9db6ed64d5c78ebbad3ee2e3138336078b2ec86aa9afaef3442cfc3930013646",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q016",
+      "revision": 1,
+      "annotationId": "da-sima-a016",
+      "noteId": "da-sima-p146-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "以为侵官、生事、征利、拒谏",
+      "target": {
+        "text": "征",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "da-sima-a016-o1",
+          "text": "求",
+          "explanation": "求。"
+        },
+        {
+          "id": "da-sima-a016-o2",
+          "text": "讨伐",
+          "explanation": "“讨伐”与本句语境不符。求。"
+        },
+        {
+          "id": "da-sima-a016-o3",
+          "text": "征税",
+          "explanation": "“征税”与本句语境不符。求。"
+        },
+        {
+          "id": "da-sima-a016-o4",
+          "text": "证明",
+          "explanation": "“证明”与本句语境不符。求。"
+        }
+      ],
+      "correctOptionId": "da-sima-a016-o1",
+      "explanation": "求。",
+      "definition": "求。",
+      "sourceNoteTerm": "侵官、生事、征利、拒谏",
+      "sourceNoteDefinition": "这都是司马光信上指责的话。意思是，王安石变法，添设新官，侵夺原来官吏的职权；派人到各地推行新法，生事扰民；设法生财，与民争利；朝中有反对的意见，拒不接受。征，求。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "p",
+      "sourceHash": "5b1f957f009a03a07e7eb80d730ae5c7e993d9c88a2e8cd652c33a5efa834259",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q017",
+      "revision": 1,
+      "annotationId": "da-sima-a017",
+      "noteId": "da-sima-p146-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "某则以谓受命于人主",
+      "target": {
+        "text": "以谓",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "da-sima-a017-o2",
+          "text": "对人说",
+          "explanation": "“对人说”与本句语境不符。以为，认为。"
+        },
+        {
+          "id": "da-sima-a017-o3",
+          "text": "称为",
+          "explanation": "“称为”与本句语境不符。以为，认为。"
+        },
+        {
+          "id": "da-sima-a017-o4",
+          "text": "因为",
+          "explanation": "“因为”与本句语境不符。以为，认为。"
+        },
+        {
+          "id": "da-sima-a017-o1",
+          "text": "以为，认为",
+          "explanation": "以为，认为。"
+        }
+      ],
+      "correctOptionId": "da-sima-a017-o1",
+      "explanation": "以为，认为。",
+      "definition": "以为，认为。",
+      "sourceNoteTerm": "以谓",
+      "sourceNoteDefinition": "以为，认为。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "q",
+      "sourceHash": "0b0b042206c8f5f5714f707acfb77d24d58acbc06a60c25994f366c34b6d63ae",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q018",
+      "revision": 1,
+      "annotationId": "da-sima-a018",
+      "noteId": "da-sima-p146-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "某则以谓受命于人主，议法度而修之于朝廷，以授之于有司",
+      "target": {
+        "text": "人主",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "da-sima-a018-o3",
+          "text": "百姓",
+          "explanation": "“百姓”与本句语境不符。君主。"
+        },
+        {
+          "id": "da-sima-a018-o4",
+          "text": "家长",
+          "explanation": "“家长”与本句语境不符。君主。"
+        },
+        {
+          "id": "da-sima-a018-o1",
+          "text": "君主",
+          "explanation": "君主。"
+        },
+        {
+          "id": "da-sima-a018-o2",
+          "text": "雇主",
+          "explanation": "“雇主”与本句语境不符。君主。"
+        }
+      ],
+      "correctOptionId": "da-sima-a018-o1",
+      "explanation": "君主。",
+      "definition": "君主。",
+      "sourceNoteTerm": "受命于人主，议法度而修之于朝廷，以授之于有司",
+      "sourceNoteDefinition": "从君主那里接受命令，在朝廷上商议修正法令制度，把它交给负有专责的官吏（去执行）。人主，君主。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "r",
+      "sourceHash": "a29dc87a035de7651130d5a55cd495d34e99b9f06e6e4175a46fd26348c1b8de",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q019",
+      "revision": 1,
+      "annotationId": "da-sima-a019",
+      "noteId": "da-sima-p146-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "以授之于有司，不为侵官",
+      "target": {
+        "text": "不为",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "da-sima-a019-o4",
+          "text": "不成为",
+          "explanation": "“不成为”与本句语境不符。不是，不算。"
+        },
+        {
+          "id": "da-sima-a019-o1",
+          "text": "不是，不算",
+          "explanation": "不是，不算。"
+        },
+        {
+          "id": "da-sima-a019-o2",
+          "text": "不去做",
+          "explanation": "“不去做”与本句语境不符。不是，不算。"
+        },
+        {
+          "id": "da-sima-a019-o3",
+          "text": "不愿意",
+          "explanation": "“不愿意”与本句语境不符。不是，不算。"
+        }
+      ],
+      "correctOptionId": "da-sima-a019-o1",
+      "explanation": "不是，不算。",
+      "definition": "不是，不算。",
+      "sourceNoteTerm": "不为",
+      "sourceNoteDefinition": "不是，不算。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "s",
+      "sourceHash": "fc5f5b8af10e33713559f6557701f890424541a37f571502cf6093f0369c2711",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q020",
+      "revision": 1,
+      "annotationId": "da-sima-a020",
+      "noteId": "da-sima-p146-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "举先王之政，以兴利除弊",
+      "target": {
+        "text": "举",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "da-sima-a020-o1",
+          "text": "施行",
+          "explanation": "施行。"
+        },
+        {
+          "id": "da-sima-a020-o2",
+          "text": "举起",
+          "explanation": "“举起”与本句语境不符。施行。"
+        },
+        {
+          "id": "da-sima-a020-o3",
+          "text": "推举",
+          "explanation": "“推举”与本句语境不符。施行。"
+        },
+        {
+          "id": "da-sima-a020-o4",
+          "text": "列举",
+          "explanation": "“列举”与本句语境不符。施行。"
+        }
+      ],
+      "correctOptionId": "da-sima-a020-o1",
+      "explanation": "施行。",
+      "definition": "施行。",
+      "sourceNoteTerm": "举",
+      "sourceNoteDefinition": "施行。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "t",
+      "sourceHash": "56cf280cdc9326bcb5a55f9d29720daa5226c755089158fbbf0a26696e19ac8f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q021",
+      "revision": 1,
+      "annotationId": "da-sima-a021",
+      "noteId": "da-sima-p146-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "辟邪说，难壬人",
+      "target": {
+        "text": "辟",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "da-sima-a021-o2",
+          "text": "开辟",
+          "explanation": "“开辟”与本句语境不符。批驳。"
+        },
+        {
+          "id": "da-sima-a021-o3",
+          "text": "躲避",
+          "explanation": "“躲避”与本句语境不符。批驳。"
+        },
+        {
+          "id": "da-sima-a021-o4",
+          "text": "征召",
+          "explanation": "“征召”与本句语境不符。批驳。"
+        },
+        {
+          "id": "da-sima-a021-o1",
+          "text": "批驳",
+          "explanation": "批驳。"
+        }
+      ],
+      "correctOptionId": "da-sima-a021-o1",
+      "explanation": "批驳。",
+      "definition": "批驳。",
+      "sourceNoteTerm": "辟邪说，难壬人",
+      "sourceNoteDefinition": "批驳不正确的言论，排斥巧辩的佞人。辟，批驳。难，排斥。壬人，善于巧言献媚、不行正道的人。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "u",
+      "sourceHash": "58aba8498bb3e106259ec5208f8f82b4a99ef754ed7b5cd75d40bf16fa634c2e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q022",
+      "revision": 1,
+      "annotationId": "da-sima-a022",
+      "noteId": "da-sima-p146-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "辟邪说，难壬人",
+      "target": {
+        "text": "难",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "da-sima-a022-o3",
+          "text": "责难自己的过错",
+          "explanation": "“责难自己的过错”与本句语境不符。排斥。"
+        },
+        {
+          "id": "da-sima-a022-o4",
+          "text": "灾祸",
+          "explanation": "“灾祸”与本句语境不符。排斥。"
+        },
+        {
+          "id": "da-sima-a022-o1",
+          "text": "排斥",
+          "explanation": "排斥。"
+        },
+        {
+          "id": "da-sima-a022-o2",
+          "text": "困难",
+          "explanation": "“困难”与本句语境不符。排斥。"
+        }
+      ],
+      "correctOptionId": "da-sima-a022-o1",
+      "explanation": "排斥。",
+      "definition": "排斥。",
+      "sourceNoteTerm": "辟邪说，难壬人",
+      "sourceNoteDefinition": "批驳不正确的言论，排斥巧辩的佞人。辟，批驳。难，排斥。壬人，善于巧言献媚、不行正道的人。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "u",
+      "sourceHash": "3e92a5086d052f0f00be33a55ac8c418e700532a6abc200f56e32f46012c85d1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q023",
+      "revision": 1,
+      "annotationId": "da-sima-a023",
+      "noteId": "da-sima-p146-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "辟邪说，难壬人",
+      "target": {
+        "text": "壬人",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "da-sima-a023-o4",
+          "text": "担当重任的人",
+          "explanation": "“担当重任的人”与本句语境不符。善于巧言献媚、不行正道的人。"
+        },
+        {
+          "id": "da-sima-a023-o1",
+          "text": "巧言献媚的人",
+          "explanation": "善于巧言献媚、不行正道的人。"
+        },
+        {
+          "id": "da-sima-a023-o2",
+          "text": "敢于直言的人",
+          "explanation": "“敢于直言的人”与本句语境不符。善于巧言献媚、不行正道的人。"
+        },
+        {
+          "id": "da-sima-a023-o3",
+          "text": "平庸无能的人",
+          "explanation": "“平庸无能的人”与本句语境不符。善于巧言献媚、不行正道的人。"
+        }
+      ],
+      "correctOptionId": "da-sima-a023-o1",
+      "explanation": "善于巧言献媚、不行正道的人。",
+      "definition": "善于巧言献媚、不行正道的人。",
+      "sourceNoteTerm": "辟邪说，难壬人",
+      "sourceNoteDefinition": "批驳不正确的言论，排斥巧辩的佞人。辟，批驳。难，排斥。壬人，善于巧言献媚、不行正道的人。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "u",
+      "sourceHash": "5f581bf2414a93d6c97e139d986ff78f9072998c1400ba34890e18c8d41fa8c3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q024",
+      "revision": 1,
+      "annotationId": "da-sima-a024",
+      "noteId": "da-sima-p146-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "至于怨诽之多，则固前知其如此也。",
+      "target": {
+        "text": "前",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "da-sima-a024-o1",
+          "text": "预先",
+          "explanation": "预先。"
+        },
+        {
+          "id": "da-sima-a024-o2",
+          "text": "以前",
+          "explanation": "“以前”与本句语境不符。预先。"
+        },
+        {
+          "id": "da-sima-a024-o3",
+          "text": "前进",
+          "explanation": "“前进”与本句语境不符。预先。"
+        },
+        {
+          "id": "da-sima-a024-o4",
+          "text": "面前",
+          "explanation": "“面前”与本句语境不符。预先。"
+        }
+      ],
+      "correctOptionId": "da-sima-a024-o1",
+      "explanation": "预先。",
+      "definition": "预先。",
+      "sourceNoteTerm": "前",
+      "sourceNoteDefinition": "预先。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "v",
+      "sourceHash": "fce129902e41be135765f225463a05619d52dc1e544555932478b483d68b2fb1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q025",
+      "revision": 1,
+      "annotationId": "da-sima-a025",
+      "noteId": "da-sima-p146-w",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "人习于苟且非一日，士大夫多以不恤国事、同俗自媚于众为善",
+      "target": {
+        "text": "苟且",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "da-sima-a025-o2",
+          "text": "如果暂时",
+          "explanation": "“如果暂时”与本句语境不符。得过且过，没有长远打算。"
+        },
+        {
+          "id": "da-sima-a025-o3",
+          "text": "小心谨慎",
+          "explanation": "“小心谨慎”与本句语境不符。得过且过，没有长远打算。"
+        },
+        {
+          "id": "da-sima-a025-o4",
+          "text": "急于求成",
+          "explanation": "“急于求成”与本句语境不符。得过且过，没有长远打算。"
+        },
+        {
+          "id": "da-sima-a025-o1",
+          "text": "得过且过",
+          "explanation": "得过且过，没有长远打算。"
+        }
+      ],
+      "correctOptionId": "da-sima-a025-o1",
+      "explanation": "得过且过，没有长远打算。",
+      "definition": "得过且过，没有长远打算。",
+      "sourceNoteTerm": "苟且",
+      "sourceNoteDefinition": "得过且过，没有长远打算。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "w",
+      "sourceHash": "18a4cef564c64ea7d7f037166ae10e82f1f931f2b57aa075154c628f81d1eaa0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q026",
+      "revision": 1,
+      "annotationId": "da-sima-a026",
+      "noteId": "da-sima-p146-x",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "士大夫多以不恤国事、同俗自媚于众为善",
+      "target": {
+        "text": "恤",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "da-sima-a026-o3",
+          "text": "体恤怜悯",
+          "explanation": "“体恤怜悯”与本句语境不符。顾念，忧虑。"
+        },
+        {
+          "id": "da-sima-a026-o4",
+          "text": "宽恕",
+          "explanation": "“宽恕”与本句语境不符。顾念，忧虑。"
+        },
+        {
+          "id": "da-sima-a026-o1",
+          "text": "顾念，忧虑",
+          "explanation": "顾念，忧虑。"
+        },
+        {
+          "id": "da-sima-a026-o2",
+          "text": "救济",
+          "explanation": "“救济”与本句语境不符。顾念，忧虑。"
+        }
+      ],
+      "correctOptionId": "da-sima-a026-o1",
+      "explanation": "顾念，忧虑。",
+      "definition": "顾念，忧虑。",
+      "sourceNoteTerm": "恤",
+      "sourceNoteDefinition": "顾念，忧虑。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "x",
+      "sourceHash": "85627e9314d86243913c80aefc9a7f15e38d4098d8ace3d7adedcb9d1b8759e5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q027",
+      "revision": 1,
+      "annotationId": "da-sima-a027",
+      "noteId": "da-sima-p146-y",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "士大夫多以不恤国事、同俗自媚于众为善",
+      "target": {
+        "text": "同俗自媚于众",
+        "start": 10,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "da-sima-a027-o4",
+          "text": "跟随众人，批评时俗",
+          "explanation": "“跟随众人，批评时俗”与本句语境不符。附和世俗，向众人献媚讨好。"
+        },
+        {
+          "id": "da-sima-a027-o1",
+          "text": "附和世俗，讨好众人",
+          "explanation": "附和世俗，向众人献媚讨好。"
+        },
+        {
+          "id": "da-sima-a027-o2",
+          "text": "改变习俗，引导众人",
+          "explanation": "“改变习俗，引导众人”与本句语境不符。附和世俗，向众人献媚讨好。"
+        },
+        {
+          "id": "da-sima-a027-o3",
+          "text": "独立行事，赢得赞美",
+          "explanation": "“独立行事，赢得赞美”与本句语境不符。附和世俗，向众人献媚讨好。"
+        }
+      ],
+      "correctOptionId": "da-sima-a027-o1",
+      "explanation": "附和世俗，向众人献媚讨好。",
+      "definition": "附和世俗，向众人献媚讨好。",
+      "sourceNoteTerm": "同俗自媚于众",
+      "sourceNoteDefinition": "附和世俗，向众人献媚讨好。",
+      "textbookPage": 146,
+      "sourceNoteLabel": "y",
+      "sourceHash": "8fdc9f8dc2932fd5160cc9ee8da6c7c0700c45ab190d786a26eeceb2dae09a0c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第146页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q028",
+      "revision": 1,
+      "annotationId": "da-sima-a028",
+      "noteId": "da-sima-p147-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "上乃欲变此，而某不量敌之众寡，欲出力助上以抗之，则众何为而不汹汹然？",
+      "target": {
+        "text": "汹汹然",
+        "start": 30,
+        "end": 33
+      },
+      "options": [
+        {
+          "id": "da-sima-a028-o1",
+          "text": "声势盛大或凶猛",
+          "explanation": "形容声势盛大或凶猛。"
+        },
+        {
+          "id": "da-sima-a028-o2",
+          "text": "忧心忡忡",
+          "explanation": "“忧心忡忡”与本句语境不符。形容声势盛大或凶猛。"
+        },
+        {
+          "id": "da-sima-a028-o3",
+          "text": "神色慌张",
+          "explanation": "“神色慌张”与本句语境不符。形容声势盛大或凶猛。"
+        },
+        {
+          "id": "da-sima-a028-o4",
+          "text": "议论低微",
+          "explanation": "“议论低微”与本句语境不符。形容声势盛大或凶猛。"
+        }
+      ],
+      "correctOptionId": "da-sima-a028-o1",
+      "explanation": "形容声势盛大或凶猛。",
+      "definition": "形容声势盛大或凶猛。",
+      "sourceNoteTerm": "汹汹然",
+      "sourceNoteDefinition": "形容声势盛大或凶猛。",
+      "textbookPage": 147,
+      "sourceNoteLabel": "a",
+      "sourceHash": "401ce0990ec173f3d09cde3429e23540c16be0f2cac513334a1b72d561d4db2f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第147页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q029",
+      "revision": 1,
+      "annotationId": "da-sima-a029",
+      "noteId": "da-sima-p147-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "盘庚之迁，胥怨者民也",
+      "target": {
+        "text": "盘庚之迁",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "da-sima-a029-o2",
+          "text": "周平王东迁洛邑",
+          "explanation": "“周平王东迁洛邑”与本句语境不符。商王盘庚为了巩固统治、躲避自然灾害，将国都迁到殷（今河南安阳）。"
+        },
+        {
+          "id": "da-sima-a029-o3",
+          "text": "商汤迁都到洛邑",
+          "explanation": "“商汤迁都到洛邑”与本句语境不符。商王盘庚为了巩固统治、躲避自然灾害，将国都迁到殷（今河南安阳）。"
+        },
+        {
+          "id": "da-sima-a029-o4",
+          "text": "周武王迁都到殷",
+          "explanation": "“周武王迁都到殷”与本句语境不符。商王盘庚为了巩固统治、躲避自然灾害，将国都迁到殷（今河南安阳）。"
+        },
+        {
+          "id": "da-sima-a029-o1",
+          "text": "商王盘庚迁都到殷",
+          "explanation": "商王盘庚为了巩固统治、躲避自然灾害，将国都迁到殷（今河南安阳）。"
+        }
+      ],
+      "correctOptionId": "da-sima-a029-o1",
+      "explanation": "商王盘庚为了巩固统治、躲避自然灾害，将国都迁到殷（今河南安阳）。",
+      "definition": "商王盘庚为了巩固统治、躲避自然灾害，将国都迁到殷（今河南安阳）。",
+      "sourceNoteTerm": "盘庚之迁",
+      "sourceNoteDefinition": "商王盘庚为了巩固统治、躲避自然灾害，将国都迁到殷（今河南安阳）。",
+      "textbookPage": 147,
+      "sourceNoteLabel": "b",
+      "sourceHash": "28454c437926f4ebad94f5449d3b6299afce04956e90501a50153c4f3aea1829",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第147页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q030",
+      "revision": 1,
+      "annotationId": "da-sima-a030",
+      "noteId": "da-sima-p147-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "盘庚之迁，胥怨者民也",
+      "target": {
+        "text": "胥怨",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "da-sima-a030-o3",
+          "text": "君主埋怨百姓",
+          "explanation": "“君主埋怨百姓”与本句语境不符。相怨，指百姓对上位者的怨恨。"
+        },
+        {
+          "id": "da-sima-a030-o4",
+          "text": "下属受到责罚",
+          "explanation": "“下属受到责罚”与本句语境不符。相怨，指百姓对上位者的怨恨。"
+        },
+        {
+          "id": "da-sima-a030-o1",
+          "text": "百姓怨恨上位者",
+          "explanation": "相怨，指百姓对上位者的怨恨。"
+        },
+        {
+          "id": "da-sima-a030-o2",
+          "text": "官吏之间互相埋怨",
+          "explanation": "“官吏之间互相埋怨”与本句语境不符。相怨，指百姓对上位者的怨恨。"
+        }
+      ],
+      "correctOptionId": "da-sima-a030-o1",
+      "explanation": "相怨，指百姓对上位者的怨恨。",
+      "definition": "相怨，指百姓对上位者的怨恨。",
+      "sourceNoteTerm": "胥怨",
+      "sourceNoteDefinition": "相怨，指百姓对上位者的怨恨。",
+      "textbookPage": 147,
+      "sourceNoteLabel": "c",
+      "sourceHash": "f1f14c4b37c522f1d098bc14bbc32a8f5e4931b457ed505673005f9e85992fdf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第147页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q031",
+      "revision": 1,
+      "annotationId": "da-sima-a031",
+      "noteId": "da-sima-p147-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "非特朝廷士大夫而已",
+      "target": {
+        "text": "非特",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "da-sima-a031-o4",
+          "text": "并非如此",
+          "explanation": "“并非如此”与本句语境不符。不仅。"
+        },
+        {
+          "id": "da-sima-a031-o1",
+          "text": "不仅",
+          "explanation": "不仅。"
+        },
+        {
+          "id": "da-sima-a031-o2",
+          "text": "特意",
+          "explanation": "“特意”与本句语境不符。不仅。"
+        },
+        {
+          "id": "da-sima-a031-o3",
+          "text": "尤其",
+          "explanation": "“尤其”与本句语境不符。不仅。"
+        }
+      ],
+      "correctOptionId": "da-sima-a031-o1",
+      "explanation": "不仅。",
+      "definition": "不仅。",
+      "sourceNoteTerm": "非特",
+      "sourceNoteDefinition": "不仅。",
+      "textbookPage": 147,
+      "sourceNoteLabel": "d",
+      "sourceHash": "3163366230c159760bd83830a4fff575c6eaf9705902c04eba4daea0d3352ad3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第147页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q032",
+      "revision": 1,
+      "annotationId": "da-sima-a032",
+      "noteId": "da-sima-p147-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "盘庚不为怨者故改其度",
+      "target": {
+        "text": "度",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "da-sima-a032-o1",
+          "text": "计划",
+          "explanation": "计划。"
+        },
+        {
+          "id": "da-sima-a032-o2",
+          "text": "测量",
+          "explanation": "“测量”与本句语境不符。计划。"
+        },
+        {
+          "id": "da-sima-a032-o3",
+          "text": "度过",
+          "explanation": "“度过”与本句语境不符。计划。"
+        },
+        {
+          "id": "da-sima-a032-o4",
+          "text": "法度",
+          "explanation": "“法度”与本句语境不符。计划。"
+        }
+      ],
+      "correctOptionId": "da-sima-a032-o1",
+      "explanation": "计划。",
+      "definition": "计划。",
+      "sourceNoteTerm": "度",
+      "sourceNoteDefinition": "计划。",
+      "textbookPage": 147,
+      "sourceNoteLabel": "e",
+      "sourceHash": "dec2032e367f17006a29bf4ce472938f15942f0b3ae154edb063ca017dad7856",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第147页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q033",
+      "revision": 1,
+      "annotationId": "da-sima-a033",
+      "noteId": "da-sima-p147-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "度义而后动，是而不见可悔故也。",
+      "target": {
+        "text": "义",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "da-sima-a033-o2",
+          "text": "道义的名声",
+          "explanation": "“道义的名声”与本句语境不符。适宜。"
+        },
+        {
+          "id": "da-sima-a033-o3",
+          "text": "文章的含义",
+          "explanation": "“文章的含义”与本句语境不符。适宜。"
+        },
+        {
+          "id": "da-sima-a033-o4",
+          "text": "结拜关系",
+          "explanation": "“结拜关系”与本句语境不符。适宜。"
+        },
+        {
+          "id": "da-sima-a033-o1",
+          "text": "适宜",
+          "explanation": "适宜。"
+        }
+      ],
+      "correctOptionId": "da-sima-a033-o1",
+      "explanation": "适宜。",
+      "definition": "适宜。",
+      "sourceNoteTerm": "度义而后动",
+      "sourceNoteDefinition": "考虑到（事情）适宜就采取行动。义，适宜。",
+      "textbookPage": 147,
+      "sourceNoteLabel": "f",
+      "sourceHash": "ee31967185616487e52a10aa65acaa8f7e3c5f165d7b3d9368a22bb0f25712c8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第147页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q034",
+      "revision": 1,
+      "annotationId": "da-sima-a034",
+      "noteId": "da-sima-p147-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "度义而后动，是而不见可悔故也。",
+      "target": {
+        "text": "是",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "da-sima-a034-o3",
+          "text": "的确",
+          "explanation": "“的确”与本句语境不符。认为正确。"
+        },
+        {
+          "id": "da-sima-a034-o4",
+          "text": "因此",
+          "explanation": "“因此”与本句语境不符。认为正确。"
+        },
+        {
+          "id": "da-sima-a034-o1",
+          "text": "认为正确",
+          "explanation": "认为正确。"
+        },
+        {
+          "id": "da-sima-a034-o2",
+          "text": "这件事",
+          "explanation": "“这件事”与本句语境不符。认为正确。"
+        }
+      ],
+      "correctOptionId": "da-sima-a034-o1",
+      "explanation": "认为正确。",
+      "definition": "认为正确。",
+      "sourceNoteTerm": "是",
+      "sourceNoteDefinition": "认为正确。",
+      "textbookPage": 147,
+      "sourceNoteLabel": "g",
+      "sourceHash": "5706f2932952b871e00af1b0a23641b43748fe3441067e6a9f7d5bbdcfc9dfbc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第147页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q035",
+      "revision": 1,
+      "annotationId": "da-sima-a035",
+      "noteId": "da-sima-p147-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "度义而后动，是而不见可悔故也。",
+      "target": {
+        "text": "可悔",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "da-sima-a035-o4",
+          "text": "已经后悔的决定",
+          "explanation": "“已经后悔的决定”与本句语境不符。值得反悔的地方。"
+        },
+        {
+          "id": "da-sima-a035-o1",
+          "text": "值得反悔的地方",
+          "explanation": "值得反悔的地方。"
+        },
+        {
+          "id": "da-sima-a035-o2",
+          "text": "可以怨恨的人",
+          "explanation": "“可以怨恨的人”与本句语境不符。值得反悔的地方。"
+        },
+        {
+          "id": "da-sima-a035-o3",
+          "text": "令人愧疚的恩情",
+          "explanation": "“令人愧疚的恩情”与本句语境不符。值得反悔的地方。"
+        }
+      ],
+      "correctOptionId": "da-sima-a035-o1",
+      "explanation": "值得反悔的地方。",
+      "definition": "值得反悔的地方。",
+      "sourceNoteTerm": "可悔",
+      "sourceNoteDefinition": "值得反悔的地方。",
+      "textbookPage": 147,
+      "sourceNoteLabel": "h",
+      "sourceHash": "3c0f75243ebaedca06c173d4f65b40785bd5696538c5842d4433f8a5166f9621",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第147页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q036",
+      "revision": 1,
+      "annotationId": "da-sima-a036",
+      "noteId": "da-sima-p147-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "以膏泽斯民，则某知罪矣",
+      "target": {
+        "text": "膏泽斯民",
+        "start": 1,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "da-sima-a036-o1",
+          "text": "施恩惠给百姓",
+          "explanation": "施恩惠给人民。"
+        },
+        {
+          "id": "da-sima-a036-o2",
+          "text": "征收百姓的财物",
+          "explanation": "“征收百姓的财物”与本句语境不符。施恩惠给人民。"
+        },
+        {
+          "id": "da-sima-a036-o3",
+          "text": "灌溉百姓的田地",
+          "explanation": "“灌溉百姓的田地”与本句语境不符。施恩惠给人民。"
+        },
+        {
+          "id": "da-sima-a036-o4",
+          "text": "要求百姓施舍",
+          "explanation": "“要求百姓施舍”与本句语境不符。施恩惠给人民。"
+        }
+      ],
+      "correctOptionId": "da-sima-a036-o1",
+      "explanation": "施恩惠给人民。",
+      "definition": "施恩惠给人民。",
+      "sourceNoteTerm": "膏泽斯民",
+      "sourceNoteDefinition": "施恩惠给人民。",
+      "textbookPage": 147,
+      "sourceNoteLabel": "i",
+      "sourceHash": "5430261a9fb4ce5e3cffb67107ec9981090b6bb24a2d8ce0acde2c8cc81b7230",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第147页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q037",
+      "revision": 1,
+      "annotationId": "da-sima-a037",
+      "noteId": "da-sima-p147-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "如曰今日当一切不事事",
+      "target": {
+        "text": "不事事",
+        "start": 7,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "da-sima-a037-o2",
+          "text": "不能事事顺利",
+          "explanation": "“不能事事顺利”与本句语境不符。不做事，无所作为。前一个“事”是动词，办（事）。"
+        },
+        {
+          "id": "da-sima-a037-o3",
+          "text": "不了解事情",
+          "explanation": "“不了解事情”与本句语境不符。不做事，无所作为。前一个“事”是动词，办（事）。"
+        },
+        {
+          "id": "da-sima-a037-o4",
+          "text": "不计较小事",
+          "explanation": "“不计较小事”与本句语境不符。不做事，无所作为。前一个“事”是动词，办（事）。"
+        },
+        {
+          "id": "da-sima-a037-o1",
+          "text": "无所作为",
+          "explanation": "不做事，无所作为。前一个“事”是动词，办（事）。"
+        }
+      ],
+      "correctOptionId": "da-sima-a037-o1",
+      "explanation": "不做事，无所作为。前一个“事”是动词，办（事）。",
+      "definition": "不做事，无所作为。前一个“事”是动词，办（事）。",
+      "sourceNoteTerm": "不事事",
+      "sourceNoteDefinition": "不做事，无所作为。前一个“事”是动词，办（事）。",
+      "textbookPage": 147,
+      "sourceNoteLabel": "j",
+      "sourceHash": "acd25eaab85912a938b8e7d33a805198dc4a042140c402488c0a66d58e70d1cc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第147页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q038",
+      "revision": 1,
+      "annotationId": "da-sima-a038",
+      "noteId": "da-sima-p147-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "无由会晤，不任区区向往之至！",
+      "target": {
+        "text": "不任",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "da-sima-a038-o3",
+          "text": "不承担",
+          "explanation": "“不承担”与本句语境不符。不胜。"
+        },
+        {
+          "id": "da-sima-a038-o4",
+          "text": "不许可",
+          "explanation": "“不许可”与本句语境不符。不胜。"
+        },
+        {
+          "id": "da-sima-a038-o1",
+          "text": "不胜",
+          "explanation": "不胜。"
+        },
+        {
+          "id": "da-sima-a038-o2",
+          "text": "不任用",
+          "explanation": "“不任用”与本句语境不符。不胜。"
+        }
+      ],
+      "correctOptionId": "da-sima-a038-o1",
+      "explanation": "不胜。",
+      "definition": "不胜。",
+      "sourceNoteTerm": "无由会晤，不任区区向往之至",
+      "sourceNoteDefinition": "没有缘由见面，内心不胜仰慕至极。这是古代书信的套语。不任，不胜。区区，小，用作自称的谦辞。",
+      "textbookPage": 147,
+      "sourceNoteLabel": "k",
+      "sourceHash": "d27b9fd2eb1c1e1c03f913d24eedc25f77a53ea499ec5060885a6275f4e6bebf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第147页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "da-sima-q039",
+      "revision": 1,
+      "annotationId": "da-sima-a039",
+      "noteId": "da-sima-p147-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "da-sima",
+      "title": "答司马谏议书",
+      "sentence": "无由会晤，不任区区向往之至！",
+      "target": {
+        "text": "区区",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "da-sima-a039-o4",
+          "text": "区分彼此",
+          "explanation": "“区分彼此”与本句语境不符。小，用作自称的谦辞。"
+        },
+        {
+          "id": "da-sima-a039-o1",
+          "text": "自称的谦辞",
+          "explanation": "小，用作自称的谦辞。"
+        },
+        {
+          "id": "da-sima-a039-o2",
+          "text": "轻视对方的话",
+          "explanation": "“轻视对方的话”与本句语境不符。小，用作自称的谦辞。"
+        },
+        {
+          "id": "da-sima-a039-o3",
+          "text": "划分的地区",
+          "explanation": "“划分的地区”与本句语境不符。小，用作自称的谦辞。"
+        }
+      ],
+      "correctOptionId": "da-sima-a039-o1",
+      "explanation": "小，用作自称的谦辞。",
+      "definition": "小，用作自称的谦辞。",
+      "sourceNoteTerm": "无由会晤，不任区区向往之至",
+      "sourceNoteDefinition": "没有缘由见面，内心不胜仰慕至极。这是古代书信的套语。不任，不胜。区区，小，用作自称的谦辞。",
+      "textbookPage": 147,
+      "sourceNoteLabel": "k",
+      "sourceHash": "c747c1576915ee65112fdfdfda85274cf6c9c8b00a0df748782108f3b56ea464",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第147页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

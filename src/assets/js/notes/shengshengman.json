@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 1,
+  "id": "shengshengman",
+  "version": 3,
+  "bookId": "required-upper",
+  "book": "必修上",
+  "title": "声声慢（寻寻觅觅）",
+  "questions": [
+    {
+      "id": "shengshengman-q001",
+      "revision": 1,
+      "annotationId": "shengshengman-a001",
+      "noteId": "shengshengman-p67-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shengshengman",
+      "title": "声声慢（寻寻觅觅）",
+      "sentence": "寻寻觅觅，冷冷清清，凄凄惨惨戚戚。",
+      "target": {
+        "text": "戚戚",
+        "start": 14,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "shengshengman-a001-o2",
+          "text": "快乐、欢欣的样子",
+          "explanation": "“快乐、欢欣的样子”不符合此处语境。“凄凄惨惨”一起写词人愁境。"
+        },
+        {
+          "id": "shengshengman-a001-o3",
+          "text": "惊奇、兴奋的样子",
+          "explanation": "“惊奇、兴奋的样子”不符合此处语境。“凄凄惨惨”一起写词人愁境。"
+        },
+        {
+          "id": "shengshengman-a001-o4",
+          "text": "威严、庄重的样子",
+          "explanation": "“威严、庄重的样子”不符合此处语境。“凄凄惨惨”一起写词人愁境。"
+        },
+        {
+          "id": "shengshengman-a001-o1",
+          "text": "悲愁、哀伤的样子",
+          "explanation": "“凄凄惨惨”一起写词人愁境。"
+        }
+      ],
+      "correctOptionId": "shengshengman-a001-o1",
+      "explanation": "“凄凄惨惨”一起写词人愁境。",
+      "definition": "悲愁、哀伤的样子。",
+      "sourceNoteTerm": "戚戚",
+      "sourceNoteDefinition": "悲愁、哀伤的样子。",
+      "textbookPage": 67,
+      "sourceNoteLabel": "b",
+      "sourceHash": "8e9cd0820aca7a7d23d5251fd585ac0d0b778fcf8a29155465eb8da46bb2e9d3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第67页（PDF第74页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "shengshengman-q002",
+      "revision": 1,
+      "annotationId": "shengshengman-a002",
+      "noteId": "shengshengman-p67-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shengshengman",
+      "title": "声声慢（寻寻觅觅）",
+      "sentence": "乍暖还寒时候，最难将息。",
+      "target": {
+        "text": "乍暖还寒",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "shengshengman-a002-o3",
+          "text": "久寒之后突然转暖",
+          "explanation": "“久寒之后突然转暖”与本句语境不符。忽暖忽冷，天气变化无常。"
+        },
+        {
+          "id": "shengshengman-a002-o4",
+          "text": "入秋之后日渐寒冷",
+          "explanation": "“入秋之后日渐寒冷”与本句语境不符。忽暖忽冷，天气变化无常。"
+        },
+        {
+          "id": "shengshengman-a002-o1",
+          "text": "忽暖忽冷，天气变化无常",
+          "explanation": "忽暖忽冷，天气变化无常。"
+        },
+        {
+          "id": "shengshengman-a002-o2",
+          "text": "初暖之后持续升温",
+          "explanation": "“初暖之后持续升温”与本句语境不符。忽暖忽冷，天气变化无常。"
+        }
+      ],
+      "correctOptionId": "shengshengman-a002-o1",
+      "explanation": "忽暖忽冷，天气变化无常。",
+      "definition": "忽暖忽冷，天气变化无常。",
+      "sourceNoteTerm": "乍暖还寒",
+      "sourceNoteDefinition": "忽暖忽冷，天气变化无常。",
+      "textbookPage": 67,
+      "sourceNoteLabel": "c",
+      "sourceHash": "256dbe17461c1c8f1ef3cf30237e6ae36cc9da59c0c87347d49095788f0d4fc6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第67页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shengshengman-q003",
+      "revision": 1,
+      "annotationId": "shengshengman-a003",
+      "noteId": "shengshengman-p67-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shengshengman",
+      "title": "声声慢（寻寻觅觅）",
+      "sentence": "乍暖还寒时候，最难将息。",
+      "target": {
+        "text": "将息",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "shengshengman-a003-o4",
+          "text": "暂停写作",
+          "explanation": "“暂停写作”不符合此处语境。冷暖难定，让人难以调养。"
+        },
+        {
+          "id": "shengshengman-a003-o1",
+          "text": "养息，休息",
+          "explanation": "冷暖难定，让人难以调养。"
+        },
+        {
+          "id": "shengshengman-a003-o2",
+          "text": "担心，挂念",
+          "explanation": "“担心，挂念”不符合此处语境。冷暖难定，让人难以调养。"
+        },
+        {
+          "id": "shengshengman-a003-o3",
+          "text": "将要停雨",
+          "explanation": "“将要停雨”不符合此处语境。冷暖难定，让人难以调养。"
+        }
+      ],
+      "correctOptionId": "shengshengman-a003-o1",
+      "explanation": "冷暖难定，让人难以调养。",
+      "definition": "养息，休息。",
+      "sourceNoteTerm": "将息",
+      "sourceNoteDefinition": "养息，休息。",
+      "textbookPage": 67,
+      "sourceNoteLabel": "d",
+      "sourceHash": "f53c597cb9b12044c985508770da231757eac660636d414cd181835e81c1c109",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第67页（PDF第74页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "shengshengman-q004",
+      "revision": 1,
+      "annotationId": "shengshengman-a004",
+      "noteId": "shengshengman-p67-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shengshengman",
+      "title": "声声慢（寻寻觅觅）",
+      "sentence": "满地黄花堆积，憔悴损，如今有谁堪摘？",
+      "target": {
+        "text": "黄花",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "shengshengman-a004-o1",
+          "text": "菊花",
+          "explanation": "菊花。"
+        },
+        {
+          "id": "shengshengman-a004-o2",
+          "text": "桂花",
+          "explanation": "“桂花”与本句语境不符。菊花。"
+        },
+        {
+          "id": "shengshengman-a004-o3",
+          "text": "迎春花",
+          "explanation": "“迎春花”与本句语境不符。菊花。"
+        },
+        {
+          "id": "shengshengman-a004-o4",
+          "text": "梅花",
+          "explanation": "“梅花”与本句语境不符。菊花。"
+        }
+      ],
+      "correctOptionId": "shengshengman-a004-o1",
+      "explanation": "菊花。",
+      "definition": "菊花。",
+      "sourceNoteTerm": "黄花",
+      "sourceNoteDefinition": "菊花。",
+      "textbookPage": 67,
+      "sourceNoteLabel": "e",
+      "sourceHash": "1a0a9c3b179779234426428efbbe2a60ce97616424e9a13c09abc830d3493c5e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第67页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shengshengman-q005",
+      "revision": 1,
+      "annotationId": "shengshengman-a005",
+      "noteId": "shengshengman-p67-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shengshengman",
+      "title": "声声慢（寻寻觅觅）",
+      "sentence": "满地黄花堆积，憔悴损，如今有谁堪摘？",
+      "target": {
+        "text": "憔悴",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "shengshengman-a005-o2",
+          "text": "清瘦",
+          "explanation": "“清瘦”与本句语境不符。凋零、枯萎。"
+        },
+        {
+          "id": "shengshengman-a005-o3",
+          "text": "疲倦",
+          "explanation": "“疲倦”与本句语境不符。凋零、枯萎。"
+        },
+        {
+          "id": "shengshengman-a005-o4",
+          "text": "稀疏",
+          "explanation": "“稀疏”与本句语境不符。凋零、枯萎。"
+        },
+        {
+          "id": "shengshengman-a005-o1",
+          "text": "凋零、枯萎",
+          "explanation": "凋零、枯萎。"
+        }
+      ],
+      "correctOptionId": "shengshengman-a005-o1",
+      "explanation": "凋零、枯萎。",
+      "definition": "凋零、枯萎。",
+      "sourceNoteTerm": "憔悴损",
+      "sourceNoteDefinition": "枯萎，凋零殆尽。憔悴，凋零、枯萎。损，这里相当于“极”，表示程度很深。",
+      "textbookPage": 67,
+      "sourceNoteLabel": "f",
+      "sourceHash": "b19df297552b7b3ec050eec165cf56c8435c17390f853ddc9e6be287c3802b9a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第67页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shengshengman-q006",
+      "revision": 1,
+      "annotationId": "shengshengman-a006",
+      "noteId": "shengshengman-p67-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shengshengman",
+      "title": "声声慢（寻寻觅觅）",
+      "sentence": "满地黄花堆积，憔悴损，如今有谁堪摘？",
+      "target": {
+        "text": "损",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "shengshengman-a006-o3",
+          "text": "损害",
+          "explanation": "“损害”与本句语境不符。这里相当于“极”，表示程度很深。"
+        },
+        {
+          "id": "shengshengman-a006-o4",
+          "text": "折断",
+          "explanation": "“折断”与本句语境不符。这里相当于“极”，表示程度很深。"
+        },
+        {
+          "id": "shengshengman-a006-o1",
+          "text": "极，程度很深",
+          "explanation": "这里相当于“极”，表示程度很深。"
+        },
+        {
+          "id": "shengshengman-a006-o2",
+          "text": "减少",
+          "explanation": "“减少”与本句语境不符。这里相当于“极”，表示程度很深。"
+        }
+      ],
+      "correctOptionId": "shengshengman-a006-o1",
+      "explanation": "这里相当于“极”，表示程度很深。",
+      "definition": "这里相当于“极”，表示程度很深。",
+      "sourceNoteTerm": "憔悴损",
+      "sourceNoteDefinition": "枯萎，凋零殆尽。憔悴，凋零、枯萎。损，这里相当于“极”，表示程度很深。",
+      "textbookPage": 67,
+      "sourceNoteLabel": "f",
+      "sourceHash": "c65611b00efebd7a2a96d7eb34a209c45e823b0cc0abbdfe8ff1d2255b8cee5b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第67页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shengshengman-q007",
+      "revision": 1,
+      "annotationId": "shengshengman-a007",
+      "noteId": "shengshengman-p67-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shengshengman",
+      "title": "声声慢（寻寻觅觅）",
+      "sentence": "满地黄花堆积，憔悴损，如今有谁堪摘？",
+      "target": {
+        "text": "堪",
+        "start": 15,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "shengshengman-a007-o4",
+          "text": "大约",
+          "explanation": "“大约”与本句语境不符。可以，能够。"
+        },
+        {
+          "id": "shengshengman-a007-o1",
+          "text": "可以，能够",
+          "explanation": "可以，能够。"
+        },
+        {
+          "id": "shengshengman-a007-o2",
+          "text": "经受",
+          "explanation": "“经受”与本句语境不符。可以，能够。"
+        },
+        {
+          "id": "shengshengman-a007-o3",
+          "text": "值得",
+          "explanation": "“值得”与本句语境不符。可以，能够。"
+        }
+      ],
+      "correctOptionId": "shengshengman-a007-o1",
+      "explanation": "可以，能够。",
+      "definition": "可以，能够。",
+      "sourceNoteTerm": "堪",
+      "sourceNoteDefinition": "可以，能够。",
+      "textbookPage": 67,
+      "sourceNoteLabel": "g",
+      "sourceHash": "bc763c100361ce8bd682004f084706a1e924e47e852cfaea69e2e907ec57934a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第67页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shengshengman-q008",
+      "revision": 1,
+      "annotationId": "shengshengman-a008",
+      "noteId": "shengshengman-p67-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shengshengman",
+      "title": "声声慢（寻寻觅觅）",
+      "sentence": "守着窗儿，独自怎生得黑！",
+      "target": {
+        "text": "怎生",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "shengshengman-a008-o1",
+          "text": "怎么，怎样",
+          "explanation": "词人问独自守窗如何熬到天黑。"
+        },
+        {
+          "id": "shengshengman-a008-o2",
+          "text": "何时，几时",
+          "explanation": "“何时，几时”不符合此处语境。词人问独自守窗如何熬到天黑。"
+        },
+        {
+          "id": "shengshengman-a008-o3",
+          "text": "何人，谁",
+          "explanation": "“何人，谁”不符合此处语境。词人问独自守窗如何熬到天黑。"
+        },
+        {
+          "id": "shengshengman-a008-o4",
+          "text": "为何，因何",
+          "explanation": "“为何，因何”不符合此处语境。词人问独自守窗如何熬到天黑。"
+        }
+      ],
+      "correctOptionId": "shengshengman-a008-o1",
+      "explanation": "词人问独自守窗如何熬到天黑。",
+      "definition": "怎么、怎样。",
+      "sourceNoteTerm": "怎生得黑",
+      "sourceNoteDefinition": "怎样挨到天黑。怎生，怎么、怎样。",
+      "textbookPage": 67,
+      "sourceNoteLabel": "h",
+      "sourceHash": "5c29ec68657780e8380b43daeb20c13c616b3fd15b0434abff0409ad7bda5321",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第67页（PDF第74页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "shengshengman-q009",
+      "revision": 1,
+      "annotationId": "shengshengman-a009",
+      "noteId": "shengshengman-p67-i",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shengshengman",
+      "title": "声声慢（寻寻觅觅）",
+      "sentence": "这次第，怎一个愁字了得！",
+      "target": {
+        "text": "次第",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "shengshengman-a009-o2",
+          "text": "顺序",
+          "explanation": "“顺序”与本句语境不符。光景，状况。"
+        },
+        {
+          "id": "shengshengman-a009-o3",
+          "text": "接连",
+          "explanation": "“接连”与本句语境不符。光景，状况。"
+        },
+        {
+          "id": "shengshengman-a009-o4",
+          "text": "等级",
+          "explanation": "“等级”与本句语境不符。光景，状况。"
+        },
+        {
+          "id": "shengshengman-a009-o1",
+          "text": "光景，状况",
+          "explanation": "光景，状况。"
+        }
+      ],
+      "correctOptionId": "shengshengman-a009-o1",
+      "explanation": "光景，状况。",
+      "definition": "光景，状况。",
+      "sourceNoteTerm": "次第",
+      "sourceNoteDefinition": "光景，状况。",
+      "textbookPage": 67,
+      "sourceNoteLabel": "i",
+      "sourceHash": "a1cb5bfdb5fbf223e5a836d033c23f794498b2007cb2c8670968e71057d9b07f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第67页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "shengshengman-q010",
+      "revision": 1,
+      "annotationId": "shengshengman-a010",
+      "noteId": "shengshengman-p67-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "shengshengman",
+      "title": "声声慢（寻寻觅觅）",
+      "sentence": "这次第，怎一个愁字了得！",
+      "target": {
+        "text": "怎一个愁字了得",
+        "start": 4,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "shengshengman-a010-o3",
+          "text": "怎样才能消除忧愁",
+          "explanation": "“怎样才能消除忧愁”与本句语境不符。意思是，一个“愁”字怎么能概括得尽呢？"
+        },
+        {
+          "id": "shengshengman-a010-o4",
+          "text": "为何偏偏要说愁字",
+          "explanation": "“为何偏偏要说愁字”与本句语境不符。意思是，一个“愁”字怎么能概括得尽呢？"
+        },
+        {
+          "id": "shengshengman-a010-o1",
+          "text": "一个愁字怎能概括得尽",
+          "explanation": "意思是，一个“愁”字怎么能概括得尽呢？"
+        },
+        {
+          "id": "shengshengman-a010-o2",
+          "text": "一个愁字便可说尽",
+          "explanation": "“一个愁字便可说尽”与本句语境不符。意思是，一个“愁”字怎么能概括得尽呢？"
+        }
+      ],
+      "correctOptionId": "shengshengman-a010-o1",
+      "explanation": "意思是，一个“愁”字怎么能概括得尽呢？",
+      "definition": "意思是，一个“愁”字怎么能概括得尽呢？",
+      "sourceNoteTerm": "怎一个愁字了得",
+      "sourceNoteDefinition": "意思是，一个“愁”字怎么能概括得尽呢？",
+      "textbookPage": 67,
+      "sourceNoteLabel": "j",
+      "sourceHash": "48ee4d97b3e4de575083983d915002b291c487d7402354dd4392e3ec9b1d5038",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第67页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

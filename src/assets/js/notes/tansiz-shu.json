@@ -1,0 +1,2131 @@
+{
+  "schemaVersion": 1,
+  "id": "tansiz-shu",
+  "version": 3,
+  "bookId": "required-lower",
+  "book": "必修下",
+  "title": "谏太宗十思疏",
+  "questions": [
+    {
+      "id": "tansiz-shu-q001",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a001",
+      "noteId": "tansiz-shu-p144-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "臣闻求木之长者，必固其根本",
+      "target": {
+        "text": "长",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a001-o2",
+          "text": "年纪大",
+          "explanation": "“年纪大”不符合此处语境。通过“固其根本”来求树木长得茁壮。"
+        },
+        {
+          "id": "tansiz-shu-a001-o3",
+          "text": "树干长",
+          "explanation": "“树干长”不符合此处语境。通过“固其根本”来求树木长得茁壮。"
+        },
+        {
+          "id": "tansiz-shu-a001-o4",
+          "text": "作首领",
+          "explanation": "“作首领”不符合此处语境。通过“固其根本”来求树木长得茁壮。"
+        },
+        {
+          "id": "tansiz-shu-a001-o1",
+          "text": "长得好",
+          "explanation": "通过“固其根本”来求树木长得茁壮。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a001-o1",
+      "explanation": "通过“固其根本”来求树木长得茁壮。",
+      "definition": "生长。这里指长得好。",
+      "sourceNoteTerm": "长",
+      "sourceNoteDefinition": "生长。这里指长得好。",
+      "textbookPage": 144,
+      "sourceNoteLabel": "b",
+      "sourceHash": "23942c1854d74a6dd5761ba8bdf3aa3bce2b2c08e633169f0906b1510a050ac5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页（PDF第151页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q002",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a002",
+      "noteId": "tansiz-shu-p144-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "欲流之远者，必浚其泉源",
+      "target": {
+        "text": "浚",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a002-o3",
+          "text": "填平水源",
+          "explanation": "“填平水源”不符合此处语境。要让流水流得远，须把源头疏通。"
+        },
+        {
+          "id": "tansiz-shu-a002-o4",
+          "text": "测量水深",
+          "explanation": "“测量水深”不符合此处语境。要让流水流得远，须把源头疏通。"
+        },
+        {
+          "id": "tansiz-shu-a002-o1",
+          "text": "疏通水道",
+          "explanation": "要让流水流得远，须把源头疏通。"
+        },
+        {
+          "id": "tansiz-shu-a002-o2",
+          "text": "封堵河口",
+          "explanation": "“封堵河口”不符合此处语境。要让流水流得远，须把源头疏通。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a002-o1",
+      "explanation": "要让流水流得远，须把源头疏通。",
+      "definition": "疏通水道。",
+      "sourceNoteTerm": "浚",
+      "sourceNoteDefinition": "疏通水道。",
+      "textbookPage": 144,
+      "sourceNoteLabel": "c",
+      "sourceHash": "900ea8bc78d2ff079f61fd9edaf80039c9a8d77f0eccfca69bc943c483d1c3e1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页（PDF第151页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q003",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a003",
+      "noteId": "tansiz-shu-p144-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "思国之安者，必积其德义。",
+      "target": {
+        "text": "德义",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a003-o4",
+          "text": "功劳和名望",
+          "explanation": "“功劳和名望”与本句语境不符。德行和道义。"
+        },
+        {
+          "id": "tansiz-shu-a003-o1",
+          "text": "德行和道义",
+          "explanation": "德行和道义。"
+        },
+        {
+          "id": "tansiz-shu-a003-o2",
+          "text": "才学和见识",
+          "explanation": "“才学和见识”与本句语境不符。德行和道义。"
+        },
+        {
+          "id": "tansiz-shu-a003-o3",
+          "text": "礼法和刑罚",
+          "explanation": "“礼法和刑罚”与本句语境不符。德行和道义。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a003-o1",
+      "explanation": "德行和道义。",
+      "definition": "德行和道义。",
+      "sourceNoteTerm": "德义",
+      "sourceNoteDefinition": "德行和道义。",
+      "textbookPage": 144,
+      "sourceNoteLabel": "d",
+      "sourceHash": "14d3960d9302c56e627ae99cc2b701a0314bf1ed54f4b8d8275334edc2138110",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q004",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a004",
+      "noteId": "tansiz-shu-p144-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "德不厚而思国之理，臣虽下愚",
+      "target": {
+        "text": "下愚",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a004-o1",
+          "text": "极愚昧无知的人，此处为谦辞",
+          "explanation": "臣子谦称自己愚昧，下句抬举太宗明智。"
+        },
+        {
+          "id": "tansiz-shu-a004-o2",
+          "text": "所属地位较低的百姓",
+          "explanation": "“所属地位较低的百姓”不符合此处语境。臣子谦称自己愚昧，下句抬举太宗明智。"
+        },
+        {
+          "id": "tansiz-shu-a004-o3",
+          "text": "身在下游的农人",
+          "explanation": "“身在下游的农人”不符合此处语境。臣子谦称自己愚昧，下句抬举太宗明智。"
+        },
+        {
+          "id": "tansiz-shu-a004-o4",
+          "text": "自认不懂兵法的武将",
+          "explanation": "“自认不懂兵法的武将”不符合此处语境。臣子谦称自己愚昧，下句抬举太宗明智。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a004-o1",
+      "explanation": "臣子谦称自己愚昧，下句抬举太宗明智。",
+      "definition": "极愚昧无知的人。这里用作谦辞。",
+      "sourceNoteTerm": "下愚",
+      "sourceNoteDefinition": "极愚昧无知的人。这里用作谦辞。",
+      "textbookPage": 144,
+      "sourceNoteLabel": "e",
+      "sourceHash": "eceadba5ad9794d3ff8b48d44bc06160949bf981135792abd8d3c844a5c3e0c3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页（PDF第151页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q005",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a005",
+      "noteId": "tansiz-shu-p144-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "知其不可，而况于明哲乎！",
+      "target": {
+        "text": "明哲",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a005-o2",
+          "text": "魏征",
+          "explanation": "“魏征”与本句语境不符。明智的人。这里指唐太宗。"
+        },
+        {
+          "id": "tansiz-shu-a005-o3",
+          "text": "历代先王",
+          "explanation": "“历代先王”与本句语境不符。明智的人。这里指唐太宗。"
+        },
+        {
+          "id": "tansiz-shu-a005-o4",
+          "text": "谏官",
+          "explanation": "“谏官”与本句语境不符。明智的人。这里指唐太宗。"
+        },
+        {
+          "id": "tansiz-shu-a005-o1",
+          "text": "唐太宗",
+          "explanation": "明智的人。这里指唐太宗。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a005-o1",
+      "explanation": "明智的人。这里指唐太宗。",
+      "definition": "明智的人。这里指唐太宗。",
+      "sourceNoteTerm": "明哲",
+      "sourceNoteDefinition": "明智的人。这里指唐太宗。",
+      "textbookPage": 144,
+      "sourceNoteLabel": "f",
+      "sourceHash": "276d6ea5ddf9477792652c9aa4ec9c5ceba30a84cc6d6ea60be97286bbaaa3df",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q006",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a006",
+      "noteId": "tansiz-shu-p144-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "人君当神器之重，居域中之大",
+      "target": {
+        "text": "当",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a006-o3",
+          "text": "应当",
+          "explanation": "“应当”与本句语境不符。主持、掌握。"
+        },
+        {
+          "id": "tansiz-shu-a006-o4",
+          "text": "面对",
+          "explanation": "“面对”与本句语境不符。主持、掌握。"
+        },
+        {
+          "id": "tansiz-shu-a006-o1",
+          "text": "主持、掌握",
+          "explanation": "主持、掌握。"
+        },
+        {
+          "id": "tansiz-shu-a006-o2",
+          "text": "抵挡",
+          "explanation": "“抵挡”与本句语境不符。主持、掌握。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a006-o1",
+      "explanation": "主持、掌握。",
+      "definition": "主持、掌握。",
+      "sourceNoteTerm": "当神器之重",
+      "sourceNoteDefinition": "掌握帝王的重权。当，主持、掌握。神器，指帝位。",
+      "textbookPage": 144,
+      "sourceNoteLabel": "g",
+      "sourceHash": "66e78f6ab52a408cbe4c47d1f4cedbe8ae18323a6250a41b0f78784bb5849bfb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q007",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a007",
+      "noteId": "tansiz-shu-p144-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "人君当神器之重，居域中之大",
+      "target": {
+        "text": "神器",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a007-o4",
+          "text": "印章",
+          "explanation": "“印章”与本句语境不符。指帝位。"
+        },
+        {
+          "id": "tansiz-shu-a007-o1",
+          "text": "帝位",
+          "explanation": "指帝位。"
+        },
+        {
+          "id": "tansiz-shu-a007-o2",
+          "text": "祭器",
+          "explanation": "“祭器”与本句语境不符。指帝位。"
+        },
+        {
+          "id": "tansiz-shu-a007-o3",
+          "text": "宝剑",
+          "explanation": "“宝剑”与本句语境不符。指帝位。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a007-o1",
+      "explanation": "指帝位。",
+      "definition": "指帝位。",
+      "sourceNoteTerm": "当神器之重",
+      "sourceNoteDefinition": "掌握帝王的重权。当，主持、掌握。神器，指帝位。",
+      "textbookPage": 144,
+      "sourceNoteLabel": "g",
+      "sourceHash": "08d000ecd2785df7a58330ff656e31426dfb0609b698ad02cdf79076b07a1ecc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q008",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a008",
+      "noteId": "tansiz-shu-p144-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "居域中之大，将崇极天之峻",
+      "target": {
+        "text": "域中",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a008-o1",
+          "text": "天地间",
+          "explanation": "天地间。"
+        },
+        {
+          "id": "tansiz-shu-a008-o2",
+          "text": "都城中",
+          "explanation": "“都城中”与本句语境不符。天地间。"
+        },
+        {
+          "id": "tansiz-shu-a008-o3",
+          "text": "边境内",
+          "explanation": "“边境内”与本句语境不符。天地间。"
+        },
+        {
+          "id": "tansiz-shu-a008-o4",
+          "text": "宫廷中",
+          "explanation": "“宫廷中”与本句语境不符。天地间。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a008-o1",
+      "explanation": "天地间。",
+      "definition": "天地间。",
+      "sourceNoteTerm": "居域中之大",
+      "sourceNoteDefinition": "处在天地间重要的地位上。域中，天地间。语出《老子》第二十五章：“故道大，天大，地大，王亦大。域中有四大，而王居其一焉。”",
+      "textbookPage": 144,
+      "sourceNoteLabel": "h",
+      "sourceHash": "3dffae3eb1c902cee033f7e88cceea65e11180773fd536d6bd894bea529901c2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q009",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a009",
+      "noteId": "tansiz-shu-p144-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "将崇极天之峻，永保无疆之休。",
+      "target": {
+        "text": "休",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a009-o2",
+          "text": "休息",
+          "explanation": "“休息”与本句语境不符。喜庆，福禄。"
+        },
+        {
+          "id": "tansiz-shu-a009-o3",
+          "text": "停止",
+          "explanation": "“停止”与本句语境不符。喜庆，福禄。"
+        },
+        {
+          "id": "tansiz-shu-a009-o4",
+          "text": "休养",
+          "explanation": "“休养”与本句语境不符。喜庆，福禄。"
+        },
+        {
+          "id": "tansiz-shu-a009-o1",
+          "text": "喜庆，福禄",
+          "explanation": "喜庆，福禄。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a009-o1",
+      "explanation": "喜庆，福禄。",
+      "definition": "喜庆，福禄。",
+      "sourceNoteTerm": "休",
+      "sourceNoteDefinition": "喜庆，福禄。",
+      "textbookPage": 144,
+      "sourceNoteLabel": "i",
+      "sourceHash": "8a31bb4ca94ca90860280997e01d3f6cfca6d885f049a0afe79ba0c6777e19e6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q010",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a010",
+      "noteId": "tansiz-shu-p144-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "戒奢以俭，德不处其厚",
+      "target": {
+        "text": "戒奢以俭",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a010-o3",
+          "text": "用刑罚禁止奢侈",
+          "explanation": "“用刑罚禁止奢侈”与本句语境不符。戒奢侈，行节俭。"
+        },
+        {
+          "id": "tansiz-shu-a010-o4",
+          "text": "因节俭而受警戒",
+          "explanation": "“因节俭而受警戒”与本句语境不符。戒奢侈，行节俭。"
+        },
+        {
+          "id": "tansiz-shu-a010-o1",
+          "text": "戒奢侈，行节俭",
+          "explanation": "戒奢侈，行节俭。"
+        },
+        {
+          "id": "tansiz-shu-a010-o2",
+          "text": "戒除节俭提倡奢侈",
+          "explanation": "“戒除节俭提倡奢侈”与本句语境不符。戒奢侈，行节俭。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a010-o1",
+      "explanation": "戒奢侈，行节俭。",
+      "definition": "戒奢侈，行节俭。",
+      "sourceNoteTerm": "戒奢以俭",
+      "sourceNoteDefinition": "戒奢侈，行节俭。",
+      "textbookPage": 144,
+      "sourceNoteLabel": "j",
+      "sourceHash": "307928fb5c11c25aede57d82b7dea19afaecade724397e24eb170690e3b7b8ce",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q011",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a011",
+      "noteId": "tansiz-shu-p144-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "凡百元首，承天景命，莫不殷忧而道著",
+      "target": {
+        "text": "凡百",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a011-o4",
+          "text": "少数的",
+          "explanation": "“少数的”与本句语境不符。所有的。"
+        },
+        {
+          "id": "tansiz-shu-a011-o1",
+          "text": "所有的",
+          "explanation": "所有的。"
+        },
+        {
+          "id": "tansiz-shu-a011-o2",
+          "text": "平常的",
+          "explanation": "“平常的”与本句语境不符。所有的。"
+        },
+        {
+          "id": "tansiz-shu-a011-o3",
+          "text": "一百个",
+          "explanation": "“一百个”与本句语境不符。所有的。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a011-o1",
+      "explanation": "所有的。",
+      "definition": "所有的。",
+      "sourceNoteTerm": "凡百元首",
+      "sourceNoteDefinition": "（历代）所有的帝王。凡百，所有的。",
+      "textbookPage": 144,
+      "sourceNoteLabel": "k",
+      "sourceHash": "698c69374581bc2230281c4f77685469b0fd56be136a7b6c0a3edd52e4a56def",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q012",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a012",
+      "noteId": "tansiz-shu-p144-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "承天景命，莫不殷忧而道著",
+      "target": {
+        "text": "景",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a012-o1",
+          "text": "大",
+          "explanation": "大。"
+        },
+        {
+          "id": "tansiz-shu-a012-o2",
+          "text": "景色",
+          "explanation": "“景色”与本句语境不符。大。"
+        },
+        {
+          "id": "tansiz-shu-a012-o3",
+          "text": "景仰",
+          "explanation": "“景仰”与本句语境不符。大。"
+        },
+        {
+          "id": "tansiz-shu-a012-o4",
+          "text": "日光",
+          "explanation": "“日光”与本句语境不符。大。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a012-o1",
+      "explanation": "大。",
+      "definition": "大。",
+      "sourceNoteTerm": "承天景命",
+      "sourceNoteDefinition": "承受上天的重大使命。景，大。",
+      "textbookPage": 144,
+      "sourceNoteLabel": "l",
+      "sourceHash": "ce2e24b9a9222cb2045645cfc8cd27190271afbbbdbb4db36372ece7cf2858b7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q013",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a013",
+      "noteId": "tansiz-shu-p144-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "承天景命，莫不殷忧而道著",
+      "target": {
+        "text": "殷",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a013-o2",
+          "text": "富庶",
+          "explanation": "“富庶”与本句语境不符。深。"
+        },
+        {
+          "id": "tansiz-shu-a013-o3",
+          "text": "众多",
+          "explanation": "“众多”与本句语境不符。深。"
+        },
+        {
+          "id": "tansiz-shu-a013-o4",
+          "text": "盛大",
+          "explanation": "“盛大”与本句语境不符。深。"
+        },
+        {
+          "id": "tansiz-shu-a013-o1",
+          "text": "深",
+          "explanation": "深。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a013-o1",
+      "explanation": "深。",
+      "definition": "深。",
+      "sourceNoteTerm": "殷忧",
+      "sourceNoteDefinition": "深深忧虑。殷，深。",
+      "textbookPage": 144,
+      "sourceNoteLabel": "m",
+      "sourceHash": "89a3677c79d8b6c00fa34bc29fabcb0461bef922f7aed96770aa83d436e3b048",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q014",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a014",
+      "noteId": "tansiz-shu-p144-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "有善始者实繁，能克终者盖寡。",
+      "target": {
+        "text": "盖",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a014-o3",
+          "text": "表示假设",
+          "explanation": "“表示假设”与本句语境不符。表示推断。"
+        },
+        {
+          "id": "tansiz-shu-a014-o4",
+          "text": "表示命令",
+          "explanation": "“表示命令”与本句语境不符。表示推断。"
+        },
+        {
+          "id": "tansiz-shu-a014-o1",
+          "text": "表示推断",
+          "explanation": "表示推断。"
+        },
+        {
+          "id": "tansiz-shu-a014-o2",
+          "text": "表示转折",
+          "explanation": "“表示转折”与本句语境不符。表示推断。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a014-o1",
+      "explanation": "表示推断。",
+      "definition": "表示推断。",
+      "sourceNoteTerm": "能克终者盖寡",
+      "sourceNoteDefinition": "能够保持到底的大概很少。盖，表示推断。",
+      "textbookPage": 144,
+      "sourceNoteLabel": "n",
+      "sourceHash": "8be35fc03c6d0d34795f18ef054e3a9ea104eaaa0ce0f757c74ab4c43854b9d3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q015",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a015",
+      "noteId": "tansiz-shu-p144-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "既得志，则纵情以傲物。",
+      "target": {
+        "text": "物",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a015-o4",
+          "text": "财产",
+          "explanation": "“财产”与本句语境不符。人。"
+        },
+        {
+          "id": "tansiz-shu-a015-o1",
+          "text": "人",
+          "explanation": "人。"
+        },
+        {
+          "id": "tansiz-shu-a015-o2",
+          "text": "物品",
+          "explanation": "“物品”与本句语境不符。人。"
+        },
+        {
+          "id": "tansiz-shu-a015-o3",
+          "text": "事物",
+          "explanation": "“事物”与本句语境不符。人。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a015-o1",
+      "explanation": "人。",
+      "definition": "人。",
+      "sourceNoteTerm": "傲物",
+      "sourceNoteDefinition": "看不起别人。物，人。",
+      "textbookPage": 144,
+      "sourceNoteLabel": "o",
+      "sourceHash": "ee83515c7fedcce93c361c4b82514cb4f41f33cb2cd2f532882d5ed049775e38",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q016",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a016",
+      "noteId": "tansiz-shu-p144-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "竭诚则胡越为一体，傲物则骨肉为行路。",
+      "target": {
+        "text": "胡越",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a016-o1",
+          "text": "南北方的少数民族",
+          "explanation": "泛指古代居于我国北方和南方的少数民族。"
+        },
+        {
+          "id": "tansiz-shu-a016-o2",
+          "text": "中原各国的诸侯",
+          "explanation": "“中原各国的诸侯”与本句语境不符。泛指古代居于我国北方和南方的少数民族。"
+        },
+        {
+          "id": "tansiz-shu-a016-o3",
+          "text": "北方两支军队",
+          "explanation": "“北方两支军队”与本句语境不符。泛指古代居于我国北方和南方的少数民族。"
+        },
+        {
+          "id": "tansiz-shu-a016-o4",
+          "text": "江南各地的百姓",
+          "explanation": "“江南各地的百姓”与本句语境不符。泛指古代居于我国北方和南方的少数民族。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a016-o1",
+      "explanation": "泛指古代居于我国北方和南方的少数民族。",
+      "definition": "泛指古代居于我国北方和南方的少数民族。",
+      "sourceNoteTerm": "竭诚则胡越为一体，傲物则骨肉为行路",
+      "sourceNoteDefinition": "竭尽诚心，胡越之人也将同心同德；傲视别人，至亲骨肉也会成为不相干的路人。胡越，泛指古代居于我国北方和南方的少数民族。骨肉，指父母兄弟子女等至亲。《史记·鲁仲连邹阳列传》：“故意合则胡越为昆弟，由余、越人蒙是矣；不合，则骨肉出逐不收，朱、象、管、蔡是矣。”",
+      "textbookPage": 144,
+      "sourceNoteLabel": "p",
+      "sourceHash": "96e37152b7025d2c269fb1ee39a35177ac07227f210e63d8ce51f22b6565f196",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q017",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a017",
+      "noteId": "tansiz-shu-p144-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "竭诚则胡越为一体，傲物则骨肉为行路。",
+      "target": {
+        "text": "骨肉",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a017-o2",
+          "text": "身体",
+          "explanation": "“身体”与本句语境不符。指父母兄弟子女等至亲。"
+        },
+        {
+          "id": "tansiz-shu-a017-o3",
+          "text": "亲信大臣",
+          "explanation": "“亲信大臣”与本句语境不符。指父母兄弟子女等至亲。"
+        },
+        {
+          "id": "tansiz-shu-a017-o4",
+          "text": "出生入死的将士",
+          "explanation": "“出生入死的将士”与本句语境不符。指父母兄弟子女等至亲。"
+        },
+        {
+          "id": "tansiz-shu-a017-o1",
+          "text": "至亲",
+          "explanation": "指父母兄弟子女等至亲。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a017-o1",
+      "explanation": "指父母兄弟子女等至亲。",
+      "definition": "指父母兄弟子女等至亲。",
+      "sourceNoteTerm": "竭诚则胡越为一体，傲物则骨肉为行路",
+      "sourceNoteDefinition": "竭尽诚心，胡越之人也将同心同德；傲视别人，至亲骨肉也会成为不相干的路人。胡越，泛指古代居于我国北方和南方的少数民族。骨肉，指父母兄弟子女等至亲。《史记·鲁仲连邹阳列传》：“故意合则胡越为昆弟，由余、越人蒙是矣；不合，则骨肉出逐不收，朱、象、管、蔡是矣。”",
+      "textbookPage": 144,
+      "sourceNoteLabel": "p",
+      "sourceHash": "e66bb2929973d827fb456fe3fc4d9f41ca5b5ba9a7c9a4184e4c6e9f7db17a88",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q018",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a018",
+      "noteId": "tansiz-shu-p144-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "虽董之以严刑，振之以威怒",
+      "target": {
+        "text": "董",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a018-o3",
+          "text": "劝导",
+          "explanation": "“劝导”与本句语境不符。督察。"
+        },
+        {
+          "id": "tansiz-shu-a018-o4",
+          "text": "任用",
+          "explanation": "“任用”与本句语境不符。督察。"
+        },
+        {
+          "id": "tansiz-shu-a018-o1",
+          "text": "督察",
+          "explanation": "督察。"
+        },
+        {
+          "id": "tansiz-shu-a018-o2",
+          "text": "主持宴饮",
+          "explanation": "“主持宴饮”与本句语境不符。督察。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a018-o1",
+      "explanation": "督察。",
+      "definition": "督察。",
+      "sourceNoteTerm": "董之以严刑",
+      "sourceNoteDefinition": "用严酷的刑罚督察人民。董，督察。",
+      "textbookPage": 144,
+      "sourceNoteLabel": "q",
+      "sourceHash": "b347ba9210c0cfa174bd68386d2f1219b0054d5b899bcbae2b9e65f28c7d042d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q019",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a019",
+      "noteId": "tansiz-shu-p144-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "虽董之以严刑，振之以威怒",
+      "target": {
+        "text": "振",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a019-o4",
+          "text": "整顿",
+          "explanation": "“整顿”与本句语境不符。同“震”，威吓。"
+        },
+        {
+          "id": "tansiz-shu-a019-o1",
+          "text": "威吓",
+          "explanation": "同“震”，威吓。"
+        },
+        {
+          "id": "tansiz-shu-a019-o2",
+          "text": "振奋",
+          "explanation": "“振奋”与本句语境不符。同“震”，威吓。"
+        },
+        {
+          "id": "tansiz-shu-a019-o3",
+          "text": "救济",
+          "explanation": "“救济”与本句语境不符。同“震”，威吓。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a019-o1",
+      "explanation": "同“震”，威吓。",
+      "definition": "同“震”，威吓。",
+      "sourceNoteTerm": "振",
+      "sourceNoteDefinition": "同“震”，威吓。",
+      "textbookPage": 144,
+      "sourceNoteLabel": "r",
+      "sourceHash": "891afbce00d235d12794b195181f8394ccd31220c476f456176cbfdce6bdd5c7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q020",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a020",
+      "noteId": "tansiz-shu-p144-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "振之以威怒，终苟免而不怀仁",
+      "target": {
+        "text": "终苟免而不怀仁",
+        "start": 6,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a020-o1",
+          "text": "苟且免罚却不感念皇恩",
+          "explanation": "最终只是苟且免于刑罚，但是并不会怀念（皇上的）仁德。"
+        },
+        {
+          "id": "tansiz-shu-a020-o2",
+          "text": "最终免罚并感念皇恩",
+          "explanation": "“最终免罚并感念皇恩”与本句语境不符。最终只是苟且免于刑罚，但是并不会怀念（皇上的）仁德。"
+        },
+        {
+          "id": "tansiz-shu-a020-o3",
+          "text": "怀念仁德却仍被处罚",
+          "explanation": "“怀念仁德却仍被处罚”与本句语境不符。最终只是苟且免于刑罚，但是并不会怀念（皇上的）仁德。"
+        },
+        {
+          "id": "tansiz-shu-a020-o4",
+          "text": "只求赏赐而不顾刑罚",
+          "explanation": "“只求赏赐而不顾刑罚”与本句语境不符。最终只是苟且免于刑罚，但是并不会怀念（皇上的）仁德。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a020-o1",
+      "explanation": "最终只是苟且免于刑罚，但是并不会怀念（皇上的）仁德。",
+      "definition": "最终只是苟且免于刑罚，但是并不会怀念（皇上的）仁德。",
+      "sourceNoteTerm": "终苟免而不怀仁",
+      "sourceNoteDefinition": "最终只是苟且免于刑罚，但是并不会怀念（皇上的）仁德。",
+      "textbookPage": 144,
+      "sourceNoteLabel": "s",
+      "sourceHash": "c87f8219daf63a3549604281f5e07d04a39651bfc6f5e5fb368d4e18367d40db",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q021",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a021",
+      "noteId": "tansiz-shu-p144-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "怨不在大，可畏惟人",
+      "target": {
+        "text": "怨不在大，可畏惟人",
+        "start": 0,
+        "end": 9
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "tansiz-shu-a021-o2",
+          "text": "轻微的民怨可以忽略",
+          "explanation": "“轻微的民怨可以忽略”与本句语境不符。怨恨不在于大小，可畏惧的是人民（心怀怨恨）。"
+        },
+        {
+          "id": "tansiz-shu-a021-o3",
+          "text": "百姓只害怕严厉的惩罚",
+          "explanation": "“百姓只害怕严厉的惩罚”与本句语境不符。怨恨不在于大小，可畏惧的是人民（心怀怨恨）。"
+        },
+        {
+          "id": "tansiz-shu-a021-o4",
+          "text": "君主不必担忧民怨",
+          "explanation": "“君主不必担忧民怨”与本句语境不符。怨恨不在于大小，可畏惧的是人民（心怀怨恨）。"
+        },
+        {
+          "id": "tansiz-shu-a021-o1",
+          "text": "民怨无论大小都可怕",
+          "explanation": "怨恨不在于大小，可畏惧的是人民（心怀怨恨）。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a021-o1",
+      "explanation": "怨恨不在于大小，可畏惧的是人民（心怀怨恨）。",
+      "definition": "怨恨不在于大小，可畏惧的是人民（心怀怨恨）。",
+      "sourceNoteTerm": "怨不在大，可畏惟人",
+      "sourceNoteDefinition": "怨恨不在于大小，可畏惧的是人民（心怀怨恨）。",
+      "textbookPage": 144,
+      "sourceNoteLabel": "t",
+      "sourceHash": "ad136b48eada17a7a5aa4d748853fac75c24b7a5923ac725a034a3f309463dcf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q022",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a022",
+      "noteId": "tansiz-shu-p144-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "载舟覆舟，所宜深慎",
+      "target": {
+        "text": "载舟覆舟",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a022-o3",
+          "text": "君主应亲自操舟渡水",
+          "explanation": "“君主应亲自操舟渡水”与本句语境不符。语出《荀子·王制》：“君者舟也，庶人者水也。水则载舟，水则覆舟。”意思是，人民能拥戴皇帝，也能推翻他的统治。"
+        },
+        {
+          "id": "tansiz-shu-a022-o4",
+          "text": "百姓只能依靠君主生活",
+          "explanation": "“百姓只能依靠君主生活”与本句语境不符。语出《荀子·王制》：“君者舟也，庶人者水也。水则载舟，水则覆舟。”意思是，人民能拥戴皇帝，也能推翻他的统治。"
+        },
+        {
+          "id": "tansiz-shu-a022-o1",
+          "text": "百姓能拥戴君主也能推翻他",
+          "explanation": "语出《荀子·王制》：“君者舟也，庶人者水也。水则载舟，水则覆舟。”意思是，人民能拥戴皇帝，也能推翻他的统治。"
+        },
+        {
+          "id": "tansiz-shu-a022-o2",
+          "text": "君主能任用也能罢免官员",
+          "explanation": "“君主能任用也能罢免官员”与本句语境不符。语出《荀子·王制》：“君者舟也，庶人者水也。水则载舟，水则覆舟。”意思是，人民能拥戴皇帝，也能推翻他的统治。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a022-o1",
+      "explanation": "语出《荀子·王制》：“君者舟也，庶人者水也。水则载舟，水则覆舟。”意思是，人民能拥戴皇帝，也能推翻他的统治。",
+      "definition": "语出《荀子·王制》：“君者舟也，庶人者水也。水则载舟，水则覆舟。”意思是，人民能拥戴皇帝，也能推翻他的统治。",
+      "sourceNoteTerm": "载舟覆舟",
+      "sourceNoteDefinition": "语出《荀子·王制》：“君者舟也，庶人者水也。水则载舟，水则覆舟。”意思是，人民能拥戴皇帝，也能推翻他的统治。",
+      "textbookPage": 144,
+      "sourceNoteLabel": "u",
+      "sourceHash": "90b0373e9fcb49d26b16c324fae61e718a783f6267ab134359bc0199f00ea607",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q023",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a023",
+      "noteId": "tansiz-shu-p144-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "载舟覆舟，所宜深慎",
+      "target": {
+        "text": "所宜深慎",
+        "start": 5,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a023-o4",
+          "text": "可以放手推行的事",
+          "explanation": "“可以放手推行的事”与本句语境不符。这是应当深切戒慎的。"
+        },
+        {
+          "id": "tansiz-shu-a023-o1",
+          "text": "这是应当深切戒慎的",
+          "explanation": "这是应当深切戒慎的。"
+        },
+        {
+          "id": "tansiz-shu-a023-o2",
+          "text": "可以深信不疑的事",
+          "explanation": "“可以深信不疑的事”与本句语境不符。这是应当深切戒慎的。"
+        },
+        {
+          "id": "tansiz-shu-a023-o3",
+          "text": "应当深入了解的事",
+          "explanation": "“应当深入了解的事”与本句语境不符。这是应当深切戒慎的。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a023-o1",
+      "explanation": "这是应当深切戒慎的。",
+      "definition": "这是应当深切戒慎的。",
+      "sourceNoteTerm": "所宜深慎",
+      "sourceNoteDefinition": "这是应当深切戒慎的。",
+      "textbookPage": 144,
+      "sourceNoteLabel": "v",
+      "sourceHash": "654edf5aebeb52f512617d4b0729dbcfbc437f0e87f742b5870fa4894251913c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第144页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q024",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a024",
+      "noteId": "tansiz-shu-p145-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "诚能见可欲则思知足以自戒",
+      "target": {
+        "text": "见可欲",
+        "start": 2,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a024-o1",
+          "text": "看见自己贪图的东西",
+          "explanation": "看见（自己）贪图的东西。语出《老子》第三章：“不见可欲，使民心不乱。”下文的“知足”（知道满足）、“知止”（知道适可而止），语出《老子》第四十四章的“知足不辱”与“知止不殆”。"
+        },
+        {
+          "id": "tansiz-shu-a024-o2",
+          "text": "发现百姓的愿望",
+          "explanation": "“发现百姓的愿望”与本句语境不符。看见（自己）贪图的东西。语出《老子》第三章：“不见可欲，使民心不乱。”下文的“知足”（知道满足）、“知止”（知道适可而止），语出《老子》第四十四章的“知足不辱”与“知止不殆”。"
+        },
+        {
+          "id": "tansiz-shu-a024-o3",
+          "text": "见到自己仰慕的人",
+          "explanation": "“见到自己仰慕的人”与本句语境不符。看见（自己）贪图的东西。语出《老子》第三章：“不见可欲，使民心不乱。”下文的“知足”（知道满足）、“知止”（知道适可而止），语出《老子》第四十四章的“知足不辱”与“知止不殆”。"
+        },
+        {
+          "id": "tansiz-shu-a024-o4",
+          "text": "显露自己的欲望",
+          "explanation": "“显露自己的欲望”与本句语境不符。看见（自己）贪图的东西。语出《老子》第三章：“不见可欲，使民心不乱。”下文的“知足”（知道满足）、“知止”（知道适可而止），语出《老子》第四十四章的“知足不辱”与“知止不殆”。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a024-o1",
+      "explanation": "看见（自己）贪图的东西。语出《老子》第三章：“不见可欲，使民心不乱。”下文的“知足”（知道满足）、“知止”（知道适可而止），语出《老子》第四十四章的“知足不辱”与“知止不殆”。",
+      "definition": "看见（自己）贪图的东西。语出《老子》第三章：“不见可欲，使民心不乱。”下文的“知足”（知道满足）、“知止”（知道适可而止），语出《老子》第四十四章的“知足不辱”与“知止不殆”。",
+      "sourceNoteTerm": "见可欲",
+      "sourceNoteDefinition": "看见（自己）贪图的东西。语出《老子》第三章：“不见可欲，使民心不乱。”下文的“知足”（知道满足）、“知止”（知道适可而止），语出《老子》第四十四章的“知足不辱”与“知止不殆”。",
+      "textbookPage": 145,
+      "sourceNoteLabel": "a",
+      "sourceHash": "3d81f7debeef624442bdd98bbdd9dc736c4a0f0dc9dc901eeb6d7f9bdee72cbe",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第145页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q025",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a025",
+      "noteId": "tansiz-shu-p145-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "将有作则思知止以安人",
+      "target": {
+        "text": "作",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a025-o2",
+          "text": "撰写文章",
+          "explanation": "“撰写文章”与本句语境不符。建造，兴建。这里指大兴土木、营建宫殿苑囿一类事情。"
+        },
+        {
+          "id": "tansiz-shu-a025-o3",
+          "text": "兴起战事",
+          "explanation": "“兴起战事”与本句语境不符。建造，兴建。这里指大兴土木、营建宫殿苑囿一类事情。"
+        },
+        {
+          "id": "tansiz-shu-a025-o4",
+          "text": "开始执政",
+          "explanation": "“开始执政”与本句语境不符。建造，兴建。这里指大兴土木、营建宫殿苑囿一类事情。"
+        },
+        {
+          "id": "tansiz-shu-a025-o1",
+          "text": "大兴土木",
+          "explanation": "建造，兴建。这里指大兴土木、营建宫殿苑囿一类事情。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a025-o1",
+      "explanation": "建造，兴建。这里指大兴土木、营建宫殿苑囿一类事情。",
+      "definition": "建造，兴建。这里指大兴土木、营建宫殿苑囿一类事情。",
+      "sourceNoteTerm": "作",
+      "sourceNoteDefinition": "建造，兴建。这里指大兴土木、营建宫殿苑囿一类事情。",
+      "textbookPage": 145,
+      "sourceNoteLabel": "b",
+      "sourceHash": "a6079c080ea3b79de92c1dd4014e7fa0d5477081435d221b11720ff580e9919e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第145页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q026",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a026",
+      "noteId": "tansiz-shu-p145-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "念高危则思谦冲而自牧",
+      "target": {
+        "text": "谦冲",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a026-o3",
+          "text": "畏惧",
+          "explanation": "“畏惧”与本句语境不符。谦虚。"
+        },
+        {
+          "id": "tansiz-shu-a026-o4",
+          "text": "退避",
+          "explanation": "“退避”与本句语境不符。谦虚。"
+        },
+        {
+          "id": "tansiz-shu-a026-o1",
+          "text": "谦虚",
+          "explanation": "谦虚。"
+        },
+        {
+          "id": "tansiz-shu-a026-o2",
+          "text": "冲动",
+          "explanation": "“冲动”与本句语境不符。谦虚。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a026-o1",
+      "explanation": "谦虚。",
+      "definition": "谦虚。",
+      "sourceNoteTerm": "念高危则思谦冲而自牧",
+      "sourceNoteDefinition": "想到（君位）高而险，就要不忘谦虚，加强自身的道德修养。谦冲，谦虚。牧，养。语出《周易·谦卦》：“谦谦君子，卑以自牧。”",
+      "textbookPage": 145,
+      "sourceNoteLabel": "c",
+      "sourceHash": "8680513713597043e21ab41e82ff9e140db4e17ab55ce5942cb707994b429134",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第145页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q027",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a027",
+      "noteId": "tansiz-shu-p145-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "念高危则思谦冲而自牧",
+      "target": {
+        "text": "牧",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a027-o4",
+          "text": "管理官吏",
+          "explanation": "“管理官吏”与本句语境不符。养。"
+        },
+        {
+          "id": "tansiz-shu-a027-o1",
+          "text": "养",
+          "explanation": "养。"
+        },
+        {
+          "id": "tansiz-shu-a027-o2",
+          "text": "放牧牲畜",
+          "explanation": "“放牧牲畜”与本句语境不符。养。"
+        },
+        {
+          "id": "tansiz-shu-a027-o3",
+          "text": "地方长官",
+          "explanation": "“地方长官”与本句语境不符。养。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a027-o1",
+      "explanation": "养。",
+      "definition": "养。",
+      "sourceNoteTerm": "念高危则思谦冲而自牧",
+      "sourceNoteDefinition": "想到（君位）高而险，就要不忘谦虚，加强自身的道德修养。谦冲，谦虚。牧，养。语出《周易·谦卦》：“谦谦君子，卑以自牧。”",
+      "textbookPage": 145,
+      "sourceNoteLabel": "c",
+      "sourceHash": "764167a7c6026b3d3f2c991eb60482891c565d695f7b77d4c49f153f088713eb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第145页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q028",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a028",
+      "noteId": "tansiz-shu-p145-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "惧满溢则思江海下百川",
+      "target": {
+        "text": "满溢",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a028-o1",
+          "text": "骄傲自满，听不进异议",
+          "explanation": "容器中水满而溢出，比喻骄傲自满而听不进不同意见。"
+        },
+        {
+          "id": "tansiz-shu-a028-o2",
+          "text": "才华出众，声名远播",
+          "explanation": "“才华出众，声名远播”与本句语境不符。容器中水满而溢出，比喻骄傲自满而听不进不同意见。"
+        },
+        {
+          "id": "tansiz-shu-a028-o3",
+          "text": "国库充实，财物富足",
+          "explanation": "“国库充实，财物富足”与本句语境不符。容器中水满而溢出，比喻骄傲自满而听不进不同意见。"
+        },
+        {
+          "id": "tansiz-shu-a028-o4",
+          "text": "恩德深厚，广及百姓",
+          "explanation": "“恩德深厚，广及百姓”与本句语境不符。容器中水满而溢出，比喻骄傲自满而听不进不同意见。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a028-o1",
+      "explanation": "容器中水满而溢出，比喻骄傲自满而听不进不同意见。",
+      "definition": "容器中水满而溢出，比喻骄傲自满而听不进不同意见。",
+      "sourceNoteTerm": "满溢",
+      "sourceNoteDefinition": "容器中水满而溢出，比喻骄傲自满而听不进不同意见。",
+      "textbookPage": 145,
+      "sourceNoteLabel": "d",
+      "sourceHash": "17276187bd0af950513a370a21235f007f528c99c42a807068c3f4caf1a50166",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第145页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q029",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a029",
+      "noteId": "tansiz-shu-p145-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "惧满溢则思江海下百川",
+      "target": {
+        "text": "下",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a029-o2",
+          "text": "攻克",
+          "explanation": "“攻克”与本句语境不符。居于……之下。"
+        },
+        {
+          "id": "tansiz-shu-a029-o3",
+          "text": "下降",
+          "explanation": "“下降”与本句语境不符。居于……之下。"
+        },
+        {
+          "id": "tansiz-shu-a029-o4",
+          "text": "颁布",
+          "explanation": "“颁布”与本句语境不符。居于……之下。"
+        },
+        {
+          "id": "tansiz-shu-a029-o1",
+          "text": "居于……之下",
+          "explanation": "居于……之下。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a029-o1",
+      "explanation": "居于……之下。",
+      "definition": "居于……之下。",
+      "sourceNoteTerm": "江海下百川",
+      "sourceNoteDefinition": "江海居于百川之下（而能容纳百川），比喻有度量，善于听取各方面的意见。下，居于……之下。",
+      "textbookPage": 145,
+      "sourceNoteLabel": "e",
+      "sourceHash": "95a8f9688e55324427ef8b35bd3a31dd7770b1fb9a4988adbc0fb35f9642c991",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第145页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q030",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a030",
+      "noteId": "tansiz-shu-p145-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "乐盘游则思三驱以为度",
+      "target": {
+        "text": "盘",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a030-o3",
+          "text": "盘算",
+          "explanation": "“盘算”与本句语境不符。快乐。"
+        },
+        {
+          "id": "tansiz-shu-a030-o4",
+          "text": "游荡",
+          "explanation": "“游荡”与本句语境不符。快乐。"
+        },
+        {
+          "id": "tansiz-shu-a030-o1",
+          "text": "快乐",
+          "explanation": "快乐。"
+        },
+        {
+          "id": "tansiz-shu-a030-o2",
+          "text": "盘旋",
+          "explanation": "“盘旋”与本句语境不符。快乐。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a030-o1",
+      "explanation": "快乐。",
+      "definition": "快乐。",
+      "sourceNoteTerm": "盘游",
+      "sourceNoteDefinition": "游乐。这里指田猎。盘，快乐。",
+      "textbookPage": 145,
+      "sourceNoteLabel": "f",
+      "sourceHash": "9b69af7b0a1f0614e36b5d03ca952291a1666ac14db8d3566f207f4cda5ac225",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第145页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q031",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a031",
+      "noteId": "tansiz-shu-p145-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "乐盘游则思三驱以为度",
+      "target": {
+        "text": "三驱",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a031-o4",
+          "text": "围猎时三路出兵合围",
+          "explanation": "“围猎时三路出兵合围”与本句语境不符。语出《周易·比卦》：“王用三驱。”田猎时设网三面，留一面不设，指田猎有度，不过分捕杀。"
+        },
+        {
+          "id": "tansiz-shu-a031-o1",
+          "text": "围猎只设三面网，留有余地",
+          "explanation": "语出《周易·比卦》：“王用三驱。”田猎时设网三面，留一面不设，指田猎有度，不过分捕杀。"
+        },
+        {
+          "id": "tansiz-shu-a031-o2",
+          "text": "围猎时连续追赶三次",
+          "explanation": "“围猎时连续追赶三次”与本句语境不符。语出《周易·比卦》：“王用三驱。”田猎时设网三面，留一面不设，指田猎有度，不过分捕杀。"
+        },
+        {
+          "id": "tansiz-shu-a031-o3",
+          "text": "每年只准打猎三次",
+          "explanation": "“每年只准打猎三次”与本句语境不符。语出《周易·比卦》：“王用三驱。”田猎时设网三面，留一面不设，指田猎有度，不过分捕杀。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a031-o1",
+      "explanation": "语出《周易·比卦》：“王用三驱。”田猎时设网三面，留一面不设，指田猎有度，不过分捕杀。",
+      "definition": "语出《周易·比卦》：“王用三驱。”田猎时设网三面，留一面不设，指田猎有度，不过分捕杀。",
+      "sourceNoteTerm": "三驱",
+      "sourceNoteDefinition": "语出《周易·比卦》：“王用三驱。”田猎时设网三面，留一面不设，指田猎有度，不过分捕杀。",
+      "textbookPage": 145,
+      "sourceNoteLabel": "g",
+      "sourceHash": "186763c8d07fc11183770737567b9539a38b060c5b980a7fdf03202e7c11ed65",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第145页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q032",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a032",
+      "noteId": "tansiz-shu-p145-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "忧懈怠则思慎始而敬终",
+      "target": {
+        "text": "敬",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a032-o1",
+          "text": "慎",
+          "explanation": "慎。"
+        },
+        {
+          "id": "tansiz-shu-a032-o2",
+          "text": "尊敬",
+          "explanation": "“尊敬”与本句语境不符。慎。"
+        },
+        {
+          "id": "tansiz-shu-a032-o3",
+          "text": "奉献",
+          "explanation": "“奉献”与本句语境不符。慎。"
+        },
+        {
+          "id": "tansiz-shu-a032-o4",
+          "text": "恭候",
+          "explanation": "“恭候”与本句语境不符。慎。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a032-o1",
+      "explanation": "慎。",
+      "definition": "慎。",
+      "sourceNoteTerm": "敬",
+      "sourceNoteDefinition": "慎。",
+      "textbookPage": 145,
+      "sourceNoteLabel": "h",
+      "sourceHash": "71ea5de394c2511480eff3c08f2698e623e9d5c6827c7f9ab6e4ba1e67d44fa1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第145页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q033",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a033",
+      "noteId": "tansiz-shu-p145-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "虑壅蔽则思虚心以纳下",
+      "target": {
+        "text": "虑壅蔽",
+        "start": 0,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a033-o2",
+          "text": "考虑疏通河道",
+          "explanation": "“考虑疏通河道”与本句语境不符。担心（耳目被）堵塞蒙蔽。"
+        },
+        {
+          "id": "tansiz-shu-a033-o3",
+          "text": "担心宫门被堵",
+          "explanation": "“担心宫门被堵”与本句语境不符。担心（耳目被）堵塞蒙蔽。"
+        },
+        {
+          "id": "tansiz-shu-a033-o4",
+          "text": "忧虑人民受到欺骗",
+          "explanation": "“忧虑人民受到欺骗”与本句语境不符。担心（耳目被）堵塞蒙蔽。"
+        },
+        {
+          "id": "tansiz-shu-a033-o1",
+          "text": "担心耳目受蒙蔽",
+          "explanation": "担心（耳目被）堵塞蒙蔽。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a033-o1",
+      "explanation": "担心（耳目被）堵塞蒙蔽。",
+      "definition": "担心（耳目被）堵塞蒙蔽。",
+      "sourceNoteTerm": "虑壅蔽",
+      "sourceNoteDefinition": "担心（耳目被）堵塞蒙蔽。",
+      "textbookPage": 145,
+      "sourceNoteLabel": "i",
+      "sourceHash": "7cce7c05b7afe5416557a5ae95c6bad6f02a8b31bd6582abf94f73f2e6400ea7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第145页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q034",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a034",
+      "noteId": "tansiz-shu-p145-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "想谗邪则思正身以黜恶",
+      "target": {
+        "text": "谗邪",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a034-o3",
+          "text": "直言进谏的人",
+          "explanation": "“直言进谏的人”与本句语境不符。以谗言陷害别人的邪恶之人。"
+        },
+        {
+          "id": "tansiz-shu-a034-o4",
+          "text": "犯过错的普通人",
+          "explanation": "“犯过错的普通人”与本句语境不符。以谗言陷害别人的邪恶之人。"
+        },
+        {
+          "id": "tansiz-shu-a034-o1",
+          "text": "用谗言陷害他人的人",
+          "explanation": "以谗言陷害别人的邪恶之人。"
+        },
+        {
+          "id": "tansiz-shu-a034-o2",
+          "text": "遭谗言陷害的人",
+          "explanation": "“遭谗言陷害的人”与本句语境不符。以谗言陷害别人的邪恶之人。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a034-o1",
+      "explanation": "以谗言陷害别人的邪恶之人。",
+      "definition": "以谗言陷害别人的邪恶之人。",
+      "sourceNoteTerm": "谗邪",
+      "sourceNoteDefinition": "以谗言陷害别人的邪恶之人。",
+      "textbookPage": 145,
+      "sourceNoteLabel": "j",
+      "sourceHash": "81fc14d9759256cc705528a4c08bd30d8d53f399dc1e7a0377cdb5dc3b41972f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第145页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q035",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a035",
+      "noteId": "tansiz-shu-p145-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "恩所加则思无因喜以谬赏",
+      "target": {
+        "text": "谬赏",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a035-o4",
+          "text": "赞赏谬论",
+          "explanation": "“赞赏谬论”与本句语境不符。不恰当地奖赏。"
+        },
+        {
+          "id": "tansiz-shu-a035-o1",
+          "text": "不恰当地奖赏",
+          "explanation": "不恰当地奖赏。"
+        },
+        {
+          "id": "tansiz-shu-a035-o2",
+          "text": "错误地惩罚",
+          "explanation": "“错误地惩罚”与本句语境不符。不恰当地奖赏。"
+        },
+        {
+          "id": "tansiz-shu-a035-o3",
+          "text": "不肯奖赏",
+          "explanation": "“不肯奖赏”与本句语境不符。不恰当地奖赏。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a035-o1",
+      "explanation": "不恰当地奖赏。",
+      "definition": "不恰当地奖赏。",
+      "sourceNoteTerm": "谬赏",
+      "sourceNoteDefinition": "不恰当地奖赏。",
+      "textbookPage": 145,
+      "sourceNoteLabel": "k",
+      "sourceHash": "534e274c232bf8938ab00e3a2bf19ab449a69585b6beed78ed1183c361de2110",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第145页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q036",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a036",
+      "noteId": "tansiz-shu-p145-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "弘兹九德，简能而任之",
+      "target": {
+        "text": "弘",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a036-o1",
+          "text": "光大",
+          "explanation": "光大。"
+        },
+        {
+          "id": "tansiz-shu-a036-o2",
+          "text": "宽容",
+          "explanation": "“宽容”与本句语境不符。光大。"
+        },
+        {
+          "id": "tansiz-shu-a036-o3",
+          "text": "巨大",
+          "explanation": "“巨大”与本句语境不符。光大。"
+        },
+        {
+          "id": "tansiz-shu-a036-o4",
+          "text": "传授",
+          "explanation": "“传授”与本句语境不符。光大。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a036-o1",
+      "explanation": "光大。",
+      "definition": "光大。",
+      "sourceNoteTerm": "弘兹九德",
+      "sourceNoteDefinition": "光大九德的修养。弘，光大。九德，指《尚书·皋陶（yáo）谟》所讲的九种品德。",
+      "textbookPage": 145,
+      "sourceNoteLabel": "l",
+      "sourceHash": "2f44e668eaf505300c41ffbbf1e3898c5d11eab24a4d7d40b8b009b96891305b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第145页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q037",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a037",
+      "noteId": "tansiz-shu-p145-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "仁者播其惠，信者效其忠。",
+      "target": {
+        "text": "惠",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a037-o2",
+          "text": "恩赐的财物",
+          "explanation": "“恩赐的财物”与本句语境不符。仁爱，宽厚。"
+        },
+        {
+          "id": "tansiz-shu-a037-o3",
+          "text": "聪明机敏",
+          "explanation": "“聪明机敏”与本句语境不符。仁爱，宽厚。"
+        },
+        {
+          "id": "tansiz-shu-a037-o4",
+          "text": "便利",
+          "explanation": "“便利”与本句语境不符。仁爱，宽厚。"
+        },
+        {
+          "id": "tansiz-shu-a037-o1",
+          "text": "仁爱，宽厚",
+          "explanation": "仁爱，宽厚。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a037-o1",
+      "explanation": "仁爱，宽厚。",
+      "definition": "仁爱，宽厚。",
+      "sourceNoteTerm": "惠",
+      "sourceNoteDefinition": "仁爱，宽厚。",
+      "textbookPage": 145,
+      "sourceNoteLabel": "m",
+      "sourceHash": "9f67910297fffc2ca6f92a23bd6357050c14d99b51ce36da9af8bd8dbc11eee4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第145页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q038",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a038",
+      "noteId": "tansiz-shu-p145-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "仁者播其惠，信者效其忠。",
+      "target": {
+        "text": "信者",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a038-o3",
+          "text": "传递书信的人",
+          "explanation": "“传递书信的人”与本句语境不符。诚信的人。"
+        },
+        {
+          "id": "tansiz-shu-a038-o4",
+          "text": "受到信任的人",
+          "explanation": "“受到信任的人”与本句语境不符。诚信的人。"
+        },
+        {
+          "id": "tansiz-shu-a038-o1",
+          "text": "诚信的人",
+          "explanation": "诚信的人。"
+        },
+        {
+          "id": "tansiz-shu-a038-o2",
+          "text": "相信别人的人",
+          "explanation": "“相信别人的人”与本句语境不符。诚信的人。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a038-o1",
+      "explanation": "诚信的人。",
+      "definition": "诚信的人。",
+      "sourceNoteTerm": "信者",
+      "sourceNoteDefinition": "诚信的人。",
+      "textbookPage": 145,
+      "sourceNoteLabel": "n",
+      "sourceHash": "8ad62f3d5547501a1887c7a37582b5919eca3339d4b9d5336b0aa46052d3e874",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第145页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q039",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a039",
+      "noteId": "tansiz-shu-p145-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "在君无事，可以尽豫游之乐",
+      "target": {
+        "text": "豫游",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a039-o4",
+          "text": "犹豫不决",
+          "explanation": "“犹豫不决”与本句语境不符。出游，游乐。帝王秋天出巡为“豫”，春天出巡为“游”。"
+        },
+        {
+          "id": "tansiz-shu-a039-o1",
+          "text": "帝王出游",
+          "explanation": "出游，游乐。帝王秋天出巡为“豫”，春天出巡为“游”。"
+        },
+        {
+          "id": "tansiz-shu-a039-o2",
+          "text": "预备出兵",
+          "explanation": "“预备出兵”与本句语境不符。出游，游乐。帝王秋天出巡为“豫”，春天出巡为“游”。"
+        },
+        {
+          "id": "tansiz-shu-a039-o3",
+          "text": "提前谋划",
+          "explanation": "“提前谋划”与本句语境不符。出游，游乐。帝王秋天出巡为“豫”，春天出巡为“游”。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a039-o1",
+      "explanation": "出游，游乐。帝王秋天出巡为“豫”，春天出巡为“游”。",
+      "definition": "出游，游乐。帝王秋天出巡为“豫”，春天出巡为“游”。",
+      "sourceNoteTerm": "豫游",
+      "sourceNoteDefinition": "出游，游乐。帝王秋天出巡为“豫”，春天出巡为“游”。",
+      "textbookPage": 145,
+      "sourceNoteLabel": "o",
+      "sourceHash": "b1deca90f39a44930d7e4c43553a24f837c5c0ed3cac77de8d6b09a1cc570d45",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第145页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "tansiz-shu-q040",
+      "revision": 1,
+      "annotationId": "tansiz-shu-a040",
+      "noteId": "tansiz-shu-p145-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "tansiz-shu",
+      "title": "谏太宗十思疏",
+      "sentence": "可以养松、乔之寿，鸣琴垂拱",
+      "target": {
+        "text": "垂拱",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "tansiz-shu-a040-o1",
+          "text": "垂衣拱手，无须亲理政务",
+          "explanation": "垂衣拱手，指不亲自处理政务。"
+        },
+        {
+          "id": "tansiz-shu-a040-o2",
+          "text": "低头拱手，向臣子行礼",
+          "explanation": "“低头拱手，向臣子行礼”与本句语境不符。垂衣拱手，指不亲自处理政务。"
+        },
+        {
+          "id": "tansiz-shu-a040-o3",
+          "text": "垂下衣袖，亲自处理政事",
+          "explanation": "“垂下衣袖，亲自处理政事”与本句语境不符。垂衣拱手，指不亲自处理政务。"
+        },
+        {
+          "id": "tansiz-shu-a040-o4",
+          "text": "拱手相让，交出帝位",
+          "explanation": "“拱手相让，交出帝位”与本句语境不符。垂衣拱手，指不亲自处理政务。"
+        }
+      ],
+      "correctOptionId": "tansiz-shu-a040-o1",
+      "explanation": "垂衣拱手，指不亲自处理政务。",
+      "definition": "垂衣拱手，指不亲自处理政务。",
+      "sourceNoteTerm": "垂拱",
+      "sourceNoteDefinition": "垂衣拱手，指不亲自处理政务。",
+      "textbookPage": 145,
+      "sourceNoteLabel": "q",
+      "sourceHash": "4feb7cc2bd8868b46128d8328fe71e5f9807cf16758f782a024c7955d541f4ac",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第145页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

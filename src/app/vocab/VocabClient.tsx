@@ -27,14 +27,9 @@ import {
   readLocalWrongBook
 } from "@/lib/client-wrongbook";
 import { evaluateAnswer, pickWords } from "@/lib/quiz-engine";
-import { mergeUploadWrongBook, overwriteCloudWrongBook, pullAndMergeWrongBook, readWrongBookSyncSummary, type WrongBookSyncSummary } from "@/lib/client-sync";
 import { learningChangeEventKey } from "@/lib/client-learning-storage";
-import { useLearningSync } from "@/lib/client-auto-sync";
-import { LearningAutoSyncControls } from "../components/LearningAutoSyncControls";
-import { developerSyncSourceIdentity, readDeveloperSyncSource } from "@/lib/developer-sync-config";
 import { deleteMasteryRecord, readMasteryMap, reconcileMasteryRecords, recordMasteryResult } from "@/lib/client-mastery";
 import { isMasteryDue, isMasteryLearning, type MasteryRecord } from "@/lib/mastery";
-import { MaterialIcon } from "../components/MaterialIcon";
 import { cacheVocabLists, readVocabCacheStates, useOnlineStatus, type VocabCacheState } from "@/lib/offline-cache";
 import { defaultSettings, defaultSettingsForLocale, type ToolboxSettings, type VocabDefinitionLanguage, type WrongBookSnapshot, type VocabWord } from "@/lib/types";
 import { getBookCode, getBookTitle, loadVocabList, type VocabListMeta } from "@/lib/vocab-data";
@@ -42,7 +37,6 @@ import type { Route } from "next";
 import { useRouter } from "next/navigation";
 import { useSnackbar } from "../components/Snackbar";
 import { useCallback, useEffect, useMemo, useRef, useState, type ChangeEvent, type FormEvent } from "react";
-import type { MaterialSymbolName } from "@/generated/material-symbols";
 import { useI18n } from "../i18n/AppI18nProvider";
 import type { MessageKey } from "@/i18n/config";
 import { readClientSettings, writeClientSettings } from "@/lib/client-settings";
@@ -55,10 +49,8 @@ type TestMode = "all" | "custom";
 type Screen = "select" | "testing" | "result" | "wrongbook";
 type WrongBookView = "words" | "batches";
 type MasteryFilter = "all" | "due" | "learning" | "mastered";
-type CloudAction = "pull" | "overwrite" | "merge";
 type AnswerOutcome = "correct" | "wrong";
 type DefinitionLanguageMode = "all" | VocabDefinitionLanguage;
-type OverwriteTarget = { identity: string; source: "account" | "custom"; name?: string; profileId?: string; version?: string };
 
 const books = Array.from(new Set(list.map((item) => getBookCode(item.name)))).map((code) => ({ code, title: getBookTitle(code) }));
 const visibleCustomListCount = 3;
@@ -68,67 +60,6 @@ const masteryFilterOptions: ReadonlyArray<readonly [MasteryFilter, MessageKey]> 
   ["learning", "vocab.filter.learning"],
   ["mastered", "vocab.filter.mastered"]
 ];
-
-const cloudActionIcon: Record<CloudAction, MaterialSymbolName> = {
-  pull: "cloud_download",
-  overwrite: "cloud_upload",
-  merge: "cloud_sync"
-};
-
-const cloudActionLabel: Record<CloudAction, MessageKey> = {
-  pull: "user.wrongbookSync.pulling",
-  overwrite: "user.wrongbookSync.overwriting",
-  merge: "user.wrongbookSync.merging"
-};
-
-function cloudSyncMessageKey(summary: WrongBookSyncSummary): MessageKey {
-  if (summary.status === "offline") {
-    if (summary.source === "custom") return "sync.detail.customOffline";
-    return summary.unavailableReason === "server-unavailable" ? "sync.detail.serverUnavailable" : "sync.detail.offline";
-  }
-  if (summary.status === "error") {
-    if (summary.source === "local") return "user.wrongbookSync.loadError";
-    return summary.source === "custom" ? "sync.detail.customError" : "sync.detail.cloudError";
-  }
-  if (summary.status === "ready") return summary.source === "custom" ? "sync.detail.customReady" : "sync.detail.ready";
-  if (summary.status === "synced") return "sync.synced";
-  return "sync.detail.signedOut";
-}
-
-function cloudSyncIcon(summary: WrongBookSyncSummary | null, syncing: boolean): MaterialSymbolName {
-  if (syncing) return "cloud_sync";
-  if (summary?.status === "offline" || summary?.status === "signed-out") return "cloud_off";
-  if (summary?.status === "error") return "cloud_alert";
-  if (summary?.status === "synced") return "cloud_done";
-  return "cloud_sync";
-}
-
-function getOverwriteTarget(summary: WrongBookSyncSummary | null): OverwriteTarget | null {
-  if (summary?.status !== "ready" && summary?.status !== "synced") return null;
-  if (summary.source === "custom") {
-    const source = readDeveloperSyncSource();
-    return source ? { identity: developerSyncSourceIdentity(source), source: "custom", profileId: source.profileId, version: summary.cloudVersion } : null;
-  }
-  return summary.user ? { identity: `account:${summary.user.id}`, source: "account", name: summary.user.name, version: summary.cloudVersion } : null;
-}
-
-function syncErrorCode(error: unknown) {
-  if (typeof error !== "object" || error === null || !("code" in error)) return "SYNC_FAILED";
-  const code = (error as { code?: unknown }).code;
-  return typeof code === "string" && /^[A-Z0-9_]{1,40}$/.test(code) ? code : "SYNC_FAILED";
-}
-
-function syncErrorMessageKey(error: unknown): MessageKey {
-  switch (syncErrorCode(error)) {
-    case "LOCAL_APPLY_FAILED": return "user.wrongbookSync.localApplyFailed";
-    case "BACKUP_FAILED": return "user.wrongbookSync.backupFailed";
-    case "SYNC_CONFLICT": return "user.wrongbookSync.conflict";
-    case "UNAUTHORIZED": return "user.wrongbookSync.unauthorized";
-    case "TARGET_CHANGED": return "user.wrongbookSync.targetChanged";
-    case "OFFLINE": return "user.wrongbookSync.offline";
-    default: return "user.wrongbookSync.error";
-  }
-}
 
 function nowStamp() {
   return new Date().toISOString().replaceAll(":", "-").replaceAll(".", "-");
@@ -164,11 +95,6 @@ function getSavedQuizSettings() {
   } catch {
     return fallback;
   }
-}
-
-function persistDefinitionLanguages(languages: VocabDefinitionLanguage[], fallbackSettings: ToolboxSettings) {
-  const settings = readClientSettings(fallbackSettings);
-  writeClientSettings({ ...settings, vocabDefinitionLanguages: languages, updatedAt: new Date().toISOString() });
 }
 
 function valueFrom(event: Event | FormEvent<HTMLElement>) {
@@ -237,8 +163,6 @@ export function VocabClient() {
   const fallbackSettings = useMemo(() => defaultSettingsForLocale(locale), [locale]);
   const { clearSnackbar, showSnackbar } = useSnackbar();
   const online = useOnlineStatus();
-  const sync = useLearningSync();
-  const cloudSummary = sync.summary;
   const [screen, setScreen] = useState<Screen>("select");
   const [selectedUnits, setSelectedUnits] = useState<string[]>([]);
   const [uploadedLists, setUploadedLists] = useState<UploadedList[]>([]);
@@ -274,9 +198,6 @@ export function VocabClient() {
   const [wrongBookView, setWrongBookViewState] = useState<WrongBookView>("words");
   const [testSource, setTestSource] = useState<"selection" | "wrongbook">("selection");
   const [loading, setLoading] = useState(false);
-  const [cloudAction, setCloudAction] = useState<CloudAction | null>(null);
-  const [overwriteDialogOpen, setOverwriteDialogOpen] = useState(false);
-  const [overwriteTarget, setOverwriteTarget] = useState<OverwriteTarget | null>(null);
   const [cacheBusy, setCacheBusy] = useState(false);
   const [vocabCacheStates, setVocabCacheStates] = useState<Record<string, VocabCacheState>>({});
   const [customListDialogOpen, setCustomListDialogOpen] = useState(false);
@@ -401,11 +322,22 @@ export function VocabClient() {
     setSelectedUnits((current) => (allSelected ? current.filter((item) => !units.includes(item)) : Array.from(new Set([...current, ...units]))));
   }
 
+  function saveQuizPreferences(changes: Partial<Pick<ToolboxSettings,
+    "showHint" | "enableSlipDetection" | "defaultTestCount" | "vocabDefinitionLanguages"
+  >>) {
+    try {
+      const settings = readClientSettings(fallbackSettings);
+      writeClientSettings({ ...settings, ...changes, updatedAt: new Date().toISOString() });
+    } catch {
+      showSnackbar(t("vocab.preferencesSaveError"), "error");
+    }
+  }
+
   function selectDefinitionLanguageMode(mode: DefinitionLanguageMode) {
     const next: VocabDefinitionLanguage[] = mode === "all" ? ["en", "zh"] : [mode];
     setDefinitionLanguages(next);
-    persistDefinitionLanguages(next, fallbackSettings);
     clearSnackbar();
+    saveQuizPreferences({ vocabDefinitionLanguages: next });
   }
 
   async function uploadCustomList(event: ChangeEvent<HTMLInputElement>) {
@@ -752,79 +684,6 @@ export function VocabClient() {
     event.target.value = "";
   }
 
-  async function pullCloud() {
-    if ((cloudSummary?.status !== "ready" && cloudSummary?.status !== "synced") || !online || sync.busy) return;
-    setCloudAction("pull");
-    try {
-      await pullAndMergeWrongBook();
-      const refreshed = await refreshWrongBook();
-
-      if (refreshed) showSnackbar(t("user.wrongbookSync.pullSuccess"));
-    } catch (error) {
-      showSnackbar(t(syncErrorMessageKey(error), { code: syncErrorCode(error) }), "error");
-    } finally {
-      setCloudAction(null);
-    }
-  }
-
-  async function overwriteCloud(expectedTarget?: string, expectedVersion?: string) {
-    if ((cloudSummary?.status !== "ready" && cloudSummary?.status !== "synced") || !online || sync.busy) return;
-    setCloudAction("overwrite");
-    try {
-      await overwriteCloudWrongBook(expectedTarget, expectedVersion);
-
-      showSnackbar(t("user.wrongbookSync.overwriteSuccess"));
-    } catch (error) {
-      showSnackbar(t(syncErrorMessageKey(error), { code: syncErrorCode(error) }), "error");
-    } finally {
-      setCloudAction(null);
-    }
-  }
-
-  function openOverwriteDialog() {
-    setOverwriteTarget(getOverwriteTarget(cloudSummary));
-    setOverwriteDialogOpen(true);
-  }
-
-  async function confirmOverwrite() {
-    const expectedTarget = overwriteTarget;
-    setOverwriteDialogOpen(false);
-    if (!expectedTarget) {
-      showSnackbar(t("user.wrongbookSync.targetChanged"), "error");
-      return;
-    }
-    try {
-      const currentSummary = await readWrongBookSyncSummary({ force: true });
-      const currentTarget = getOverwriteTarget(currentSummary);
-      if (currentTarget?.identity !== expectedTarget.identity) {
-        showSnackbar(t("user.wrongbookSync.targetChanged"), "error");
-        return;
-      }
-      if (currentTarget.version !== expectedTarget.version) {
-        showSnackbar(t("user.wrongbookSync.conflict"), "error");
-        return;
-      }
-      await overwriteCloud(expectedTarget.identity, expectedTarget.version);
-    } catch (error) {
-      showSnackbar(t(syncErrorMessageKey(error), { code: syncErrorCode(error) }), "error");
-    }
-  }
-
-  async function mergeCloud() {
-    if ((cloudSummary?.status !== "ready" && cloudSummary?.status !== "synced") || !online || sync.busy) return;
-    setCloudAction("merge");
-    try {
-      await mergeUploadWrongBook();
-      const refreshed = await refreshWrongBook();
-
-      if (refreshed) showSnackbar(t("user.wrongbookSync.mergeSuccess"));
-    } catch (error) {
-      showSnackbar(t(syncErrorMessageKey(error), { code: syncErrorCode(error) }), "error");
-    } finally {
-      setCloudAction(null);
-    }
-  }
-
   async function preparePrintableVocabulary() {
     setLoading(true);
     clearSnackbar();
@@ -1116,53 +975,6 @@ export function VocabClient() {
             />
           ) : null}
         </section>
-        <section className="md-card spread" aria-label={t("vocab.cloudAria")}>
-          <div>
-            <h2 className="section-title">{t("vocab.cloudTitle")}</h2>
-            <p className="helper-text">{t("vocab.cloudDescription")}</p>
-            <span className="sync-status-chip" data-status={cloudAction || sync.busy ? "syncing" : sync.status === "idle" ? cloudSummary?.status ?? "signed-out" : sync.status}>
-              <MaterialIcon name={cloudAction ? cloudActionIcon[cloudAction] : cloudSyncIcon(cloudSummary, sync.busy)} />
-              <span>{cloudAction
-                ? t(cloudActionLabel[cloudAction])
-                : sync.status === "pending"
-                  ? t("sync.pending")
-                  : sync.status === "syncing"
-                    ? t("sync.syncing")
-                    : sync.status === "synced"
-                      ? t("sync.synced")
-                      : cloudSummary
-                  ? t(cloudSyncMessageKey(cloudSummary), {
-                      localCount: cloudSummary.localCount,
-                      cloudCount: cloudSummary.cloudCount ?? 0,
-                      localMasteryCount: cloudSummary.localMasteryCount ?? 0,
-                      cloudMasteryCount: cloudSummary.cloudMasteryCount ?? 0
-                    })
-                  : t("user.wrongbookSync.loading")}</span>
-            </span>
-            <p className="helper-text">{t("user.wrongbookSync.masteryMergeNote")}</p>
-            <LearningAutoSyncControls />
-          </div>
-          <div className="cluster">
-            <M3eButton variant="outlined" disabled={!online || (cloudSummary?.status !== "ready" && cloudSummary?.status !== "synced") || Boolean(cloudAction) || sync.busy} onClick={() => void pullCloud()}>{t("vocab.cloudPull")}</M3eButton>
-            <M3eButton variant="outlined" disabled={!online || (cloudSummary?.status !== "ready" && cloudSummary?.status !== "synced") || Boolean(cloudAction) || sync.busy} onClick={openOverwriteDialog}>{t("vocab.cloudOverwrite")}</M3eButton>
-            <M3eButton disabled={!online || (cloudSummary?.status !== "ready" && cloudSummary?.status !== "synced") || Boolean(cloudAction) || sync.busy} onClick={() => void mergeCloud()}>{t("vocab.cloudMerge")}</M3eButton>
-          </div>
-        </section>
-        <M3eDialog open={overwriteDialogOpen} onClosed={() => setOverwriteDialogOpen(false)} onCancel={() => setOverwriteDialogOpen(false)}>
-          <div slot="header">{t("user.wrongbookSync.overwriteConfirmTitle")}</div>
-          <div className="stack">
-            <p>{t("user.wrongbookSync.overwriteConfirm", {
-              target: overwriteTarget?.source === "custom"
-                ? `${t("user.wrongbookSync.customTarget")}: ${overwriteTarget.profileId}`
-                : overwriteTarget?.name ?? t("user.wrongbookSync.unknownTarget")
-            })}</p>
-            <p className="helper-text">{t("user.wrongbookSync.overwriteScope")}</p>
-          </div>
-          <div slot="actions">
-            <M3eButton variant="text" onClick={() => setOverwriteDialogOpen(false)}>{t("common.cancel")}</M3eButton>
-            <M3eButton variant="text" onClick={() => void confirmOverwrite()}>{t("user.wrongbookSync.overwriteConfirmAction")}</M3eButton>
-          </div>
-        </M3eDialog>
       </div>
     );
   }
@@ -1260,7 +1072,13 @@ export function VocabClient() {
             {testMode === "custom" ? (
               <TextField className="vocab-count" type="number" label={t("vocab.testCount")} value={testCount} min={1}
                 error={invalidCount} supportingText={invalidCount ? t("vocab.countInvalid") : undefined}
-                hideSubscript={!invalidCount} onInput={(event) => setTestCount(valueFrom(event))} />
+                hideSubscript={!invalidCount} onInput={(event) => {
+                  const { value, valueAsNumber } = event.currentTarget;
+                  setTestCount(value);
+                  if (Number.isSafeInteger(valueAsNumber) && valueAsNumber > 0) {
+                    saveQuizPreferences({ defaultTestCount: valueAsNumber });
+                  }
+                }} />
             ) : null}
             <TextField className="vocab-batch" hideSubscript label={t("vocab.batchName")} value={batchName} onInput={(event) => setBatchName(valueFrom(event))} />
             <div className="vocab-language">
@@ -1272,11 +1090,19 @@ export function VocabClient() {
             <div className="vocab-switches">
               <label className="switch-field">
                 <span>{t("vocab.hint")}</span>
-                <M3eSwitch aria-label={t("vocab.hint")} checked={showHint} onInput={(event) => setShowHint(checkedFrom(event))} />
+                <M3eSwitch aria-label={t("vocab.hint")} checked={showHint} onInput={(event) => {
+                  const checked = checkedFrom(event);
+                  setShowHint(checked);
+                  saveQuizPreferences({ showHint: checked });
+                }} />
               </label>
               <label className="switch-field">
                 <span>{t("vocab.slip")}</span>
-                <M3eSwitch aria-label={t("vocab.slip")} checked={enableSlipDetection} onInput={(event) => setEnableSlipDetection(checkedFrom(event))} />
+                <M3eSwitch aria-label={t("vocab.slip")} checked={enableSlipDetection} onInput={(event) => {
+                  const checked = checkedFrom(event);
+                  setEnableSlipDetection(checked);
+                  saveQuizPreferences({ enableSlipDetection: checked });
+                }} />
               </label>
             </div>
           </div>

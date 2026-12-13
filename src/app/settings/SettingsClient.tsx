@@ -1,7 +1,6 @@
 "use client";
 
 import { NotesModeGroup } from "../notes/NotesModeGroup";
-import { TextField } from "@/app/components/TextField";
 
 import { M3eButton } from "@m3e/react/button";
 import { M3eCard } from "@m3e/react/card";
@@ -38,9 +37,6 @@ export function SettingsClient() {
   const edition = useEdition();
   const online = useOnlineStatus();
   const [syncing, setSyncing] = useState(false);
-  const [countDraft, setCountDraft] = useState<string | null>(null);
-  const count = countDraft ?? String(settings.defaultTestCount);
-  const invalidCount = !Number.isInteger(Number(count)) || Number(count) < 1 || Number(count) > 200;
   const { showSnackbar } = useSnackbar();
 
   function update(next: Partial<ToolboxSettings>) {
@@ -112,35 +108,6 @@ export function SettingsClient() {
               options={[["zh-CN", "language.zh-CN"], ["en-US", "language.en-US"]]} onChange={(locale) => update({ locale })} />}
           />
           <SettingsSection title="settings.appearance.title" description="settings.appearance.description" control={<ThemePicker settings={settings} onChange={update} />} />
-        </div>
-      </M3eCard>
-      <M3eCard variant="filled">
-        <div className="settings-group-content settings-list">
-          <h2 className="section-title">{t("nav.vocab")}</h2>
-          <SettingsSection
-            nested
-            title="settings.hint.title"
-            description="settings.hint.description"
-            control={<M3eSwitch aria-label={t("settings.hint.title")} checked={settings.showHint} onInput={(event) => update({ showHint: checkedFrom(event) })} />}
-          />
-          <SettingsSection
-            nested title="settings.slip.title"
-            description="settings.slip.description"
-            control={<M3eSwitch aria-label={t("settings.slip.title")} checked={settings.enableSlipDetection} onInput={(event) => update({ enableSlipDetection: checkedFrom(event) })} />}
-          />
-          <SettingsSection
-            nested title="settings.testCount.title"
-            description="settings.testCount.description"
-            control={<TextField label={t("settings.testCount.label")} type="number" min={1} max={200} required
-              value={count} error={invalidCount} hideSubscript={!invalidCount}
-              supportingText={invalidCount ? t("settings.testCount.error") : undefined}
-              onInput={(event) => {
-                const input = event.currentTarget;
-                setCountDraft(input.value);
-                if (input.validity.valid) update({ defaultTestCount: input.valueAsNumber });
-              }}
-              onBlur={() => setCountDraft(null)} />}
-          />
         </div>
       </M3eCard>
       <M3eCard variant="filled">

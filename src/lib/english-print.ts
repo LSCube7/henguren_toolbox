@@ -1,9 +1,19 @@
-import { createRound, modes, shuffled, type Mode, type Question, type QuestionRef } from "./english-quiz.ts";
+import { chapters, createRound, modes, shuffled, supports, type Mode, type Question, type QuestionRef } from "./english-quiz.ts";
 
 export type Item = { mode: Mode; ref: QuestionRef };
 export type Paper = { code: string; items: Item[] };
-export type Section = { source: "review" | "chapter"; mode: Mode; count: string; shuffle: boolean };
+// "review" is the filtered history. Every other source is a catalog chapter ID.
+export type Section = { source: string; mode: Mode; count: string; shuffle: boolean };
 export type Pool = { section: Section; ids: string[] };
+
+export function chapterSources(selected: string[]) {
+  return chapters.filter(c => selected.includes(c.id)).map(chapter => {
+    const ids = [...new Set(chapter.ids)];
+    const options = modes.map(mode => ({mode,ids:ids.filter(id => supports(id,mode))}))
+      .filter(option => option.ids.length);
+    return {chapter,options};
+  }).filter(source => source.options.length);
+}
 
 export function validCount({ section, ids }: Pool) {
   return /^[1-9]\d*$/.test(section.count) && Number(section.count) <= ids.length;
@@ -33,7 +43,7 @@ export function assemble(pools: Pool[], review: Item[]): Paper {
     return false;
   }
   const priority = pools.map((_,i) => i).sort((a,b) =>
-    Number(pools[a].section.source === "chapter") - Number(pools[b].section.source === "chapter"));
+    Number(pools[a].section.source !== "review") - Number(pools[b].section.source !== "review"));
   for (const i of priority) {
     for (let n = 0; n < Number(pools[i].section.count); n++) {
       if (!reserve(i,new Set())) throw new Error("ENGLISH_OVERLAP");
@@ -42,7 +52,7 @@ export function assemble(pools: Pool[], review: Item[]): Paper {
   const history = new Map([...review].reverse().map(({mode,ref}) => [mode + ":" + ref.id,ref]));
   const items = pools.flatMap(({section:{mode,source}},i) => {
     const ids = candidates[i].filter(id => owners.get(id) === i);
-    const refs = source === "chapter" ? createRound(ids,mode,ids.length,false,false).refs : ids.map(id => {
+    const refs = source !== "review" ? createRound(ids,mode,ids.length,false,false).refs : ids.map(id => {
       const ref = history.get(mode + ":" + id);
       if (!ref) throw new Error("ENGLISH_VERSION");
       return ref;
@@ -73,6 +83,23 @@ export function readPaper(json: string): Paper | undefined {
   } catch {
     // The saved entry remains removable even when it cannot be opened.
   }
+}
+
+export type Layout = "auto" | "single" | "double";
+
+// Pair adjacent items in reading order. Each row can move to a new page intact.
+export function paperRows(items: Item[], layout: Layout, answersOnly: boolean) {
+  const rows: {first:number; second?:number}[] = [];
+  for (let i = 0; i < items.length; i++) {
+    const {mode} = items[i];
+    const short = ["recall","spell","choice","pattern"].includes(mode) || (answersOnly && mode !== "translate");
+    const pair = layout === "double" || (layout === "auto" && short);
+    if (pair && items[i+1]?.mode === mode) {
+      rows.push({first:i,second:i+1});
+      i++;
+    } else rows.push({first:i});
+  }
+  return rows;
 }
 
 export function paperExplanation(q: Question) {

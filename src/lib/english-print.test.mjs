@@ -2,13 +2,46 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { chapterItems, chapters, createRound, modes, packVersions, supports } from "./english-quiz.ts";
-import { assemble, paperExplanation, readPaper, solution, validCount } from "./english-print.ts";
+import { assemble, chapterSources, paperRows, paperExplanation, readPaper, solution, validCount } from "./english-print.ts";
 import { loadQuestions } from "./client-english-packs.ts";
 
 const ids = chapterItems(chapters.map(c => c.id));
 const pool = (mode, candidates, count="1", source="chapter", shuffle=false) =>
   ({ section:{mode,count,source,shuffle}, ids:candidates });
 const [a,b,c] = ids.filter(id => supports(id,"recall") && supports(id,"choice"));
+
+test("same-mode questions retain each chapter's own count, candidates and order", () => {
+  const sources = chapterSources(["daily-exam","daily-practice","patterns-exercise","sentences-life"]);
+  assert.equal(sources.length,4);
+  const pools = sources.map(({chapter,options},i) => {
+    const {mode,ids} = options.find(o => o.mode === (i < 2 ? "recall" : "translate"));
+    return pool(mode,ids,String(i+1),chapter.id,i === 3);
+  });
+  const paper = assemble(pools,[]);
+  let cursor = 0;
+  for (const {section,ids} of pools) {
+    const end = cursor + Number(section.count);
+    const selected = paper.items.slice(cursor,end).map(i => i.ref.id);
+    assert.equal(selected.length,Number(section.count));
+    assert.ok(selected.every(id => ids.includes(id)));
+    if (!section.shuffle) assert.deepEqual(selected,ids.slice(0,selected.length));
+    cursor = end;
+  }
+  assert.equal(new Set(paper.items.map(i => i.ref.id)).size,10);
+  assert.deepEqual(chapterSources(["daily-practice"])[0],sources[1]);
+  assert.deepEqual(chapterSources([]),[]);
+});
+
+test("layouts preserve numbering, odd rows, full-width translations and mode boundaries", () => {
+  const items = ["spell","spell","spell","form","form","translate","translate"].map(mode => ({mode}));
+  for (const layout of ["auto","single","double"]) {
+    const rows = paperRows(items,layout,false);
+    assert.deepEqual(rows.flatMap(r => Object.values(r)),items.map((_,i) => i));
+    assert.ok(rows.every(r => r.second === undefined || items[r.first].mode === items[r.second].mode));
+    assert.equal(rows.length,layout === "auto" ? 6 : layout === "single" ? 7 : 4);
+  }
+  assert.equal(paperRows(items,"auto",true).length,5);
+});
 
 test("reassign overlapping pools without changing section order or repeating items", () => {
   const paper = assemble([pool("recall",[a,b,c],"2"),pool("choice",[a])],[]);

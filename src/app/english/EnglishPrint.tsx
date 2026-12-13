@@ -11,8 +11,8 @@ import { TextField } from "@/app/components/TextField";
 import { PageHeader } from "@/app/components/PageHeader";
 import { useI18n } from "@/app/i18n/AppI18nProvider";
 import { loadQuestions, type Progress } from "@/lib/client-english-packs";
-import { assemble, readPaper, validCount, type Section, type Item, type Paper } from "@/lib/english-print";
-import { chapterItems, modes, supports, type Question, type Mode } from "@/lib/english-quiz";
+import { assemble, chapterSources, readPaper, validCount, type Section, type Item, type Paper } from "@/lib/english-print";
+import { modes, type Question, type Mode } from "@/lib/english-quiz";
 import { NotesModeGroup } from "../notes/NotesModeGroup";
 import { ChapterSelection, type Settings } from "./EnglishSetup";
 import { Download } from "./Download";
@@ -50,18 +50,27 @@ export function EnglishPrint({ owner, settings, review = [], back }: {
   const [busy,setBusy] = useState(false);
   const [progress,setProgress] = useState<Progress | null>(null);
   const [error,setError] = useState<"overlap"|"load"|"storage"|"corrupt">();
-  const ids = chapterItems(selection.selected);
-  const available = modes.filter(mode => ids.some(id => supports(id,mode)));
+  const sources = chapterSources(selection.selected);
   const [sections,setSections] = useState<Section[]>(() => {
     if (review.length) return modes.filter(mode => review.some(i => i.mode === mode))
       .map(mode => ({mode,source:"review",count:String(reviewIds(review,mode).length),shuffle:false}));
-    if (!available.length) return [];
-    const mode = available.includes(settings.mode) ? settings.mode : available[0];
-    const max = ids.filter(id => supports(id,mode)).length;
-    return [{mode,source:"chapter",count:String(Math.min(Number(settings.count) || max,max)),shuffle:settings.order === "shuffle"}];
+    return sources.map(({chapter,options}) => {
+      const {mode,ids} = options.find(o => o.mode === settings.mode) ?? options[0];
+      return {source:chapter.id,mode,count:String(Math.min(Number(settings.count) || ids.length,ids.length)),
+        shuffle:settings.order === "shuffle"};
+    });
   });
-  const pools = sections.map(section => ({section,ids:section.source === "review"
-    ? reviewIds(review,section.mode) : ids.filter(id => supports(id,section.mode))}));
+  const groups = sources.map(({chapter,options}) => ({
+    id:chapter.id, name:chapter.source === chapter.title ? chapter.title : chapter.source+" · "+chapter.title, options
+  }));
+  if (review.length) groups.unshift({id:"review",name:t("sheet.review"),
+    options:modes.map(mode => ({mode,ids:reviewIds(review,mode)})).filter(o => o.ids.length)});
+  const pools = sections.map(section => {
+    const group = groups.find(g => g.id === section.source);
+    const ids = group?.options.find(o => o.mode === section.mode)?.ids ?? [];
+    return {section,ids,name:group?.name};
+  });
+  const unconfigured = groups.filter(g => !sections.some(s => s.source === g.id)).length;
   const ready = pools.length > 0 && pools.every(validCount);
   const total = pools.reduce((n,p) => n + Number(p.section.count),0);
   const status = busy ? <Download progress={progress} /> : error &&
@@ -78,17 +87,25 @@ export function EnglishPrint({ owner, settings, review = [], back }: {
     update(next);
   }
 
-  function chips(source: Section["source"], options: readonly Mode[]) {
-    return <div className="notes-actions" role="group" aria-label={t(`sheet.${source}`)}>
-      {options.map(mode => {
-        const found = sections.find(s => s.mode === mode && s.source === source);
-        const max = source === "review" ? reviewIds(review,mode).length : ids.filter(id => supports(id,mode)).length;
-        return <M3eFilterChip key={mode} role="checkbox" aria-checked={!!found} selected={!!found}
-          onClick={() => update(found ? sections.filter(s => s !== found) :
-            [...sections,{mode,source,count:String(source === "review" ? max : Math.min(max,5)),shuffle:source === "chapter"}])}>
-          {t(`english.${mode}`)}
-        </M3eFilterChip>;
-      })}
+  function sourceRow({id,name,options}: typeof groups[number]) {
+    const configured = sections.filter(s => s.source === id);
+    return <div className="paper-source" role="group" key={id} aria-label={name}>
+      <div>
+        <h3>{name}</h3>
+        <span className="notes-label">{configured.length
+          ? t("print.total",{count:configured.reduce((sum,s) => sum + Number(s.count),0)})
+          : t("sheet.choose")}</span>
+      </div>
+      <div className="notes-actions">
+        {options.map(({mode,ids}) => {
+          const found = configured.find(s => s.mode === mode);
+          return <M3eFilterChip key={mode} role="checkbox" aria-checked={!!found} selected={!!found}
+            onClick={() => update(found ? sections.filter(s => s !== found) :
+              [...sections,{mode,source:id,count:String(id === "review" ? ids.length : Math.min(ids.length,5)),shuffle:id !== "review"}])}>
+            {t(`english.${mode}`)}
+          </M3eFilterChip>;
+        })}
+      </div>
     </div>;
   }
 
@@ -155,28 +172,23 @@ export function EnglishPrint({ owner, settings, review = [], back }: {
       {opening && status}
       <ChapterSelection settings={selection} busy={busy} change={next => {
         setSelection(next);
-        const nextIds = chapterItems(next.selected);
-        update(sections.filter(s => s.source === "review" || nextIds.some(id => supports(id,s.mode))));
+        update(sections.filter(s => s.source === "review" || next.selected.includes(s.source)));
       }} />
-      {(review.length > 0 || available.length > 0) && <M3eCard variant="filled" className="notes-panel-enter">
+      {groups.length > 0 && <M3eCard variant="filled" className="notes-panel-enter">
         <div slot="content" className="notes-card-content stack">
-          <div className="stack" inert={busy}>
-            {review.length > 0 && <>
-              <h2 className="notes-card-title">{t("sheet.review")}</h2>
-              {chips("review",modes.filter(m => review.some(i => i.mode === m)))}
-            </>}
-            {available.length > 0 && <>
-              <h2 className="notes-card-title">{t("sheet.chapter")}</h2>
-              {chips("chapter",available)}
-            </>}
+          <div className="paper-builder" inert={busy}>
+            <h2 className="notes-card-title">{t("sheet.chapter")}</h2>
+            {groups.map(sourceRow)}
+            {pools.length > 0 && <h2 className="notes-card-title">{t("sheet.plan")}</h2>}
             {pools.map((pool,i) => {
               const {section:s,ids} = pool;
-              const name = t(`english.${s.mode}`);
+              const mode = t(`english.${s.mode}`);
+              const name = pool.name+" · "+mode;
               const patch = (values: Partial<Section>) => update(sections.map(v => v === s ? {...v,...values} : v));
               return <div key={s.mode+s.source} className="paper-part notes-content-enter" role="group" aria-label={name}>
                 <div>
-                  <h3 className="notes-card-title">{i+1}. {name}</h3>
-                  <p className="notes-label">{t(`sheet.${s.source}`)}</p>
+                  <h3 className="notes-card-title">{i+1}. {mode}</h3>
+                  <p className="notes-label">{pool.name}</p>
                 </div>
                 <TextField type="number" min={1} max={ids.length} label={t("sheet.count",{n:ids.length})}
                   value={s.count} hideSubscript error={!validCount(pool)} onChange={e => patch({count:e.target.value})} />
@@ -195,7 +207,7 @@ export function EnglishPrint({ owner, settings, review = [], back }: {
             })}
           </div>
           <div className="notes-progress-line">
-            <span className="notes-label" role="status">{ready ? t("print.total",{count:total})
+            <span className="notes-label" role="status">{ready ? t("print.total",{count:total}) + (unconfigured ? " · " + t("sheet.pending",{n:unconfigured}) : "")
               : t(pools.length ? "sheet.invalid" : "sheet.choose")}</span>
             <M3eButton variant="filled" disabled={busy || !ready} onClick={() => void generate()}>{t("sheet.generate")}</M3eButton>
           </div>

@@ -6,6 +6,7 @@ import { M3eRadio, M3eRadioGroup, type M3eRadioGroupElement } from "@m3e/react/r
 import { M3eExpansionPanel } from "@m3e/react/expansion-panel";
 import { useI18n } from "@/app/i18n/AppI18nProvider";
 import { TextField } from "@/app/components/TextField";
+import { useAnswerSubmission } from "@/app/components/useAnswerSubmission";
 import { markSlots, mastery, selfAssessed, type Question, type Round, type ResponseRecord } from "@/lib/english-quiz";
 import { EnglishRating } from "./EnglishRating";
 import { useQuestionFocus } from "./useQuestionFocus";
@@ -28,9 +29,10 @@ export function EnglishQuestion({ round, question, submit, next, busy }: {
   const detail = [q.usage, q.note, q.explanation].filter(Boolean).join(" ");
   const recalled = selfAssessed(mode);
   const isChoice = mode === "choice";
-  const submitValues = () => {
-    if (!busy && !record && values.every(v => v.trim())) submit(markSlots(q,values));
-  };
+  const empty = values.findIndex(v => !v.trim());
+  const submission = useAnswerSubmission(empty >= 0, busy || showing, confirmedBlank => {
+    submit(markSlots(q, values, { confirmedBlank }));
+  });
   const { promptId, heading, feedback, input } = useQuestionFocus<HTMLInputElement>(
     showing, busy || (recalled && !!record)
   );
@@ -66,26 +68,29 @@ export function EnglishQuestion({ round, question, submit, next, busy }: {
             value={values[i]} lang="en" maxLength={160} autoComplete="off" autoCapitalize="none"
             onFocus={() => setFocusedSlot(i)} onBlur={() => setFocusedSlot(undefined)}
             spellCheck={false} autoCorrect="off" disabled={busy}
-            onChange={e => setValues(values.map((v,j) => i===j ? e.target.value : v))}
+            onChange={e => {
+              submission.reset();
+              setValues(values.map((v,j) => i===j ? e.target.value : v));
+            }}
             onKeyDown={e => {
-              if (e.key !== "Enter" || e.nativeEvent.isComposing) return;
-              e.preventDefault();
-              const inputs = e.currentTarget.closest(".english-fields")?.querySelectorAll("input");
-              const empty = values.findIndex(v => !v.trim());
-              if (empty >= 0) inputs?.[empty].focus();
-              else submitValues();
+              if (submission.onKeyDown(e)) {
+                const inputs = e.currentTarget.closest(".english-fields")?.querySelectorAll("input");
+                inputs?.[empty].focus();
+              }
             }} />;
         })}
       </div>}
       <div className="notes-actions english-primary">
         {recalled ? <M3eButton variant="filled" disabled={busy} onClick={() => setReveal(true)}>
           {t("notes.reveal")}
-        </M3eButton> : <M3eButton variant="filled"
-          disabled={busy || (isChoice ? !choice : values.some(v => !v.trim()))}
-          onClick={() => isChoice ? submit({ choice:Number(choice), time:Date.now(), grade:choice==="0" ? "yes" : "no" }) : submitValues()}>
+        </M3eButton> : isChoice ? <M3eButton variant="filled" disabled={busy || !choice}
+          onClick={() => submit({ choice:Number(choice), time:Date.now(), grade:choice==="0" ? "yes" : "no" })}>
+          {t("notes.submit")}
+        </M3eButton> : <M3eButton variant="filled" disabled={busy} {...submission.buttonProps}>
           {t("notes.submit")}
         </M3eButton>}
       </div>
+      {submission.confirming && <p className="notes-label" role="status">{t("common.blankConfirm")}</p>}
     </>}
     {showing && <div className="english-feedback notes-content-enter">
       {recalled ? <>
@@ -107,7 +112,7 @@ export function EnglishQuestion({ round, question, submit, next, busy }: {
               {t("english.slot",{n:i+1})} · {t(record.correct?.[i] ? "notes.correct" : "notes.incorrect")}
             </span>}
             {record.correct?.[i] ? <strong lang="en">{v}</strong> : <>
-              <p>{t("english.yours")}　<span lang="en">{v}</span></p>
+              <p>{t("english.yours")}　{v.trim() ? <span lang="en">{v}</span> : t("common.unanswered")}</p>
               <p>{t("english.expected")}　<strong lang="en">{slots[i].join(" / ")}</strong></p>
             </>}
             {record.correct?.[i] && slots[i].length > 1 &&

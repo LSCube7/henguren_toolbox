@@ -1,7 +1,7 @@
 "use client";
 import { M3eButton } from "@m3e/react/button";
 import { M3eButtonGroup } from "@m3e/react/button-group";
-import { moveButtonGroupSelection } from "@/app/components/button-group-keyboard";
+import { NotesModeGroup } from "@/app/notes/NotesModeGroup";
 import { M3eSwitch } from "@m3e/react/switch";
 
 import type { VocabWord } from "@/lib/types";
@@ -119,42 +119,14 @@ export function VocabPrintClient() {
         <div className="print-option-grid">
           <div className="stack">
             <h3 className="card-title">{t("print.displayTitle")}</h3>
-            <M3eButtonGroup size="medium" className="button-group" variant="connected" onKeyDown={moveButtonGroupSelection} role="radiogroup" aria-label={t("print.displayAria")}>
-              <M3eButton size="medium"
-                type="button"
-                variant="tonal"
-                shape="square"
-                toggle
-                selected={displayMode === "definition"}
-                tabIndex={displayMode === "definition" ? 0 : -1}
-                role="radio"
-                aria-checked={displayMode === "definition" ? "true" : "false"}
-                onBeforeInput={(event) => { if (displayMode === "definition") event.preventDefault(); }}
-                onClick={() => setDisplayMode("definition")}
-              >
-                {t("print.definitionPrompt")}
-              </M3eButton>
-              <M3eButton size="medium"
-                type="button"
-                variant="tonal"
-                shape="square"
-                toggle
-                selected={displayMode === "word"}
-                tabIndex={displayMode === "word" ? 0 : -1}
-                role="radio"
-                aria-checked={displayMode === "word" ? "true" : "false"}
-                onBeforeInput={(event) => { if (displayMode === "word") event.preventDefault(); }}
-                onClick={() => setDisplayMode("word")}
-              >
-                {t("print.wordPrompt")}
-              </M3eButton>
-            </M3eButtonGroup>
+            <NotesModeGroup<DisplayMode> label="print.displayAria" value={displayMode}
+              options={[["definition", "print.definitionPrompt"], ["word", "print.wordPrompt"]]} onChange={setDisplayMode} />
           </div>
 
           <div className="stack">
             <h3 className="card-title">{t("print.languageTitle")}</h3>
-            <M3eButtonGroup size="medium" className="button-group" variant="connected" multi role="group" aria-label={t("print.languageAria")}>
-              <M3eButton size="medium"
+            <M3eButtonGroup size="small" className="button-group" variant="connected" multi role="group" aria-label={t("print.languageAria")}>
+              <M3eButton size="small"
                 type="button"
                 variant="tonal"
                 shape="square"
@@ -166,7 +138,7 @@ export function VocabPrintClient() {
               >
                 {t("language.chinese")}
               </M3eButton>
-              <M3eButton size="medium"
+              <M3eButton size="small"
                 type="button"
                 variant="tonal"
                 shape="square"
@@ -179,13 +151,18 @@ export function VocabPrintClient() {
                 {t("language.english")}
               </M3eButton>
             </M3eButtonGroup>
-            {definitionLanguages.length === 0 ? <p className="helper-text">{t("print.languageWarning")}</p> : null}
+            {definitionLanguages.length === 0 ? <p className="helper-text" role="status">{t("print.languageWarning")}</p> : null}
           </div>
 
-          <label className="switch-field print-switch-field">
-            <M3eSwitch aria-label={t("print.hint")} checked={showHint} onInput={(event) => setShowHint(Boolean((event.currentTarget as HTMLElement & { checked: boolean }).checked))} />
-            <span>{t("print.hint")}</span>
-          </label>
+          {displayMode === "definition" ? (
+            <label className="switch-field print-switch-field notes-content-enter">
+              <span>{t("print.hint")}</span>
+              <M3eSwitch aria-label={t("print.hint")} checked={showHint} onInput={(event) => {
+                const control = event.currentTarget;
+                if (control && "checked" in control) setShowHint(Boolean(control.checked));
+              }} />
+            </label>
+          ) : null}
         </div>
       </section>
 

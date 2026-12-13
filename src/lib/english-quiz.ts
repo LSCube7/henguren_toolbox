@@ -120,9 +120,16 @@ function normalizeAnswer(value: string) {
   return value.normalize("NFKC").trim().replace(/[’‘]/g, "'").replace(/[‐‑]/g, "-").replace(/\s+/g, " ").toLowerCase();
 }
 
-export function markSlots(q: Question, input: string[]): ResponseRecord {
-  if (!q.slots || q.slots.length !== input.length || !input.every(s => s.trim())) throw new Error("ENGLISH_INVALID_INPUT");
-  const correct = q.slots.map((slot,i) => slot.some(word => normalizeAnswer(word) === normalizeAnswer(input[i])));
+type SubmissionOptions = { confirmedBlank?: boolean };
+
+export function markSlots(q: Question, input: string[], { confirmedBlank }: SubmissionOptions = {}): ResponseRecord {
+  if (!q.slots?.length || q.slots.length !== input.length || (!confirmedBlank && !input.every(s => s.trim()))) {
+    throw new Error("ENGLISH_INVALID_INPUT");
+  }
+  const correct = q.slots.map((slot,i) => {
+    const answer = normalizeAnswer(input[i]);
+    return answer !== "" && slot.some(word => normalizeAnswer(word) === answer);
+  });
   return { input, correct, grade: correct.every(Boolean) ? "yes" : "no", time: Date.now() };
 }
 
@@ -147,9 +154,9 @@ export function selfAssessed(mode: Mode) {
   return mode === "recall" || mode === "pattern" || mode === "translate";
 }
 
-export function revealTranslation(round: Round, text: string, usedHint: boolean): Round {
+export function revealTranslation(round: Round, text: string, usedHint: boolean, { confirmedBlank }: SubmissionOptions = {}): Round {
   if (round.mode !== "translate" || round.revealed || round.responses.length !== round.cursor ||
-      round.cursor >= round.refs.length || (!round.paper && !text.trim())) {
+      round.cursor >= round.refs.length || (!round.paper && !text.trim() && !confirmedBlank)) {
     throw new Error("ENGLISH_INVALID_INPUT");
   }
   return { ...round, revealed: { text: round.paper ? "" : text.trim(), usedHint } };

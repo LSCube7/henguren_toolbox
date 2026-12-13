@@ -1,5 +1,6 @@
 "use client";
 
+import { Dialog } from "@/app/components/Dialog";
 import { PageLoading } from "@/app/components/PageLoading";
 import { PageHeader } from "@/app/components/PageHeader";
 import { SelectField } from "@/app/components/SelectField";
@@ -74,6 +75,7 @@ export function NotesClient() {
   const [loading, setLoading] = useState<"start" | "resume" | "cache" | null>(null);
   const [download, setDownload] = useState<NotesDownloadProgress | null>(null);
   const [busy, setBusy] = useState(false);
+  const [replaceSessionId, setReplaceSessionId] = useState<string | null>(null);
   const [screen, setScreen] = useState<"select" | "practice">("select");
   const [error, setError] = useState<MessageKey | "">("");
   const [notice, setNotice] = useState<MessageKey | "">("");
@@ -142,7 +144,8 @@ export function NotesClient() {
       window.scrollTo({ top: 0, behavior: "instant" });
       resultsHeading.current?.focus({ preventScroll: true });
     } else if (screen === "select" && restoreSetupFocus.current) {
-      setupHeading.current?.focus();
+      window.scrollTo({ top: 0, behavior: "instant" });
+      setupHeading.current?.focus({ preventScroll: true });
       restoreSetupFocus.current = false;
     }
   }, [screen, showingResults, isReplay]);
@@ -153,6 +156,11 @@ export function NotesClient() {
       restoreSetupFocus.current = true;
       setScreen("select");
     });
+  }
+
+  function requestStart() {
+    if (unfinished) setReplaceSessionId(unfinished.id);
+    else void start();
   }
 
   function changeSelection(ids: string[]) {
@@ -272,7 +280,7 @@ export function NotesClient() {
         <div className="notes-error" role="alert">
           <p>{t(error)}</p>
           <M3eButton variant="text" disabled={busy} onClick={() => {
-            if (error === "notes.loadError") void start();
+            if (error === "notes.loadError") requestStart();
             else { setError(""); setReload((value) => value + 1); }
           }}>
             {t("notes.retry")}
@@ -293,7 +301,7 @@ export function NotesClient() {
     const progressText = t("notes.position", { current: Math.min(activeSession.index + 1, total), total });
 
     return (
-      <div className="notes-focus stack">
+      <div className="notes-focus notes-practice stack">
         <h1 className="sr-only">{t("nav.notes")}</h1>
         <div className="notes-progress stack">
           <div className="notes-progress-line">
@@ -328,7 +336,7 @@ export function NotesClient() {
           <section className="notes-panel-enter" aria-labelledby="notes-results-heading">
             <M3eCard variant="filled">
               <div slot="content" className="notes-card-content stack">
-                <h2 ref={resultsHeading} tabIndex={-1} className="notes-question-title" id="notes-results-heading">
+                <h2 ref={resultsHeading} tabIndex={-1} className="notes-card-title" id="notes-results-heading">
                   {t("notes.results")}
                 </h2>
                 {choiceCount > 0 ? (
@@ -383,22 +391,48 @@ export function NotesClient() {
   }
 
   const available = mode === "wrong" ? pendingIds.size : totalInScope;
+  const roundSize = count === "all" ? available : Math.min(Number(count), available);
   const bookEntries = entries.filter((entry) => entry.bookId === bookId);
   const allSelected = bookEntries.every((entry) => selectedIds.includes(entry.id));
 
   return (
     <div className="notes-page notes-panel-enter">
-      <PageHeader current="nav.notes" title="nav.notes" description="notes.description" />
+      <PageHeader current="nav.notes" title="nav.notes" description="notes.description" action={
+        <NotesNavButton path="/notes/history" variant="tonal">
+          <span slot="icon" className="notes-history-button-icon"><MaterialIcon name="history" /></span>
+          {t("notes.historyOpen")}
+        </NotesNavButton>
+      } />
       <div className="notes-focus stack">
         {messages}
+        {unfinished ? (
+          <div className="notes-resume">
+            <p className="helper-text">
+              {t((unfinished.modes?.[unfinished.index] ?? unfinished.mode) === "recall" ? "notes.historyModeRecall" : "notes.choiceMode")}
+              {" · "}
+              {t("notes.position", { current: unfinished.index + 1, total: unfinished.questions.length })}
+            </p>
+            <M3eButton variant="filled" disabled={busy} onClick={() => void resume()}>
+              {t("notes.resume")}
+            </M3eButton>
+            {loading === "resume" ? <DownloadStatus progress={download} /> : null}
+          </div>
+        ) : null}
         <section aria-labelledby="notes-setup-heading">
           <M3eCard variant="filled">
             <div slot="content" className="notes-card-content stack">
-              <h2 className="notes-card-title" id="notes-setup-heading" ref={setupHeading} tabIndex={-1}>
-                {t("notes.works")}
-              </h2>
+              <div className="spread">
+                <h2 className="notes-card-title" id="notes-setup-heading" ref={setupHeading} tabIndex={-1}>
+                  {t("notes.works")}
+                </h2>
+                {bookEntries.length > 1 ? (
+                  <M3eButton variant="text" disabled={busy} onClick={() => changeSelection(allSelected ? [] : bookEntries.map((entry) => entry.id))}>
+                    {t(allSelected ? "notes.clearSelection" : "notes.selectAll")}
+                  </M3eButton>
+                ) : null}
+              </div>
               <div className="notes-selection-controls" inert={busy}>
-                <SelectField label={t("notes.book")} value={bookId} onInput={(event) => {
+                <SelectField variant="outlined" hideSubscript label={t("notes.book")} value={bookId} onInput={(event) => {
                   const id = (event.currentTarget as HTMLElement & { value: string }).value;
                   if (id === bookId) return;
                   setBookId(id);
@@ -421,11 +455,6 @@ export function NotesClient() {
                       </M3eFilterChip>
                     );
                   })}
-                  {bookEntries.length > 1 ? (
-                    <M3eButton variant="text" onClick={() => changeSelection(allSelected ? [] : bookEntries.map((entry) => entry.id))}>
-                      {t(allSelected ? "notes.clearSelection" : "notes.selectAll")}
-                    </M3eButton>
-                  ) : null}
                 </div>
               </div>
             </div>
@@ -435,60 +464,43 @@ export function NotesClient() {
           <M3eCard variant="filled">
             <div slot="content" className="notes-card-content stack">
               <h2 className="notes-card-title" id="notes-options-heading">{t("notes.practiceSettings")}</h2>
-              {unfinished ? (
-                <div className="notes-resume">
-                  <p className="helper-text">
-                    {t((unfinished.modes?.[unfinished.index] ?? unfinished.mode) === "recall" ? "notes.historyModeRecall" : "notes.choiceMode")}
-                    {" · "}
-                    {t("notes.position", { current: unfinished.index + 1, total: unfinished.questions.length })}
-                  </p>
-                  <M3eButton variant="filled" disabled={busy} onClick={() => void resume()}>
-                    {t("notes.resume")}
-                  </M3eButton>
-                  {loading === "resume" ? <DownloadStatus progress={download} /> : null}
-                </div>
-              ) : null}
               <div className="notes-setup-options" inert={busy}>
                 <div className="stack">
                   <p className="notes-label">{t("notes.practiceMode")}</p>
                   <NotesModeGroup<NotesPracticeMode> label="notes.practiceMode" value={practiceMode} onChange={setPracticeMode}
                     options={[["recall", "notes.historyModeRecall"], ["choice", "notes.choiceMode"]]} />
-                  {practiceMode === "choice" && totalInScope < recallInScope ? (
-                    <p className="helper-text">{t("notes.choiceCoverageHint")}</p>
-                  ) : null}
                 </div>
                 <div className="stack">
                   <p className="notes-label">{t("notes.setup")}</p>
                   <NotesModeGroup<"all" | "wrong"> label="notes.setup" value={mode} onChange={setMode}
                     options={[["all", "notes.modeAll"], ["wrong", "notes.modeWrong"]]} />
                 </div>
-                <SelectField label={t("notes.count")} value={count} onInput={(event) => setCount((event.currentTarget as HTMLElement & { value: string }).value)}>
+                <SelectField variant="outlined" hideSubscript label={t("notes.count")} value={count} onInput={(event) => setCount((event.currentTarget as HTMLElement & { value: string }).value)}>
                   {["5", "10", "20", "all"].map((value) => <M3eOption key={value} value={value}>{value === "all" ? t("notes.allQuestions") : value}</M3eOption>)}
                 </SelectField>
               </div>
+              {practiceMode === "choice" && totalInScope < recallInScope ? (
+                <p className="helper-text notes-content-enter">{t("notes.choiceCoverageHint")}</p>
+              ) : null}
               <M3eDivider />
               <div className="notes-setup-summary">
-                <p className="helper-text notes-setup-stats" aria-live="polite">
+                <div className="notes-setup-stats" role="status" aria-atomic="true">
                   {selectedEntries.length ? (
                     <>
-                      <span>{t("notes.coverage", { practiced: stored ? practiced : "—", total: totalInScope })}</span>
-                      <span aria-hidden="true"> · </span>
-                      <span>{t("notes.pending", { count: stored ? pendingIds.size : "—" })}</span>
+                      {stored && !error ? (
+                        <p key={`${practiceMode}-${mode}-${count}`} className="notes-progress-position notes-content-enter">{roundSize
+                          ? t("notes.roundSize", { count: roundSize })
+                          : t(mode === "wrong" ? "notes.noWrong" : "notes.empty")}</p>
+                      ) : null}
+                      <p className="helper-text">
+                        {t("notes.coverage", { practiced: stored ? practiced : "—", total: totalInScope })}
+                        {" · "}
+                        {t("notes.pending", { count: stored ? pendingIds.size : "—" })}
+                      </p>
                     </>
-                  ) : t("notes.chooseWorks")}
-                </p>
-                <div className="notes-actions">
-                  <NotesNavButton path="/notes/history">
-                    <span slot="icon" className="notes-history-button-icon"><MaterialIcon name="history" /></span>
-                    {t("notes.historyOpen")}
-                  </NotesNavButton>
+                  ) : <p className="helper-text">{t("notes.chooseWorks")}</p>}
                 </div>
-              </div>
-              {!loading && !error && selectedEntries.length > 0 && available === 0 ? (
-                <p className="notes-content-enter" role="status">{t(mode === "wrong" ? "notes.noWrong" : "notes.empty")}</p>
-              ) : null}
-              <div className="notes-actions">
-                <M3eButton variant={unfinished ? "tonal" : "filled"} disabled={busy || !stored || !available} onClick={() => void start()}>
+                <M3eButton variant={unfinished ? "tonal" : "filled"} disabled={busy || !stored || !available} onClick={requestStart}>
                   {t(unfinished ? "notes.startNew" : "notes.start")}
                 </M3eButton>
                 {loading === "start" ? <DownloadStatus progress={download} /> : null}
@@ -496,6 +508,18 @@ export function NotesClient() {
             </div>
           </M3eCard>
         </section>
+        <Dialog open={replaceSessionId !== null && replaceSessionId === unfinished?.id}
+          onCancel={() => setReplaceSessionId(null)} onClosed={() => setReplaceSessionId(null)}>
+          <span slot="header">{t("notes.startNew")}</span>
+          <p>{t("notes.replaceRoundHint")}</p>
+          <div slot="actions">
+            <M3eButton variant="text" onClick={() => setReplaceSessionId(null)}>{t("common.cancel")}</M3eButton>
+            <M3eButton variant="filled" disabled={busy || !available} onClick={() => {
+              setReplaceSessionId(null);
+              void start();
+            }}>{t("notes.startNew")}</M3eButton>
+          </div>
+        </Dialog>
         <M3eExpansionPanel className="notes-disclosure">
           <span slot="header">{t("notes.offlineLibrary")}</span>
           <div className="notes-reference stack">

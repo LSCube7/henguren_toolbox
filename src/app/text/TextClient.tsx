@@ -1,6 +1,7 @@
 "use client";
 
 import { TextField } from "@/app/components/TextField";
+import { useAnswerSubmission } from "@/app/components/useAnswerSubmission";
 import { SelectField } from "@/app/components/SelectField";
 import { M3eOption } from "@m3e/react/option";
 import { PageLoading } from "../components/PageLoading";
@@ -60,6 +61,10 @@ export function TextClient() {
   const section = book?.sections[sectionIndex];
   const paragraph = section?.paragraphs[paragraphIndex];
   const currentQuestion = questions[currentIndex];
+  const blanks = currentQuestion ? questionBlanks(currentQuestion) : [];
+  const submission = useAnswerSubmission(
+    blanks.some(blank => !answers[blank.id]?.trim()), Boolean(currentResult), submitAnswer
+  );
 
   useEffect(() => {
     async function load() {
@@ -106,11 +111,6 @@ export function TextClient() {
 
   function submitAnswer() {
     if (!currentQuestion || currentResult) return;
-    const blanks = questionBlanks(currentQuestion);
-    if (blanks.some((blank) => !(answers[blank.id] ?? "").trim())) {
-      showSnackbar(t("text.completeBlanks"), "error");
-      return;
-    }
     const result = evaluateClozeQuestion(currentQuestion, answers);
     setCurrentResult(result);
     setResults((current) => (current.some((entry) => entry.question === currentQuestion) ? current : [...current, result]));
@@ -118,6 +118,7 @@ export function TextClient() {
   }
 
   function updateAnswer(blankId: string, event: Event | React.FormEvent<HTMLElement>) {
+    submission.reset();
     const value = valueFrom(event);
     setAnswers((current) => ({ ...current, [blankId]: value }));
   }
@@ -136,6 +137,7 @@ export function TextClient() {
   }
 
   function resetTest() {
+    submission.reset();
     setScreen("select");
     setQuestions([]);
     setResults([]);
@@ -159,7 +161,7 @@ export function TextClient() {
           <div className="cloze-sentence">
             {currentQuestion.parts.map((part, index) => {
               if (part.type === "text") return <span key={`text-${index}`}>{part.value}</span>;
-              const blankNumber = questionBlanks(currentQuestion).findIndex((blank) => blank.id === part.id) + 1;
+              const blankNumber = blanks.findIndex((blank) => blank.id === part.id) + 1;
               const result = currentResult?.blanks.find((blank) => blank.id === part.id);
               return (
                 <span className="cloze-blank-wrap" key={part.id}>
@@ -169,9 +171,7 @@ export function TextClient() {
                     value={answers[part.id] ?? ""}
                     disabled={Boolean(currentResult)}
                     onInput={(event) => updateAnswer(part.id, event)}
-                    onKeyDown={(event) => {
-                      if (event.key === "Enter" && !currentResult) submitAnswer();
-                    }}
+                    onKeyDown={submission.onKeyDown}
                   />
                   {result && !result.correct ? <span className="cloze-correction">{t("text.correctAnswer", { answer: result.answer })}</span> : null}
                 </span>
@@ -182,9 +182,10 @@ export function TextClient() {
             {currentResult ? (
               <M3eButton variant="filled" onClick={goNext}>{t(currentIndex + 1 >= questions.length ? "text.viewResults" : "text.nextSentence")}</M3eButton>
             ) : (
-              <M3eButton variant="filled" onClick={submitAnswer}>{t("text.submitSentence")}</M3eButton>
+              <M3eButton variant="filled" {...submission.buttonProps}>{t("text.submitSentence")}</M3eButton>
             )}
           </div>
+          {submission.confirming && <div className="notes-label" role="status">{t("common.blankConfirm")}</div>}
         </section>
       </div>
     );

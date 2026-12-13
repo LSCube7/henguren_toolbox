@@ -38,7 +38,7 @@ export function NotesModeGroup<Value extends string>({ label, value, options, on
             onBeforeInput={(event) => { if (selected) event.preventDefault(); }}
             onClick={() => onChange(option)}
           >
-            {t(text)}
+            <span>{t(text)}</span>
           </M3eButton>
         );
       })}

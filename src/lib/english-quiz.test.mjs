@@ -58,6 +58,18 @@ test("each blank accepts only its listed spellings and normalizes typographic va
   assert.throws(() => markSlots(q, [" ", "a", "b"]), /INVALID_INPUT/);
 });
 
+test("confirmed blanks are incorrect without discarding filled slots or bypassing the slot count", () => {
+  const q = { slots: [["a"], ["b"]] };
+  const confirmed = { confirmedBlank: true };
+  const partial = markSlots(q, ["A", "  "], confirmed);
+  assert.deepEqual(partial.correct, [true, false]);
+  assert.deepEqual(partial.input, ["A", "  "]);
+  assert.equal(partial.grade, "no");
+  assert.deepEqual(markSlots(q, ["", ""], confirmed).correct, [false, false]);
+  assert.throws(() => markSlots(q, ["a"], confirmed), /INVALID_INPUT/);
+  assert.throws(() => markSlots(q, ["a", ""]), /INVALID_INPUT/);
+});
+
 test("stream progress measures actual decoded bytes once per needed pack at the pinned version", async t => {
   const meta = packVersions.find(p => p.id === "daily");
   const bytes = await data(meta);
@@ -114,6 +126,10 @@ test("reveal is resumable without scoring, paper practice stores no text, linked
   const round = createRound(["patterns-exercise-001"], "translate", 1, false, true);
   const q = { id:round.refs[0].id, related:["patterns-pattern-001"] };
   assert.throws(() => revealTranslation(round, "  ", false), /INVALID_INPUT/);
+  const blank = revealTranslation(round, "  ", false, { confirmedBlank: true });
+  assert.equal(blank.revealed.text, "");
+  assert.equal(blank.responses.length, 0);
+  assert.throws(() => revealTranslation(blank, "", false, { confirmedBlank: true }), /INVALID_INPUT/);
   assert.throws(() => relatedRound(round, q, "pattern"), /INVALID_LINK/);
   const paper = revealTranslation({ ...round, paper:true }, "discard", false);
   assert.equal(paper.revealed.text, "");

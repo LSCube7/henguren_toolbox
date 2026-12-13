@@ -17,6 +17,12 @@ export async function transitionNotes(update: () => void) {
     types: ["notes-screen"],
     update: () => flushSync(update)
   });
+  // Resizing can skip the visual transition while the update still succeeds.
+  void transition.ready.catch((error: unknown) => {
+    if (!(error instanceof DOMException && (error.name === "AbortError" || error.name === "InvalidStateError"))) {
+      console.error(error);
+    }
+  });
   // Keep storage operations busy until their new view has committed.
   await transition.updateCallbackDone;
 }

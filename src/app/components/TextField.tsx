@@ -19,7 +19,7 @@ export function TextField({ label, error, prefix, supportingText, hideSubscript,
     <label slot="label" htmlFor={controlId}>{label}</label>
     {prefix != null ? <span slot="prefix-text" className="field-prefix" aria-hidden="true">{prefix}</span> : null}
     <input {...props} id={controlId} aria-describedby={descriptionId} aria-invalid={error || undefined} />
-    {supportingText ? <span slot="hint" id={hintId}>{supportingText}</span> : null}
+    {supportingText ? <span slot={error ? "error" : "hint"} id={hintId}>{supportingText}</span> : null}
   </M3eFormField>;
 }
 

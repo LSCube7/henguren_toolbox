@@ -92,18 +92,21 @@ export function NotesQuestionCard({ question, mode, attempt, busy, onSubmit, onR
   const savedAttemptId = attempt?.id;
 
   useEffect(() => {
-    if (showAnswer) {
-      feedback.current?.focus();
-    } else {
-      window.scrollTo({ top: 0, behavior: "instant" });
-      heading.current?.focus({ preventScroll: true });
-    }
+    const frame = requestAnimationFrame(() => {
+      if (showAnswer) {
+        feedback.current?.focus();
+      } else {
+        window.scrollTo({ top: 0, behavior: "instant" });
+        heading.current?.focus({ preventScroll: true });
+      }
+    });
+    return () => cancelAnimationFrame(frame);
   }, [questionId, showAnswer, savedAttemptId]);
 
   return (
     <section aria-labelledby={promptId}>
       <M3eCard variant="filled">
-        <div slot="content" className="notes-card-content notes-question">
+        <div slot="content" key={questionId} className="notes-card-content notes-question notes-content-enter">
           <h2 ref={heading} tabIndex={-1} id={promptId} className="notes-question-title">
             {t(question.promptKind === "sentence" ? "notes.sentencePrompt"
               : question.promptKind === "character" ? "notes.characterPrompt"
@@ -155,9 +158,9 @@ export function NotesQuestionCard({ question, mode, attempt, busy, onSubmit, onR
           ) : (
             <div className="stack notes-content-enter">
               <p id={optionsId}>{t("notes.rateHint")}</p>
-              <div className="notes-actions" role="group" aria-labelledby={optionsId}>
+              <div className="notes-ratings" role="group" aria-labelledby={optionsId}>
                 {recallRatings.map((rating) => (
-                  <M3eButton variant="tonal" key={rating} disabled={busy} onClick={() => onRecall(rating)}>
+                  <M3eButton variant="tonal" size="small" key={rating} disabled={busy} onClick={() => onRecall(rating)}>
                     {t(`notes.rating.${rating}`)}
                   </M3eButton>
                 ))}

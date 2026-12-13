@@ -1,8 +1,6 @@
 "use client";
 
-import { SelectField } from "@/app/components/SelectField";
-import { M3eOption } from "@m3e/react/option";
-import { TextField } from "@/app/components/TextField";
+import { NotesModeGroup } from "../notes/NotesModeGroup";
 
 import { M3eButton } from "@m3e/react/button";
 import { M3eCard } from "@m3e/react/card";
@@ -10,24 +8,21 @@ import { M3eSwitch } from "@m3e/react/switch";
 
 import { usePathname, useRouter } from "next/navigation";
 import type { Route } from "next";
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
+import { useOnlineStatus } from "@/lib/offline-cache";
 import { SettingsSection } from "../components/SettingsSection";
 import { useSnackbar } from "../components/Snackbar";
 import { ThemePicker } from "../components/ThemePicker";
 import { defaultSettingsForLocale, type ToolboxSettings } from "@/lib/types";
-import { useEdition, writeEdition } from "@/lib/edition";
+import { useEdition, writeEdition, type Edition } from "@/lib/edition";
 import { restartOnboarding } from "@/lib/onboarding";
 import { LearningOwnerGate } from "../components/LearningOwnerGate";
 import { DataManagement } from "./DataManagement";
 import { readDeveloperSyncSource } from "@/lib/developer-sync-config";
 import { useI18n } from "../i18n/AppI18nProvider";
-import { isAppLocale } from "@/i18n/config";
+import type { AppLocale } from "@/i18n/config";
 import { useClientSettings, writeClientSettings } from "@/lib/client-settings";
 import { localizePath, stripLocalePrefix } from "@/lib/localized-routing";
-
-function valueFrom(event: Event | React.FormEvent<HTMLElement>) {
-  return String((event.currentTarget as HTMLElement & { value?: string }).value ?? "");
-}
 
 function checkedFrom(event: Event | React.FormEvent<HTMLElement>) {
   return Boolean((event.currentTarget as HTMLElement & { checked?: boolean }).checked);
@@ -40,19 +35,33 @@ export function SettingsClient() {
   const fallbackSettings = useMemo(() => defaultSettingsForLocale(locale), [locale]);
   const settings = useClientSettings(fallbackSettings);
   const edition = useEdition();
+  const online = useOnlineStatus();
+  const [syncing, setSyncing] = useState(false);
   const { showSnackbar } = useSnackbar();
 
   function update(next: Partial<ToolboxSettings>) {
     const value = { ...settings, ...next, updatedAt: new Date().toISOString() };
     writeClientSettings(value);
     window.dispatchEvent(new Event("henguren-theme-change"));
-    if (next.locale && isAppLocale(next.locale) && next.locale !== locale) {
+    if (next.locale && next.locale !== locale) {
       const currentUrl = `${stripLocalePrefix(pathname)}${window.location.search}${window.location.hash}`;
       router.replace(localizePath(next.locale, currentUrl) as Route);
     }
   }
 
   async function syncSettings() {
+    if (syncing || !online) return;
+    setSyncing(true);
+    try {
+      await uploadSettings();
+    } catch {
+      showSnackbar(t("settings.sync.error", { status: "UPLOAD_FAILED" }), "error");
+    } finally {
+      setSyncing(false);
+    }
+  }
+
+  async function uploadSettings() {
     const developerSourceValue = readDeveloperSyncSource();
     if (developerSourceValue) {
       const { writeDeveloperSettings } = await import("@/lib/developer-sync-source");
@@ -69,6 +78,10 @@ export function SettingsClient() {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(settings)
     });
+    if (response.status === 401) {
+      showSnackbar(t("settings.sync.signInRequired"), "error");
+      return;
+    }
     showSnackbar(response.ok ? t("settings.sync.cloudSuccess") : t("settings.sync.error", { status: response.status }), response.ok ? "info" : "error");
   }
 
@@ -85,64 +98,26 @@ export function SettingsClient() {
           <SettingsSection
             title="settings.learningStage.title"
             description="settings.learningStage.description"
-            control={
-              <SelectField
-                label={t("settings.learningStage.title")}
-                key={`${locale}-learning-stage`}
-                value={edition}
-                onInput={(event) => writeEdition(String((event.currentTarget as HTMLElement & { value?: string }).value ?? "junior") === "senior" ? "senior" : "junior")}
-              >
-                <M3eOption value="junior">
-                  <div>{t("edition.junior")}</div>
-                </M3eOption>
-                <M3eOption value="senior">
-                  <div>{t("edition.senior")}</div>
-                </M3eOption>
-              </SelectField>
-            }
+            control={<NotesModeGroup<Edition> label="settings.learningStage.title" value={edition}
+              options={[["junior", "edition.junior"], ["senior", "edition.senior"]]} onChange={writeEdition} />}
           />
           <SettingsSection
             title="language.setting.title"
             description="language.setting.description"
-            control={
-              <SelectField
-                label={t("language.setting.title")}
-                key={`${locale}-interface-language`}
-                value={locale}
-                onInput={(event) => {
-                  const locale = valueFrom(event);
-                  if (isAppLocale(locale)) update({ locale });
-                }}
-              >
-                <M3eOption value="zh-CN">
-                  <div>{t("language.zh-CN")}</div>
-                </M3eOption>
-                <M3eOption value="en-US">
-                  <div>{t("language.en-US")}</div>
-                </M3eOption>
-              </SelectField>
-            }
+            control={<NotesModeGroup<AppLocale> label="language.setting.title" value={locale}
+              options={[["zh-CN", "language.zh-CN"], ["en-US", "language.en-US"]]} onChange={(locale) => update({ locale })} />}
           />
           <SettingsSection title="settings.appearance.title" description="settings.appearance.description" control={<ThemePicker settings={settings} onChange={update} />} />
-          <SettingsSection
-            title="settings.hint.title"
-            description="settings.hint.description"
-            control={<M3eSwitch aria-label={t("settings.hint.title")} checked={settings.showHint} onInput={(event) => update({ showHint: checkedFrom(event) })} />}
-          />
-          <SettingsSection
-            title="settings.slip.title"
-            description="settings.slip.description"
-            control={<M3eSwitch aria-label={t("settings.slip.title")} checked={settings.enableSlipDetection} onInput={(event) => update({ enableSlipDetection: checkedFrom(event) })} />}
-          />
-          <SettingsSection
-            title="settings.testCount.title"
-            description="settings.testCount.description"
-            control={<TextField label={t("settings.testCount.label")} type="number" min={1} max={200} value={settings.defaultTestCount} onInput={(event) => update({ defaultTestCount: Number(valueFrom(event)) })} />}
-          />
+        </div>
+      </M3eCard>
+      <M3eCard variant="filled">
+        <div className="settings-group-content settings-list">
           <SettingsSection
             title="settings.sync.title"
             description="settings.sync.description"
-            control={<M3eButton variant="filled" onClick={() => void syncSettings()}>{t("settings.sync.action")}</M3eButton>}
+            control={<M3eButton variant="tonal" disabled={!online || syncing} onClick={() => void syncSettings()}>
+              {t(!online ? "vocab.offline" : syncing ? "sync.syncing" : "settings.sync.action")}
+            </M3eButton>}
           />
           <SettingsSection
             title="settings.onboarding.title"
@@ -158,14 +133,13 @@ export function SettingsClient() {
         <M3eCard variant="filled">
           <div className="settings-group-content stack">
             <div className="settings-group__header">
-              <p className="breadcrumb">{t("nav.settings")}</p>
               <h2 className="section-title" id="advanced-settings-title">
                 {t("settings.advanced.title")}
               </h2>
               <p className="helper-text">{t("settings.advanced.description")}</p>
             </div>
             <SettingsSection
-              title="settings.developerMode.title"
+              nested title="settings.developerMode.title"
               description="settings.developerMode.description"
               control={<M3eSwitch aria-label={t("settings.developerMode.title")} checked={Boolean(settings.developerMode)} onInput={(event) => update({ developerMode: checkedFrom(event) })} />}
             />

@@ -21,17 +21,9 @@ import { EnglishTranslation } from "./EnglishTranslation";
 import { EnglishSetup, defaults } from "./EnglishSetup";
 import { EnglishQuestion, EnglishResults } from "./EnglishQuestion";
 
-function Download({ progress }: { progress: Progress | null }) {
-  const { t } = useI18n();
-  if (!progress) return <p role="status" className="helper-text">{t("notes.preparing")}</p>;
-  const percent = Math.floor(100 * progress.received / progress.total);
-  return <div className="notes-download english-download">
-    <span role="status">{t(percent===100 ? "notes.verifying" : "notes.downloading")}</span>
-    <span aria-hidden="true">{percent}%</span>
-    <NotesProgressIndicator live label={t("notes.downloading")} max={progress.total}
-      value={progress.received} finished={false} />
-  </div>;
-}
+import { Download } from "./Download";
+import { EnglishPrint } from "./EnglishPrint";
+import type { Item } from "@/lib/english-print";
 
 type Active = { round: Round; questions: Question[] };
 type Failure = "readError" | "saveError" | "stale" | "downloadError";
@@ -47,13 +39,18 @@ export function EnglishClient() {
   const locked = useRef(false);
   const [pending,setPending] = useState<Round>();
   const [view,changeView] = useState<ReviewView>("questions");
+  const [printing,setPrinting] = useState(false);
+  const [source,setSource] = useState<{owner:string; items:Item[]}>();
   const [review,setReview] = useState(false);
   const [filters,setFilters] = useState(initialFilters);
   const [queue,setQueue] = useState<Active[]>([]);
 
   useEffect(() => {
     const navigate = () => {
-      setReview(window.location.hash === "#review");
+      const hash = window.location.hash;
+      if (hash !== "#review-print") setSource(undefined);
+      setPrinting(hash === "#print" || hash === "#review-print");
+      setReview(hash === "#review" || hash === "#review-print");
       setActive(undefined);
       setQueue([]);
       window.scrollTo({top:0,behavior:"instant"});
@@ -65,6 +62,7 @@ export function EnglishClient() {
 
   function leaveReview() {
     window.history.replaceState(window.history.state,"",window.location.pathname + window.location.search);
+    setPrinting(false);
     setReview(false);
     changeView("questions");
     setFilters(initialFilters);
@@ -215,7 +213,23 @@ export function EnglishClient() {
     </div>;
   }
 
-  if (review) return <EnglishReview key={data.owner} rounds={data.rounds} filters={filters} setFilters={setFilters}
+  if (printing && (!review || source?.owner === data.owner)) {
+    return <EnglishPrint key={data.owner} owner={data.owner} settings={review ? defaults : settings}
+      review={review ? source?.items : undefined} back={() => {
+        if (review) {
+          window.history.replaceState(window.history.state,"","#review");
+          setPrinting(false);
+          window.scrollTo({top:0,behavior:"instant"});
+        } else {
+          leaveReview();
+        }
+      }} />;
+  }
+
+  if (review) return <EnglishReview onPrint={items => {
+    setSource({owner:data.owner,items});
+    window.location.hash = "review-print";
+  }} key={data.owner} rounds={data.rounds} filters={filters} setFilters={setFilters}
     view={view} changeView={changeView} resume={r => void open(r,undefined,true)} maintain={maintain}
     busy={busy} back={leaveReview} message={busy && progress ? <Download progress={progress} /> : message} start={([first,...rest]) => {
       if (first) {
@@ -235,12 +249,15 @@ export function EnglishClient() {
   }
   return <div className="notes-page english-page notes-panel-enter">
     <PageHeader current="nav.english" title="nav.english" description="english.none" action={
+      <div className="notes-actions">
+      <M3eButton variant="outlined" disabled={busy} onClick={() => { window.location.hash = "print"; }}>{t("sheet.title")}</M3eButton>
       <M3eButton variant="outlined" disabled={busy} onClick={() => {
         setError(undefined);
         changeView("questions");
         setFilters(initialFilters);
         window.location.hash = "review";
       }}>{t("english.history")}</M3eButton>
+      </div>
     } />
     <div className="notes-focus stack">
       {paused.length>0 && resume(paused[0])}

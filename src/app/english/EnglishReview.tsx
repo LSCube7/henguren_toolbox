@@ -62,10 +62,11 @@ function ReviewItem({ entry, edit }: { entry: ReviewEntry; edit: RequestEdit }) 
   </M3eExpansionPanel>;
 }
 
-export function EnglishReview({ rounds, filters, setFilters, busy, start, back, message, view, changeView, resume, maintain }: {
+export function EnglishReview({ onPrint, rounds, filters, setFilters, busy, start, back, message, view, changeView, resume, maintain }: {
   view: ReviewView; changeView: (view: ReviewView) => void; resume: (round: Round) => void;
   maintain: (change: RecordChange) => Promise<boolean>;
   rounds: Round[]; filters: ReviewFilters; setFilters: (f: ReviewFilters) => void; busy: boolean;
+  onPrint: (items: Pick<ReviewEntry,"ref"|"mode">[]) => void;
   start: (groups: ReturnType<typeof replayGroups>) => void; back: () => void; message: ReactNode;
 }) {
   const { t } = useI18n();
@@ -188,6 +189,8 @@ export function EnglishReview({ rounds, filters, setFilters, busy, start, back, 
                   update({...initialFilters,roundId:filters.roundId});
                   search.current?.focus();
                 }}>{t("english.reset")}</M3eButton>}
+                {available.length > 0 && <M3eButton variant="outlined" disabled={busy}
+                  onClick={() => onPrint(available.map(({ref,mode}) => ({ref,mode})))}>{t("sheet.filtered")}</M3eButton>}
                 {available.length > 0 && <M3eButton variant="filled" disabled={busy}
                   onClick={() => start(replayGroups(available))}>{t("english.replay",{n:available.length})}</M3eButton>}
               </div>

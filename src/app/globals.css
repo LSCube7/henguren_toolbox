@@ -3320,6 +3320,48 @@ button.rail-action { border: 0; cursor: pointer; }
   .notes-actions > a { inline-size: 100%; }
 }
 
+.english-print { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); }
+.paper-part {
+  display: grid;
+  grid-template-columns: minmax(8rem, 1fr) minmax(9rem, 12rem) auto auto;
+  align-items: center;
+  gap: 1rem;
+  padding-block-start: 1rem;
+  border-top: 1px solid var(--md-sys-color-outline-variant);
+}
+.paper-part m3e-form-field { min-width: 0; }
+.paper-up { rotate: 90deg; }
+.paper-down { rotate: -90deg; }
+.paper-part h3 { font: var(--md-sys-typescale-title-medium-font, 500 1rem/1.5rem system-ui); }
+.paper-sort { display: flex; justify-content: end; }
+.english-print .english-fields { align-items: center; }
+.paper-sheet { font-size: 11pt; overflow-wrap: anywhere; }
+.paper-sheet .print-sheet__header { break-after: avoid; }
+.paper-item { break-inside: avoid; padding-block: 2.5mm; }
+.paper-sheet[data-space="compact"] .paper-item { padding-block: 1mm; }
+.paper-sheet[data-space="wide"] .paper-item { padding-block: 4mm; }
+.paper-item h3 { padding-block-end: 1.5mm; border-block-end: 1px solid #89909c; }
+.paper-item h3 small { margin-inline-start: 1em; font-size: 10pt; font-weight: normal; }
+.paper-row { display: grid; grid-template-columns: 3em minmax(0, 1fr); gap: 0.7em; }
+.paper-number { text-align: end; font-variant-numeric: tabular-nums; }
+.paper-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1em; margin-block-start: 1mm; }
+.paper-blank { display: inline-block; min-width: 10em; font-size: 0.9em; border-bottom: 1px solid; margin-inline: 0.3em; }
+.paper-rule { height: 9mm; }
+.paper-sheet[data-ruled="true"] .paper-rule { border-bottom: 1px solid #9299a4; }
+.paper-keys p { margin: 1mm 0 0; font-size: 10pt; }
+@media screen and (max-width: 50rem) {
+  .paper-part { grid-template-columns: minmax(0, 1fr) minmax(9rem, 1fr); gap: 0.5rem; }
+  .paper-options { grid-template-columns: 1fr; }
+  .paper-item h3 small { display: block; margin-inline-start: 0; }
+  .paper-row { grid-template-columns: 2em minmax(0, 1fr); gap: 0.4em; }
+  .english-print .english-fields { grid-template-columns: minmax(0,1fr); }
+}
+@media print {
+  .app-content:has(> .english-print), .english-print { display: block; min-block-size: 0; }
+  .paper-sheet + .paper-sheet { break-before: page; }
+  .paper-sheet { color: black; }
+}
+
 .english-page .english-fields {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));

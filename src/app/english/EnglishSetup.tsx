@@ -34,34 +34,24 @@ export function Picker<T extends string>({ label, value, options, change, displa
   </SelectField>;
 }
 
-export function EnglishSetup({ data, settings, change, start, busy, status }: {
-  data: LocalEnglish; settings: Settings; change: (value: Settings) => void;
-  start: (round: Round) => void; busy: boolean; status?: ReactNode;
+export function ChapterSelection({settings,change,busy}: {
+  settings: Settings; change: (value: Settings) => void; busy: boolean;
 }) {
   const { t } = useI18n();
+  const { selected, topic } = settings;
   const [query,setQuery] = useState("");
-  const { selected, topic, scope, count, order, hints, writing, keywords } = settings;
   const search = query.trim().toLowerCase();
   const visible = chapters.filter(c => search
     ? [c.title,c.source,c.topic].some(s => s.toLowerCase().includes(search)) : c.topic === topic);
-  const ids = chapterItems(selected);
-  const available = modes.filter(m => !selected.length || ids.some(id => supports(id,m)));
-  const mode = available.includes(settings.mode) ? settings.mode : available[0];
-  const translating = mode === "translate";
-  const hintKey = translating ? "english.keyHints" : "english.hints";
-  const picked = filterItems(ids,mode,scope,data.rounds);
-  const size = count === "all" ? picked.length : Math.min(Number(count),picked.length);
   const all = visible.every(c => selected.includes(c.id));
   const update = (patch: Partial<Settings>) => change({ ...settings,...patch });
   const label = (c: typeof chapters[number]) =>
     (c.topic === "句型与翻译" || c.title.startsWith(c.source) || c.source === c.topic || c.source === "生活表达") ? c.title : c.source + " · " + c.title;
-  const numbers = ["5","10","20","50","all"];
   const chapterGroups = topics.map(name => ({
     name, count: chapters.filter(c => c.topic === name && selected.includes(c.id)).length
   })).filter(g => g.count > 0);
   const showGroups = chapterGroups.length > 1 || chapterGroups.some(g => g.name !== topic);
-  return <>
-    <section aria-labelledby="english-chapters">
+  return (<section aria-labelledby="english-chapters">
       <M3eCard variant="filled">
         <div slot="content" className="notes-card-content stack" inert={busy}>
           <div className="notes-progress-line">
@@ -97,7 +87,26 @@ export function EnglishSetup({ data, settings, change, start, busy, status }: {
           </div>}
         </div>
       </M3eCard>
-    </section>
+    </section>);
+}
+
+export function EnglishSetup({ data, settings, change, start, busy, status }: {
+  data: LocalEnglish; settings: Settings; change: (value: Settings) => void;
+  start: (round: Round) => void; busy: boolean; status?: ReactNode;
+}) {
+  const { t } = useI18n();
+  const { selected, scope, count, order, hints, writing, keywords } = settings;
+  const ids = chapterItems(selected);
+  const available = modes.filter(m => !selected.length || ids.some(id => supports(id,m)));
+  const mode = available.includes(settings.mode) ? settings.mode : available[0];
+  const translating = mode === "translate";
+  const hintKey = translating ? "english.keyHints" : "english.hints";
+  const picked = filterItems(ids,mode,scope,data.rounds);
+  const size = count === "all" ? picked.length : Math.min(Number(count),picked.length);
+  const update = (patch: Partial<Settings>) => change({ ...settings,...patch });
+  const numbers = ["5","10","20","50","all"];
+  return <>
+    <ChapterSelection settings={settings} change={change} busy={busy} />
     {!selected.length ? status : <section aria-labelledby="english-options" className="notes-panel-enter">
       <M3eCard variant="filled">
         <div slot="content" className="notes-card-content stack">

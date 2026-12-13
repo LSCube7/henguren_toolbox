@@ -36,6 +36,8 @@ function syncErrorCode(error: unknown) {
 
 function syncErrorMessageKey(error: unknown): MessageKey {
   switch (syncErrorCode(error)) {
+    case "ENGLISH_CONFLICT":
+    case "INVALID_ENGLISH": return "sync.panel.englishConflict";
     case "INVALID_NOTES":
     case "NOTES_CONFLICT": return "sync.panel.notesConflict";
     case "SNAPSHOT_TOO_LARGE": return "sync.panel.tooLarge";
@@ -215,8 +217,8 @@ export function LearningSyncPanel() {
             <M3eButton variant="text" disabled={syncing || refreshing} onClick={() => void refresh()}>{t("common.refresh")}</M3eButton>
           </div>
           <dl className="sync-panel-counts" aria-label={t("sync.panel.counts")}>
-            <div><dt>{t("sync.panel.local")}</dt><dd>{t("sync.panel.recordCounts", { words: syncSummary?.localCount ?? 0, mastery: syncSummary?.localMasteryCount ?? 0, notes: syncSummary?.localNotesCount ?? 0 })}</dd></div>
-            <div><dt>{t("sync.panel.cloud")}</dt><dd>{syncSummary?.cloudCount === undefined ? t("sync.panel.unknown") : t("sync.panel.recordCounts", { words: syncSummary.cloudCount, mastery: syncSummary.cloudMasteryCount ?? 0, notes: syncSummary.cloudNotesCount ?? 0 })}</dd></div>
+            <div><dt>{t("sync.panel.local")}</dt><dd>{t("sync.panel.recordCounts", { words: syncSummary?.localCount ?? 0, mastery: syncSummary?.localMasteryCount ?? 0, english: syncSummary?.localEnglishCount ?? 0, notes: syncSummary?.localNotesCount ?? 0 })}</dd></div>
+            <div><dt>{t("sync.panel.cloud")}</dt><dd>{syncSummary?.cloudCount === undefined ? t("sync.panel.unknown") : t("sync.panel.recordCounts", { words: syncSummary.cloudCount, mastery: syncSummary.cloudMasteryCount ?? 0, english: syncSummary.cloudEnglishCount ?? 0, notes: syncSummary.cloudNotesCount ?? 0 })}</dd></div>
           </dl>
           {syncSummary?.source !== "custom" ? <p className="helper-text">{t("sync.auto.description")}</p> : null}
           <p className="helper-text">{t("user.wrongbookSync.masteryMergeNote")}</p>

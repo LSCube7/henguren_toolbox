@@ -1,3 +1,4 @@
+import { englishHistory } from "./english-sync.ts";
 import { mergeStoredNotes, notesCount, type StoredNotes } from "./notes-sync.ts";
 import type { MasteryRecord } from "./mastery.ts";
 import type { WrongBookSnapshot } from "./types.ts";
@@ -7,6 +8,7 @@ export const guestLearningOwner = "guest";
 export function accountLearningOwner(userId: string) { return `account:${JSON.stringify(userId)}`; }
 
 export type LearningPartition = {
+  english?: import("./english-quiz").LocalEnglish;
   owner: string;
   wrongbook: WrongBookSnapshot;
   masteryRecords: MasteryRecord[];
@@ -26,6 +28,15 @@ export function hasPendingLearning(sync: LearningPartition["sync"]) {
 // reshuffling a session or importing an identical history must not queue a write.
 export function trackNotesChange(before: StoredNotes | undefined, next: LearningPartition) {
   if (!next.sync || next.owner === guestLearningOwner || notesCount(before) === notesCount(next.noteRounds)) return;
+  next.sync = { ...next.sync, notesVersion: (next.sync.notesVersion ?? 0) + 1 };
+}
+
+// Both histories travel together on a full sync. Keep the existing watermark
+// so a vocabulary-only upload never acknowledges either pending history.
+export function trackEnglishChange(before: LearningPartition["english"], next: LearningPartition) {
+  if (!next.sync || next.owner === guestLearningOwner || before === next.english) return;
+  // Edits, early completion and deletion markers can change without changing the count.
+  if (JSON.stringify(englishHistory(before)) === JSON.stringify(englishHistory(next.english))) return;
   next.sync = { ...next.sync, notesVersion: (next.sync.notesVersion ?? 0) + 1 };
 }
 

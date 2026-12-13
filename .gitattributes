@@ -5,3 +5,4 @@ src/assets/js/notes/raw/*.json -text whitespace=cr-at-eol
 # The Material Symbols build compares generated text byte-for-byte.
 public/fonts/LICENSE.material-symbols-rounded.txt text eol=lf
 src/generated/material-symbols.* text eol=lf
+src/assets/js/english/*.json -text

@@ -1,4 +1,5 @@
 "use client";
+import { englishCount } from "./english-sync";
 import { notesCount } from "./notes-sync";
 import { useSyncExternalStore } from "react";
 import { automaticLearningSync, cachedSyncSummary, invalidateSyncSummary, cancelSyncRequests, readWrongBookSyncSummary, subscribeSyncSummary, type WrongBookSyncSummary } from "./client-sync";
@@ -36,7 +37,7 @@ async function inspect() {
     observedVersion = version; lastChange = Date.now();
   }
   const cached = cachedSyncSummary() ?? state.summary;
-  const summary = cached ? { ...cached, localNotesCount: notesCount(partition.noteRounds), localCount: partition.wrongbook.records.length, localMasteryCount: partition.masteryRecords.length, status: !isOnline() ? "offline" as const : halted && state.error === "UNAUTHORIZED" ? "signed-out" as const : cached.status, user: halted && state.error === "UNAUTHORIZED" ? null : cached.user } : null;
+  const summary = cached ? { ...cached, localEnglishCount: englishCount(partition.english), localNotesCount: notesCount(partition.noteRounds), localCount: partition.wrongbook.records.length, localMasteryCount: partition.masteryRecords.length, status: !isOnline() ? "offline" as const : halted && state.error === "UNAUTHORIZED" ? "signed-out" as const : cached.status, user: halted && state.error === "UNAUTHORIZED" ? null : cached.user } : null;
   publish({ enabled, pending, introductionSeen: Boolean(partition.sync?.introductionSeen), summary, lastSuccessAt: partition.sync?.lastSuccessAt, busy: running || manualBusy,
     status: running || manualBusy ? "syncing" : !isOnline() ? "offline" : halted || state.error ? state.status : !enabled ? "idle" : pending ? "pending" : partition.sync?.lastSuccessAt ? "synced" : "idle" });
   return partition;

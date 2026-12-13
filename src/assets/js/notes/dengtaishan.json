@@ -1,0 +1,1814 @@
+{
+  "schemaVersion": 1,
+  "id": "dengtaishan",
+  "version": 3,
+  "bookId": "required-upper",
+  "book": "必修上",
+  "title": "登泰山记",
+  "questions": [
+    {
+      "id": "dengtaishan-q001",
+      "revision": 1,
+      "annotationId": "dengtaishan-a001",
+      "noteId": "dengtaishan-p120-l",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "阳谷皆入汶，阴谷皆入济。",
+      "target": {
+        "text": "阳谷",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a001-o2",
+          "text": "山北山谷中的水",
+          "explanation": "“山北山谷中的水”不符合此处语境。“阳谷”与下句“阴谷”按山的南北相对。"
+        },
+        {
+          "id": "dengtaishan-a001-o3",
+          "text": "山顶积雪融化的水",
+          "explanation": "“山顶积雪融化的水”不符合此处语境。“阳谷”与下句“阴谷”按山的南北相对。"
+        },
+        {
+          "id": "dengtaishan-a001-o4",
+          "text": "地下涌出的泉水",
+          "explanation": "“地下涌出的泉水”不符合此处语境。“阳谷”与下句“阴谷”按山的南北相对。"
+        },
+        {
+          "id": "dengtaishan-a001-o1",
+          "text": "山南山谷中的水",
+          "explanation": "“阳谷”与下句“阴谷”按山的南北相对。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a001-o1",
+      "explanation": "“阳谷”与下句“阴谷”按山的南北相对。",
+      "definition": "山南面山谷中的水。",
+      "sourceNoteTerm": "阳谷",
+      "sourceNoteDefinition": "山南面山谷中的水。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "l",
+      "sourceHash": "9e18430de9133ed73c05df85588bc7484282bae6c6d85116e62c5d232c0344e0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第120页（PDF第127页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q002",
+      "revision": 1,
+      "annotationId": "dengtaishan-a002",
+      "noteId": "dengtaishan-p120-m",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "当其南北分者，古长城也。",
+      "target": {
+        "text": "当其南北分者",
+        "start": 0,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a002-o3",
+          "text": "分别朝向南北的",
+          "explanation": "“分别朝向南北的”与本句语境不符。在那（阳谷和阴谷）南北分界处的。"
+        },
+        {
+          "id": "dengtaishan-a002-o4",
+          "text": "阻隔南北往来的",
+          "explanation": "“阻隔南北往来的”与本句语境不符。在那（阳谷和阴谷）南北分界处的。"
+        },
+        {
+          "id": "dengtaishan-a002-o1",
+          "text": "在南北分界处的",
+          "explanation": "在那（阳谷和阴谷）南北分界处的。"
+        },
+        {
+          "id": "dengtaishan-a002-o2",
+          "text": "向南北两边流动的",
+          "explanation": "“向南北两边流动的”与本句语境不符。在那（阳谷和阴谷）南北分界处的。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a002-o1",
+      "explanation": "在那（阳谷和阴谷）南北分界处的。",
+      "definition": "在那（阳谷和阴谷）南北分界处的。",
+      "sourceNoteTerm": "当其南北分者",
+      "sourceNoteDefinition": "在那（阳谷和阴谷）南北分界处的。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "m",
+      "sourceHash": "311345548ec520de1dc3cda7801dcd973772f92a0ba5562e0307ab298d21086b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q003",
+      "revision": 1,
+      "annotationId": "dengtaishan-a003",
+      "noteId": "dengtaishan-p120-o",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "余以乾隆三十九年十二月，自京师乘风雪，历齐河、长清，穿泰山西北谷，越长城之限，至于泰安。",
+      "target": {
+        "text": "以",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a003-o4",
+          "text": "来",
+          "explanation": "“来”与本句语境不符。在。"
+        },
+        {
+          "id": "dengtaishan-a003-o1",
+          "text": "在",
+          "explanation": "在。"
+        },
+        {
+          "id": "dengtaishan-a003-o2",
+          "text": "因为",
+          "explanation": "“因为”与本句语境不符。在。"
+        },
+        {
+          "id": "dengtaishan-a003-o3",
+          "text": "用",
+          "explanation": "“用”与本句语境不符。在。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a003-o1",
+      "explanation": "在。",
+      "definition": "在。",
+      "sourceNoteTerm": "以",
+      "sourceNoteDefinition": "在。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "o",
+      "sourceHash": "d1f3e42ead02d57c82a09bcb41913fb636ee369d4695e55670a2f973365fbdb7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q004",
+      "revision": 1,
+      "annotationId": "dengtaishan-a004",
+      "noteId": "dengtaishan-p120-q",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "自京师乘风雪，历齐河、长清",
+      "target": {
+        "text": "乘",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a004-o1",
+          "text": "冒着",
+          "explanation": "风雪是从京师出发时迎面的天气。"
+        },
+        {
+          "id": "dengtaishan-a004-o2",
+          "text": "乘坐",
+          "explanation": "“乘坐”不符合此处语境。风雪是从京师出发时迎面的天气。"
+        },
+        {
+          "id": "dengtaishan-a004-o3",
+          "text": "驱赶",
+          "explanation": "“驱赶”不符合此处语境。风雪是从京师出发时迎面的天气。"
+        },
+        {
+          "id": "dengtaishan-a004-o4",
+          "text": "依靠",
+          "explanation": "“依靠”不符合此处语境。风雪是从京师出发时迎面的天气。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a004-o1",
+      "explanation": "风雪是从京师出发时迎面的天气。",
+      "definition": "这里是“冒”的意思。",
+      "sourceNoteTerm": "乘",
+      "sourceNoteDefinition": "这里是“冒”的意思。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "q",
+      "sourceHash": "824e209f0fe1fde888bc4c11246c747668328df2a6dc305b2bf0ac4b5a95a413",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第120页（PDF第127页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q005",
+      "revision": 1,
+      "annotationId": "dengtaishan-a005",
+      "noteId": "dengtaishan-p120-s",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "越长城之限，至于泰安。",
+      "target": {
+        "text": "限",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a005-o2",
+          "text": "门槛",
+          "explanation": "“门槛”与本句语境不符。界限。"
+        },
+        {
+          "id": "dengtaishan-a005-o3",
+          "text": "阻挡",
+          "explanation": "“阻挡”与本句语境不符。界限。"
+        },
+        {
+          "id": "dengtaishan-a005-o4",
+          "text": "限定",
+          "explanation": "“限定”与本句语境不符。界限。"
+        },
+        {
+          "id": "dengtaishan-a005-o1",
+          "text": "界限",
+          "explanation": "界限。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a005-o1",
+      "explanation": "界限。",
+      "definition": "界限。",
+      "sourceNoteTerm": "限",
+      "sourceNoteDefinition": "界限。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "s",
+      "sourceHash": "6ffc2d0378459a7baa388752d97e40e04d5f02e6206196513fb1ebe03cda811b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q006",
+      "revision": 1,
+      "annotationId": "dengtaishan-a006",
+      "noteId": "dengtaishan-p120-t",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "是月丁未，与知府朱孝纯子颍由南麓登。",
+      "target": {
+        "text": "是月丁未",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a006-o3",
+          "text": "该月的第一天",
+          "explanation": "“该月的第一天”与本句语境不符。这个月的丁未日（乾隆三十九年十二月二十八日）。"
+        },
+        {
+          "id": "dengtaishan-a006-o4",
+          "text": "丁未年的最后一月",
+          "explanation": "“丁未年的最后一月”与本句语境不符。这个月的丁未日（乾隆三十九年十二月二十八日）。"
+        },
+        {
+          "id": "dengtaishan-a006-o1",
+          "text": "当月的丁未日",
+          "explanation": "这个月的丁未日（乾隆三十九年十二月二十八日）。"
+        },
+        {
+          "id": "dengtaishan-a006-o2",
+          "text": "丁未年的正月",
+          "explanation": "“丁未年的正月”与本句语境不符。这个月的丁未日（乾隆三十九年十二月二十八日）。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a006-o1",
+      "explanation": "这个月的丁未日（乾隆三十九年十二月二十八日）。",
+      "definition": "这个月的丁未日（乾隆三十九年十二月二十八日）。",
+      "sourceNoteTerm": "是月丁未",
+      "sourceNoteDefinition": "这个月的丁未日（乾隆三十九年十二月二十八日）。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "t",
+      "sourceHash": "bfc595f954300a3b3d7254ad0a77b8b1baf5e126f402d703319dc00a8f1c5fdb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q007",
+      "revision": 1,
+      "annotationId": "dengtaishan-a007",
+      "noteId": "dengtaishan-p120-v",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "道皆砌石为磴，其级七千有余。",
+      "target": {
+        "text": "磴",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a007-o4",
+          "text": "石柱",
+          "explanation": "“石柱”与本句语境不符。石阶。"
+        },
+        {
+          "id": "dengtaishan-a007-o1",
+          "text": "石阶",
+          "explanation": "石阶。"
+        },
+        {
+          "id": "dengtaishan-a007-o2",
+          "text": "石壁",
+          "explanation": "“石壁”与本句语境不符。石阶。"
+        },
+        {
+          "id": "dengtaishan-a007-o3",
+          "text": "石桥",
+          "explanation": "“石桥”与本句语境不符。石阶。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a007-o1",
+      "explanation": "石阶。",
+      "definition": "石阶。",
+      "sourceNoteTerm": "磴",
+      "sourceNoteDefinition": "石阶。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "v",
+      "sourceHash": "b96c94b4d4c864064e3de4d0b2556724343208cbf79ae5c3827c14a33c0c3ef8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q008",
+      "revision": 1,
+      "annotationId": "dengtaishan-a008",
+      "noteId": "dengtaishan-p121-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "余始循以入，道少半，越中岭，复循西谷，遂至其巅。",
+      "target": {
+        "text": "循以入",
+        "start": 2,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a008-o1",
+          "text": "顺着中谷进山",
+          "explanation": "顺着（中谷）进山。"
+        },
+        {
+          "id": "dengtaishan-a008-o2",
+          "text": "沿原路出山",
+          "explanation": "“沿原路出山”与本句语境不符。顺着（中谷）进山。"
+        },
+        {
+          "id": "dengtaishan-a008-o3",
+          "text": "绕开中谷入山",
+          "explanation": "“绕开中谷入山”与本句语境不符。顺着（中谷）进山。"
+        },
+        {
+          "id": "dengtaishan-a008-o4",
+          "text": "从东谷下山",
+          "explanation": "“从东谷下山”与本句语境不符。顺着（中谷）进山。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a008-o1",
+      "explanation": "顺着（中谷）进山。",
+      "definition": "顺着（中谷）进山。",
+      "sourceNoteTerm": "循以入",
+      "sourceNoteDefinition": "顺着（中谷）进山。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "b",
+      "sourceHash": "2b94c31e6428b233fb56fc9746edae37750897f41e377fa1d02e1cf80083da12",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q009",
+      "revision": 1,
+      "annotationId": "dengtaishan-a009",
+      "noteId": "dengtaishan-p121-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "余始循以入，道少半，越中岭，复循西谷，遂至其巅。",
+      "target": {
+        "text": "道少半",
+        "start": 6,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a009-o2",
+          "text": "还差一半就到山脚",
+          "explanation": "“还差一半就到山脚”不符合此处语境。顺中谷进山后，走未半程才越过中岭。"
+        },
+        {
+          "id": "dengtaishan-a009-o3",
+          "text": "在半山腰停宿",
+          "explanation": "“在半山腰停宿”不符合此处语境。顺中谷进山后，走未半程才越过中岭。"
+        },
+        {
+          "id": "dengtaishan-a009-o4",
+          "text": "已经走完一半以上",
+          "explanation": "“已经走完一半以上”不符合此处语境。顺中谷进山后，走未半程才越过中岭。"
+        },
+        {
+          "id": "dengtaishan-a009-o1",
+          "text": "路不到一半",
+          "explanation": "顺中谷进山后，走未半程才越过中岭。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a009-o1",
+      "explanation": "顺中谷进山后，走未半程才越过中岭。",
+      "definition": "路不到一半。",
+      "sourceNoteTerm": "道少半",
+      "sourceNoteDefinition": "路不到一半。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "c",
+      "sourceHash": "101f479cca4147535f566eef64ebe5b667cd435a45c8e71fadf0628a346aa464",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页（PDF第128页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q010",
+      "revision": 1,
+      "annotationId": "dengtaishan-a010",
+      "noteId": "dengtaishan-p121-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "崖限当道者，世皆谓之天门云。",
+      "target": {
+        "text": "限",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a010-o3",
+          "text": "险关",
+          "explanation": "“险关”与本句语境不符。门槛。"
+        },
+        {
+          "id": "dengtaishan-a010-o4",
+          "text": "限定",
+          "explanation": "“限定”与本句语境不符。门槛。"
+        },
+        {
+          "id": "dengtaishan-a010-o1",
+          "text": "门槛",
+          "explanation": "门槛。"
+        },
+        {
+          "id": "dengtaishan-a010-o2",
+          "text": "界线",
+          "explanation": "“界线”与本句语境不符。门槛。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a010-o1",
+      "explanation": "门槛。",
+      "definition": "门槛。",
+      "sourceNoteTerm": "崖限当道者",
+      "sourceNoteDefinition": "像门槛一样横在路上的山崖。限，门槛。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "e",
+      "sourceHash": "718049ab20bd83d7d2583d9104c63672990df93973963734e641e8b9b16879bd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q011",
+      "revision": 1,
+      "annotationId": "dengtaishan-a011",
+      "noteId": "dengtaishan-p121-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "崖限当道者，世皆谓之天门云。",
+      "target": {
+        "text": "云",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a011-o4",
+          "text": "称呼",
+          "explanation": "“称呼”与本句语境不符。助词，无实义。"
+        },
+        {
+          "id": "dengtaishan-a011-o1",
+          "text": "助词，无实义",
+          "explanation": "助词，无实义。"
+        },
+        {
+          "id": "dengtaishan-a011-o2",
+          "text": "说话",
+          "explanation": "“说话”与本句语境不符。助词，无实义。"
+        },
+        {
+          "id": "dengtaishan-a011-o3",
+          "text": "云层",
+          "explanation": "“云层”与本句语境不符。助词，无实义。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a011-o1",
+      "explanation": "助词，无实义。",
+      "definition": "助词，无实义。",
+      "sourceNoteTerm": "云",
+      "sourceNoteDefinition": "助词，无实义。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "f",
+      "sourceHash": "1169b1285a3f19155463cf57f05f186436315f9af95ec41395f77c1dae9f8bb0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q012",
+      "revision": 1,
+      "annotationId": "dengtaishan-a012",
+      "noteId": "dengtaishan-p121-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "道中迷雾冰滑，磴几不可登。",
+      "target": {
+        "text": "几",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a012-o1",
+          "text": "几乎",
+          "explanation": "几乎。"
+        },
+        {
+          "id": "dengtaishan-a012-o2",
+          "text": "几次",
+          "explanation": "“几次”与本句语境不符。几乎。"
+        },
+        {
+          "id": "dengtaishan-a012-o3",
+          "text": "几天",
+          "explanation": "“几天”与本句语境不符。几乎。"
+        },
+        {
+          "id": "dengtaishan-a012-o4",
+          "text": "桌案",
+          "explanation": "“桌案”与本句语境不符。几乎。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a012-o1",
+      "explanation": "几乎。",
+      "definition": "几乎。",
+      "sourceNoteTerm": "几",
+      "sourceNoteDefinition": "几乎。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "g",
+      "sourceHash": "06a063737e490e9029326b2f0f130a888f5e7462c7ccaffc845d903cfd278d43",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q013",
+      "revision": 1,
+      "annotationId": "dengtaishan-a013",
+      "noteId": "dengtaishan-p121-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "苍山负雪，明烛天南。",
+      "target": {
+        "text": "负",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a013-o2",
+          "text": "违背",
+          "explanation": "“违背”与本句语境不符。背。"
+        },
+        {
+          "id": "dengtaishan-a013-o3",
+          "text": "失败",
+          "explanation": "“失败”与本句语境不符。背。"
+        },
+        {
+          "id": "dengtaishan-a013-o4",
+          "text": "依靠",
+          "explanation": "“依靠”与本句语境不符。背。"
+        },
+        {
+          "id": "dengtaishan-a013-o1",
+          "text": "背",
+          "explanation": "背。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a013-o1",
+      "explanation": "背。",
+      "definition": "背。",
+      "sourceNoteTerm": "苍山负雪，明烛天南",
+      "sourceNoteDefinition": "青黑色的山上覆盖着白雪，雪反射的光照亮了南面的天空。负，背。烛，照。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "h",
+      "sourceHash": "9e74a1dff8688f813ffaecd0ea346bde3d54a808a0a123d82d38c684e6ec50d6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q014",
+      "revision": 1,
+      "annotationId": "dengtaishan-a014",
+      "noteId": "dengtaishan-p121-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "苍山负雪，明烛天南。",
+      "target": {
+        "text": "烛",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a014-o3",
+          "text": "火把",
+          "explanation": "“火把”与本句语境不符。照。"
+        },
+        {
+          "id": "dengtaishan-a014-o4",
+          "text": "点燃",
+          "explanation": "“点燃”与本句语境不符。照。"
+        },
+        {
+          "id": "dengtaishan-a014-o1",
+          "text": "照",
+          "explanation": "照。"
+        },
+        {
+          "id": "dengtaishan-a014-o2",
+          "text": "观看",
+          "explanation": "“观看”与本句语境不符。照。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a014-o1",
+      "explanation": "照。",
+      "definition": "照。",
+      "sourceNoteTerm": "苍山负雪，明烛天南",
+      "sourceNoteDefinition": "青黑色的山上覆盖着白雪，雪反射的光照亮了南面的天空。负，背。烛，照。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "h",
+      "sourceHash": "1fc0bbc2b8ff05725fdcca3d4ca5e72edbf50f4075fd06f26f331a4dbcb24904",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q015",
+      "revision": 1,
+      "annotationId": "dengtaishan-a015",
+      "noteId": "dengtaishan-p121-i",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "望晚日照城郭，汶水、徂徕如画",
+      "target": {
+        "text": "城郭",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a015-o4",
+          "text": "城外乡村",
+          "explanation": "“城外乡村”与本句语境不符。指城市。"
+        },
+        {
+          "id": "dengtaishan-a015-o1",
+          "text": "城市",
+          "explanation": "指城市。"
+        },
+        {
+          "id": "dengtaishan-a015-o2",
+          "text": "内城城墙",
+          "explanation": "“内城城墙”与本句语境不符。指城市。"
+        },
+        {
+          "id": "dengtaishan-a015-o3",
+          "text": "城门",
+          "explanation": "“城门”与本句语境不符。指城市。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a015-o1",
+      "explanation": "指城市。",
+      "definition": "指城市。",
+      "sourceNoteTerm": "城郭",
+      "sourceNoteDefinition": "指城市。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "i",
+      "sourceHash": "509aceaa96f535cb01cc89ef36db9e193c3c209c3a9eedc0a95e64f7fe8f05a8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q016",
+      "revision": 1,
+      "annotationId": "dengtaishan-a016",
+      "noteId": "dengtaishan-p121-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "汶水、徂徕如画，而半山居雾若带然。",
+      "target": {
+        "text": "居",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a016-o1",
+          "text": "停留",
+          "explanation": "停留。"
+        },
+        {
+          "id": "dengtaishan-a016-o2",
+          "text": "居住的房屋",
+          "explanation": "“居住的房屋”与本句语境不符。停留。"
+        },
+        {
+          "id": "dengtaishan-a016-o3",
+          "text": "占有",
+          "explanation": "“占有”与本句语境不符。停留。"
+        },
+        {
+          "id": "dengtaishan-a016-o4",
+          "text": "位于",
+          "explanation": "“位于”与本句语境不符。停留。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a016-o1",
+      "explanation": "停留。",
+      "definition": "停留。",
+      "sourceNoteTerm": "居",
+      "sourceNoteDefinition": "停留。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "k",
+      "sourceHash": "4e607f9c66898544ee0c49612f3136b7f5b60d3eae6ac5b48040486f1860bfa2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q017",
+      "revision": 1,
+      "annotationId": "dengtaishan-a017",
+      "noteId": "dengtaishan-p121-l",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "戊申晦，五鼓，与子颍坐日观亭，待日出。",
+      "target": {
+        "text": "晦",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a017-o2",
+          "text": "农历每月初一",
+          "explanation": "“农历每月初一”与本句语境不符。农历每月的最后一天。"
+        },
+        {
+          "id": "dengtaishan-a017-o3",
+          "text": "农历每月十五",
+          "explanation": "“农历每月十五”与本句语境不符。农历每月的最后一天。"
+        },
+        {
+          "id": "dengtaishan-a017-o4",
+          "text": "农历一年末日",
+          "explanation": "“农历一年末日”与本句语境不符。农历每月的最后一天。"
+        },
+        {
+          "id": "dengtaishan-a017-o1",
+          "text": "农历每月末日",
+          "explanation": "农历每月的最后一天。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a017-o1",
+      "explanation": "农历每月的最后一天。",
+      "definition": "农历每月的最后一天。",
+      "sourceNoteTerm": "戊申晦",
+      "sourceNoteDefinition": "戊申日月底这一天。晦，农历每月的最后一天。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "l",
+      "sourceHash": "074b61e79450b14ed42f08734520d2d8c6cdff425bbafdca2be98f5a6c957ee3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q018",
+      "revision": 1,
+      "annotationId": "dengtaishan-a018",
+      "noteId": "dengtaishan-p121-m",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "戊申晦，五鼓，与子颍坐日观亭，待日出。",
+      "target": {
+        "text": "五鼓",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a018-o3",
+          "text": "五面鼓",
+          "explanation": "“五面鼓”与本句语境不符。五更。"
+        },
+        {
+          "id": "dengtaishan-a018-o4",
+          "text": "下午五时",
+          "explanation": "“下午五时”与本句语境不符。五更。"
+        },
+        {
+          "id": "dengtaishan-a018-o1",
+          "text": "五更",
+          "explanation": "五更。"
+        },
+        {
+          "id": "dengtaishan-a018-o2",
+          "text": "五次击鼓",
+          "explanation": "“五次击鼓”与本句语境不符。五更。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a018-o1",
+      "explanation": "五更。",
+      "definition": "五更。",
+      "sourceNoteTerm": "五鼓",
+      "sourceNoteDefinition": "五更。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "m",
+      "sourceHash": "9067249bdf4226c28b7cc9eb88923f8ca783f2c55659de5e394dee1f2b1f7df9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q019",
+      "revision": 1,
+      "annotationId": "dengtaishan-a019",
+      "noteId": "dengtaishan-p121-o",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "亭东自足下皆云漫。",
+      "target": {
+        "text": "漫",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a019-o4",
+          "text": "水满",
+          "explanation": "“水满”与本句语境不符。弥漫。"
+        },
+        {
+          "id": "dengtaishan-a019-o1",
+          "text": "弥漫",
+          "explanation": "弥漫。"
+        },
+        {
+          "id": "dengtaishan-a019-o2",
+          "text": "随意",
+          "explanation": "“随意”与本句语境不符。弥漫。"
+        },
+        {
+          "id": "dengtaishan-a019-o3",
+          "text": "漫长",
+          "explanation": "“漫长”与本句语境不符。弥漫。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a019-o1",
+      "explanation": "弥漫。",
+      "definition": "弥漫。",
+      "sourceNoteTerm": "漫",
+      "sourceNoteDefinition": "弥漫。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "o",
+      "sourceHash": "26a08b66abb07918d7be80ec13bd4df692f0295c424d6d0b0df87870a429bfdb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q020",
+      "revision": 1,
+      "annotationId": "dengtaishan-a020",
+      "noteId": "dengtaishan-p121-p",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "稍见云中白若樗蒱数十立者",
+      "target": {
+        "text": "稍",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a020-o1",
+          "text": "逐渐",
+          "explanation": "逐渐。"
+        },
+        {
+          "id": "dengtaishan-a020-o2",
+          "text": "稍微",
+          "explanation": "“稍微”与本句语境不符。逐渐。"
+        },
+        {
+          "id": "dengtaishan-a020-o3",
+          "text": "很快",
+          "explanation": "“很快”与本句语境不符。逐渐。"
+        },
+        {
+          "id": "dengtaishan-a020-o4",
+          "text": "暂时",
+          "explanation": "“暂时”与本句语境不符。逐渐。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a020-o1",
+      "explanation": "逐渐。",
+      "definition": "逐渐。",
+      "sourceNoteTerm": "稍",
+      "sourceNoteDefinition": "逐渐。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "p",
+      "sourceHash": "c656898787412586926f0eb44bcb9bb13a6cd6716b2b6bf9020545a28c4ae1c4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q021",
+      "revision": 1,
+      "annotationId": "dengtaishan-a021",
+      "noteId": "dengtaishan-p121-q",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "稍见云中白若樗蒱数十立者",
+      "target": {
+        "text": "樗蒱",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a021-o2",
+          "text": "树木的枝条",
+          "explanation": "“树木的枝条”与本句语境不符。古代的一种博戏，这里指樗蒱所用的掷具，长形而末端尖锐，立起来像山峰。"
+        },
+        {
+          "id": "dengtaishan-a021-o3",
+          "text": "祭祀用的礼器",
+          "explanation": "“祭祀用的礼器”与本句语境不符。古代的一种博戏，这里指樗蒱所用的掷具，长形而末端尖锐，立起来像山峰。"
+        },
+        {
+          "id": "dengtaishan-a021-o4",
+          "text": "登山用的石阶",
+          "explanation": "“登山用的石阶”与本句语境不符。古代的一种博戏，这里指樗蒱所用的掷具，长形而末端尖锐，立起来像山峰。"
+        },
+        {
+          "id": "dengtaishan-a021-o1",
+          "text": "博戏所用的掷具",
+          "explanation": "古代的一种博戏，这里指樗蒱所用的掷具，长形而末端尖锐，立起来像山峰。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a021-o1",
+      "explanation": "古代的一种博戏，这里指樗蒱所用的掷具，长形而末端尖锐，立起来像山峰。",
+      "definition": "古代的一种博戏，这里指樗蒱所用的掷具，长形而末端尖锐，立起来像山峰。",
+      "sourceNoteTerm": "樗蒱",
+      "sourceNoteDefinition": "古代的一种博戏，这里指樗蒱所用的掷具，长形而末端尖锐，立起来像山峰。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "q",
+      "sourceHash": "21be350193eb67c1597408f8a552b4dfa8d4888bcdfbeb1325a3f39e62302651",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q022",
+      "revision": 1,
+      "annotationId": "dengtaishan-a022",
+      "noteId": "dengtaishan-p121-r",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "极天云一线异色，须臾成五采。",
+      "target": {
+        "text": "极天",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a022-o3",
+          "text": "天亮",
+          "explanation": "“天亮”与本句语境不符。天边。"
+        },
+        {
+          "id": "dengtaishan-a022-o4",
+          "text": "天色",
+          "explanation": "“天色”与本句语境不符。天边。"
+        },
+        {
+          "id": "dengtaishan-a022-o1",
+          "text": "天边",
+          "explanation": "天边。"
+        },
+        {
+          "id": "dengtaishan-a022-o2",
+          "text": "天顶",
+          "explanation": "“天顶”与本句语境不符。天边。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a022-o1",
+      "explanation": "天边。",
+      "definition": "天边。",
+      "sourceNoteTerm": "极天",
+      "sourceNoteDefinition": "天边。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "r",
+      "sourceHash": "f953655f5cde76cf16f1ff384e04553a9dfd93be8358c848824317d3e5186ac5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q023",
+      "revision": 1,
+      "annotationId": "dengtaishan-a023",
+      "noteId": "dengtaishan-p121-s",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "极天云一线异色，须臾成五采。",
+      "target": {
+        "text": "采",
+        "start": 12,
+        "end": 13
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "dengtaishan-a023-o4",
+          "text": "材",
+          "explanation": "“材”与本句语境不符。同“彩”。"
+        },
+        {
+          "id": "dengtaishan-a023-o1",
+          "text": "彩",
+          "explanation": "同“彩”。"
+        },
+        {
+          "id": "dengtaishan-a023-o2",
+          "text": "菜",
+          "explanation": "“菜”与本句语境不符。同“彩”。"
+        },
+        {
+          "id": "dengtaishan-a023-o3",
+          "text": "睬",
+          "explanation": "“睬”与本句语境不符。同“彩”。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a023-o1",
+      "explanation": "同“彩”。",
+      "definition": "同“彩”。",
+      "sourceNoteTerm": "采",
+      "sourceNoteDefinition": "同“彩”。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "s",
+      "sourceHash": "9710e9187bbc149e7582f8bc211b2ed3c913128b671ddf85648d29fbcfeeeb2b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q024",
+      "revision": 1,
+      "annotationId": "dengtaishan-a024",
+      "noteId": "dengtaishan-p121-t",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "正赤如丹，下有红光动摇承之",
+      "target": {
+        "text": "丹",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a024-o1",
+          "text": "朱砂",
+          "explanation": "朱砂。"
+        },
+        {
+          "id": "dengtaishan-a024-o2",
+          "text": "红霞",
+          "explanation": "“红霞”与本句语境不符。朱砂。"
+        },
+        {
+          "id": "dengtaishan-a024-o3",
+          "text": "丹药",
+          "explanation": "“丹药”与本句语境不符。朱砂。"
+        },
+        {
+          "id": "dengtaishan-a024-o4",
+          "text": "赤土",
+          "explanation": "“赤土”与本句语境不符。朱砂。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a024-o1",
+      "explanation": "朱砂。",
+      "definition": "朱砂。",
+      "sourceNoteTerm": "丹",
+      "sourceNoteDefinition": "朱砂。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "t",
+      "sourceHash": "a0cf18e4e2a7616cad3bb950c806dc9e4f75804bb821912729e235ff339be689",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q025",
+      "revision": 1,
+      "annotationId": "dengtaishan-a025",
+      "noteId": "dengtaishan-p121-u",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "日上，正赤如丹，下有红光动摇承之，或曰，此东海也。",
+      "target": {
+        "text": "东海",
+        "start": 21,
+        "end": 23
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a025-o2",
+          "text": "山顶所见的湖水",
+          "explanation": "“山顶所见的湖水”与本句语境不符。泛指东面的海。这里是想象，实际上在泰山顶上并不能看见东海。"
+        },
+        {
+          "id": "dengtaishan-a025-o3",
+          "text": "山下东方的云海",
+          "explanation": "“山下东方的云海”与本句语境不符。泛指东面的海。这里是想象，实际上在泰山顶上并不能看见东海。"
+        },
+        {
+          "id": "dengtaishan-a025-o4",
+          "text": "东方沿海的郡县",
+          "explanation": "“东方沿海的郡县”与本句语境不符。泛指东面的海。这里是想象，实际上在泰山顶上并不能看见东海。"
+        },
+        {
+          "id": "dengtaishan-a025-o1",
+          "text": "想象中东面的海",
+          "explanation": "泛指东面的海。这里是想象，实际上在泰山顶上并不能看见东海。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a025-o1",
+      "explanation": "泛指东面的海。这里是想象，实际上在泰山顶上并不能看见东海。",
+      "definition": "泛指东面的海。这里是想象，实际上在泰山顶上并不能看见东海。",
+      "sourceNoteTerm": "东海",
+      "sourceNoteDefinition": "泛指东面的海。这里是想象，实际上在泰山顶上并不能看见东海。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "u",
+      "sourceHash": "02e4baf9047ff2c974145c7eafd47915aa0879a28b581fa3a786b841034c30cd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q026",
+      "revision": 1,
+      "annotationId": "dengtaishan-a026",
+      "noteId": "dengtaishan-p121-v",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "回视日观以西峰，或得日或否，绛皓驳色，而皆若偻。",
+      "target": {
+        "text": "或得日或否",
+        "start": 8,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a026-o3",
+          "text": "有人看到日出有人错过",
+          "explanation": "“有人看到日出有人错过”与本句语境不符。有的被日光照着，有的没有被照着。"
+        },
+        {
+          "id": "dengtaishan-a026-o4",
+          "text": "有的山峰高有的低",
+          "explanation": "“有的山峰高有的低”与本句语境不符。有的被日光照着，有的没有被照着。"
+        },
+        {
+          "id": "dengtaishan-a026-o1",
+          "text": "有的被日光照到，有的没有",
+          "explanation": "有的被日光照着，有的没有被照着。"
+        },
+        {
+          "id": "dengtaishan-a026-o2",
+          "text": "有时天晴有时阴天",
+          "explanation": "“有时天晴有时阴天”与本句语境不符。有的被日光照着，有的没有被照着。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a026-o1",
+      "explanation": "有的被日光照着，有的没有被照着。",
+      "definition": "有的被日光照着，有的没有被照着。",
+      "sourceNoteTerm": "或得日或否",
+      "sourceNoteDefinition": "有的被日光照着，有的没有被照着。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "v",
+      "sourceHash": "23be7a1085f785900d108d5fa9d425a587671efe6d7d1b67ad4eecd12a4a75bf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q027",
+      "revision": 1,
+      "annotationId": "dengtaishan-a027",
+      "noteId": "dengtaishan-p121-w",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "回视日观以西峰，或得日或否，绛皓驳色，而皆若偻。",
+      "target": {
+        "text": "绛",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a027-o4",
+          "text": "浅黄",
+          "explanation": "“浅黄”与本句语境不符。大红。"
+        },
+        {
+          "id": "dengtaishan-a027-o1",
+          "text": "大红",
+          "explanation": "大红。"
+        },
+        {
+          "id": "dengtaishan-a027-o2",
+          "text": "淡紫",
+          "explanation": "“淡紫”与本句语境不符。大红。"
+        },
+        {
+          "id": "dengtaishan-a027-o3",
+          "text": "青黑",
+          "explanation": "“青黑”与本句语境不符。大红。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a027-o1",
+      "explanation": "大红。",
+      "definition": "大红。",
+      "sourceNoteTerm": "绛皓驳色",
+      "sourceNoteDefinition": "或红或白，颜色错杂。绛，大红。皓，白。驳，杂。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "w",
+      "sourceHash": "7c8fba238b81c21ea24c5f4b695705c1d3385b2e356a990bdc82c9c9b31ed6d3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q028",
+      "revision": 1,
+      "annotationId": "dengtaishan-a028",
+      "noteId": "dengtaishan-p121-w",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "回视日观以西峰，或得日或否，绛皓驳色，而皆若偻。",
+      "target": {
+        "text": "皓",
+        "start": 15,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a028-o1",
+          "text": "白",
+          "explanation": "白。"
+        },
+        {
+          "id": "dengtaishan-a028-o2",
+          "text": "黑",
+          "explanation": "“黑”与本句语境不符。白。"
+        },
+        {
+          "id": "dengtaishan-a028-o3",
+          "text": "红",
+          "explanation": "“红”与本句语境不符。白。"
+        },
+        {
+          "id": "dengtaishan-a028-o4",
+          "text": "绿",
+          "explanation": "“绿”与本句语境不符。白。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a028-o1",
+      "explanation": "白。",
+      "definition": "白。",
+      "sourceNoteTerm": "绛皓驳色",
+      "sourceNoteDefinition": "或红或白，颜色错杂。绛，大红。皓，白。驳，杂。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "w",
+      "sourceHash": "724cb81d99ed90b0edce75f4812d1d336cb9d3c558c221c04a6995571d2e3a2d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q029",
+      "revision": 1,
+      "annotationId": "dengtaishan-a029",
+      "noteId": "dengtaishan-p121-w",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "回视日观以西峰，或得日或否，绛皓驳色，而皆若偻。",
+      "target": {
+        "text": "驳",
+        "start": 16,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a029-o2",
+          "text": "反驳",
+          "explanation": "“反驳”与本句语境不符。杂。"
+        },
+        {
+          "id": "dengtaishan-a029-o3",
+          "text": "剥落",
+          "explanation": "“剥落”与本句语境不符。杂。"
+        },
+        {
+          "id": "dengtaishan-a029-o4",
+          "text": "连接",
+          "explanation": "“连接”与本句语境不符。杂。"
+        },
+        {
+          "id": "dengtaishan-a029-o1",
+          "text": "杂",
+          "explanation": "杂。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a029-o1",
+      "explanation": "杂。",
+      "definition": "杂。",
+      "sourceNoteTerm": "绛皓驳色",
+      "sourceNoteDefinition": "或红或白，颜色错杂。绛，大红。皓，白。驳，杂。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "w",
+      "sourceHash": "565fa1f5e606704e6a19f16bb4647f8afca1befbdbdb23ae978693ea2fa65c94",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q030",
+      "revision": 1,
+      "annotationId": "dengtaishan-a030",
+      "noteId": "dengtaishan-p121-x",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "回视日观以西峰，或得日或否，绛皓驳色，而皆若偻。",
+      "target": {
+        "text": "偻",
+        "start": 22,
+        "end": 23
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a030-o3",
+          "text": "并排相连的样子",
+          "explanation": "“并排相连的样子”与本句语境不符。脊背弯曲的样子。引申为鞠躬的样子。日观峰西面诸峰都比日观峰低，所以说“若偻”。"
+        },
+        {
+          "id": "dengtaishan-a030-o4",
+          "text": "向后仰倒的样子",
+          "explanation": "“向后仰倒的样子”与本句语境不符。脊背弯曲的样子。引申为鞠躬的样子。日观峰西面诸峰都比日观峰低，所以说“若偻”。"
+        },
+        {
+          "id": "dengtaishan-a030-o1",
+          "text": "弯腰鞠躬的样子",
+          "explanation": "脊背弯曲的样子。引申为鞠躬的样子。日观峰西面诸峰都比日观峰低，所以说“若偻”。"
+        },
+        {
+          "id": "dengtaishan-a030-o2",
+          "text": "挺拔直立的样子",
+          "explanation": "“挺拔直立的样子”与本句语境不符。脊背弯曲的样子。引申为鞠躬的样子。日观峰西面诸峰都比日观峰低，所以说“若偻”。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a030-o1",
+      "explanation": "脊背弯曲的样子。引申为鞠躬的样子。日观峰西面诸峰都比日观峰低，所以说“若偻”。",
+      "definition": "脊背弯曲的样子。引申为鞠躬的样子。日观峰西面诸峰都比日观峰低，所以说“若偻”。",
+      "sourceNoteTerm": "偻",
+      "sourceNoteDefinition": "脊背弯曲的样子。引申为鞠躬的样子。日观峰西面诸峰都比日观峰低，所以说“若偻”。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "x",
+      "sourceHash": "3c94fe7bfe1a64a7e6b349d0d83e34cf25a413bf47d971c86f5e8618b395a771",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q031",
+      "revision": 1,
+      "annotationId": "dengtaishan-a031",
+      "noteId": "dengtaishan-p121-y",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "亭西有岱祠，又有碧霞元君祠。",
+      "target": {
+        "text": "岱祠",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a031-o4",
+          "text": "山神的住所",
+          "explanation": "“山神的住所”与本句语境不符。东岳大帝庙。"
+        },
+        {
+          "id": "dengtaishan-a031-o1",
+          "text": "东岳大帝庙",
+          "explanation": "东岳大帝庙。"
+        },
+        {
+          "id": "dengtaishan-a031-o2",
+          "text": "西岳庙",
+          "explanation": "“西岳庙”与本句语境不符。东岳大帝庙。"
+        },
+        {
+          "id": "dengtaishan-a031-o3",
+          "text": "孔庙",
+          "explanation": "“孔庙”与本句语境不符。东岳大帝庙。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a031-o1",
+      "explanation": "东岳大帝庙。",
+      "definition": "东岳大帝庙。",
+      "sourceNoteTerm": "岱祠",
+      "sourceNoteDefinition": "东岳大帝庙。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "y",
+      "sourceHash": "41497bdbec56b794459f092b8d3407e6df1b55446a0e97c94e667619dec8d4b3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q032",
+      "revision": 1,
+      "annotationId": "dengtaishan-a032",
+      "noteId": "dengtaishan-p121-@7",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "皇帝行宫在碧霞元君祠东。",
+      "target": {
+        "text": "行宫",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a032-o1",
+          "text": "皇帝巡行时的住所",
+          "explanation": "皇帝出外巡行时居住的处所。"
+        },
+        {
+          "id": "dengtaishan-a032-o2",
+          "text": "官员办公的衙署",
+          "explanation": "“官员办公的衙署”与本句语境不符。皇帝出外巡行时居住的处所。"
+        },
+        {
+          "id": "dengtaishan-a032-o3",
+          "text": "登山者投宿的客栈",
+          "explanation": "“登山者投宿的客栈”与本句语境不符。皇帝出外巡行时居住的处所。"
+        },
+        {
+          "id": "dengtaishan-a032-o4",
+          "text": "祭祀山神的庙宇",
+          "explanation": "“祭祀山神的庙宇”与本句语境不符。皇帝出外巡行时居住的处所。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a032-o1",
+      "explanation": "皇帝出外巡行时居住的处所。",
+      "definition": "皇帝出外巡行时居住的处所。",
+      "sourceNoteTerm": "行宫",
+      "sourceNoteDefinition": "皇帝出外巡行时居住的处所。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "dcd121f0816997ce3d720224e901d3aa22d913177740052ba0a4acd3c7622542",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q033",
+      "revision": 1,
+      "annotationId": "dengtaishan-a033",
+      "noteId": "dengtaishan-p121-@9",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "其远古刻尽漫失。",
+      "target": {
+        "text": "漫失",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "dengtaishan-a033-o2",
+          "text": "随水漂走",
+          "explanation": "“随水漂走”与本句语境不符。模糊或缺失。"
+        },
+        {
+          "id": "dengtaishan-a033-o3",
+          "text": "散布各处",
+          "explanation": "“散布各处”与本句语境不符。模糊或缺失。"
+        },
+        {
+          "id": "dengtaishan-a033-o4",
+          "text": "遗失方向",
+          "explanation": "“遗失方向”与本句语境不符。模糊或缺失。"
+        },
+        {
+          "id": "dengtaishan-a033-o1",
+          "text": "模糊或缺失",
+          "explanation": "模糊或缺失。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a033-o1",
+      "explanation": "模糊或缺失。",
+      "definition": "模糊或缺失。",
+      "sourceNoteTerm": "漫失",
+      "sourceNoteDefinition": "模糊或缺失。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "@9",
+      "sourceHash": "9370bfe8ccc751eedf8fa76e99d384a8e0d933335bf7cf0cba41354abff7897f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "dengtaishan-q034",
+      "revision": 1,
+      "annotationId": "dengtaishan-a034",
+      "noteId": "dengtaishan-p121-ホ",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "dengtaishan",
+      "title": "登泰山记",
+      "sentence": "石苍黑色，多平方，少圜。",
+      "target": {
+        "text": "圜",
+        "start": 10,
+        "end": 11
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "dengtaishan-a034-o3",
+          "text": "原",
+          "explanation": "“原”与本句语境不符。同“圆”。"
+        },
+        {
+          "id": "dengtaishan-a034-o4",
+          "text": "环",
+          "explanation": "“环”与本句语境不符。同“圆”。"
+        },
+        {
+          "id": "dengtaishan-a034-o1",
+          "text": "圆",
+          "explanation": "同“圆”。"
+        },
+        {
+          "id": "dengtaishan-a034-o2",
+          "text": "园",
+          "explanation": "“园”与本句语境不符。同“圆”。"
+        }
+      ],
+      "correctOptionId": "dengtaishan-a034-o1",
+      "explanation": "同“圆”。",
+      "definition": "同“圆”。",
+      "sourceNoteTerm": "圜",
+      "sourceNoteDefinition": "同“圆”。",
+      "textbookPage": 121,
+      "sourceNoteLabel": "ホ",
+      "sourceHash": "a9b2161c178632c4d2abe3b53fcbf492ea80401d75261fcfef3ef8100e40b0a3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第121页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "id": "ni-xinglunan",
+  "version": 3,
+  "bookId": "selective-lower",
+  "book": "选必下",
+  "title": "拟行路难（其四）",
+  "questions": [
+    {
+      "id": "ni-xinglunan-q001",
+      "revision": 1,
+      "annotationId": "ni-xinglunan-a001",
+      "noteId": "ni-xinglunan-p115-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "ni-xinglunan",
+      "title": "拟行路难（其四）",
+      "sentence": "酌酒以自宽，举杯断绝歌《路难》。",
+      "target": {
+        "text": "自宽",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "ni-xinglunan-a001-o2",
+          "text": "宽恕他人",
+          "explanation": "“宽恕他人”不符合此处语境。举杯是自我排遣愁情。"
+        },
+        {
+          "id": "ni-xinglunan-a001-o3",
+          "text": "放宽约束",
+          "explanation": "“放宽约束”不符合此处语境。举杯是自我排遣愁情。"
+        },
+        {
+          "id": "ni-xinglunan-a001-o4",
+          "text": "拓宽道路",
+          "explanation": "“拓宽道路”不符合此处语境。举杯是自我排遣愁情。"
+        },
+        {
+          "id": "ni-xinglunan-a001-o1",
+          "text": "自我宽慰",
+          "explanation": "举杯是自我排遣愁情。"
+        }
+      ],
+      "correctOptionId": "ni-xinglunan-a001-o1",
+      "explanation": "举杯是自我排遣愁情。",
+      "definition": "自我宽慰。",
+      "sourceNoteTerm": "自宽",
+      "sourceNoteDefinition": "自我宽慰。",
+      "textbookPage": 115,
+      "sourceNoteLabel": "b",
+      "sourceHash": "23942db5c51f08e36f269462dfc468481bb47507f63e2d1ea47c1c5bcc362d63",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第115页（PDF第120页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "ni-xinglunan-q002",
+      "revision": 1,
+      "annotationId": "ni-xinglunan-a002",
+      "noteId": "ni-xinglunan-p115-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "ni-xinglunan",
+      "title": "拟行路难（其四）",
+      "sentence": "酌酒以自宽，举杯断绝歌《路难》。",
+      "target": {
+        "text": "举杯断绝歌《路难》",
+        "start": 6,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "ni-xinglunan-a002-o3",
+          "text": "放下酒杯开始唱歌",
+          "explanation": "“放下酒杯开始唱歌”与本句语境不符。因举杯饮酒而中断了《行路难》的歌唱。"
+        },
+        {
+          "id": "ni-xinglunan-a002-o4",
+          "text": "举杯唱歌与友人诀别",
+          "explanation": "“举杯唱歌与友人诀别”与本句语境不符。因举杯饮酒而中断了《行路难》的歌唱。"
+        },
+        {
+          "id": "ni-xinglunan-a002-o1",
+          "text": "举杯饮酒而中断歌唱",
+          "explanation": "因举杯饮酒而中断了《行路难》的歌唱。"
+        },
+        {
+          "id": "ni-xinglunan-a002-o2",
+          "text": "唱完《行路难》才举杯",
+          "explanation": "“唱完《行路难》才举杯”与本句语境不符。因举杯饮酒而中断了《行路难》的歌唱。"
+        }
+      ],
+      "correctOptionId": "ni-xinglunan-a002-o1",
+      "explanation": "因举杯饮酒而中断了《行路难》的歌唱。",
+      "definition": "因举杯饮酒而中断了《行路难》的歌唱。",
+      "sourceNoteTerm": "举杯断绝歌路难",
+      "sourceNoteDefinition": "因举杯饮酒而中断了《行路难》的歌唱。",
+      "textbookPage": 115,
+      "sourceNoteLabel": "c",
+      "sourceHash": "5bf9d2767d346a0a42bee89b26ba3b290b51fab38f742c35ac7ce89dea4e62c9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第115页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "ni-xinglunan-q003",
+      "revision": 1,
+      "annotationId": "ni-xinglunan-a003",
+      "noteId": "ni-xinglunan-p115-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "ni-xinglunan",
+      "title": "拟行路难（其四）",
+      "sentence": "心非木石岂无感？吞声踯躅不敢言。",
+      "target": {
+        "text": "无感",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "ni-xinglunan-a003-o4",
+          "text": "不能判断方向",
+          "explanation": "“不能判断方向”不符合此处语境。以心非木石反问，说明人有哀乐之感。"
+        },
+        {
+          "id": "ni-xinglunan-a003-o1",
+          "text": "不为哀乐所动，没有感触",
+          "explanation": "以心非木石反问，说明人有哀乐之感。"
+        },
+        {
+          "id": "ni-xinglunan-a003-o2",
+          "text": "无从感知冷热",
+          "explanation": "“无从感知冷热”不符合此处语境。以心非木石反问，说明人有哀乐之感。"
+        },
+        {
+          "id": "ni-xinglunan-a003-o3",
+          "text": "没有听见歌声",
+          "explanation": "“没有听见歌声”不符合此处语境。以心非木石反问，说明人有哀乐之感。"
+        }
+      ],
+      "correctOptionId": "ni-xinglunan-a003-o1",
+      "explanation": "以心非木石反问，说明人有哀乐之感。",
+      "definition": "不为哀乐所动，没有感触。",
+      "sourceNoteTerm": "无感",
+      "sourceNoteDefinition": "不为哀乐所动，没有感触。",
+      "textbookPage": 115,
+      "sourceNoteLabel": "d",
+      "sourceHash": "408ed29c1971d153a87937f151a2b210098e2ecb5daa1887973a6d103c6a83c7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第115页（PDF第120页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "ni-xinglunan-q004",
+      "revision": 1,
+      "annotationId": "ni-xinglunan-a004",
+      "noteId": "ni-xinglunan-p115-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "ni-xinglunan",
+      "title": "拟行路难（其四）",
+      "sentence": "心非木石岂无感？吞声踯躅不敢言。",
+      "target": {
+        "text": "吞声",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "ni-xinglunan-a004-o1",
+          "text": "不敢出声",
+          "explanation": "下句“不敢言”直说心声无法发出。"
+        },
+        {
+          "id": "ni-xinglunan-a004-o2",
+          "text": "把声调拖长",
+          "explanation": "“把声调拖长”不符合此处语境。下句“不敢言”直说心声无法发出。"
+        },
+        {
+          "id": "ni-xinglunan-a004-o3",
+          "text": "放声高歌",
+          "explanation": "“放声高歌”不符合此处语境。下句“不敢言”直说心声无法发出。"
+        },
+        {
+          "id": "ni-xinglunan-a004-o4",
+          "text": "默读诗篇",
+          "explanation": "“默读诗篇”不符合此处语境。下句“不敢言”直说心声无法发出。"
+        }
+      ],
+      "correctOptionId": "ni-xinglunan-a004-o1",
+      "explanation": "下句“不敢言”直说心声无法发出。",
+      "definition": "不敢出声。",
+      "sourceNoteTerm": "吞声",
+      "sourceNoteDefinition": "不敢出声。",
+      "textbookPage": 115,
+      "sourceNoteLabel": "e",
+      "sourceHash": "4dd87a456a21f509dcf962caf5c38705a295982d59cdb934209cde6e50ed3a7b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第115页（PDF第120页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    }
+  ]
+}

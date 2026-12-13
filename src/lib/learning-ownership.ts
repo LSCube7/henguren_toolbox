@@ -1,3 +1,5 @@
+import { englishHistory } from "./english-sync.ts";
+import { mergeStoredNotes, notesCount, type StoredNotes } from "./notes-sync.ts";
 import type { MasteryRecord } from "./mastery.ts";
 import type { WrongBookSnapshot } from "./types.ts";
 import type { VocabSyncSnapshot } from "./vocab-sync.ts";
@@ -6,12 +8,62 @@ export const guestLearningOwner = "guest";
 export function accountLearningOwner(userId: string) { return `account:${JSON.stringify(userId)}`; }
 
 export type LearningPartition = {
+  english?: import("./english-quiz").LocalEnglish;
   owner: string;
   wrongbook: WrongBookSnapshot;
   masteryRecords: MasteryRecord[];
+  noteRounds?: StoredNotes;
   uploaded?: VocabSyncSnapshot;
-  sync?: { enabled: boolean; preferenceSet?: boolean; localVersion: number; confirmedVersion: number; lastSuccessAt?: string; lastCloudVersion?: string; lastCheckAt?: number; introductionSeen?: boolean };
+  sync?: { enabled: boolean; preferenceSet?: boolean; localVersion: number; confirmedVersion: number; notesVersion?: number; confirmedNotesVersion?: number; lastSuccessAt?: string; lastCloudVersion?: string; lastCheckAt?: number; introductionSeen?: boolean };
 };
+
+type LearningSync = NonNullable<LearningPartition["sync"]>;
+
+export function hasPendingLearning(sync: LearningPartition["sync"]) {
+  return Boolean(sync && (sync.localVersion !== sync.confirmedVersion ||
+    (sync.notesVersion ?? 0) !== (sync.confirmedNotesVersion ?? 0)));
+}
+
+// Submitted events are immutable and append-only. Advancing the local cursor,
+// reshuffling a session or importing an identical history must not queue a write.
+export function trackNotesChange(before: StoredNotes | undefined, next: LearningPartition) {
+  if (!next.sync || next.owner === guestLearningOwner || notesCount(before) === notesCount(next.noteRounds)) return;
+  next.sync = { ...next.sync, notesVersion: (next.sync.notesVersion ?? 0) + 1 };
+}
+
+// Both histories travel together on a full sync. Keep the existing watermark
+// so a vocabulary-only upload never acknowledges either pending history.
+export function trackEnglishChange(before: LearningPartition["english"], next: LearningPartition) {
+  if (!next.sync || next.owner === guestLearningOwner || before === next.english) return;
+  // Edits, early completion and deletion markers can change without changing the count.
+  if (JSON.stringify(englishHistory(before)) === JSON.stringify(englishHistory(next.english))) return;
+  next.sync = { ...next.sync, notesVersion: (next.sync.notesVersion ?? 0) + 1 };
+}
+
+export function confirmLearningUpload(current: LearningSync, sentVersion: number, sentNotesVersion: number | undefined, cloudVersion?: string): LearningSync {
+  return {
+    ...current,
+    confirmedVersion: sentVersion,
+    ...(sentNotesVersion === undefined ? {} : { confirmedNotesVersion: sentNotesVersion }),
+    // A vocabulary-only operation may have skipped remote note attempts.
+    lastCloudVersion: sentNotesVersion === undefined ? undefined : cloudVersion,
+    lastSuccessAt: new Date().toISOString(),
+    lastCheckAt: Date.now()
+  };
+}
+
+export function adoptGuestNotes(account: StoredNotes | undefined, guest: StoredNotes | undefined) {
+  if (!guest) return { notes: account, remaining: undefined };
+  const merged = mergeStoredNotes(account, guest);
+  const active = merged.session && merged.session.index < merged.session.questions.length;
+  const pending = guest.session && guest.session.index < guest.session.questions.length;
+  // Keep a second unfinished round resumable in its original partition.
+  const keepGuest = active && pending && merged.session?.id !== guest.session?.id;
+  return {
+    notes: !active && pending ? mergeStoredNotes(guest, merged) : merged,
+    remaining: keepGuest ? { ...guest, rounds: guest.rounds.filter((a) => a.id === guest.session?.id) } : undefined
+  };
+}
 
 /** Legacy false also represented a default, so only marked choices override the new default. */
 export function withLearningSyncDefaults(partition: LearningPartition): LearningPartition {

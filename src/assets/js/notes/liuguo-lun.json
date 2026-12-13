@@ -1,0 +1,1444 @@
+{
+  "schemaVersion": 1,
+  "id": "liuguo-lun",
+  "version": 3,
+  "bookId": "required-lower",
+  "book": "必修下",
+  "title": "六国论",
+  "questions": [
+    {
+      "id": "liuguo-lun-q001",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a001",
+      "noteId": "liuguo-lun-p150-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "非兵不利，战不善，弊在赂秦。",
+      "target": {
+        "text": "赂",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a001-o2",
+          "text": "索取财物",
+          "explanation": "“索取财物”与本句语境不符。赠送财物。"
+        },
+        {
+          "id": "liuguo-lun-a001-o3",
+          "text": "占有土地",
+          "explanation": "“占有土地”与本句语境不符。赠送财物。"
+        },
+        {
+          "id": "liuguo-lun-a001-o4",
+          "text": "征收赋税",
+          "explanation": "“征收赋税”与本句语境不符。赠送财物。"
+        },
+        {
+          "id": "liuguo-lun-a001-o1",
+          "text": "赠送财物",
+          "explanation": "赠送财物。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a001-o1",
+      "explanation": "赠送财物。",
+      "definition": "赠送财物。",
+      "sourceNoteTerm": "赂秦",
+      "sourceNoteDefinition": "以财物赠予秦国，这里指向秦割地求和。赂，赠送财物。",
+      "textbookPage": 150,
+      "sourceNoteLabel": "b",
+      "sourceHash": "c465abdc703e5bcd118c0f472ee421a4b1b7ac311a5f91510acd53c454994b54",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第150页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q002",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a002",
+      "noteId": "liuguo-lun-p150-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "或曰：六国互丧，率赂秦耶？",
+      "target": {
+        "text": "或曰",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a002-o3",
+          "text": "或许说",
+          "explanation": "“或许说”与本句语境不符。有人说。这是设问。下句的“曰”是对设问的回答。"
+        },
+        {
+          "id": "liuguo-lun-a002-o4",
+          "text": "有人回答",
+          "explanation": "“有人回答”与本句语境不符。有人说。这是设问。下句的“曰”是对设问的回答。"
+        },
+        {
+          "id": "liuguo-lun-a002-o1",
+          "text": "有人说",
+          "explanation": "有人说。这是设问。下句的“曰”是对设问的回答。"
+        },
+        {
+          "id": "liuguo-lun-a002-o2",
+          "text": "有时说",
+          "explanation": "“有时说”与本句语境不符。有人说。这是设问。下句的“曰”是对设问的回答。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a002-o1",
+      "explanation": "有人说。这是设问。下句的“曰”是对设问的回答。",
+      "definition": "有人说。这是设问。下句的“曰”是对设问的回答。",
+      "sourceNoteTerm": "或曰",
+      "sourceNoteDefinition": "有人说。这是设问。下句的“曰”是对设问的回答。",
+      "textbookPage": 150,
+      "sourceNoteLabel": "c",
+      "sourceHash": "b3c9f43d41bd99ebc99f1c34850417fbb7798b899a2676b5ab53d7110407f9ec",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第150页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q003",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a003",
+      "noteId": "liuguo-lun-p150-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "或曰：六国互丧，率赂秦耶？",
+      "target": {
+        "text": "互丧",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a003-o4",
+          "text": "丧失军队但保存国家",
+          "explanation": "“丧失军队但保存国家”不符合此处语境。询问各国接连亡国的原因。"
+        },
+        {
+          "id": "liuguo-lun-a003-o1",
+          "text": "相继灭亡",
+          "explanation": "询问各国接连亡国的原因。"
+        },
+        {
+          "id": "liuguo-lun-a003-o2",
+          "text": "同时结盟",
+          "explanation": "“同时结盟”不符合此处语境。询问各国接连亡国的原因。"
+        },
+        {
+          "id": "liuguo-lun-a003-o3",
+          "text": "互相灭掉对方",
+          "explanation": "“互相灭掉对方”不符合此处语境。询问各国接连亡国的原因。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a003-o1",
+      "explanation": "询问各国接连亡国的原因。",
+      "definition": "相继灭亡。",
+      "sourceNoteTerm": "互丧",
+      "sourceNoteDefinition": "相继灭亡。",
+      "textbookPage": 150,
+      "sourceNoteLabel": "d",
+      "sourceHash": "a644ff4eb5ac18c04245a9c7232a86b5be09f7812549ea288d5f1e1c881b0bd6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第150页（PDF第157页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q004",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a004",
+      "noteId": "liuguo-lun-p150-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "或曰：六国互丧，率赂秦耶？",
+      "target": {
+        "text": "率",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a004-o1",
+          "text": "全都、一概",
+          "explanation": "“率赂秦耶”问是否每一国都赂秦。"
+        },
+        {
+          "id": "liuguo-lun-a004-o2",
+          "text": "率领",
+          "explanation": "“率领”不符合此处语境。“率赂秦耶”问是否每一国都赂秦。"
+        },
+        {
+          "id": "liuguo-lun-a004-o3",
+          "text": "大概",
+          "explanation": "“大概”不符合此处语境。“率赂秦耶”问是否每一国都赂秦。"
+        },
+        {
+          "id": "liuguo-lun-a004-o4",
+          "text": "草率地",
+          "explanation": "“草率地”不符合此处语境。“率赂秦耶”问是否每一国都赂秦。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a004-o1",
+      "explanation": "“率赂秦耶”问是否每一国都赂秦。",
+      "definition": "全都，一概。",
+      "sourceNoteTerm": "率",
+      "sourceNoteDefinition": "全都，一概。",
+      "textbookPage": 150,
+      "sourceNoteLabel": "e",
+      "sourceHash": "801e3bb946255a1514fca2e437e6916e5ce271c3251ca684102b6b414acd6c00",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第150页（PDF第157页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q005",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a005",
+      "noteId": "liuguo-lun-p150-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "盖失强援，不能独完。",
+      "target": {
+        "text": "完",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a005-o2",
+          "text": "完结",
+          "explanation": "“完结”与本句语境不符。保全。"
+        },
+        {
+          "id": "liuguo-lun-a005-o3",
+          "text": "完整",
+          "explanation": "“完整”与本句语境不符。保全。"
+        },
+        {
+          "id": "liuguo-lun-a005-o4",
+          "text": "修建",
+          "explanation": "“修建”与本句语境不符。保全。"
+        },
+        {
+          "id": "liuguo-lun-a005-o1",
+          "text": "保全",
+          "explanation": "保全。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a005-o1",
+      "explanation": "保全。",
+      "definition": "保全。",
+      "sourceNoteTerm": "完",
+      "sourceNoteDefinition": "保全。",
+      "textbookPage": 150,
+      "sourceNoteLabel": "f",
+      "sourceHash": "87b8bdd74afbc64c629bbbbf22765715d949a2adc8c80de8ab952003f0f666d2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第150页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q006",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a006",
+      "noteId": "liuguo-lun-p150-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "秦以攻取之外，小则获邑",
+      "target": {
+        "text": "以攻取",
+        "start": 1,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a006-o3",
+          "text": "拿去进攻",
+          "explanation": "“拿去进攻”与本句语境不符。用攻战（的方法）取得。"
+        },
+        {
+          "id": "liuguo-lun-a006-o4",
+          "text": "把战果送人",
+          "explanation": "“把战果送人”与本句语境不符。用攻战（的方法）取得。"
+        },
+        {
+          "id": "liuguo-lun-a006-o1",
+          "text": "用攻战（的方法）取得",
+          "explanation": "用攻战（的方法）取得。"
+        },
+        {
+          "id": "liuguo-lun-a006-o2",
+          "text": "用谈判取得",
+          "explanation": "“用谈判取得”与本句语境不符。用攻战（的方法）取得。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a006-o1",
+      "explanation": "用攻战（的方法）取得。",
+      "definition": "用攻战（的方法）取得。",
+      "sourceNoteTerm": "以攻取",
+      "sourceNoteDefinition": "用攻战（的方法）取得。",
+      "textbookPage": 150,
+      "sourceNoteLabel": "g",
+      "sourceHash": "a02052ce47dbe2d26dbf4fef2b9d5760b02c2b3c40020eb42d85f1c37f73489b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第150页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q007",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a007",
+      "noteId": "liuguo-lun-p150-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "思厥先祖父，暴霜露，斩荆棘",
+      "target": {
+        "text": "厥",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a007-o4",
+          "text": "“都”",
+          "explanation": "““都””与本句语境不符。相当于“其”。"
+        },
+        {
+          "id": "liuguo-lun-a007-o1",
+          "text": "相当于“其”",
+          "explanation": "相当于“其”。"
+        },
+        {
+          "id": "liuguo-lun-a007-o2",
+          "text": "“我”",
+          "explanation": "““我””与本句语境不符。相当于“其”。"
+        },
+        {
+          "id": "liuguo-lun-a007-o3",
+          "text": "“这”",
+          "explanation": "““这””与本句语境不符。相当于“其”。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a007-o1",
+      "explanation": "相当于“其”。",
+      "definition": "相当于“其”。",
+      "sourceNoteTerm": "厥先祖父",
+      "sourceNoteDefinition": "他们的祖辈父辈。厥，相当于“其”。祖父，泛指祖辈、父辈。",
+      "textbookPage": 150,
+      "sourceNoteLabel": "h",
+      "sourceHash": "a83b8230d98091db3497d233a6138f5e62ba8dc41fd8aa28e7c7faf6bb5f2222",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第150页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q008",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a008",
+      "noteId": "liuguo-lun-p150-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "思厥先祖父，暴霜露，斩荆棘",
+      "target": {
+        "text": "祖父",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a008-o1",
+          "text": "祖辈和父辈",
+          "explanation": "泛指祖辈、父辈。"
+        },
+        {
+          "id": "liuguo-lun-a008-o2",
+          "text": "父亲的父亲一人",
+          "explanation": "“父亲的父亲一人”与本句语境不符。泛指祖辈、父辈。"
+        },
+        {
+          "id": "liuguo-lun-a008-o3",
+          "text": "本族的兄弟",
+          "explanation": "“本族的兄弟”与本句语境不符。泛指祖辈、父辈。"
+        },
+        {
+          "id": "liuguo-lun-a008-o4",
+          "text": "祖先中的君王",
+          "explanation": "“祖先中的君王”与本句语境不符。泛指祖辈、父辈。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a008-o1",
+      "explanation": "泛指祖辈、父辈。",
+      "definition": "泛指祖辈、父辈。",
+      "sourceNoteTerm": "厥先祖父",
+      "sourceNoteDefinition": "他们的祖辈父辈。厥，相当于“其”。祖父，泛指祖辈、父辈。",
+      "textbookPage": 150,
+      "sourceNoteLabel": "h",
+      "sourceHash": "574c0803e6c311f8a68f13f4186785bfa7f67de627467d7aa9186c8502412cfa",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第150页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q009",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a009",
+      "noteId": "liuguo-lun-p150-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "思厥先祖父，暴霜露，斩荆棘",
+      "target": {
+        "text": "暴",
+        "start": 6,
+        "end": 7
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "liuguo-lun-a009-o2",
+          "text": "爆",
+          "explanation": "“爆”与本句语境不符。同“曝”。"
+        },
+        {
+          "id": "liuguo-lun-a009-o3",
+          "text": "报",
+          "explanation": "“报”与本句语境不符。同“曝”。"
+        },
+        {
+          "id": "liuguo-lun-a009-o4",
+          "text": "抱",
+          "explanation": "“抱”与本句语境不符。同“曝”。"
+        },
+        {
+          "id": "liuguo-lun-a009-o1",
+          "text": "曝",
+          "explanation": "同“曝”。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a009-o1",
+      "explanation": "同“曝”。",
+      "definition": "同“曝”。",
+      "sourceNoteTerm": "暴霜露",
+      "sourceNoteDefinition": "暴露在霜露之中。和下文的“斩荆棘”连起来，形容创业的艰苦。暴，同“曝”。",
+      "textbookPage": 150,
+      "sourceNoteLabel": "i",
+      "sourceHash": "248daaa6e9322a539cf80332c7f66fcb0e487c7bd417e4f975b5a414675e2eba",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第150页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q010",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a010",
+      "noteId": "liuguo-lun-p150-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "子孙视之不甚惜，举以予人",
+      "target": {
+        "text": "举以予人",
+        "start": 8,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a010-o3",
+          "text": "夺取他人土地",
+          "explanation": "“夺取他人土地”与本句语境不符。拿来送给别人。"
+        },
+        {
+          "id": "liuguo-lun-a010-o4",
+          "text": "举兵援助别人",
+          "explanation": "“举兵援助别人”与本句语境不符。拿来送给别人。"
+        },
+        {
+          "id": "liuguo-lun-a010-o1",
+          "text": "拿来送给别人",
+          "explanation": "拿来送给别人。"
+        },
+        {
+          "id": "liuguo-lun-a010-o2",
+          "text": "举荐给别人",
+          "explanation": "“举荐给别人”与本句语境不符。拿来送给别人。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a010-o1",
+      "explanation": "拿来送给别人。",
+      "definition": "拿来送给别人。",
+      "sourceNoteTerm": "举以予人",
+      "sourceNoteDefinition": "拿来送给别人。",
+      "textbookPage": 150,
+      "sourceNoteLabel": "j",
+      "sourceHash": "0d1e44e62d3a1be304fa4a8db5ef1d68fabd69474b70f38f77cbee0c2dd894f3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第150页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q011",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a011",
+      "noteId": "liuguo-lun-p150-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "然则诸侯之地有限，暴秦之欲无厌，奉之弥繁，侵之愈急。",
+      "target": {
+        "text": "奉之弥繁，侵之愈急",
+        "start": 16,
+        "end": 25
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "liuguo-lun-a011-o4",
+          "text": "赋税越重，百姓反抗越急",
+          "explanation": "“赋税越重，百姓反抗越急”与本句语境不符。六国送给秦越多，秦侵犯六国越厉害。"
+        },
+        {
+          "id": "liuguo-lun-a011-o1",
+          "text": "送给秦越多，秦侵略越急",
+          "explanation": "六国送给秦越多，秦侵犯六国越厉害。"
+        },
+        {
+          "id": "liuguo-lun-a011-o2",
+          "text": "秦得到越多，进攻越缓",
+          "explanation": "“秦得到越多，进攻越缓”与本句语境不符。六国送给秦越多，秦侵犯六国越厉害。"
+        },
+        {
+          "id": "liuguo-lun-a011-o3",
+          "text": "六国越团结，秦进攻越急",
+          "explanation": "“六国越团结，秦进攻越急”与本句语境不符。六国送给秦越多，秦侵犯六国越厉害。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a011-o1",
+      "explanation": "六国送给秦越多，秦侵犯六国越厉害。",
+      "definition": "六国送给秦越多，秦侵犯六国越厉害。",
+      "sourceNoteTerm": "奉之弥繁，侵之愈急",
+      "sourceNoteDefinition": "六国送给秦越多，秦侵犯六国越厉害。",
+      "textbookPage": 150,
+      "sourceNoteLabel": "k",
+      "sourceHash": "f5bf9ade5b2f73f0084294a0dd263929f3ff58dadb1f97fcdf47d1439a31cb49",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第150页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q012",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a012",
+      "noteId": "liuguo-lun-p150-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "故不战而强弱胜负已判矣。",
+      "target": {
+        "text": "判",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a012-o1",
+          "text": "决定、确定",
+          "explanation": "“强弱胜负已判”说不战而结局已定。"
+        },
+        {
+          "id": "liuguo-lun-a012-o2",
+          "text": "分开领土",
+          "explanation": "“分开领土”不符合此处语境。“强弱胜负已判”说不战而结局已定。"
+        },
+        {
+          "id": "liuguo-lun-a012-o3",
+          "text": "评判法条",
+          "explanation": "“评判法条”不符合此处语境。“强弱胜负已判”说不战而结局已定。"
+        },
+        {
+          "id": "liuguo-lun-a012-o4",
+          "text": "推迟较量",
+          "explanation": "“推迟较量”不符合此处语境。“强弱胜负已判”说不战而结局已定。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a012-o1",
+      "explanation": "“强弱胜负已判”说不战而结局已定。",
+      "definition": "决定，确定。",
+      "sourceNoteTerm": "判",
+      "sourceNoteDefinition": "决定，确定。",
+      "textbookPage": 150,
+      "sourceNoteLabel": "l",
+      "sourceHash": "75531698094e0b1bab3a77123bf38b01e8050a459f879cc81b253abcf475848c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第150页（PDF第157页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q013",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a013",
+      "noteId": "liuguo-lun-p150-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "齐人未尝赂秦，终继五国迁灭",
+      "target": {
+        "text": "迁灭",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a013-o2",
+          "text": "迁都",
+          "explanation": "“迁都”与本句语境不符。灭亡。"
+        },
+        {
+          "id": "liuguo-lun-a013-o3",
+          "text": "流亡",
+          "explanation": "“流亡”与本句语境不符。灭亡。"
+        },
+        {
+          "id": "liuguo-lun-a013-o4",
+          "text": "削弱",
+          "explanation": "“削弱”与本句语境不符。灭亡。"
+        },
+        {
+          "id": "liuguo-lun-a013-o1",
+          "text": "灭亡",
+          "explanation": "灭亡。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a013-o1",
+      "explanation": "灭亡。",
+      "definition": "灭亡。",
+      "sourceNoteTerm": "迁灭",
+      "sourceNoteDefinition": "灭亡。",
+      "textbookPage": 150,
+      "sourceNoteLabel": "n",
+      "sourceHash": "912712d39335af9ccf09ba3d3f363c010684c6f377559eabce5f85f9564041c3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第150页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q014",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a014",
+      "noteId": "liuguo-lun-p150-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "与嬴而不助五国也。",
+      "target": {
+        "text": "与",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a014-o3",
+          "text": "参与",
+          "explanation": "“参与”与本句语境不符。亲附、亲近。"
+        },
+        {
+          "id": "liuguo-lun-a014-o4",
+          "text": "允许",
+          "explanation": "“允许”与本句语境不符。亲附、亲近。"
+        },
+        {
+          "id": "liuguo-lun-a014-o1",
+          "text": "亲附、亲近",
+          "explanation": "亲附、亲近。"
+        },
+        {
+          "id": "liuguo-lun-a014-o2",
+          "text": "给予",
+          "explanation": "“给予”与本句语境不符。亲附、亲近。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a014-o1",
+      "explanation": "亲附、亲近。",
+      "definition": "亲附、亲近。",
+      "sourceNoteTerm": "与嬴",
+      "sourceNoteDefinition": "亲附秦国。与，亲附、亲近。",
+      "textbookPage": 150,
+      "sourceNoteLabel": "o",
+      "sourceHash": "99cee68461358ffd65b2edec546e5ad5f1f762e7993f9b7bcb9f7913bad5738a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第150页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q015",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a015",
+      "noteId": "liuguo-lun-p150-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "始有远略，能守其土，义不赂秦。",
+      "target": {
+        "text": "远略",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a015-o4",
+          "text": "粗略计划",
+          "explanation": "“粗略计划”与本句语境不符。长远的谋略。"
+        },
+        {
+          "id": "liuguo-lun-a015-o1",
+          "text": "长远的谋略",
+          "explanation": "长远的谋略。"
+        },
+        {
+          "id": "liuguo-lun-a015-o2",
+          "text": "远方疆土",
+          "explanation": "“远方疆土”与本句语境不符。长远的谋略。"
+        },
+        {
+          "id": "liuguo-lun-a015-o3",
+          "text": "遥远路程",
+          "explanation": "“遥远路程”与本句语境不符。长远的谋略。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a015-o1",
+      "explanation": "长远的谋略。",
+      "definition": "长远的谋略。",
+      "sourceNoteTerm": "远略",
+      "sourceNoteDefinition": "长远的谋略。",
+      "textbookPage": 150,
+      "sourceNoteLabel": "p",
+      "sourceHash": "6e24e49749043fcd658059b70cc6fcc3fb7ecf97075a15e6c1aa8dbe93d277a9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第150页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q016",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a016",
+      "noteId": "liuguo-lun-p150-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "至丹以荆卿为计，始速祸焉。",
+      "target": {
+        "text": "荆卿",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a016-o1",
+          "text": "荆轲",
+          "explanation": "荆轲，即下文提到的“刺客”。"
+        },
+        {
+          "id": "liuguo-lun-a016-o2",
+          "text": "太子丹",
+          "explanation": "“太子丹”与本句语境不符。荆轲，即下文提到的“刺客”。"
+        },
+        {
+          "id": "liuguo-lun-a016-o3",
+          "text": "李牧",
+          "explanation": "“李牧”与本句语境不符。荆轲，即下文提到的“刺客”。"
+        },
+        {
+          "id": "liuguo-lun-a016-o4",
+          "text": "秦王",
+          "explanation": "“秦王”与本句语境不符。荆轲，即下文提到的“刺客”。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a016-o1",
+      "explanation": "荆轲，即下文提到的“刺客”。",
+      "definition": "荆轲，即下文提到的“刺客”。",
+      "sourceNoteTerm": "至丹以荆卿为计，始速祸焉",
+      "sourceNoteDefinition": "等到燕太子丹用荆卿（刺秦王）作为（对付秦国的）策略，才招致祸患。《史记》记载，荆轲刺秦王未成，秦王大怒，发兵灭燕。荆卿，荆轲，即下文提到的“刺客”。速，招致。",
+      "textbookPage": 150,
+      "sourceNoteLabel": "q",
+      "sourceHash": "d8072a31ad6bd84e5466012638f685ddd4aed2077ce336eb31a3b4193a7db988",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第150页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q017",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a017",
+      "noteId": "liuguo-lun-p150-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "至丹以荆卿为计，始速祸焉。",
+      "target": {
+        "text": "速",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a017-o2",
+          "text": "快速",
+          "explanation": "“快速”与本句语境不符。招致。"
+        },
+        {
+          "id": "liuguo-lun-a017-o3",
+          "text": "催促",
+          "explanation": "“催促”与本句语境不符。招致。"
+        },
+        {
+          "id": "liuguo-lun-a017-o4",
+          "text": "前往",
+          "explanation": "“前往”与本句语境不符。招致。"
+        },
+        {
+          "id": "liuguo-lun-a017-o1",
+          "text": "招致",
+          "explanation": "招致。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a017-o1",
+      "explanation": "招致。",
+      "definition": "招致。",
+      "sourceNoteTerm": "至丹以荆卿为计，始速祸焉",
+      "sourceNoteDefinition": "等到燕太子丹用荆卿（刺秦王）作为（对付秦国的）策略，才招致祸患。《史记》记载，荆轲刺秦王未成，秦王大怒，发兵灭燕。荆卿，荆轲，即下文提到的“刺客”。速，招致。",
+      "textbookPage": 150,
+      "sourceNoteLabel": "q",
+      "sourceHash": "d156e6ab4729353695e31569f197744ffbbd7540259e3d639f0eeae065bfa3bf",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第150页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q018",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a018",
+      "noteId": "liuguo-lun-p150-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "后秦击赵者再，李牧连却之。",
+      "target": {
+        "text": "李牧",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a018-o3",
+          "text": "燕国派出的刺客",
+          "explanation": "“燕国派出的刺客”与本句语境不符。赵国大将，曾几次打退秦军。前229年，秦将王翦攻赵，李牧率兵抵抗，赵王中了秦的反间计，杀李牧。第二年，王翦破赵军，虏赵王。下文的“邯郸为郡”即指秦夺取赵国都城邯郸，改为秦的邯郸郡。"
+        },
+        {
+          "id": "liuguo-lun-a018-o4",
+          "text": "齐国主和大臣",
+          "explanation": "“齐国主和大臣”与本句语境不符。赵国大将，曾几次打退秦军。前229年，秦将王翦攻赵，李牧率兵抵抗，赵王中了秦的反间计，杀李牧。第二年，王翦破赵军，虏赵王。下文的“邯郸为郡”即指秦夺取赵国都城邯郸，改为秦的邯郸郡。"
+        },
+        {
+          "id": "liuguo-lun-a018-o1",
+          "text": "赵国抗秦名将",
+          "explanation": "赵国大将，曾几次打退秦军。前229年，秦将王翦攻赵，李牧率兵抵抗，赵王中了秦的反间计，杀李牧。第二年，王翦破赵军，虏赵王。下文的“邯郸为郡”即指秦夺取赵国都城邯郸，改为秦的邯郸郡。"
+        },
+        {
+          "id": "liuguo-lun-a018-o2",
+          "text": "秦国攻赵名将",
+          "explanation": "“秦国攻赵名将”与本句语境不符。赵国大将，曾几次打退秦军。前229年，秦将王翦攻赵，李牧率兵抵抗，赵王中了秦的反间计，杀李牧。第二年，王翦破赵军，虏赵王。下文的“邯郸为郡”即指秦夺取赵国都城邯郸，改为秦的邯郸郡。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a018-o1",
+      "explanation": "赵国大将，曾几次打退秦军。前229年，秦将王翦攻赵，李牧率兵抵抗，赵王中了秦的反间计，杀李牧。第二年，王翦破赵军，虏赵王。下文的“邯郸为郡”即指秦夺取赵国都城邯郸，改为秦的邯郸郡。",
+      "definition": "赵国大将，曾几次打退秦军。前229年，秦将王翦攻赵，李牧率兵抵抗，赵王中了秦的反间计，杀李牧。第二年，王翦破赵军，虏赵王。下文的“邯郸为郡”即指秦夺取赵国都城邯郸，改为秦的邯郸郡。",
+      "sourceNoteTerm": "李牧",
+      "sourceNoteDefinition": "赵国大将，曾几次打退秦军。前229年，秦将王翦攻赵，李牧率兵抵抗，赵王中了秦的反间计，杀李牧。第二年，王翦破赵军，虏赵王。下文的“邯郸为郡”即指秦夺取赵国都城邯郸，改为秦的邯郸郡。",
+      "textbookPage": 150,
+      "sourceNoteLabel": "r",
+      "sourceHash": "eef0815b58a98b9e2bc99b9ecdeb5556af2ff93503d913eb12c29edd2c945bf2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第150页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q019",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a019",
+      "noteId": "liuguo-lun-p150-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "洎牧以谗诛，邯郸为郡，惜其用武而不终也。",
+      "target": {
+        "text": "洎",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a019-o4",
+          "text": "虽然",
+          "explanation": "“虽然”与本句语境不符。及，等到。"
+        },
+        {
+          "id": "liuguo-lun-a019-o1",
+          "text": "及，等到",
+          "explanation": "及，等到。"
+        },
+        {
+          "id": "liuguo-lun-a019-o2",
+          "text": "因为",
+          "explanation": "“因为”与本句语境不符。及，等到。"
+        },
+        {
+          "id": "liuguo-lun-a019-o3",
+          "text": "自从",
+          "explanation": "“自从”与本句语境不符。及，等到。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a019-o1",
+      "explanation": "及，等到。",
+      "definition": "及，等到。",
+      "sourceNoteTerm": "洎",
+      "sourceNoteDefinition": "及，等到。",
+      "textbookPage": 150,
+      "sourceNoteLabel": "s",
+      "sourceHash": "d02c74e30a92a4875022bb26409278fb81fa90d85c7810bd06edde141563f11b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第150页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q020",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a020",
+      "noteId": "liuguo-lun-p151-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "向使三国各爱其地，齐人勿附于秦",
+      "target": {
+        "text": "三国",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a020-o1",
+          "text": "韩魏楚",
+          "explanation": "指韩、魏、楚三国。这三国都曾经割地赂秦。"
+        },
+        {
+          "id": "liuguo-lun-a020-o2",
+          "text": "齐燕赵",
+          "explanation": "“齐燕赵”与本句语境不符。指韩、魏、楚三国。这三国都曾经割地赂秦。"
+        },
+        {
+          "id": "liuguo-lun-a020-o3",
+          "text": "韩赵魏",
+          "explanation": "“韩赵魏”与本句语境不符。指韩、魏、楚三国。这三国都曾经割地赂秦。"
+        },
+        {
+          "id": "liuguo-lun-a020-o4",
+          "text": "秦齐楚",
+          "explanation": "“秦齐楚”与本句语境不符。指韩、魏、楚三国。这三国都曾经割地赂秦。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a020-o1",
+      "explanation": "指韩、魏、楚三国。这三国都曾经割地赂秦。",
+      "definition": "指韩、魏、楚三国。这三国都曾经割地赂秦。",
+      "sourceNoteTerm": "三国",
+      "sourceNoteDefinition": "指韩、魏、楚三国。这三国都曾经割地赂秦。",
+      "textbookPage": 151,
+      "sourceNoteLabel": "a",
+      "sourceHash": "c15a7775e9a4624bc1d858b69da6d051be4145db2226fdb576a431598eb0ea72",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第151页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q021",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a021",
+      "noteId": "liuguo-lun-p151-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "向使三国各爱其地，齐人勿附于秦，刺客不行，良将犹在，则胜负之数，存亡之理，当与秦相较，或未易量。",
+      "target": {
+        "text": "胜负之数，存亡之理",
+        "start": 27,
+        "end": 36
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "liuguo-lun-a021-o2",
+          "text": "战场上伤亡的数目",
+          "explanation": "“战场上伤亡的数目”与本句语境不符。胜败存亡的命运。数、理，指天数、命运。"
+        },
+        {
+          "id": "liuguo-lun-a021-o3",
+          "text": "治理国家的法度",
+          "explanation": "“治理国家的法度”与本句语境不符。胜败存亡的命运。数、理，指天数、命运。"
+        },
+        {
+          "id": "liuguo-lun-a021-o4",
+          "text": "胜败双方的兵力",
+          "explanation": "“胜败双方的兵力”与本句语境不符。胜败存亡的命运。数、理，指天数、命运。"
+        },
+        {
+          "id": "liuguo-lun-a021-o1",
+          "text": "胜败存亡的命运",
+          "explanation": "胜败存亡的命运。数、理，指天数、命运。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a021-o1",
+      "explanation": "胜败存亡的命运。数、理，指天数、命运。",
+      "definition": "胜败存亡的命运。数、理，指天数、命运。",
+      "sourceNoteTerm": "胜负之数，存亡之理",
+      "sourceNoteDefinition": "胜败存亡的命运。数、理，指天数、命运。",
+      "textbookPage": 151,
+      "sourceNoteLabel": "b",
+      "sourceHash": "03a43099da208740e32fc1405fd182ca7ce396c88589ae21c83fbed6675052dd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第151页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q022",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a022",
+      "noteId": "liuguo-lun-p151-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "当与秦相较，或未易量。",
+      "target": {
+        "text": "较",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a022-o3",
+          "text": "明显",
+          "explanation": "“明显”与本句语境不符。较量。"
+        },
+        {
+          "id": "liuguo-lun-a022-o4",
+          "text": "计较",
+          "explanation": "“计较”与本句语境不符。较量。"
+        },
+        {
+          "id": "liuguo-lun-a022-o1",
+          "text": "较量",
+          "explanation": "较量。"
+        },
+        {
+          "id": "liuguo-lun-a022-o2",
+          "text": "比较起来更",
+          "explanation": "“比较起来更”与本句语境不符。较量。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a022-o1",
+      "explanation": "较量。",
+      "definition": "较量。",
+      "sourceNoteTerm": "较",
+      "sourceNoteDefinition": "较量。",
+      "textbookPage": 151,
+      "sourceNoteLabel": "c",
+      "sourceHash": "73fbc91709eedda760c9c7f2bf1d62b4d6b75b78a32ac95896cfb0b3816527b0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第151页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q023",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a023",
+      "noteId": "liuguo-lun-p151-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "而为秦人积威之所劫",
+      "target": {
+        "text": "积威",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a023-o4",
+          "text": "祖先的功劳",
+          "explanation": "“祖先的功劳”与本句语境不符。积久而成的威势。"
+        },
+        {
+          "id": "liuguo-lun-a023-o1",
+          "text": "积久而成的威势",
+          "explanation": "积久而成的威势。"
+        },
+        {
+          "id": "liuguo-lun-a023-o2",
+          "text": "积累的财富",
+          "explanation": "“积累的财富”与本句语境不符。积久而成的威势。"
+        },
+        {
+          "id": "liuguo-lun-a023-o3",
+          "text": "一时的威风",
+          "explanation": "“一时的威风”与本句语境不符。积久而成的威势。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a023-o1",
+      "explanation": "积久而成的威势。",
+      "definition": "积久而成的威势。",
+      "sourceNoteTerm": "积威",
+      "sourceNoteDefinition": "积久而成的威势。",
+      "textbookPage": 151,
+      "sourceNoteLabel": "d",
+      "sourceHash": "d6d4a6ecab81b3d03c8cda2d71947c75c6d01c85c22dcc078f35bc292ce0883a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第151页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q024",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a024",
+      "noteId": "liuguo-lun-p151-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "而为秦人积威之所劫",
+      "target": {
+        "text": "劫",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a024-o1",
+          "text": "胁迫，挟持",
+          "explanation": "胁迫，挟持。"
+        },
+        {
+          "id": "liuguo-lun-a024-o2",
+          "text": "抢夺",
+          "explanation": "“抢夺”与本句语境不符。胁迫，挟持。"
+        },
+        {
+          "id": "liuguo-lun-a024-o3",
+          "text": "灾祸",
+          "explanation": "“灾祸”与本句语境不符。胁迫，挟持。"
+        },
+        {
+          "id": "liuguo-lun-a024-o4",
+          "text": "拯救",
+          "explanation": "“拯救”与本句语境不符。胁迫，挟持。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a024-o1",
+      "explanation": "胁迫，挟持。",
+      "definition": "胁迫，挟持。",
+      "sourceNoteTerm": "劫",
+      "sourceNoteDefinition": "胁迫，挟持。",
+      "textbookPage": 151,
+      "sourceNoteLabel": "e",
+      "sourceHash": "8a1acd483b3508586d907c9fbb57451daa48547e494a23470618d6c47baac148",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第151页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q025",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a025",
+      "noteId": "liuguo-lun-p151-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "为国者无使为积威之所劫哉！",
+      "target": {
+        "text": "为国者",
+        "start": 0,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a025-o2",
+          "text": "为国作战的士兵",
+          "explanation": "“为国作战的士兵”与本句语境不符。治理国家的人。"
+        },
+        {
+          "id": "liuguo-lun-a025-o3",
+          "text": "离开国家的人",
+          "explanation": "“离开国家的人”与本句语境不符。治理国家的人。"
+        },
+        {
+          "id": "liuguo-lun-a025-o4",
+          "text": "立国时的百姓",
+          "explanation": "“立国时的百姓”与本句语境不符。治理国家的人。"
+        },
+        {
+          "id": "liuguo-lun-a025-o1",
+          "text": "治理国家的人",
+          "explanation": "治理国家的人。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a025-o1",
+      "explanation": "治理国家的人。",
+      "definition": "治理国家的人。",
+      "sourceNoteTerm": "为国者",
+      "sourceNoteDefinition": "治理国家的人。",
+      "textbookPage": 151,
+      "sourceNoteLabel": "f",
+      "sourceHash": "284f5e299da47462f6838f9ec774952987f172e0ae4a96f8bafe1f82be7024a7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第151页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q026",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a026",
+      "noteId": "liuguo-lun-p151-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "下而从六国破亡之故事",
+      "target": {
+        "text": "下",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a026-o3",
+          "text": "向下走",
+          "explanation": "“向下走”与本句语境不符。降低身份。"
+        },
+        {
+          "id": "liuguo-lun-a026-o4",
+          "text": "颁布命令",
+          "explanation": "“颁布命令”与本句语境不符。降低身份。"
+        },
+        {
+          "id": "liuguo-lun-a026-o1",
+          "text": "降低身份",
+          "explanation": "降低身份。"
+        },
+        {
+          "id": "liuguo-lun-a026-o2",
+          "text": "攻占城池",
+          "explanation": "“攻占城池”与本句语境不符。降低身份。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a026-o1",
+      "explanation": "降低身份。",
+      "definition": "降低身份。",
+      "sourceNoteTerm": "下",
+      "sourceNoteDefinition": "降低身份。",
+      "textbookPage": 151,
+      "sourceNoteLabel": "g",
+      "sourceHash": "c7d4f8ebe823aee3417a2714fd3422f493f45786a31005f15668fe4a2c5f55a6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第151页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "liuguo-lun-q027",
+      "revision": 1,
+      "annotationId": "liuguo-lun-a027",
+      "noteId": "liuguo-lun-p151-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "liuguo-lun",
+      "title": "六国论",
+      "sentence": "下而从六国破亡之故事",
+      "target": {
+        "text": "故事",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "liuguo-lun-a027-o4",
+          "text": "旧日的朋友",
+          "explanation": "“旧日的朋友”与本句语境不符。旧事。"
+        },
+        {
+          "id": "liuguo-lun-a027-o1",
+          "text": "旧事",
+          "explanation": "旧事。"
+        },
+        {
+          "id": "liuguo-lun-a027-o2",
+          "text": "虚构的传说",
+          "explanation": "“虚构的传说”与本句语境不符。旧事。"
+        },
+        {
+          "id": "liuguo-lun-a027-o3",
+          "text": "事情的原因",
+          "explanation": "“事情的原因”与本句语境不符。旧事。"
+        }
+      ],
+      "correctOptionId": "liuguo-lun-a027-o1",
+      "explanation": "旧事。",
+      "definition": "旧事。",
+      "sourceNoteTerm": "故事",
+      "sourceNoteDefinition": "旧事。",
+      "textbookPage": 151,
+      "sourceNoteLabel": "h",
+      "sourceHash": "90a8c4c8cd11b8dcba759d0c6ba192613c48c095f263e31ae7ca4215e618fdb9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第151页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

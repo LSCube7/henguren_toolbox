@@ -135,7 +135,7 @@ export function ThemePicker({
   const standardPresets = themePresets.filter((preset) => preset.group === "standard");
   const pridePresets = themePresets.filter((preset) => preset.group === "pride" && preset.prideFlag === selectedPrideFlag);
   const customDraftRgb = rgbFromHex(customDraftColor.hex);
-  const customDraftHexIsInvalid = Boolean(customDraftColor.hex && !isValidHexColor(normalizeHexColor(customDraftColor.hex)));
+  const customDraftHexIsInvalid = !isValidHexColor(normalizeHexColor(customDraftColor.hex));
   const hctGradients = useMemo(() => hctSliderGradients(customDraftColor.hex), [customDraftColor.hex]);
 
   function presetLabel(preset: (typeof themePresets)[number]) {
@@ -174,6 +174,7 @@ export function ThemePicker({
   }
 
   function applyCustomColor() {
+    if (customDraftHexIsInvalid) return;
     updateCustomColor(customDraftColor.hex);
     closeCustomDialog(true);
   }
@@ -223,7 +224,13 @@ export function ThemePicker({
   }
 
   return (
-    <div className="theme-settings">
+    <div className="theme-settings" onKeyDown={(event) => {
+      if (prideOpen && event.key === "Escape") {
+        event.preventDefault();
+        event.stopPropagation();
+        closePridePanel();
+      }
+    }}>
       <div className="theme-preset-section">
         <div className="theme-preset-row">
           <div className="theme-preset-grid" role="radiogroup" onKeyDown={moveThemeSelection} aria-label={t("theme.presetAria")}>
@@ -253,8 +260,7 @@ export function ThemePicker({
           </div>
         </div>
       </div>
-      <section className="theme-preset-popover" id="pride-color-panel" aria-label="Pride Color" data-open={prideOpen} inert={!prideOpen ? true : undefined}
-        onKeyDown={(event) => { if (event.key === "Escape") { event.preventDefault(); event.stopPropagation(); closePridePanel(); } }}>
+      <section className="theme-preset-popover" id="pride-color-panel" aria-label="Pride Color" hidden={!prideOpen}>
         <M3eCard className="theme-preset-card" variant="elevated">
           <div slot="content" className="theme-preset-card-content">
           <header className="theme-preset-panel-title">
@@ -341,13 +347,13 @@ export function ThemePicker({
           <div className="hct-field-grid">
             <label className="hex-field" data-error={customDraftHexIsInvalid}>
               <span>HEX</span>
-              <div className="hex-input-shell">
+              <span className="hex-input-shell">
                 <span aria-hidden="true">#</span>
-                <input aria-invalid={customDraftHexIsInvalid} aria-label="HEX" aria-describedby={customDraftHexIsInvalid ? "hct-hex-error" : undefined} value={customDraftColor.hex.replace(/^#/, "")} maxLength={6} onInput={(event) => updateDraftHex((event.currentTarget as HTMLInputElement).value)} />
-              </div>
+                <input aria-invalid={customDraftHexIsInvalid} aria-label="HEX" autoComplete="off" spellCheck={false} aria-describedby={customDraftHexIsInvalid ? "hct-hex-error" : undefined} value={customDraftColor.hex.replace(/^#/, "")} maxLength={6} onInput={(event) => updateDraftHex((event.currentTarget as HTMLInputElement).value)} />
+              </span>
               {customDraftHexIsInvalid ? <small id="hct-hex-error">{t("theme.hct.invalidHex")}</small> : null}
             </label>
-            <div className="rgb-field" aria-label="RGB">
+            <div className="rgb-field" role="group" aria-label="RGB">
               <span>RGB</span>
               <div className="rgb-inputs">
                 <input aria-label="Red" inputMode="numeric" maxLength={3} value={customDraftRgb.r} onInput={(event) => updateDraftRgb("r", (event.currentTarget as HTMLInputElement).value)} />
@@ -374,7 +380,7 @@ export function ThemePicker({
         </div>
         <div slot="actions">
           <M3eButton variant="text" onClick={() => closeCustomDialog(false)}>{t("common.cancel")}</M3eButton>
-          <M3eButton variant="filled" onClick={applyCustomColor}>{t("common.apply")}</M3eButton>
+          <M3eButton variant="filled" disabled={customDraftHexIsInvalid} onClick={applyCustomColor}>{t("common.apply")}</M3eButton>
         </div>
       </M3eDialog>
     </div>

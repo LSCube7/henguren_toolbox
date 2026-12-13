@@ -1,0 +1,704 @@
+{
+  "duan-ge-xing": {
+    "20": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "教材在“山不厌高”处标注；两处“厌”在该句的语境义相同。"
+    }
+  },
+  "pipa-xing": {
+    "25": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "26": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "57": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    }
+  },
+  "yongyule-jingkou": {
+    "1": {
+      "promptKind": "reference",
+      "reason": "JSON 脚注提供了句子所指的具体史事，题干直接询问史事。"
+    }
+  },
+  "quanxue": {
+    "3": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "6": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "7": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "8": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    }
+  },
+  "shishuo": {
+    "16": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "23": {
+      "occurrence": 3,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "39": {
+      "method": "pdf",
+      "reason": "教材第86页为“是故弟子”，原句夹入了插图题名。",
+      "sentence": "是故弟子不必不如师，师不必贤于弟子。",
+      "occurrence": 1
+    }
+  },
+  "jingnv": {
+    "4": {
+      "method": "pdf-visual",
+      "reason": "印刷第140页版面可辨“薆”，确认是隐藏的意思。"
+    }
+  },
+  "zilu-shizuo": {
+    "2": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    }
+  },
+  "qihuan-jinwen": {
+    "19": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "41": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "42": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "64": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    }
+  },
+  "paoding-jieniu": {
+    "9": {
+      "method": "pdf",
+      "target": "合于《桑林》之舞",
+      "reason": "教材第8页用书名号标记乐曲名《桑林》。"
+    },
+    "30": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    }
+  },
+  "zhuzhiwu": {
+    "3": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "26": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "42": {
+      "occurrence": 2,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    }
+  },
+  "hongmen-yan": {
+    "16": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "17": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "18": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "38": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "41": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "11": {
+      "exclude": "这条只补充人物名和字；同段的词义和文意已有其他可练注释。"
+    }
+  },
+  "doueyuan": {
+    "8": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "9": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "10": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "20": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "24": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "25": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    }
+  },
+  "jianzhuke-shu": {
+    "17": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "18": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "32": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    }
+  },
+  "cuzhi": {
+    "33": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    }
+  },
+  "da-sima": {
+    "28": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    }
+  },
+  "epang-gong": {
+    "17": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "18": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "28": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    }
+  },
+  "liuguo-lun": {
+    "19": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    }
+  },
+  "lunyu-12": {
+    "4": {
+      "promptKind": "sentence"
+    },
+    "13": {
+      "promptKind": "sentence"
+    }
+  },
+  "daxue-zhidao": {
+    "2": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "7": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "8": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "9": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "14": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    }
+  },
+  "laozi-sizhang": {
+    "15": {
+      "promptKind": "sentence",
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    }
+  },
+  "wushi-zhihu": {
+    "9": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "10": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "11": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "12": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    }
+  },
+  "jianai": {
+    "3": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "7": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "9": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    }
+  },
+  "jiangjinjiu": {
+    "7": {
+      "occurrence": 2,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    }
+  },
+  "quyuan-liezhuan": {
+    "21": {
+      "occurrence": 2,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "44": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注定位“污泥”中的“泥”；这里的释义与同句“皭然泥而不滓”不同。"
+    },
+    "49": {
+      "occurrence": 2,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "84": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "85": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "86": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "93": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "95": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    }
+  },
+  "suwu-zhuan": {
+    "1": {
+      "exclude": "这条注释只说明传记为何省写姓氏，未解释所标原句。"
+    },
+    "52": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "80": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "83": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "84": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "85": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "103": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "112": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "113": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "114": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "115": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    }
+  },
+  "guoqin-lun": {
+    "24": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "31": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "32": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "66": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    }
+  },
+  "lingguan-zhuanxu": {
+    "6": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "7": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "8": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    }
+  },
+  "yange-xing": {
+    "6": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "7": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "8": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "9": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    }
+  },
+  "mang": {
+    "10": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "21": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "43": {
+      "occurrence": 2,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    }
+  },
+  "lisao": {
+    "40": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "41": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "42": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "43": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "44": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "45": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "46": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "47": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "48": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "49": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "50": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    }
+  },
+  "kongque-dongnanfei": {
+    "23": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "24": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "74": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "75": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "82": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "84": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "85": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "115": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "116": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    }
+  },
+  "shudao-nan": {
+    "11": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "22": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "23": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "25": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "26": {
+      "method": "pdf",
+      "reason": "教材第14—15页之间分开“喧豗”两字，题面保留整句。",
+      "sentence": "飞湍瀑流争喧豗，砯崖转石万壑雷。"
+    },
+    "27": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "28": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    }
+  },
+  "wanghai-chao": {
+    "9": {
+      "method": "pdf-visual",
+      "reason": "教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。"
+    },
+    "10": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "11": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    }
+  },
+  "chenqing-biao": {
+    "36": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "74": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "75": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "76": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "77": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    }
+  },
+  "xiangjixu": {
+    "16": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "17": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "18": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "19": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    }
+  },
+  "lanting-jixu": {
+    "19": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "20": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "21": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "22": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "24": {
+      "occurrence": 2,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    },
+    "25": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "26": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "29": {
+      "occurrence": 3,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    }
+  },
+  "guiqulaixi": {
+    "45": {
+      "occurrence": 1,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    }
+  },
+  "guo-tuotuo": {
+    "34": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "50": {
+      "occurrence": 2,
+      "method": "pdf",
+      "reason": "按教材脚注所指位置定位同一句中的重复词。"
+    }
+  },
+  "shizhongshan": {
+    "16": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    },
+    "17": {
+      "method": "pdf",
+      "reason": "核对教材对应页及相邻页，题面保留脚注所指的语境。"
+    }
+  }
+}

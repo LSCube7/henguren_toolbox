@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "id": "jiangchengzi-yimao",
+  "version": 3,
+  "bookId": "selective-upper",
+  "book": "选必上",
+  "title": "江城子·乙卯正月二十日夜记梦",
+  "questions": [
+    {
+      "id": "jiangchengzi-yimao-q001",
+      "revision": 1,
+      "annotationId": "jiangchengzi-yimao-a001",
+      "noteId": "jiangchengzi-yimao-p106-b",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangchengzi-yimao",
+      "title": "江城子·乙卯正月二十日夜记梦",
+      "sentence": "十年生死两茫茫。",
+      "target": {
+        "text": "两茫茫",
+        "start": 4,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "jiangchengzi-yimao-a001-o2",
+          "text": "各自在不同地方迷路",
+          "explanation": "“各自在不同地方迷路”不符合此处语境。“十年生死”表明生者与死者隔绝。"
+        },
+        {
+          "id": "jiangchengzi-yimao-a001-o3",
+          "text": "两个人都对将来发愁",
+          "explanation": "“两个人都对将来发愁”不符合此处语境。“十年生死”表明生者与死者隔绝。"
+        },
+        {
+          "id": "jiangchengzi-yimao-a001-o4",
+          "text": "两处景色都朦胧",
+          "explanation": "“两处景色都朦胧”不符合此处语境。“十年生死”表明生者与死者隔绝。"
+        },
+        {
+          "id": "jiangchengzi-yimao-a001-o1",
+          "text": "双方茫然不相知",
+          "explanation": "“十年生死”表明生者与死者隔绝。"
+        }
+      ],
+      "correctOptionId": "jiangchengzi-yimao-a001-o1",
+      "explanation": "“十年生死”表明生者与死者隔绝。",
+      "definition": "指双方茫然不相知。",
+      "sourceNoteTerm": "两茫茫",
+      "sourceNoteDefinition": "指双方茫然不相知。",
+      "textbookPage": 106,
+      "sourceNoteLabel": "b",
+      "sourceHash": "690d368971ec6baca46727984699e91c80d7607351b6bc3fc92da5039f0fdc96",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第106页（PDF第111页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "jiangchengzi-yimao-q002",
+      "revision": 1,
+      "annotationId": "jiangchengzi-yimao-a002",
+      "noteId": "jiangchengzi-yimao-p106-d",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangchengzi-yimao",
+      "title": "江城子·乙卯正月二十日夜记梦",
+      "sentence": "夜来幽梦忽还乡。小轩窗，正梳妆。",
+      "target": {
+        "text": "幽梦",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "jiangchengzi-yimao-a002-o3",
+          "text": "幽静的居所",
+          "explanation": "“幽静的居所”不符合此处语境。“夜来”“忽还乡”说梦境，不是醒时经历。"
+        },
+        {
+          "id": "jiangchengzi-yimao-a002-o4",
+          "text": "一段醒时的回想",
+          "explanation": "“一段醒时的回想”不符合此处语境。“夜来”“忽还乡”说梦境，不是醒时经历。"
+        },
+        {
+          "id": "jiangchengzi-yimao-a002-o1",
+          "text": "隐约迷离的梦",
+          "explanation": "“夜来”“忽还乡”说梦境，不是醒时经历。"
+        },
+        {
+          "id": "jiangchengzi-yimao-a002-o2",
+          "text": "远大的抱负",
+          "explanation": "“远大的抱负”不符合此处语境。“夜来”“忽还乡”说梦境，不是醒时经历。"
+        }
+      ],
+      "correctOptionId": "jiangchengzi-yimao-a002-o1",
+      "explanation": "“夜来”“忽还乡”说梦境，不是醒时经历。",
+      "definition": "隐约迷离的梦。",
+      "sourceNoteTerm": "幽梦",
+      "sourceNoteDefinition": "隐约迷离的梦。",
+      "textbookPage": 106,
+      "sourceNoteLabel": "d",
+      "sourceHash": "8c246c42ccc19734b2ffb9aa000aaedc7cfd57431da87db0f2e66828b2801d93",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第106页（PDF第111页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "jiangchengzi-yimao-q003",
+      "revision": 1,
+      "annotationId": "jiangchengzi-yimao-a003",
+      "noteId": "jiangchengzi-yimao-p106-e",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangchengzi-yimao",
+      "title": "江城子·乙卯正月二十日夜记梦",
+      "sentence": "夜来幽梦忽还乡。小轩窗，正梳妆。",
+      "target": {
+        "text": "轩窗",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "jiangchengzi-yimao-a003-o4",
+          "text": "房门",
+          "explanation": "“房门”与本句语境不符。窗户。"
+        },
+        {
+          "id": "jiangchengzi-yimao-a003-o1",
+          "text": "窗户",
+          "explanation": "窗户。"
+        },
+        {
+          "id": "jiangchengzi-yimao-a003-o2",
+          "text": "栏杆",
+          "explanation": "“栏杆”与本句语境不符。窗户。"
+        },
+        {
+          "id": "jiangchengzi-yimao-a003-o3",
+          "text": "庭院",
+          "explanation": "“庭院”与本句语境不符。窗户。"
+        }
+      ],
+      "correctOptionId": "jiangchengzi-yimao-a003-o1",
+      "explanation": "窗户。",
+      "definition": "窗户。",
+      "sourceNoteTerm": "轩窗",
+      "sourceNoteDefinition": "窗户。",
+      "textbookPage": 106,
+      "sourceNoteLabel": "e",
+      "sourceHash": "83a2fbada63af8bfcf3c6aa027b85bacc958b35c7b17c525865de9618ffb8b63",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第106页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jiangchengzi-yimao-q004",
+      "revision": 1,
+      "annotationId": "jiangchengzi-yimao-a004",
+      "noteId": "jiangchengzi-yimao-p106-f",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "jiangchengzi-yimao",
+      "title": "江城子·乙卯正月二十日夜记梦",
+      "sentence": "料得年年肠断处，明月夜，短松冈。",
+      "target": {
+        "text": "短松冈",
+        "start": 12,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "jiangchengzi-yimao-a004-o1",
+          "text": "长矮松的山冈，指王弗墓地",
+          "explanation": "“肠断处”遥指亡妻墓地。"
+        },
+        {
+          "id": "jiangchengzi-yimao-a004-o2",
+          "text": "作者在故乡的旧居",
+          "explanation": "“作者在故乡的旧居”不符合此处语境。“肠断处”遥指亡妻墓地。"
+        },
+        {
+          "id": "jiangchengzi-yimao-a004-o3",
+          "text": "归乡途中歇脚处",
+          "explanation": "“归乡途中歇脚处”不符合此处语境。“肠断处”遥指亡妻墓地。"
+        },
+        {
+          "id": "jiangchengzi-yimao-a004-o4",
+          "text": "相识时游玩的松林",
+          "explanation": "“相识时游玩的松林”不符合此处语境。“肠断处”遥指亡妻墓地。"
+        }
+      ],
+      "correctOptionId": "jiangchengzi-yimao-a004-o1",
+      "explanation": "“肠断处”遥指亡妻墓地。",
+      "definition": "长着矮小松树的山冈，指王弗坟茔所在地。",
+      "sourceNoteTerm": "短松冈",
+      "sourceNoteDefinition": "长着矮小松树的山冈，指王弗坟茔所在地。",
+      "textbookPage": 106,
+      "sourceNoteLabel": "f",
+      "sourceHash": "50c965daa2ba6aa081b18019078573fca267b6c6d9d42e9a1c7f44105418918c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第106页（PDF第111页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    }
+  ]
+}

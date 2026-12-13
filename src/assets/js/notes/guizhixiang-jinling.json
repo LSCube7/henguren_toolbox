@@ -1,0 +1,699 @@
+{
+  "schemaVersion": 1,
+  "id": "guizhixiang-jinling",
+  "version": 3,
+  "bookId": "required-lower",
+  "book": "必修下",
+  "title": "桂枝香·金陵怀古",
+  "questions": [
+    {
+      "id": "guizhixiang-jinling-q001",
+      "revision": 1,
+      "annotationId": "guizhixiang-jinling-a001",
+      "noteId": "guizhixiang-jinling-p156-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "guizhixiang-jinling",
+      "title": "桂枝香·金陵怀古",
+      "sentence": "登临送目，正故国晚秋，天气初肃。",
+      "target": {
+        "text": "登临送目",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "guizhixiang-jinling-a001-o2",
+          "text": "在门口迎送远客",
+          "explanation": "“在门口迎送远客”不符合此处语境。起句写登临之际纵目览景。"
+        },
+        {
+          "id": "guizhixiang-jinling-a001-o3",
+          "text": "临水低头照镜",
+          "explanation": "“临水低头照镜”不符合此处语境。起句写登临之际纵目览景。"
+        },
+        {
+          "id": "guizhixiang-jinling-a001-o4",
+          "text": "独自夜里借灯读书",
+          "explanation": "“独自夜里借灯读书”不符合此处语境。起句写登临之际纵目览景。"
+        },
+        {
+          "id": "guizhixiang-jinling-a001-o1",
+          "text": "登山临水，放眼远眺",
+          "explanation": "起句写登临之际纵目览景。"
+        }
+      ],
+      "correctOptionId": "guizhixiang-jinling-a001-o1",
+      "explanation": "起句写登临之际纵目览景。",
+      "definition": "登山临水，放眼远眺。",
+      "sourceNoteTerm": "登临送目",
+      "sourceNoteDefinition": "登山临水，放眼远眺。",
+      "textbookPage": 156,
+      "sourceNoteLabel": "b",
+      "sourceHash": "0ce50b44fca0b432c9d1ed7f2017bb814dab373d7eb8010b926c22dc766147d6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第156页（PDF第163页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "guizhixiang-jinling-q002",
+      "revision": 1,
+      "annotationId": "guizhixiang-jinling-a002",
+      "noteId": "guizhixiang-jinling-p156-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "guizhixiang-jinling",
+      "title": "桂枝香·金陵怀古",
+      "sentence": "登临送目，正故国晚秋，天气初肃。",
+      "target": {
+        "text": "故国",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "guizhixiang-jinling-a002-o3",
+          "text": "北宋都城汴京",
+          "explanation": "“北宋都城汴京”与本句语境不符。故都。这里指金陵。"
+        },
+        {
+          "id": "guizhixiang-jinling-a002-o4",
+          "text": "古代的洛阳城",
+          "explanation": "“古代的洛阳城”与本句语境不符。故都。这里指金陵。"
+        },
+        {
+          "id": "guizhixiang-jinling-a002-o1",
+          "text": "金陵故都",
+          "explanation": "故都。这里指金陵。"
+        },
+        {
+          "id": "guizhixiang-jinling-a002-o2",
+          "text": "词人的家乡",
+          "explanation": "“词人的家乡”与本句语境不符。故都。这里指金陵。"
+        }
+      ],
+      "correctOptionId": "guizhixiang-jinling-a002-o1",
+      "explanation": "故都。这里指金陵。",
+      "definition": "故都。这里指金陵。",
+      "sourceNoteTerm": "故国",
+      "sourceNoteDefinition": "故都。这里指金陵。",
+      "textbookPage": 156,
+      "sourceNoteLabel": "c",
+      "sourceHash": "be9e9e0d8d6b0357eba9a553948d5c34ede4c0ff7c0fcd9e29e8188e336283d1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第156页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guizhixiang-jinling-q003",
+      "revision": 1,
+      "annotationId": "guizhixiang-jinling-a003",
+      "noteId": "guizhixiang-jinling-p156-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "guizhixiang-jinling",
+      "title": "桂枝香·金陵怀古",
+      "sentence": "登临送目，正故国晚秋，天气初肃。",
+      "target": {
+        "text": "肃",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "guizhixiang-jinling-a003-o4",
+          "text": "阴云将雨",
+          "explanation": "“阴云将雨”不符合此处语境。“正故国晚秋”交代晚秋初转清爽。"
+        },
+        {
+          "id": "guizhixiang-jinling-a003-o1",
+          "text": "肃爽，天高气爽",
+          "explanation": "“正故国晚秋”交代晚秋初转清爽。"
+        },
+        {
+          "id": "guizhixiang-jinling-a003-o2",
+          "text": "肃然畏惧",
+          "explanation": "“肃然畏惧”不符合此处语境。“正故国晚秋”交代晚秋初转清爽。"
+        },
+        {
+          "id": "guizhixiang-jinling-a003-o3",
+          "text": "寒风凛冽",
+          "explanation": "“寒风凛冽”不符合此处语境。“正故国晚秋”交代晚秋初转清爽。"
+        }
+      ],
+      "correctOptionId": "guizhixiang-jinling-a003-o1",
+      "explanation": "“正故国晚秋”交代晚秋初转清爽。",
+      "definition": "肃爽，天高气爽。",
+      "sourceNoteTerm": "肃",
+      "sourceNoteDefinition": "肃爽，天高气爽。",
+      "textbookPage": 156,
+      "sourceNoteLabel": "d",
+      "sourceHash": "6d5d31ed8b6eae3daec3107687e9584a9309a9d8ac2c55f81f68389219524f5c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第156页（PDF第163页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "guizhixiang-jinling-q004",
+      "revision": 1,
+      "annotationId": "guizhixiang-jinling-a004",
+      "noteId": "guizhixiang-jinling-p156-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "guizhixiang-jinling",
+      "title": "桂枝香·金陵怀古",
+      "sentence": "千里澄江似练，翠峰如簇。",
+      "target": {
+        "text": "簇",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "guizhixiang-jinling-a004-o1",
+          "text": "聚集的人或物",
+          "explanation": "聚集在一起的人或物。一说同“镞”，箭头，形容山峰的尖峭。"
+        },
+        {
+          "id": "guizhixiang-jinling-a004-o2",
+          "text": "散落的花瓣",
+          "explanation": "“散落的花瓣”与本句语境不符。聚集在一起的人或物。一说同“镞”，箭头，形容山峰的尖峭。"
+        },
+        {
+          "id": "guizhixiang-jinling-a004-o3",
+          "text": "崭新的衣服",
+          "explanation": "“崭新的衣服”与本句语境不符。聚集在一起的人或物。一说同“镞”，箭头，形容山峰的尖峭。"
+        },
+        {
+          "id": "guizhixiang-jinling-a004-o4",
+          "text": "成串的珠玉",
+          "explanation": "“成串的珠玉”与本句语境不符。聚集在一起的人或物。一说同“镞”，箭头，形容山峰的尖峭。"
+        }
+      ],
+      "correctOptionId": "guizhixiang-jinling-a004-o1",
+      "explanation": "聚集在一起的人或物。一说同“镞”，箭头，形容山峰的尖峭。",
+      "definition": "聚集在一起的人或物。一说同“镞”，箭头，形容山峰的尖峭。",
+      "sourceNoteTerm": "簇",
+      "sourceNoteDefinition": "聚集在一起的人或物。一说同“镞”，箭头，形容山峰的尖峭。",
+      "textbookPage": 156,
+      "sourceNoteLabel": "e",
+      "sourceHash": "00949f52c1cae479c2ad798d4bbf746e41655f623248086d6a1db279244dd65e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第156页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guizhixiang-jinling-q005",
+      "revision": 1,
+      "annotationId": "guizhixiang-jinling-a005",
+      "noteId": "guizhixiang-jinling-p156-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "guizhixiang-jinling",
+      "title": "桂枝香·金陵怀古",
+      "sentence": "彩舟云淡，星河鹭起，画图难足。",
+      "target": {
+        "text": "星河",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "guizhixiang-jinling-a005-o2",
+          "text": "这里指真正的银河",
+          "explanation": "“这里指真正的银河”不符合此处语境。彩舟、白鹭同在眼前江景，天河在这里借指长江。"
+        },
+        {
+          "id": "guizhixiang-jinling-a005-o3",
+          "text": "这里指秦淮河",
+          "explanation": "“这里指秦淮河”不符合此处语境。彩舟、白鹭同在眼前江景，天河在这里借指长江。"
+        },
+        {
+          "id": "guizhixiang-jinling-a005-o4",
+          "text": "这里指浩瀚的海洋",
+          "explanation": "“这里指浩瀚的海洋”不符合此处语境。彩舟、白鹭同在眼前江景，天河在这里借指长江。"
+        },
+        {
+          "id": "guizhixiang-jinling-a005-o1",
+          "text": "这里指长江",
+          "explanation": "彩舟、白鹭同在眼前江景，天河在这里借指长江。"
+        }
+      ],
+      "correctOptionId": "guizhixiang-jinling-a005-o1",
+      "explanation": "彩舟、白鹭同在眼前江景，天河在这里借指长江。",
+      "definition": "天河。这里指长江。",
+      "sourceNoteTerm": "星河",
+      "sourceNoteDefinition": "天河。这里指长江。",
+      "textbookPage": 156,
+      "sourceNoteLabel": "f",
+      "sourceHash": "25fa345cb9b704cad991855e4d0bc44a0dd2d87fd0ae0a53d67041d64e2ee494",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第156页（PDF第163页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "guizhixiang-jinling-q006",
+      "revision": 1,
+      "annotationId": "guizhixiang-jinling-a006",
+      "noteId": "guizhixiang-jinling-p156-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "guizhixiang-jinling",
+      "title": "桂枝香·金陵怀古",
+      "sentence": "彩舟云淡，星河鹭起，画图难足。",
+      "target": {
+        "text": "画图难足",
+        "start": 10,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "guizhixiang-jinling-a006-o3",
+          "text": "画纸不够用",
+          "explanation": "“画纸不够用”与本句语境不符。图画难以完备（地展现）。"
+        },
+        {
+          "id": "guizhixiang-jinling-a006-o4",
+          "text": "作画的人手不足",
+          "explanation": "“作画的人手不足”与本句语境不符。图画难以完备（地展现）。"
+        },
+        {
+          "id": "guizhixiang-jinling-a006-o1",
+          "text": "图画难以完整表现",
+          "explanation": "图画难以完备（地展现）。"
+        },
+        {
+          "id": "guizhixiang-jinling-a006-o2",
+          "text": "画中的道路无法走完",
+          "explanation": "“画中的道路无法走完”与本句语境不符。图画难以完备（地展现）。"
+        }
+      ],
+      "correctOptionId": "guizhixiang-jinling-a006-o1",
+      "explanation": "图画难以完备（地展现）。",
+      "definition": "图画难以完备（地展现）。",
+      "sourceNoteTerm": "画图难足",
+      "sourceNoteDefinition": "图画难以完备（地展现）。",
+      "textbookPage": 156,
+      "sourceNoteLabel": "g",
+      "sourceHash": "482025285e1f47d5afe31601da4e527bb819e63a72a99a1c9e743acac11bfbf8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第156页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guizhixiang-jinling-q007",
+      "revision": 1,
+      "annotationId": "guizhixiang-jinling-a007",
+      "noteId": "guizhixiang-jinling-p156-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "guizhixiang-jinling",
+      "title": "桂枝香·金陵怀古",
+      "sentence": "念往昔，繁华竞逐，叹门外楼头，悲恨相续。",
+      "target": {
+        "text": "繁华竞逐",
+        "start": 4,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "guizhixiang-jinling-a007-o4",
+          "text": "争先赶赴盛会",
+          "explanation": "“争先赶赴盛会”与本句语境不符。即竞逐繁华，争相追逐奢侈豪华生活。"
+        },
+        {
+          "id": "guizhixiang-jinling-a007-o1",
+          "text": "争相追求奢华生活",
+          "explanation": "即竞逐繁华，争相追逐奢侈豪华生活。"
+        },
+        {
+          "id": "guizhixiang-jinling-a007-o2",
+          "text": "争相收复失地",
+          "explanation": "“争相收复失地”与本句语境不符。即竞逐繁华，争相追逐奢侈豪华生活。"
+        },
+        {
+          "id": "guizhixiang-jinling-a007-o3",
+          "text": "繁花竞相开放",
+          "explanation": "“繁花竞相开放”与本句语境不符。即竞逐繁华，争相追逐奢侈豪华生活。"
+        }
+      ],
+      "correctOptionId": "guizhixiang-jinling-a007-o1",
+      "explanation": "即竞逐繁华，争相追逐奢侈豪华生活。",
+      "definition": "即竞逐繁华，争相追逐奢侈豪华生活。",
+      "sourceNoteTerm": "繁华竞逐",
+      "sourceNoteDefinition": "即竞逐繁华，争相追逐奢侈豪华生活。",
+      "textbookPage": 156,
+      "sourceNoteLabel": "h",
+      "sourceHash": "fb62e46b51d682cbae43584d3508cb276dc20e81b43a4f5e4502745a25c32993",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第156页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guizhixiang-jinling-q008",
+      "revision": 1,
+      "annotationId": "guizhixiang-jinling-a008",
+      "noteId": "guizhixiang-jinling-p156-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "guizhixiang-jinling",
+      "title": "桂枝香·金陵怀古",
+      "sentence": "念往昔，繁华竞逐，叹门外楼头，悲恨相续。",
+      "target": {
+        "text": "门",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "guizhixiang-jinling-a008-o1",
+          "text": "朱雀门",
+          "explanation": "指朱雀门。"
+        },
+        {
+          "id": "guizhixiang-jinling-a008-o2",
+          "text": "玄武门",
+          "explanation": "“玄武门”与本句语境不符。指朱雀门。"
+        },
+        {
+          "id": "guizhixiang-jinling-a008-o3",
+          "text": "宣德门",
+          "explanation": "“宣德门”与本句语境不符。指朱雀门。"
+        },
+        {
+          "id": "guizhixiang-jinling-a008-o4",
+          "text": "阊门",
+          "explanation": "“阊门”与本句语境不符。指朱雀门。"
+        }
+      ],
+      "correctOptionId": "guizhixiang-jinling-a008-o1",
+      "explanation": "指朱雀门。",
+      "definition": "指朱雀门。",
+      "sourceNoteTerm": "门外楼头",
+      "sourceNoteDefinition": "语出唐杜牧《台城曲》：“门外韩擒虎，楼头张丽华。”指隋军已经兵临城下，陈后主却还在和妃子们寻欢作乐。隋文帝开皇九年（589），隋军大将韩擒虎率兵从朱雀门攻入金陵，俘获了陈后主及其宠妃张丽华等人。门，指朱雀门。楼，指结绮阁，是陈后主特意为张丽华建造的。",
+      "textbookPage": 156,
+      "sourceNoteLabel": "i",
+      "sourceHash": "bd1bbfa98a3ca0a537bd87191464506d39451a86792da806618666d2c4b40952",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第156页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guizhixiang-jinling-q009",
+      "revision": 1,
+      "annotationId": "guizhixiang-jinling-a009",
+      "noteId": "guizhixiang-jinling-p156-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "guizhixiang-jinling",
+      "title": "桂枝香·金陵怀古",
+      "sentence": "念往昔，繁华竞逐，叹门外楼头，悲恨相续。",
+      "target": {
+        "text": "楼",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "guizhixiang-jinling-a009-o2",
+          "text": "黄鹤楼",
+          "explanation": "“黄鹤楼”与本句语境不符。指结绮阁，是陈后主特意为张丽华建造的。"
+        },
+        {
+          "id": "guizhixiang-jinling-a009-o3",
+          "text": "岳阳楼",
+          "explanation": "“岳阳楼”与本句语境不符。指结绮阁，是陈后主特意为张丽华建造的。"
+        },
+        {
+          "id": "guizhixiang-jinling-a009-o4",
+          "text": "滕王阁",
+          "explanation": "“滕王阁”与本句语境不符。指结绮阁，是陈后主特意为张丽华建造的。"
+        },
+        {
+          "id": "guizhixiang-jinling-a009-o1",
+          "text": "结绮阁",
+          "explanation": "指结绮阁，是陈后主特意为张丽华建造的。"
+        }
+      ],
+      "correctOptionId": "guizhixiang-jinling-a009-o1",
+      "explanation": "指结绮阁，是陈后主特意为张丽华建造的。",
+      "definition": "指结绮阁，是陈后主特意为张丽华建造的。",
+      "sourceNoteTerm": "门外楼头",
+      "sourceNoteDefinition": "语出唐杜牧《台城曲》：“门外韩擒虎，楼头张丽华。”指隋军已经兵临城下，陈后主却还在和妃子们寻欢作乐。隋文帝开皇九年（589），隋军大将韩擒虎率兵从朱雀门攻入金陵，俘获了陈后主及其宠妃张丽华等人。门，指朱雀门。楼，指结绮阁，是陈后主特意为张丽华建造的。",
+      "textbookPage": 156,
+      "sourceNoteLabel": "i",
+      "sourceHash": "671112c7a5577d9aa3d773d25f46040a9ee6b752aaabf4513a343506a7569517",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第156页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guizhixiang-jinling-q010",
+      "revision": 1,
+      "annotationId": "guizhixiang-jinling-a010",
+      "noteId": "guizhixiang-jinling-p156-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "guizhixiang-jinling",
+      "title": "桂枝香·金陵怀古",
+      "sentence": "念往昔，繁华竞逐，叹门外楼头，悲恨相续。",
+      "target": {
+        "text": "悲恨相续",
+        "start": 15,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "guizhixiang-jinling-a010-o3",
+          "text": "歌声哀伤悠长",
+          "explanation": "“歌声哀伤悠长”与本句语境不符。指各个王朝接连覆亡。"
+        },
+        {
+          "id": "guizhixiang-jinling-a010-o4",
+          "text": "百姓代代怀念",
+          "explanation": "“百姓代代怀念”与本句语境不符。指各个王朝接连覆亡。"
+        },
+        {
+          "id": "guizhixiang-jinling-a010-o1",
+          "text": "各朝接连覆亡",
+          "explanation": "指各个王朝接连覆亡。"
+        },
+        {
+          "id": "guizhixiang-jinling-a010-o2",
+          "text": "个人离愁不断",
+          "explanation": "“个人离愁不断”与本句语境不符。指各个王朝接连覆亡。"
+        }
+      ],
+      "correctOptionId": "guizhixiang-jinling-a010-o1",
+      "explanation": "指各个王朝接连覆亡。",
+      "definition": "指各个王朝接连覆亡。",
+      "sourceNoteTerm": "悲恨相续",
+      "sourceNoteDefinition": "指各个王朝接连覆亡。",
+      "textbookPage": 156,
+      "sourceNoteLabel": "j",
+      "sourceHash": "b587be1a997b5c8961125f32fc9858cd4d3c8a685ad80ede2502e02c11fc26a2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第156页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guizhixiang-jinling-q011",
+      "revision": 1,
+      "annotationId": "guizhixiang-jinling-a011",
+      "noteId": "guizhixiang-jinling-p156-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "guizhixiang-jinling",
+      "title": "桂枝香·金陵怀古",
+      "sentence": "千古凭高对此，谩嗟荣辱。",
+      "target": {
+        "text": "凭高",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "guizhixiang-jinling-a011-o4",
+          "text": "凭空想象",
+          "explanation": "“凭空想象”与本句语境不符。登临高处。"
+        },
+        {
+          "id": "guizhixiang-jinling-a011-o1",
+          "text": "登上高处",
+          "explanation": "登临高处。"
+        },
+        {
+          "id": "guizhixiang-jinling-a011-o2",
+          "text": "依仗权势",
+          "explanation": "“依仗权势”与本句语境不符。登临高处。"
+        },
+        {
+          "id": "guizhixiang-jinling-a011-o3",
+          "text": "倚靠高墙",
+          "explanation": "“倚靠高墙”与本句语境不符。登临高处。"
+        }
+      ],
+      "correctOptionId": "guizhixiang-jinling-a011-o1",
+      "explanation": "登临高处。",
+      "definition": "登临高处。",
+      "sourceNoteTerm": "凭高",
+      "sourceNoteDefinition": "登临高处。",
+      "textbookPage": 156,
+      "sourceNoteLabel": "k",
+      "sourceHash": "f5e4a5df8b98a29e52780a9fcb6aa195a12f8d1c3c7c91b3c9cee1c80c218ae8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第156页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guizhixiang-jinling-q012",
+      "revision": 1,
+      "annotationId": "guizhixiang-jinling-a012",
+      "noteId": "guizhixiang-jinling-p156-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "guizhixiang-jinling",
+      "title": "桂枝香·金陵怀古",
+      "sentence": "千古凭高对此，谩嗟荣辱。",
+      "target": {
+        "text": "谩",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "guizhixiang-jinling-a012-o1",
+          "text": "徒然",
+          "explanation": "同“漫”，徒然。"
+        },
+        {
+          "id": "guizhixiang-jinling-a012-o2",
+          "text": "欺骗",
+          "explanation": "“欺骗”与本句语境不符。同“漫”，徒然。"
+        },
+        {
+          "id": "guizhixiang-jinling-a012-o3",
+          "text": "轻慢",
+          "explanation": "“轻慢”与本句语境不符。同“漫”，徒然。"
+        },
+        {
+          "id": "guizhixiang-jinling-a012-o4",
+          "text": "随意",
+          "explanation": "“随意”与本句语境不符。同“漫”，徒然。"
+        }
+      ],
+      "correctOptionId": "guizhixiang-jinling-a012-o1",
+      "explanation": "同“漫”，徒然。",
+      "definition": "同“漫”，徒然。",
+      "sourceNoteTerm": "谩嗟荣辱",
+      "sourceNoteDefinition": "枉自感叹兴亡的荣耀和耻辱。谩，同“漫”，徒然。",
+      "textbookPage": 156,
+      "sourceNoteLabel": "l",
+      "sourceHash": "8be8a6d35445e96b2dcae5d53b4812cfd1433f1ef02feaef99bb492ddf406748",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第156页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "guizhixiang-jinling-q013",
+      "revision": 1,
+      "annotationId": "guizhixiang-jinling-a013",
+      "noteId": "guizhixiang-jinling-p156-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "guizhixiang-jinling",
+      "title": "桂枝香·金陵怀古",
+      "sentence": "至今商女，时时犹唱，后庭遗曲。",
+      "target": {
+        "text": "后庭遗曲",
+        "start": 10,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "guizhixiang-jinling-a013-o2",
+          "text": "《霓裳羽衣曲》",
+          "explanation": "“《霓裳羽衣曲》”与本句语境不符。即陈后主所作《玉树后庭花》，被视为亡国之音。"
+        },
+        {
+          "id": "guizhixiang-jinling-a013-o3",
+          "text": "《春江花月夜》",
+          "explanation": "“《春江花月夜》”与本句语境不符。即陈后主所作《玉树后庭花》，被视为亡国之音。"
+        },
+        {
+          "id": "guizhixiang-jinling-a013-o4",
+          "text": "《阳关三叠》",
+          "explanation": "“《阳关三叠》”与本句语境不符。即陈后主所作《玉树后庭花》，被视为亡国之音。"
+        },
+        {
+          "id": "guizhixiang-jinling-a013-o1",
+          "text": "《玉树后庭花》",
+          "explanation": "即陈后主所作《玉树后庭花》，被视为亡国之音。"
+        }
+      ],
+      "correctOptionId": "guizhixiang-jinling-a013-o1",
+      "explanation": "即陈后主所作《玉树后庭花》，被视为亡国之音。",
+      "definition": "即陈后主所作《玉树后庭花》，被视为亡国之音。",
+      "sourceNoteTerm": "至今商女，时时犹唱，后庭遗曲",
+      "sourceNoteDefinition": "语出唐杜牧《泊秦淮》：“商女不知亡国恨，隔江犹唱后庭花。”后庭遗曲，即陈后主所作《玉树后庭花》，被视为亡国之音。",
+      "textbookPage": 156,
+      "sourceNoteLabel": "m",
+      "sourceHash": "abf71c43f0f8b01a56abdab2349c75f01c4d15aac0c4c61998ce2a33651b281b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第156页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

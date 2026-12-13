@@ -4,6 +4,8 @@ import { emptyWrongBook } from "./wrongbook.ts";
 
 export type VersionedSnapshot = { value: unknown | null; etag: string | null };
 export type VocabSnapshotStore = {
+  /** Custom sources are merged by clients that may have an older catalog. */
+  clientReplica?: boolean;
   read: () => Promise<VersionedSnapshot>;
   backup: (snapshot: unknown, id: string) => Promise<void>;
   write: (snapshot: VocabSyncSnapshot, etag: string | null) => Promise<void>;
@@ -16,7 +18,7 @@ export function isConditionalConflict(error: unknown) {
 }
 
 export async function saveVocabSnapshot(store: VocabSnapshotStore, userId: string, body: unknown, mode: "merge" | "overwrite", expectedVersion?: string | null) {
-  const incoming = parseVocabSnapshot(body, userId);
+  const incoming = parseVocabSnapshot(body, userId, store.clientReplica ? "replica" : "cloud");
   const includesMastery = Boolean(body && typeof body === "object" && "masteryRecords" in body);
   for (let attempt = 0; attempt < (mode === "merge" ? 3 : 1); attempt++) {
     const current = await store.read();

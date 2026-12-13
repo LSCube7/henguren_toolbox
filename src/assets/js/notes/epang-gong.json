@@ -1,0 +1,2558 @@
+{
+  "schemaVersion": 1,
+  "id": "epang-gong",
+  "version": 3,
+  "bookId": "required-lower",
+  "book": "必修下",
+  "title": "阿房宫赋",
+  "questions": [
+    {
+      "id": "epang-gong-q001",
+      "revision": 1,
+      "annotationId": "epang-gong-a001",
+      "noteId": "epang-gong-p148-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "六王毕，四海一，蜀山兀",
+      "target": {
+        "text": "毕",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "epang-gong-a001-o2",
+          "text": "全部到齐",
+          "explanation": "“全部到齐”与本句语境不符。完结，指为秦国所灭。"
+        },
+        {
+          "id": "epang-gong-a001-o3",
+          "text": "完成统一",
+          "explanation": "“完成统一”与本句语境不符。完结，指为秦国所灭。"
+        },
+        {
+          "id": "epang-gong-a001-o4",
+          "text": "毕业",
+          "explanation": "“毕业”与本句语境不符。完结，指为秦国所灭。"
+        },
+        {
+          "id": "epang-gong-a001-o1",
+          "text": "被秦国消灭",
+          "explanation": "完结，指为秦国所灭。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a001-o1",
+      "explanation": "完结，指为秦国所灭。",
+      "definition": "完结，指为秦国所灭。",
+      "sourceNoteTerm": "六王毕",
+      "sourceNoteDefinition": "六国灭亡了。六王，齐、楚、燕、韩、赵、魏六国的国君，指六国。毕，完结，指为秦国所灭。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "b",
+      "sourceHash": "ac8b5d6ab5c8cde592ff3519a7faf8be5aa1892390218ffc33f9526485fd03d8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q002",
+      "revision": 1,
+      "annotationId": "epang-gong-a002",
+      "noteId": "epang-gong-p148-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "四海一，蜀山兀，阿房出。",
+      "target": {
+        "text": "一",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "epang-gong-a002-o3",
+          "text": "一样",
+          "explanation": "“一样”与本句语境不符。统一。"
+        },
+        {
+          "id": "epang-gong-a002-o4",
+          "text": "专心",
+          "explanation": "“专心”与本句语境不符。统一。"
+        },
+        {
+          "id": "epang-gong-a002-o1",
+          "text": "统一",
+          "explanation": "统一。"
+        },
+        {
+          "id": "epang-gong-a002-o2",
+          "text": "一次",
+          "explanation": "“一次”与本句语境不符。统一。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a002-o1",
+      "explanation": "统一。",
+      "definition": "统一。",
+      "sourceNoteTerm": "一",
+      "sourceNoteDefinition": "统一。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "c",
+      "sourceHash": "452d5c5f60792f09584c781743632b26c5829f1f3d970a9ac8250a3a94c1fd76",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q003",
+      "revision": 1,
+      "annotationId": "epang-gong-a003",
+      "noteId": "epang-gong-p148-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "蜀山兀，阿房出。",
+      "target": {
+        "text": "兀",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "epang-gong-a003-o4",
+          "text": "独立",
+          "explanation": "“独立”与本句语境不符。光秃。"
+        },
+        {
+          "id": "epang-gong-a003-o1",
+          "text": "光秃",
+          "explanation": "光秃。"
+        },
+        {
+          "id": "epang-gong-a003-o2",
+          "text": "高耸",
+          "explanation": "“高耸”与本句语境不符。光秃。"
+        },
+        {
+          "id": "epang-gong-a003-o3",
+          "text": "突兀",
+          "explanation": "“突兀”与本句语境不符。光秃。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a003-o1",
+      "explanation": "光秃。",
+      "definition": "光秃。",
+      "sourceNoteTerm": "蜀山兀，阿房出",
+      "sourceNoteDefinition": "蜀地的山秃了，阿房宫建成了。兀，光秃。这里形容山上树木已被砍伐殆尽。出，出现，意思是建成。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "d",
+      "sourceHash": "358ebf4a602aed615b7cc3676a084d7df57c21330c1c86a701e0fffb46f35530",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q004",
+      "revision": 1,
+      "annotationId": "epang-gong-a004",
+      "noteId": "epang-gong-p148-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "蜀山兀，阿房出。",
+      "target": {
+        "text": "出",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "epang-gong-a004-o1",
+          "text": "建成",
+          "explanation": "出现，意思是建成。"
+        },
+        {
+          "id": "epang-gong-a004-o2",
+          "text": "出发",
+          "explanation": "“出发”与本句语境不符。出现，意思是建成。"
+        },
+        {
+          "id": "epang-gong-a004-o3",
+          "text": "离开",
+          "explanation": "“离开”与本句语境不符。出现，意思是建成。"
+        },
+        {
+          "id": "epang-gong-a004-o4",
+          "text": "超出",
+          "explanation": "“超出”与本句语境不符。出现，意思是建成。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a004-o1",
+      "explanation": "出现，意思是建成。",
+      "definition": "出现，意思是建成。",
+      "sourceNoteTerm": "蜀山兀，阿房出",
+      "sourceNoteDefinition": "蜀地的山秃了，阿房宫建成了。兀，光秃。这里形容山上树木已被砍伐殆尽。出，出现，意思是建成。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "d",
+      "sourceHash": "43f9b5785304057eef964c87045312b4702003f67e6000835b539c5e2dfb0fb3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q005",
+      "revision": 1,
+      "annotationId": "epang-gong-a005",
+      "noteId": "epang-gong-p148-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "覆压三百余里，隔离天日。",
+      "target": {
+        "text": "覆压三百余里",
+        "start": 0,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "epang-gong-a005-o2",
+          "text": "宫墙高达三百多里",
+          "explanation": "“宫墙高达三百多里”与本句语境不符。覆盖三百多里地。形容宫殿楼阁接连不断，占地极广。"
+        },
+        {
+          "id": "epang-gong-a005-o3",
+          "text": "离都城三百多里",
+          "explanation": "“离都城三百多里”与本句语境不符。覆盖三百多里地。形容宫殿楼阁接连不断，占地极广。"
+        },
+        {
+          "id": "epang-gong-a005-o4",
+          "text": "宫中道路长三百步",
+          "explanation": "“宫中道路长三百步”与本句语境不符。覆盖三百多里地。形容宫殿楼阁接连不断，占地极广。"
+        },
+        {
+          "id": "epang-gong-a005-o1",
+          "text": "宫殿连绵，占地极广",
+          "explanation": "覆盖三百多里地。形容宫殿楼阁接连不断，占地极广。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a005-o1",
+      "explanation": "覆盖三百多里地。形容宫殿楼阁接连不断，占地极广。",
+      "definition": "覆盖三百多里地。形容宫殿楼阁接连不断，占地极广。",
+      "sourceNoteTerm": "覆压三百余里",
+      "sourceNoteDefinition": "覆盖三百多里地。形容宫殿楼阁接连不断，占地极广。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "e",
+      "sourceHash": "7d601eb37bee8a96c5cc1cf11ecc42386cd7710b4b0576bf7c38d61cc92cd011",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q006",
+      "revision": 1,
+      "annotationId": "epang-gong-a006",
+      "noteId": "epang-gong-p148-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "覆压三百余里，隔离天日。",
+      "target": {
+        "text": "隔离天日",
+        "start": 7,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "epang-gong-a006-o3",
+          "text": "宫人终日不得出门",
+          "explanation": "“宫人终日不得出门”与本句语境不符。遮蔽天日。这是形容宫殿楼阁的高大。"
+        },
+        {
+          "id": "epang-gong-a006-o4",
+          "text": "天气阴暗日光微弱",
+          "explanation": "“天气阴暗日光微弱”与本句语境不符。遮蔽天日。这是形容宫殿楼阁的高大。"
+        },
+        {
+          "id": "epang-gong-a006-o1",
+          "text": "楼阁高大，遮蔽天日",
+          "explanation": "遮蔽天日。这是形容宫殿楼阁的高大。"
+        },
+        {
+          "id": "epang-gong-a006-o2",
+          "text": "宫中与外界隔绝",
+          "explanation": "“宫中与外界隔绝”与本句语境不符。遮蔽天日。这是形容宫殿楼阁的高大。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a006-o1",
+      "explanation": "遮蔽天日。这是形容宫殿楼阁的高大。",
+      "definition": "遮蔽天日。这是形容宫殿楼阁的高大。",
+      "sourceNoteTerm": "隔离天日",
+      "sourceNoteDefinition": "遮蔽天日。这是形容宫殿楼阁的高大。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "f",
+      "sourceHash": "5fcffbd2ea0b3f2d2c5585d53ca25b73217bcf6014d842fd84963e69e577f050",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q007",
+      "revision": 1,
+      "annotationId": "epang-gong-a007",
+      "noteId": "epang-gong-p148-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "骊山北构而西折，直走咸阳。",
+      "target": {
+        "text": "走",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "epang-gong-a007-o4",
+          "text": "步行",
+          "explanation": "“步行”与本句语境不符。通达。"
+        },
+        {
+          "id": "epang-gong-a007-o1",
+          "text": "通达",
+          "explanation": "通达。"
+        },
+        {
+          "id": "epang-gong-a007-o2",
+          "text": "奔跑",
+          "explanation": "“奔跑”与本句语境不符。通达。"
+        },
+        {
+          "id": "epang-gong-a007-o3",
+          "text": "逃离",
+          "explanation": "“逃离”与本句语境不符。通达。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a007-o1",
+      "explanation": "通达。",
+      "definition": "通达。",
+      "sourceNoteTerm": "骊山北构而西折，直走咸阳",
+      "sourceNoteDefinition": "（阿房宫）从骊山北边建起，折而向西，一直通到咸阳（古咸阳在骊山西北）。走，通达。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "g",
+      "sourceHash": "17092f01e60e906935a547cd6cca5526f30668aa84237195789612c57957e951",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q008",
+      "revision": 1,
+      "annotationId": "epang-gong-a008",
+      "noteId": "epang-gong-p148-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "二川溶溶，流入宫墙。",
+      "target": {
+        "text": "二川",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "epang-gong-a008-o1",
+          "text": "渭水和樊川",
+          "explanation": "指渭水和樊川。"
+        },
+        {
+          "id": "epang-gong-a008-o2",
+          "text": "长江和黄河",
+          "explanation": "“长江和黄河”与本句语境不符。指渭水和樊川。"
+        },
+        {
+          "id": "epang-gong-a008-o3",
+          "text": "泾水和洛水",
+          "explanation": "“泾水和洛水”与本句语境不符。指渭水和樊川。"
+        },
+        {
+          "id": "epang-gong-a008-o4",
+          "text": "汉水和淮水",
+          "explanation": "“汉水和淮水”与本句语境不符。指渭水和樊川。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a008-o1",
+      "explanation": "指渭水和樊川。",
+      "definition": "指渭水和樊川。",
+      "sourceNoteTerm": "二川溶溶",
+      "sourceNoteDefinition": "二川，指渭水和樊川。溶溶，河水盛大的样子，一说为缓缓流动的样子。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "h",
+      "sourceHash": "aadaf605b63e901d3b32c3642562855655983eff09e3eb2ef526819a6f4f01db",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q009",
+      "revision": 1,
+      "annotationId": "epang-gong-a009",
+      "noteId": "epang-gong-p148-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "二川溶溶，流入宫墙。",
+      "target": {
+        "text": "溶溶",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "epang-gong-a009-o2",
+          "text": "冰雪消融",
+          "explanation": "“冰雪消融”与本句语境不符。河水盛大的样子，一说为缓缓流动的样子。"
+        },
+        {
+          "id": "epang-gong-a009-o3",
+          "text": "水色浑浊",
+          "explanation": "“水色浑浊”与本句语境不符。河水盛大的样子，一说为缓缓流动的样子。"
+        },
+        {
+          "id": "epang-gong-a009-o4",
+          "text": "泉水枯竭",
+          "explanation": "“泉水枯竭”与本句语境不符。河水盛大的样子，一说为缓缓流动的样子。"
+        },
+        {
+          "id": "epang-gong-a009-o1",
+          "text": "河水盛大",
+          "explanation": "河水盛大的样子，一说为缓缓流动的样子。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a009-o1",
+      "explanation": "河水盛大的样子，一说为缓缓流动的样子。",
+      "definition": "河水盛大的样子，一说为缓缓流动的样子。",
+      "sourceNoteTerm": "二川溶溶",
+      "sourceNoteDefinition": "二川，指渭水和樊川。溶溶，河水盛大的样子，一说为缓缓流动的样子。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "h",
+      "sourceHash": "14cb1b2a873e071b8cd3de43e1700f457d47b5a4a34bd4454de3521f53e2ac4a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q010",
+      "revision": 1,
+      "annotationId": "epang-gong-a010",
+      "noteId": "epang-gong-p148-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "廊腰缦回，檐牙高啄",
+      "target": {
+        "text": "廊腰",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "epang-gong-a010-o3",
+          "text": "宫墙的正中",
+          "explanation": "“宫墙的正中”与本句语境不符。连接高大建筑物的走廊，好像人的腰部，故称。"
+        },
+        {
+          "id": "epang-gong-a010-o4",
+          "text": "楼阁的屋脊",
+          "explanation": "“楼阁的屋脊”与本句语境不符。连接高大建筑物的走廊，好像人的腰部，故称。"
+        },
+        {
+          "id": "epang-gong-a010-o1",
+          "text": "连接建筑的走廊",
+          "explanation": "连接高大建筑物的走廊，好像人的腰部，故称。"
+        },
+        {
+          "id": "epang-gong-a010-o2",
+          "text": "宫人纤细的腰身",
+          "explanation": "“宫人纤细的腰身”与本句语境不符。连接高大建筑物的走廊，好像人的腰部，故称。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a010-o1",
+      "explanation": "连接高大建筑物的走廊，好像人的腰部，故称。",
+      "definition": "连接高大建筑物的走廊，好像人的腰部，故称。",
+      "sourceNoteTerm": "廊腰缦回",
+      "sourceNoteDefinition": "走廊萦绕曲折。廊腰，连接高大建筑物的走廊，好像人的腰部，故称。缦，萦绕。回，曲折。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "i",
+      "sourceHash": "bec554e92bd7c7a41526115b80e435f7aa4ed40609083d035f8a4c7c6df4a60a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q011",
+      "revision": 1,
+      "annotationId": "epang-gong-a011",
+      "noteId": "epang-gong-p148-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "廊腰缦回，檐牙高啄",
+      "target": {
+        "text": "缦",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "epang-gong-a011-o4",
+          "text": "绸缎",
+          "explanation": "“绸缎”与本句语境不符。萦绕。"
+        },
+        {
+          "id": "epang-gong-a011-o1",
+          "text": "萦绕",
+          "explanation": "萦绕。"
+        },
+        {
+          "id": "epang-gong-a011-o2",
+          "text": "缓慢",
+          "explanation": "“缓慢”与本句语境不符。萦绕。"
+        },
+        {
+          "id": "epang-gong-a011-o3",
+          "text": "长久",
+          "explanation": "“长久”与本句语境不符。萦绕。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a011-o1",
+      "explanation": "萦绕。",
+      "definition": "萦绕。",
+      "sourceNoteTerm": "廊腰缦回",
+      "sourceNoteDefinition": "走廊萦绕曲折。廊腰，连接高大建筑物的走廊，好像人的腰部，故称。缦，萦绕。回，曲折。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "i",
+      "sourceHash": "d0466e6a28c4439de49f3e3ad1b73daa71465eab310dfe8622a91f666a03edb3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q012",
+      "revision": 1,
+      "annotationId": "epang-gong-a012",
+      "noteId": "epang-gong-p148-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "廊腰缦回，檐牙高啄",
+      "target": {
+        "text": "回",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "epang-gong-a012-o1",
+          "text": "曲折",
+          "explanation": "曲折。"
+        },
+        {
+          "id": "epang-gong-a012-o2",
+          "text": "返回",
+          "explanation": "“返回”与本句语境不符。曲折。"
+        },
+        {
+          "id": "epang-gong-a012-o3",
+          "text": "回顾",
+          "explanation": "“回顾”与本句语境不符。曲折。"
+        },
+        {
+          "id": "epang-gong-a012-o4",
+          "text": "回答",
+          "explanation": "“回答”与本句语境不符。曲折。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a012-o1",
+      "explanation": "曲折。",
+      "definition": "曲折。",
+      "sourceNoteTerm": "廊腰缦回",
+      "sourceNoteDefinition": "走廊萦绕曲折。廊腰，连接高大建筑物的走廊，好像人的腰部，故称。缦，萦绕。回，曲折。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "i",
+      "sourceHash": "610f8a57c3fdaa12fa05a54beb69cd8fad6d5d68f96b24a217c07a753ac762e6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q013",
+      "revision": 1,
+      "annotationId": "epang-gong-a013",
+      "noteId": "epang-gong-p148-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "廊腰缦回，檐牙高啄",
+      "target": {
+        "text": "檐牙",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "epang-gong-a013-o2",
+          "text": "屋梁上雕刻的牙齿",
+          "explanation": "“屋梁上雕刻的牙齿”与本句语境不符。屋檐翘出如牙齿的部分。"
+        },
+        {
+          "id": "epang-gong-a013-o3",
+          "text": "屋门上的铜环",
+          "explanation": "“屋门上的铜环”与本句语境不符。屋檐翘出如牙齿的部分。"
+        },
+        {
+          "id": "epang-gong-a013-o4",
+          "text": "屋顶铺设的瓦片",
+          "explanation": "“屋顶铺设的瓦片”与本句语境不符。屋檐翘出如牙齿的部分。"
+        },
+        {
+          "id": "epang-gong-a013-o1",
+          "text": "屋檐翘出的部分",
+          "explanation": "屋檐翘出如牙齿的部分。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a013-o1",
+      "explanation": "屋檐翘出如牙齿的部分。",
+      "definition": "屋檐翘出如牙齿的部分。",
+      "sourceNoteTerm": "檐牙高啄",
+      "sourceNoteDefinition": "檐牙高耸，如鸟仰首啄物。檐牙，屋檐翘出如牙齿的部分。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "j",
+      "sourceHash": "f0b33afaef592605db263136d66592e166f87964720ea95496ee1252c33ceb2d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q014",
+      "revision": 1,
+      "annotationId": "epang-gong-a014",
+      "noteId": "epang-gong-p148-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "各抱地势，钩心斗角。",
+      "target": {
+        "text": "各抱地势",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "epang-gong-a014-o3",
+          "text": "彼此环抱形成高地",
+          "explanation": "“彼此环抱形成高地”与本句语境不符。各随地形。这是说楼阁各随地势的高下走向而建。"
+        },
+        {
+          "id": "epang-gong-a014-o4",
+          "text": "各自改变地形",
+          "explanation": "“各自改变地形”与本句语境不符。各随地形。这是说楼阁各随地势的高下走向而建。"
+        },
+        {
+          "id": "epang-gong-a014-o1",
+          "text": "各随地势建造",
+          "explanation": "各随地形。这是说楼阁各随地势的高下走向而建。"
+        },
+        {
+          "id": "epang-gong-a014-o2",
+          "text": "各自占据险地",
+          "explanation": "“各自占据险地”与本句语境不符。各随地形。这是说楼阁各随地势的高下走向而建。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a014-o1",
+      "explanation": "各随地形。这是说楼阁各随地势的高下走向而建。",
+      "definition": "各随地形。这是说楼阁各随地势的高下走向而建。",
+      "sourceNoteTerm": "各抱地势",
+      "sourceNoteDefinition": "各随地形。这是说楼阁各随地势的高下走向而建。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "k",
+      "sourceHash": "da59d0ac92acc4d7a20c962ceed1bc200ad053af467063181b1cfe6a47de4a03",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q015",
+      "revision": 1,
+      "annotationId": "epang-gong-a015",
+      "noteId": "epang-gong-p148-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "各抱地势，钩心斗角。",
+      "target": {
+        "text": "钩心",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "epang-gong-a015-o4",
+          "text": "屋内悬挂金钩",
+          "explanation": "“屋内悬挂金钩”与本句语境不符。指各种建筑物都与中心区相连。"
+        },
+        {
+          "id": "epang-gong-a015-o1",
+          "text": "建筑物与中心区相连",
+          "explanation": "指各种建筑物都与中心区相连。"
+        },
+        {
+          "id": "epang-gong-a015-o2",
+          "text": "互相猜忌算计",
+          "explanation": "“互相猜忌算计”与本句语境不符。指各种建筑物都与中心区相连。"
+        },
+        {
+          "id": "epang-gong-a015-o3",
+          "text": "屋角彼此相对",
+          "explanation": "“屋角彼此相对”与本句语境不符。指各种建筑物都与中心区相连。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a015-o1",
+      "explanation": "指各种建筑物都与中心区相连。",
+      "definition": "指各种建筑物都与中心区相连。",
+      "sourceNoteTerm": "钩心斗角",
+      "sourceNoteDefinition": "指宫室结构的参差错落，精致工巧。钩心，指各种建筑物都与中心区相连。斗角，指屋角相对，好像兵戈相斗。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "l",
+      "sourceHash": "8266456f0e87b5b99fdc2e2c2ba8dd8c04e28c1d3fada2a0695fa3ecf9a7ba24",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q016",
+      "revision": 1,
+      "annotationId": "epang-gong-a016",
+      "noteId": "epang-gong-p148-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "各抱地势，钩心斗角。",
+      "target": {
+        "text": "斗角",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "epang-gong-a016-o1",
+          "text": "屋角相对，如兵戈相斗",
+          "explanation": "指屋角相对，好像兵戈相斗。"
+        },
+        {
+          "id": "epang-gong-a016-o2",
+          "text": "各自争夺地盘",
+          "explanation": "“各自争夺地盘”与本句语境不符。指屋角相对，好像兵戈相斗。"
+        },
+        {
+          "id": "epang-gong-a016-o3",
+          "text": "建筑与中心区相连",
+          "explanation": "“建筑与中心区相连”与本句语境不符。指屋角相对，好像兵戈相斗。"
+        },
+        {
+          "id": "epang-gong-a016-o4",
+          "text": "雕刻野兽相斗",
+          "explanation": "“雕刻野兽相斗”与本句语境不符。指屋角相对，好像兵戈相斗。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a016-o1",
+      "explanation": "指屋角相对，好像兵戈相斗。",
+      "definition": "指屋角相对，好像兵戈相斗。",
+      "sourceNoteTerm": "钩心斗角",
+      "sourceNoteDefinition": "指宫室结构的参差错落，精致工巧。钩心，指各种建筑物都与中心区相连。斗角，指屋角相对，好像兵戈相斗。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "l",
+      "sourceHash": "5b38ea4ae1f92707ea47057bb3fd80d1a468c25d80599f5c25283edf1a88a2e2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q017",
+      "revision": 1,
+      "annotationId": "epang-gong-a017",
+      "noteId": "epang-gong-p148-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "盘盘焉，囷囷焉，蜂房水涡",
+      "target": {
+        "text": "盘盘",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "epang-gong-a017-o2",
+          "text": "平直的样子",
+          "explanation": "“平直的样子”与本句语境不符。盘旋的样子。"
+        },
+        {
+          "id": "epang-gong-a017-o3",
+          "text": "陡峭的样子",
+          "explanation": "“陡峭的样子”与本句语境不符。盘旋的样子。"
+        },
+        {
+          "id": "epang-gong-a017-o4",
+          "text": "疏落的样子",
+          "explanation": "“疏落的样子”与本句语境不符。盘旋的样子。"
+        },
+        {
+          "id": "epang-gong-a017-o1",
+          "text": "盘旋的样子",
+          "explanation": "盘旋的样子。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a017-o1",
+      "explanation": "盘旋的样子。",
+      "definition": "盘旋的样子。",
+      "sourceNoteTerm": "盘盘焉，囷囷焉，蜂房水涡",
+      "sourceNoteDefinition": "回环曲折，像蜂房，像水涡（一样稠密层叠）。盘盘，盘旋的样子。囷囷，曲折回旋的样子。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "m",
+      "sourceHash": "29cf2e7936271b3c8cff76262433a838cb3417b38620052c635d239c05959d43",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q018",
+      "revision": 1,
+      "annotationId": "epang-gong-a018",
+      "noteId": "epang-gong-p148-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "盘盘焉，囷囷焉，蜂房水涡",
+      "target": {
+        "text": "囷囷",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "epang-gong-a018-o3",
+          "text": "笔直宽阔的样子",
+          "explanation": "“笔直宽阔的样子”与本句语境不符。“囷囷”写楼阁建筑的曲折回旋。"
+        },
+        {
+          "id": "epang-gong-a018-o4",
+          "text": "残缺破损的样子",
+          "explanation": "“残缺破损的样子”与本句语境不符。“囷囷”写楼阁建筑的曲折回旋。"
+        },
+        {
+          "id": "epang-gong-a018-o1",
+          "text": "曲折回旋的样子",
+          "explanation": "“囷囷”写楼阁建筑的曲折回旋。"
+        },
+        {
+          "id": "epang-gong-a018-o2",
+          "text": "危险高耸的样子",
+          "explanation": "“危险高耸的样子”与本句语境不符。“囷囷”写楼阁建筑的曲折回旋。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a018-o1",
+      "explanation": "“囷囷”写楼阁建筑的曲折回旋。",
+      "definition": "曲折回旋的样子。",
+      "sourceNoteTerm": "盘盘焉，囷囷焉，蜂房水涡",
+      "sourceNoteDefinition": "回环曲折，像蜂房，像水涡（一样稠密层叠）。盘盘，盘旋的样子。囷囷，曲折回旋的样子。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "m",
+      "sourceHash": "4c97c9bffead27bfd49f3dde1f5b0aefc85bfec0b1387f62e0ed58f670c602fc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q019",
+      "revision": 1,
+      "annotationId": "epang-gong-a019",
+      "noteId": "epang-gong-p148-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "蜂房水涡，矗不知其几千万落。",
+      "target": {
+        "text": "矗不知其几千万落",
+        "start": 5,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "epang-gong-a019-o4",
+          "text": "高大宫殿坐落在山巅",
+          "explanation": "“高大宫殿坐落在山巅”与本句语境不符。矗立着，不知它们有几千万座。"
+        },
+        {
+          "id": "epang-gong-a019-o1",
+          "text": "高耸着不知有多少座",
+          "explanation": "矗立着，不知它们有几千万座。"
+        },
+        {
+          "id": "epang-gong-a019-o2",
+          "text": "高大楼阁纷纷倒下",
+          "explanation": "“高大楼阁纷纷倒下”与本句语境不符。矗立着，不知它们有几千万座。"
+        },
+        {
+          "id": "epang-gong-a019-o3",
+          "text": "不知有多少花瓣落下",
+          "explanation": "“不知有多少花瓣落下”与本句语境不符。矗立着，不知它们有几千万座。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a019-o1",
+      "explanation": "矗立着，不知它们有几千万座。",
+      "definition": "矗立着，不知它们有几千万座。",
+      "sourceNoteTerm": "矗不知其几千万落",
+      "sourceNoteDefinition": "矗立着，不知它们有几千万座。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "n",
+      "sourceHash": "bf604cbfeb6fa7c128fc22d77d85e68927367574b1c6992546876187af9b1139",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q020",
+      "revision": 1,
+      "annotationId": "epang-gong-a020",
+      "noteId": "epang-gong-p148-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "长桥卧波，未云何龙？",
+      "target": {
+        "text": "长桥卧波，未云何龙",
+        "start": 0,
+        "end": 9
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "epang-gong-a020-o1",
+          "text": "长桥卧水如龙",
+          "explanation": "长桥卧在水上，没有云怎么出现了龙？这是形容长桥似龙。《周易·乾卦》有“云从龙”的话，所以人们认为有龙就应该有云。"
+        },
+        {
+          "id": "epang-gong-a020-o2",
+          "text": "云中有龙飞过长桥",
+          "explanation": "“云中有龙飞过长桥”与本句语境不符。长桥卧在水上，没有云怎么出现了龙？这是形容长桥似龙。《周易·乾卦》有“云从龙”的话，所以人们认为有龙就应该有云。"
+        },
+        {
+          "id": "epang-gong-a020-o3",
+          "text": "长桥被水冲垮",
+          "explanation": "“长桥被水冲垮”与本句语境不符。长桥卧在水上，没有云怎么出现了龙？这是形容长桥似龙。《周易·乾卦》有“云从龙”的话，所以人们认为有龙就应该有云。"
+        },
+        {
+          "id": "epang-gong-a020-o4",
+          "text": "龙卧桥下掀起波浪",
+          "explanation": "“龙卧桥下掀起波浪”与本句语境不符。长桥卧在水上，没有云怎么出现了龙？这是形容长桥似龙。《周易·乾卦》有“云从龙”的话，所以人们认为有龙就应该有云。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a020-o1",
+      "explanation": "长桥卧在水上，没有云怎么出现了龙？这是形容长桥似龙。《周易·乾卦》有“云从龙”的话，所以人们认为有龙就应该有云。",
+      "definition": "长桥卧在水上，没有云怎么出现了龙？这是形容长桥似龙。《周易·乾卦》有“云从龙”的话，所以人们认为有龙就应该有云。",
+      "sourceNoteTerm": "长桥卧波，未云何龙",
+      "sourceNoteDefinition": "长桥卧在水上，没有云怎么出现了龙？这是形容长桥似龙。《周易·乾卦》有“云从龙”的话，所以人们认为有龙就应该有云。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "o",
+      "sourceHash": "2456d5a30b65db0ee17ae414ddd23e83a04c50b59a670bbe7e9c26b61f523333",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q021",
+      "revision": 1,
+      "annotationId": "epang-gong-a021",
+      "noteId": "epang-gong-p148-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "复道行空，不霁何虹？",
+      "target": {
+        "text": "复道",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "epang-gong-a021-o2",
+          "text": "重新修复的道路",
+          "explanation": "“重新修复的道路”与本句语境不符。楼阁之间架在空中的通道。因上下都有通道，故称。"
+        },
+        {
+          "id": "epang-gong-a021-o3",
+          "text": "原路返回的通道",
+          "explanation": "“原路返回的通道”与本句语境不符。楼阁之间架在空中的通道。因上下都有通道，故称。"
+        },
+        {
+          "id": "epang-gong-a021-o4",
+          "text": "宫墙外的车道",
+          "explanation": "“宫墙外的车道”与本句语境不符。楼阁之间架在空中的通道。因上下都有通道，故称。"
+        },
+        {
+          "id": "epang-gong-a021-o1",
+          "text": "楼阁间的空中通道",
+          "explanation": "楼阁之间架在空中的通道。因上下都有通道，故称。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a021-o1",
+      "explanation": "楼阁之间架在空中的通道。因上下都有通道，故称。",
+      "definition": "楼阁之间架在空中的通道。因上下都有通道，故称。",
+      "sourceNoteTerm": "复道",
+      "sourceNoteDefinition": "楼阁之间架在空中的通道。因上下都有通道，故称。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "p",
+      "sourceHash": "ff9cee9625f6f253fb77fb22fe0ca5bc03d0197b6f1fc8d72fc23eac8e25247c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q022",
+      "revision": 1,
+      "annotationId": "epang-gong-a022",
+      "noteId": "epang-gong-p148-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "高低冥迷，不知西东。",
+      "target": {
+        "text": "冥迷",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "epang-gong-a022-o3",
+          "text": "心中踌躇犹豫",
+          "explanation": "“心中踌躇犹豫”不符合此处语境。楼阁高低难辨，后文说“不知西东”。"
+        },
+        {
+          "id": "epang-gong-a022-o4",
+          "text": "井然有序",
+          "explanation": "“井然有序”不符合此处语境。楼阁高低难辨，后文说“不知西东”。"
+        },
+        {
+          "id": "epang-gong-a022-o1",
+          "text": "分辨不清",
+          "explanation": "楼阁高低难辨，后文说“不知西东”。"
+        },
+        {
+          "id": "epang-gong-a022-o2",
+          "text": "距离相隔很远",
+          "explanation": "“距离相隔很远”不符合此处语境。楼阁高低难辨，后文说“不知西东”。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a022-o1",
+      "explanation": "楼阁高低难辨，后文说“不知西东”。",
+      "definition": "分辨不清。",
+      "sourceNoteTerm": "冥迷",
+      "sourceNoteDefinition": "分辨不清。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "q",
+      "sourceHash": "f2978411e8f7871ca54519ddc7b41e292856f03434f147fa643388ac188d8700",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页（PDF第155页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q023",
+      "revision": 1,
+      "annotationId": "epang-gong-a023",
+      "noteId": "epang-gong-p148-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "歌台暖响，春光融融",
+      "target": {
+        "text": "歌台暖响，春光融融",
+        "start": 0,
+        "end": 9
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "epang-gong-a023-o4",
+          "text": "歌声随春天结束而消失",
+          "explanation": "“歌声随春天结束而消失”与本句语境不符。人们在台上唱歌，歌声响起，好像充满着暖意，如同春光那样和暖。"
+        },
+        {
+          "id": "epang-gong-a023-o1",
+          "text": "歌声温暖如春光",
+          "explanation": "人们在台上唱歌，歌声响起，好像充满着暖意，如同春光那样和暖。"
+        },
+        {
+          "id": "epang-gong-a023-o2",
+          "text": "歌声凄凉如秋风",
+          "explanation": "“歌声凄凉如秋风”与本句语境不符。人们在台上唱歌，歌声响起，好像充满着暖意，如同春光那样和暖。"
+        },
+        {
+          "id": "epang-gong-a023-o3",
+          "text": "春光照暖空荡的歌台",
+          "explanation": "“春光照暖空荡的歌台”与本句语境不符。人们在台上唱歌，歌声响起，好像充满着暖意，如同春光那样和暖。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a023-o1",
+      "explanation": "人们在台上唱歌，歌声响起，好像充满着暖意，如同春光那样和暖。",
+      "definition": "人们在台上唱歌，歌声响起，好像充满着暖意，如同春光那样和暖。",
+      "sourceNoteTerm": "歌台暖响，春光融融",
+      "sourceNoteDefinition": "人们在台上唱歌，歌声响起，好像充满着暖意，如同春光那样和暖。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "r",
+      "sourceHash": "b57e367ead00dce383bfcafa1a4c306d94430ab8bcf1abcb960650bfc579358e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q024",
+      "revision": 1,
+      "annotationId": "epang-gong-a024",
+      "noteId": "epang-gong-p148-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "舞殿冷袖，风雨凄凄。",
+      "target": {
+        "text": "舞殿冷袖，风雨凄凄",
+        "start": 0,
+        "end": 9
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "epang-gong-a024-o1",
+          "text": "舞袖飘动仿佛带来寒意",
+          "explanation": "人们在殿中舞蹈，舞袖飘拂，好像带来寒气，如同风雨交加那样凄冷。"
+        },
+        {
+          "id": "epang-gong-a024-o2",
+          "text": "风雨中舞女衣袖被打湿",
+          "explanation": "“风雨中舞女衣袖被打湿”与本句语境不符。人们在殿中舞蹈，舞袖飘拂，好像带来寒气，如同风雨交加那样凄冷。"
+        },
+        {
+          "id": "epang-gong-a024-o3",
+          "text": "殿外风雨掩盖了舞乐",
+          "explanation": "“殿外风雨掩盖了舞乐”与本句语境不符。人们在殿中舞蹈，舞袖飘拂，好像带来寒气，如同风雨交加那样凄冷。"
+        },
+        {
+          "id": "epang-gong-a024-o4",
+          "text": "舞袖飘动如春风和暖",
+          "explanation": "“舞袖飘动如春风和暖”与本句语境不符。人们在殿中舞蹈，舞袖飘拂，好像带来寒气，如同风雨交加那样凄冷。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a024-o1",
+      "explanation": "人们在殿中舞蹈，舞袖飘拂，好像带来寒气，如同风雨交加那样凄冷。",
+      "definition": "人们在殿中舞蹈，舞袖飘拂，好像带来寒气，如同风雨交加那样凄冷。",
+      "sourceNoteTerm": "舞殿冷袖，风雨凄凄",
+      "sourceNoteDefinition": "人们在殿中舞蹈，舞袖飘拂，好像带来寒气，如同风雨交加那样凄冷。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "s",
+      "sourceHash": "362bbf032b833c2fe79ce6c15d48f6a320346baf23098efe79b44eca58620355",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q025",
+      "revision": 1,
+      "annotationId": "epang-gong-a025",
+      "noteId": "epang-gong-p148-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "妃嫔媵嫱，王子皇孙，辞楼下殿",
+      "target": {
+        "text": "妃嫔媵嫱",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "epang-gong-a025-o2",
+          "text": "秦朝皇帝的公主",
+          "explanation": "“秦朝皇帝的公主”与本句语境不符。指六国王侯的宫妃。下文的“王子皇孙”，指六国王侯的女儿、孙女。"
+        },
+        {
+          "id": "epang-gong-a025-o3",
+          "text": "六国王侯的女儿孙女",
+          "explanation": "“六国王侯的女儿孙女”与本句语境不符。指六国王侯的宫妃。下文的“王子皇孙”，指六国王侯的女儿、孙女。"
+        },
+        {
+          "id": "epang-gong-a025-o4",
+          "text": "宫中掌管礼仪的女官",
+          "explanation": "“宫中掌管礼仪的女官”与本句语境不符。指六国王侯的宫妃。下文的“王子皇孙”，指六国王侯的女儿、孙女。"
+        },
+        {
+          "id": "epang-gong-a025-o1",
+          "text": "六国王侯的宫妃",
+          "explanation": "指六国王侯的宫妃。下文的“王子皇孙”，指六国王侯的女儿、孙女。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a025-o1",
+      "explanation": "指六国王侯的宫妃。下文的“王子皇孙”，指六国王侯的女儿、孙女。",
+      "definition": "指六国王侯的宫妃。下文的“王子皇孙”，指六国王侯的女儿、孙女。",
+      "sourceNoteTerm": "妃嫔媵嫱",
+      "sourceNoteDefinition": "指六国王侯的宫妃。下文的“王子皇孙”，指六国王侯的女儿、孙女。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "t",
+      "sourceHash": "53a955e3456e1b10620dae2c8acddf3977dddf5996eaa025d7bb5db6fa00115b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q026",
+      "revision": 1,
+      "annotationId": "epang-gong-a026",
+      "noteId": "epang-gong-p148-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "辞楼下殿，辇来于秦。",
+      "target": {
+        "text": "辇",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "epang-gong-a026-o3",
+          "text": "士卒出征的车",
+          "explanation": "“士卒出征的车”与本句语境不符。君王及后妃所乘的车。"
+        },
+        {
+          "id": "epang-gong-a026-o4",
+          "text": "搬运木材的车",
+          "explanation": "“搬运木材的车”与本句语境不符。君王及后妃所乘的车。"
+        },
+        {
+          "id": "epang-gong-a026-o1",
+          "text": "帝后乘坐的车",
+          "explanation": "君王及后妃所乘的车。"
+        },
+        {
+          "id": "epang-gong-a026-o2",
+          "text": "运送贡品的车",
+          "explanation": "“运送贡品的车”与本句语境不符。君王及后妃所乘的车。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a026-o1",
+      "explanation": "君王及后妃所乘的车。",
+      "definition": "君王及后妃所乘的车。",
+      "sourceNoteTerm": "辞楼下殿，辇来于秦",
+      "sourceNoteDefinition": "辞别（六国的）楼阁宫殿，乘辇车来到秦国。辇，君王及后妃所乘的车。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "u",
+      "sourceHash": "01d0b0ea0a4b79033cc154fe27def8822ae5f2e3bbf8862337d139aa54dad925",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q027",
+      "revision": 1,
+      "annotationId": "epang-gong-a027",
+      "noteId": "epang-gong-p148-@2",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "明星荧荧，开妆镜也",
+      "target": {
+        "text": "荧荧",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "epang-gong-a027-o4",
+          "text": "密集的样子",
+          "explanation": "“密集的样子”与本句语境不符。明亮的样子。"
+        },
+        {
+          "id": "epang-gong-a027-o1",
+          "text": "明亮的样子",
+          "explanation": "明亮的样子。"
+        },
+        {
+          "id": "epang-gong-a027-o2",
+          "text": "微弱的样子",
+          "explanation": "“微弱的样子”与本句语境不符。明亮的样子。"
+        },
+        {
+          "id": "epang-gong-a027-o3",
+          "text": "流动的样子",
+          "explanation": "“流动的样子”与本句语境不符。明亮的样子。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a027-o1",
+      "explanation": "明亮的样子。",
+      "definition": "明亮的样子。",
+      "sourceNoteTerm": "明星荧荧，开妆镜也",
+      "sourceNoteDefinition": "（光如）明星闪亮，是（宫人）打开梳妆的镜子。荧荧，明亮的样子。",
+      "textbookPage": 148,
+      "sourceNoteLabel": "@2",
+      "sourceHash": "7781973c3289b442f37ccb5e642b58f30f50d2f084566c2ea5953d109b4f9070",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第148页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q028",
+      "revision": 1,
+      "annotationId": "epang-gong-a028",
+      "noteId": "epang-gong-p149-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "渭流涨腻，弃脂水也。",
+      "target": {
+        "text": "涨腻",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "epang-gong-a028-o1",
+          "text": "涨起脂膏",
+          "explanation": "涨起了脂膏。下文“脂水”，指含有脂粉的洗脸水。"
+        },
+        {
+          "id": "epang-gong-a028-o2",
+          "text": "涨满泥沙",
+          "explanation": "“涨满泥沙”与本句语境不符。涨起了脂膏。下文“脂水”，指含有脂粉的洗脸水。"
+        },
+        {
+          "id": "epang-gong-a028-o3",
+          "text": "水势汹涌",
+          "explanation": "“水势汹涌”与本句语境不符。涨起了脂膏。下文“脂水”，指含有脂粉的洗脸水。"
+        },
+        {
+          "id": "epang-gong-a028-o4",
+          "text": "水面结冰",
+          "explanation": "“水面结冰”与本句语境不符。涨起了脂膏。下文“脂水”，指含有脂粉的洗脸水。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a028-o1",
+      "explanation": "涨起了脂膏。下文“脂水”，指含有脂粉的洗脸水。",
+      "definition": "涨起了脂膏。下文“脂水”，指含有脂粉的洗脸水。",
+      "sourceNoteTerm": "涨腻",
+      "sourceNoteDefinition": "涨起了脂膏。下文“脂水”，指含有脂粉的洗脸水。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "a",
+      "sourceHash": "2056a0413ad1f6bedaf30c25a1a4449fb16fc9b811608bf3b8fb28e728d54964",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q029",
+      "revision": 1,
+      "annotationId": "epang-gong-a029",
+      "noteId": "epang-gong-p149-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "烟斜雾横，焚椒兰也。",
+      "target": {
+        "text": "椒兰",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "epang-gong-a029-o2",
+          "text": "煮食时的两种谷粮",
+          "explanation": "“煮食时的两种谷粮”不符合此处语境。“烟斜雾横”来自燃香熏衣。"
+        },
+        {
+          "id": "epang-gong-a029-o3",
+          "text": "烧火取暖的两种木材",
+          "explanation": "“烧火取暖的两种木材”不符合此处语境。“烟斜雾横”来自燃香熏衣。"
+        },
+        {
+          "id": "epang-gong-a029-o4",
+          "text": "装饰庭院的两种石材",
+          "explanation": "“装饰庭院的两种石材”不符合此处语境。“烟斜雾横”来自燃香熏衣。"
+        },
+        {
+          "id": "epang-gong-a029-o1",
+          "text": "用于熏香衣物的两种香料植物",
+          "explanation": "“烟斜雾横”来自燃香熏衣。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a029-o1",
+      "explanation": "“烟斜雾横”来自燃香熏衣。",
+      "definition": "两种香料植物，焚烧以熏香衣物。",
+      "sourceNoteTerm": "椒兰",
+      "sourceNoteDefinition": "两种香料植物，焚烧以熏香衣物。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "b",
+      "sourceHash": "61b5f56c996a8393bc662e51e5506eb010debedbb3e7ce4873438b6e68e9268e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页（PDF第156页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q030",
+      "revision": 1,
+      "annotationId": "epang-gong-a030",
+      "noteId": "epang-gong-p149-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "辘辘远听，杳不知其所之也。",
+      "target": {
+        "text": "辘辘",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "epang-gong-a030-o3",
+          "text": "流水的声音",
+          "explanation": "“流水的声音”不符合此处语境。写宫车经过，只听远去之声。"
+        },
+        {
+          "id": "epang-gong-a030-o4",
+          "text": "风吹门窗的声音",
+          "explanation": "“风吹门窗的声音”不符合此处语境。写宫车经过，只听远去之声。"
+        },
+        {
+          "id": "epang-gong-a030-o1",
+          "text": "车行的声音",
+          "explanation": "写宫车经过，只听远去之声。"
+        },
+        {
+          "id": "epang-gong-a030-o2",
+          "text": "钟鼓的声音",
+          "explanation": "“钟鼓的声音”不符合此处语境。写宫车经过，只听远去之声。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a030-o1",
+      "explanation": "写宫车经过，只听远去之声。",
+      "definition": "车行的声音。",
+      "sourceNoteTerm": "辘辘远听",
+      "sourceNoteDefinition": "车声越听越远。辘辘，车行的声音。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "c",
+      "sourceHash": "57c05b513b13b77c8153aa3d486d40adfe5f83c084c4006a4f9705f83c858454",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页（PDF第156页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q031",
+      "revision": 1,
+      "annotationId": "epang-gong-a031",
+      "noteId": "epang-gong-p149-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "一肌一容，尽态极妍，缦立远视，而望幸焉。",
+      "target": {
+        "text": "一肌一容，尽态极妍",
+        "start": 0,
+        "end": 9
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "epang-gong-a031-o4",
+          "text": "每人只能展示一种姿态",
+          "explanation": "“每人只能展示一种姿态”与本句语境不符。肌肤、姿容都娇媚极了。"
+        },
+        {
+          "id": "epang-gong-a031-o1",
+          "text": "肌肤姿容娇媚至极",
+          "explanation": "肌肤、姿容都娇媚极了。"
+        },
+        {
+          "id": "epang-gong-a031-o2",
+          "text": "服装式样极尽奢华",
+          "explanation": "“服装式样极尽奢华”与本句语境不符。肌肤、姿容都娇媚极了。"
+        },
+        {
+          "id": "epang-gong-a031-o3",
+          "text": "宫室装饰极为精美",
+          "explanation": "“宫室装饰极为精美”与本句语境不符。肌肤、姿容都娇媚极了。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a031-o1",
+      "explanation": "肌肤、姿容都娇媚极了。",
+      "definition": "肌肤、姿容都娇媚极了。",
+      "sourceNoteTerm": "一肌一容，尽态极妍",
+      "sourceNoteDefinition": "肌肤、姿容都娇媚极了。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "d",
+      "sourceHash": "b280120817482e5725eeea8523b7028ee6e3695ede5e01003864142cb7033275",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q032",
+      "revision": 1,
+      "annotationId": "epang-gong-a032",
+      "noteId": "epang-gong-p149-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "尽态极妍，缦立远视，而望幸焉。",
+      "target": {
+        "text": "缦立",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "epang-gong-a032-o1",
+          "text": "久立",
+          "explanation": "久立。"
+        },
+        {
+          "id": "epang-gong-a032-o2",
+          "text": "排列站立",
+          "explanation": "“排列站立”与本句语境不符。久立。"
+        },
+        {
+          "id": "epang-gong-a032-o3",
+          "text": "靠墙站立",
+          "explanation": "“靠墙站立”与本句语境不符。久立。"
+        },
+        {
+          "id": "epang-gong-a032-o4",
+          "text": "独自站立",
+          "explanation": "“独自站立”与本句语境不符。久立。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a032-o1",
+      "explanation": "久立。",
+      "definition": "久立。",
+      "sourceNoteTerm": "缦立",
+      "sourceNoteDefinition": "久立。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "e",
+      "sourceHash": "3fa79594e5c8c14f8441b6b0518fab2110faf5f32a14179cc63f6cf68a14f9b9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q033",
+      "revision": 1,
+      "annotationId": "epang-gong-a033",
+      "noteId": "epang-gong-p149-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "有不见者，三十六年。",
+      "target": {
+        "text": "三十六年",
+        "start": 5,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "epang-gong-a033-o2",
+          "text": "秦统一后到灭亡期间",
+          "explanation": "“秦统一后到灭亡期间”与本句语境不符。指嬴政在位期间（前247—前210）。"
+        },
+        {
+          "id": "epang-gong-a033-o3",
+          "text": "建造阿房宫所需年数",
+          "explanation": "“建造阿房宫所需年数”与本句语境不符。指嬴政在位期间（前247—前210）。"
+        },
+        {
+          "id": "epang-gong-a033-o4",
+          "text": "六国并存的最后几年",
+          "explanation": "“六国并存的最后几年”与本句语境不符。指嬴政在位期间（前247—前210）。"
+        },
+        {
+          "id": "epang-gong-a033-o1",
+          "text": "嬴政在位期间",
+          "explanation": "指嬴政在位期间（前247—前210）。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a033-o1",
+      "explanation": "指嬴政在位期间（前247—前210）。",
+      "definition": "指嬴政在位期间（前247—前210）。",
+      "sourceNoteTerm": "三十六年",
+      "sourceNoteDefinition": "指嬴政在位期间（前247—前210）。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "f",
+      "sourceHash": "be354a513d3d8c98cc6c78fa2b4adf3ae8b916fdccb6c6e8a5cce1d30a1e3674",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q034",
+      "revision": 1,
+      "annotationId": "epang-gong-a034",
+      "noteId": "epang-gong-p149-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "燕赵之收藏，韩魏之经营",
+      "target": {
+        "text": "收藏",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "epang-gong-a034-o3",
+          "text": "负责收藏的官员",
+          "explanation": "“负责收藏的官员”与本句语境不符。指收藏的金玉珍宝等物。下文的“经营”“精英”也指金玉珍宝等物。"
+        },
+        {
+          "id": "epang-gong-a034-o4",
+          "text": "收藏物品的行为",
+          "explanation": "“收藏物品的行为”与本句语境不符。指收藏的金玉珍宝等物。下文的“经营”“精英”也指金玉珍宝等物。"
+        },
+        {
+          "id": "epang-gong-a034-o1",
+          "text": "金玉珍宝等物",
+          "explanation": "指收藏的金玉珍宝等物。下文的“经营”“精英”也指金玉珍宝等物。"
+        },
+        {
+          "id": "epang-gong-a034-o2",
+          "text": "收藏财物的地方",
+          "explanation": "“收藏财物的地方”与本句语境不符。指收藏的金玉珍宝等物。下文的“经营”“精英”也指金玉珍宝等物。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a034-o1",
+      "explanation": "指收藏的金玉珍宝等物。下文的“经营”“精英”也指金玉珍宝等物。",
+      "definition": "指收藏的金玉珍宝等物。下文的“经营”“精英”也指金玉珍宝等物。",
+      "sourceNoteTerm": "收藏",
+      "sourceNoteDefinition": "指收藏的金玉珍宝等物。下文的“经营”“精英”也指金玉珍宝等物。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "g",
+      "sourceHash": "fbee64228b762e2f8f0ab78d47191cfda108179adcabd77c512c4e95e1960ea4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q035",
+      "revision": 1,
+      "annotationId": "epang-gong-a035",
+      "noteId": "epang-gong-p149-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "几世几年，剽掠其人，倚叠如山。",
+      "target": {
+        "text": "剽",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "epang-gong-a035-o4",
+          "text": "抄录",
+          "explanation": "“抄录”与本句语境不符。抢劫、掠夺。"
+        },
+        {
+          "id": "epang-gong-a035-o1",
+          "text": "抢劫、掠夺",
+          "explanation": "抢劫、掠夺。"
+        },
+        {
+          "id": "epang-gong-a035-o2",
+          "text": "勇猛",
+          "explanation": "“勇猛”与本句语境不符。抢劫、掠夺。"
+        },
+        {
+          "id": "epang-gong-a035-o3",
+          "text": "轻快",
+          "explanation": "“轻快”与本句语境不符。抢劫、掠夺。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a035-o1",
+      "explanation": "抢劫、掠夺。",
+      "definition": "抢劫、掠夺。",
+      "sourceNoteTerm": "剽掠其人",
+      "sourceNoteDefinition": "从百姓那里抢来。剽，抢劫、掠夺。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "h",
+      "sourceHash": "0660f51fc6ba2bc0aa215737ce251012a85e2d531bca974d35e2e940841c82db",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q036",
+      "revision": 1,
+      "annotationId": "epang-gong-a036",
+      "noteId": "epang-gong-p149-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "几世几年，剽掠其人，倚叠如山。",
+      "target": {
+        "text": "倚叠",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "epang-gong-a036-o1",
+          "text": "堆叠",
+          "explanation": "堆叠。"
+        },
+        {
+          "id": "epang-gong-a036-o2",
+          "text": "倚靠",
+          "explanation": "“倚靠”与本句语境不符。堆叠。"
+        },
+        {
+          "id": "epang-gong-a036-o3",
+          "text": "重建",
+          "explanation": "“重建”与本句语境不符。堆叠。"
+        },
+        {
+          "id": "epang-gong-a036-o4",
+          "text": "隐藏",
+          "explanation": "“隐藏”与本句语境不符。堆叠。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a036-o1",
+      "explanation": "堆叠。",
+      "definition": "堆叠。",
+      "sourceNoteTerm": "倚叠",
+      "sourceNoteDefinition": "堆叠。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "i",
+      "sourceHash": "5c072ac55dc1d8f20303d81b86b2197b69f3db1797659e85db80f0ab52468b17",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q037",
+      "revision": 1,
+      "annotationId": "epang-gong-a037",
+      "noteId": "epang-gong-p149-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "鼎铛玉石，金块珠砾",
+      "target": {
+        "text": "铛",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "epang-gong-a037-o2",
+          "text": "盛酒的杯子",
+          "explanation": "“盛酒的杯子”与本句语境不符。平底的浅锅。"
+        },
+        {
+          "id": "epang-gong-a037-o3",
+          "text": "青铜的钟",
+          "explanation": "“青铜的钟”与本句语境不符。平底的浅锅。"
+        },
+        {
+          "id": "epang-gong-a037-o4",
+          "text": "储粮的罐子",
+          "explanation": "“储粮的罐子”与本句语境不符。平底的浅锅。"
+        },
+        {
+          "id": "epang-gong-a037-o1",
+          "text": "平底浅锅",
+          "explanation": "平底的浅锅。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a037-o1",
+      "explanation": "平底的浅锅。",
+      "definition": "平底的浅锅。",
+      "sourceNoteTerm": "鼎铛玉石，金块珠砾",
+      "sourceNoteDefinition": "把宝鼎看作铁锅，把美玉看作石头，把黄金看作土块，把珍珠看作石子。铛，平底的浅锅。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "j",
+      "sourceHash": "d02a3506a2678e744a9ea1920680b30bb74f57fc9d1b8aa7863c10e1a8265359",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q038",
+      "revision": 1,
+      "annotationId": "epang-gong-a038",
+      "noteId": "epang-gong-p149-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "弃掷逦迤，秦人视之，亦不甚惜。",
+      "target": {
+        "text": "逦迤",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "epang-gong-a038-o3",
+          "text": "远远离去",
+          "explanation": "“远远离去”与本句语境不符。连续不断。这里有“到处都是”的意思。"
+        },
+        {
+          "id": "epang-gong-a038-o4",
+          "text": "依次撤退",
+          "explanation": "“依次撤退”与本句语境不符。连续不断。这里有“到处都是”的意思。"
+        },
+        {
+          "id": "epang-gong-a038-o1",
+          "text": "到处都是",
+          "explanation": "连续不断。这里有“到处都是”的意思。"
+        },
+        {
+          "id": "epang-gong-a038-o2",
+          "text": "道路曲折",
+          "explanation": "“道路曲折”与本句语境不符。连续不断。这里有“到处都是”的意思。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a038-o1",
+      "explanation": "连续不断。这里有“到处都是”的意思。",
+      "definition": "连续不断。这里有“到处都是”的意思。",
+      "sourceNoteTerm": "逦迤",
+      "sourceNoteDefinition": "连续不断。这里有“到处都是”的意思。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "k",
+      "sourceHash": "2a35f2875a8b5e7454c05d5b643dab46e1e9851f7b04bfc723fb43f2ef8547cb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q039",
+      "revision": 1,
+      "annotationId": "epang-gong-a039",
+      "noteId": "epang-gong-p149-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "使负栋之柱，多于南亩之农夫",
+      "target": {
+        "text": "负栋之柱",
+        "start": 1,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "epang-gong-a039-o4",
+          "text": "紧靠柱子的房屋",
+          "explanation": "“紧靠柱子的房屋”与本句语境不符。支撑房屋大梁的柱子。"
+        },
+        {
+          "id": "epang-gong-a039-o1",
+          "text": "支撑大梁的柱子",
+          "explanation": "支撑房屋大梁的柱子。"
+        },
+        {
+          "id": "epang-gong-a039-o2",
+          "text": "背负木料的民夫",
+          "explanation": "“背负木料的民夫”与本句语境不符。支撑房屋大梁的柱子。"
+        },
+        {
+          "id": "epang-gong-a039-o3",
+          "text": "屋顶横架的木梁",
+          "explanation": "“屋顶横架的木梁”与本句语境不符。支撑房屋大梁的柱子。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a039-o1",
+      "explanation": "支撑房屋大梁的柱子。",
+      "definition": "支撑房屋大梁的柱子。",
+      "sourceNoteTerm": "负栋之柱",
+      "sourceNoteDefinition": "支撑房屋大梁的柱子。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "l",
+      "sourceHash": "9ac581db29b4f54e182883c433b88f17e0803518742a6393faae7ef7e85143f8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q040",
+      "revision": 1,
+      "annotationId": "epang-gong-a040",
+      "noteId": "epang-gong-p149-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "钉头磷磷，多于在庾之粟粒",
+      "target": {
+        "text": "磷磷",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "epang-gong-a040-o1",
+          "text": "钉头突出有棱角",
+          "explanation": "有棱角的样子。这里形容钉头突出。"
+        },
+        {
+          "id": "epang-gong-a040-o2",
+          "text": "火光闪烁",
+          "explanation": "“火光闪烁”与本句语境不符。有棱角的样子。这里形容钉头突出。"
+        },
+        {
+          "id": "epang-gong-a040-o3",
+          "text": "水面起伏",
+          "explanation": "“水面起伏”与本句语境不符。有棱角的样子。这里形容钉头突出。"
+        },
+        {
+          "id": "epang-gong-a040-o4",
+          "text": "颜色斑驳",
+          "explanation": "“颜色斑驳”与本句语境不符。有棱角的样子。这里形容钉头突出。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a040-o1",
+      "explanation": "有棱角的样子。这里形容钉头突出。",
+      "definition": "有棱角的样子。这里形容钉头突出。",
+      "sourceNoteTerm": "磷磷",
+      "sourceNoteDefinition": "有棱角的样子。这里形容钉头突出。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "m",
+      "sourceHash": "678afa99fda116949575d36f0a4bcbf8e2f3f940b34941cd30fb4b063698a3dc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q041",
+      "revision": 1,
+      "annotationId": "epang-gong-a041",
+      "noteId": "epang-gong-p149-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "钉头磷磷，多于在庾之粟粒",
+      "target": {
+        "text": "庾",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "epang-gong-a041-o2",
+          "text": "厨房",
+          "explanation": "“厨房”与本句语境不符。谷仓。"
+        },
+        {
+          "id": "epang-gong-a041-o3",
+          "text": "宫室",
+          "explanation": "“宫室”与本句语境不符。谷仓。"
+        },
+        {
+          "id": "epang-gong-a041-o4",
+          "text": "城墙",
+          "explanation": "“城墙”与本句语境不符。谷仓。"
+        },
+        {
+          "id": "epang-gong-a041-o1",
+          "text": "谷仓",
+          "explanation": "谷仓。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a041-o1",
+      "explanation": "谷仓。",
+      "definition": "谷仓。",
+      "sourceNoteTerm": "庾",
+      "sourceNoteDefinition": "谷仓。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "n",
+      "sourceHash": "80602c7fb744a59d2308c3e0b3661f1ad3a02b64c0afb00ecd35699d1834b898",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q042",
+      "revision": 1,
+      "annotationId": "epang-gong-a042",
+      "noteId": "epang-gong-p149-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "直栏横槛，多于九土之城郭",
+      "target": {
+        "text": "九土",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "epang-gong-a042-o3",
+          "text": "九种土壤",
+          "explanation": "“九种土壤”与本句语境不符。九州。"
+        },
+        {
+          "id": "epang-gong-a042-o4",
+          "text": "九座山峰",
+          "explanation": "“九座山峰”与本句语境不符。九州。"
+        },
+        {
+          "id": "epang-gong-a042-o1",
+          "text": "九州",
+          "explanation": "九州。"
+        },
+        {
+          "id": "epang-gong-a042-o2",
+          "text": "九座都城",
+          "explanation": "“九座都城”与本句语境不符。九州。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a042-o1",
+      "explanation": "九州。",
+      "definition": "九州。",
+      "sourceNoteTerm": "九土",
+      "sourceNoteDefinition": "九州。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "o",
+      "sourceHash": "dbd3aa248c928e4e13ef977d72ac324688e0762b0a78d96beb5147236e7bf376",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q043",
+      "revision": 1,
+      "annotationId": "epang-gong-a043",
+      "noteId": "epang-gong-p149-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "独夫之心，日益骄固。",
+      "target": {
+        "text": "独夫",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "epang-gong-a043-o4",
+          "text": "只身赴死的勇士",
+          "explanation": "“只身赴死的勇士”与本句语境不符。残暴无道、失去人心的统治者。这里指秦始皇。"
+        },
+        {
+          "id": "epang-gong-a043-o1",
+          "text": "失去人心的秦始皇",
+          "explanation": "残暴无道、失去人心的统治者。这里指秦始皇。"
+        },
+        {
+          "id": "epang-gong-a043-o2",
+          "text": "独自生活的百姓",
+          "explanation": "“独自生活的百姓”与本句语境不符。残暴无道、失去人心的统治者。这里指秦始皇。"
+        },
+        {
+          "id": "epang-gong-a043-o3",
+          "text": "领兵出征的将军",
+          "explanation": "“领兵出征的将军”与本句语境不符。残暴无道、失去人心的统治者。这里指秦始皇。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a043-o1",
+      "explanation": "残暴无道、失去人心的统治者。这里指秦始皇。",
+      "definition": "残暴无道、失去人心的统治者。这里指秦始皇。",
+      "sourceNoteTerm": "独夫",
+      "sourceNoteDefinition": "残暴无道、失去人心的统治者。这里指秦始皇。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "p",
+      "sourceHash": "88f824a7e39453c4145595cf460c6e59b91630d86e7c76b481a5be7b267647c2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q044",
+      "revision": 1,
+      "annotationId": "epang-gong-a044",
+      "noteId": "epang-gong-p149-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "独夫之心，日益骄固。",
+      "target": {
+        "text": "骄固",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "epang-gong-a044-o1",
+          "text": "骄横顽固",
+          "explanation": "骄横顽固。"
+        },
+        {
+          "id": "epang-gong-a044-o2",
+          "text": "骄傲自豪",
+          "explanation": "“骄傲自豪”与本句语境不符。骄横顽固。"
+        },
+        {
+          "id": "epang-gong-a044-o3",
+          "text": "坚强刚毅",
+          "explanation": "“坚强刚毅”与本句语境不符。骄横顽固。"
+        },
+        {
+          "id": "epang-gong-a044-o4",
+          "text": "富裕安定",
+          "explanation": "“富裕安定”与本句语境不符。骄横顽固。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a044-o1",
+      "explanation": "骄横顽固。",
+      "definition": "骄横顽固。",
+      "sourceNoteTerm": "骄固",
+      "sourceNoteDefinition": "骄横顽固。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "q",
+      "sourceHash": "d150ad068760a99f0331df84631d16c2a33ba47bb1e318a55852c8e173b68bd3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q045",
+      "revision": 1,
+      "annotationId": "epang-gong-a045",
+      "noteId": "epang-gong-p149-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "戍卒叫，函谷举，楚人一炬",
+      "target": {
+        "text": "戍卒叫",
+        "start": 0,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "epang-gong-a045-o2",
+          "text": "秦军守边报警",
+          "explanation": "“秦军守边报警”与本句语境不符。指陈涉、吴广起义。"
+        },
+        {
+          "id": "epang-gong-a045-o3",
+          "text": "项羽攻入咸阳",
+          "explanation": "“项羽攻入咸阳”与本句语境不符。指陈涉、吴广起义。"
+        },
+        {
+          "id": "epang-gong-a045-o4",
+          "text": "六国百姓哭诉",
+          "explanation": "“六国百姓哭诉”与本句语境不符。指陈涉、吴广起义。"
+        },
+        {
+          "id": "epang-gong-a045-o1",
+          "text": "陈涉、吴广起义",
+          "explanation": "指陈涉、吴广起义。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a045-o1",
+      "explanation": "指陈涉、吴广起义。",
+      "definition": "指陈涉、吴广起义。",
+      "sourceNoteTerm": "戍卒叫",
+      "sourceNoteDefinition": "指陈涉、吴广起义。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "r",
+      "sourceHash": "7c43e5ec70f7b92a97628064f33b1a373874722b26b63642b904bd9a709efd5e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q046",
+      "revision": 1,
+      "annotationId": "epang-gong-a046",
+      "noteId": "epang-gong-p149-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "函谷举，楚人一炬，可怜焦土！",
+      "target": {
+        "text": "楚人一炬",
+        "start": 4,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "epang-gong-a046-o3",
+          "text": "陈涉举火起义",
+          "explanation": "“陈涉举火起义”与本句语境不符。指项羽占领咸阳后纵火焚烧秦宫室。"
+        },
+        {
+          "id": "epang-gong-a046-o4",
+          "text": "楚王修建宫室",
+          "explanation": "“楚王修建宫室”与本句语境不符。指项羽占领咸阳后纵火焚烧秦宫室。"
+        },
+        {
+          "id": "epang-gong-a046-o1",
+          "text": "项羽焚烧秦宫",
+          "explanation": "指项羽占领咸阳后纵火焚烧秦宫室。"
+        },
+        {
+          "id": "epang-gong-a046-o2",
+          "text": "刘邦攻入关中",
+          "explanation": "“刘邦攻入关中”与本句语境不符。指项羽占领咸阳后纵火焚烧秦宫室。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a046-o1",
+      "explanation": "指项羽占领咸阳后纵火焚烧秦宫室。",
+      "definition": "指项羽占领咸阳后纵火焚烧秦宫室。",
+      "sourceNoteTerm": "楚人一炬",
+      "sourceNoteDefinition": "指项羽占领咸阳后纵火焚烧秦宫室。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "s",
+      "sourceHash": "9c7bf539cf094431b0b76db0772e3bfcd081dd13313c214c0b16c7104cd939bc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q047",
+      "revision": 1,
+      "annotationId": "epang-gong-a047",
+      "noteId": "epang-gong-p149-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "族秦者秦也，非天下也。",
+      "target": {
+        "text": "族",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "epang-gong-a047-o4",
+          "text": "聚集",
+          "explanation": "“聚集”与本句语境不符。灭族。"
+        },
+        {
+          "id": "epang-gong-a047-o1",
+          "text": "灭族",
+          "explanation": "灭族。"
+        },
+        {
+          "id": "epang-gong-a047-o2",
+          "text": "家族",
+          "explanation": "“家族”与本句语境不符。灭族。"
+        },
+        {
+          "id": "epang-gong-a047-o3",
+          "text": "族人",
+          "explanation": "“族人”与本句语境不符。灭族。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a047-o1",
+      "explanation": "灭族。",
+      "definition": "灭族。",
+      "sourceNoteTerm": "族",
+      "sourceNoteDefinition": "灭族。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "t",
+      "sourceHash": "7f7999ce323b96e0d0c5ce4b68ffc1c858e8b034a3ba87d2df5d11715f5a9b36",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "epang-gong-q048",
+      "revision": 1,
+      "annotationId": "epang-gong-a048",
+      "noteId": "epang-gong-p149-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "epang-gong",
+      "title": "阿房宫赋",
+      "sentence": "则递三世可至万世而为君",
+      "target": {
+        "text": "递",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "epang-gong-a048-o1",
+          "text": "依次传递",
+          "explanation": "依次传递。"
+        },
+        {
+          "id": "epang-gong-a048-o2",
+          "text": "互相争夺",
+          "explanation": "“互相争夺”与本句语境不符。依次传递。"
+        },
+        {
+          "id": "epang-gong-a048-o3",
+          "text": "逐渐减少",
+          "explanation": "“逐渐减少”与本句语境不符。依次传递。"
+        },
+        {
+          "id": "epang-gong-a048-o4",
+          "text": "轮流更换",
+          "explanation": "“轮流更换”与本句语境不符。依次传递。"
+        }
+      ],
+      "correctOptionId": "epang-gong-a048-o1",
+      "explanation": "依次传递。",
+      "definition": "依次传递。",
+      "sourceNoteTerm": "递",
+      "sourceNoteDefinition": "依次传递。",
+      "textbookPage": 149,
+      "sourceNoteLabel": "u",
+      "sourceHash": "2d079ada27daa96cdbdeacafd7a7af04f3f52c40d6f050d2f450aae0ec4df138",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第149页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

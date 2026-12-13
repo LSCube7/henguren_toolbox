@@ -25,7 +25,9 @@ const toolItems = [
   { edition: "junior", href: "/shici", label: "nav.shici", icon: "search" },
   { edition: "junior", href: "/wenchang", label: "nav.wenchang", icon: "menu_book" },
   { edition: "senior", href: "/vocab", label: "nav.vocab", icon: "spellcheck" },
-  { edition: "senior", href: "/text", label: "nav.text", icon: "article" }
+  { edition: "senior", href: "/text", label: "nav.text", icon: "article" },
+  { edition: "senior", href: "/english", label: "nav.english", icon: "school" },
+  { edition: "senior", href: "/notes", label: "nav.notes", icon: "menu_book" }
 ] as const;
 
 const overviewItem = { href: "/", label: "nav.overview", icon: "home" } as const;
@@ -207,7 +209,7 @@ function AppFooter() {
           </span>
           <div className="stack">
             <div>
-              <p className="app-footer__eyebrow">Henguren Toolbox v3.2.2</p>
+              <p className="app-footer__eyebrow">Henguren Toolbox v3.3.0</p>
               <h2 className="app-footer__title">{t("app.name")}</h2>
             </div>
             <p className="app-footer__description">{t("app.description")}</p>
@@ -359,7 +361,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   return (
     <>
       <div className="app-shell">
-        {mobile && <M3eFab data-tour="menu" ref={mobileTrigger} className="mobile-menu" variant="primary-container" size="medium"
+        {mobile && <M3eFab data-tour="menu" ref={mobileTrigger} className="mobile-menu" variant="primary-container" size="small"
           aria-label={t("nav.open")} aria-haspopup="dialog" aria-expanded={mobileOpen} aria-controls="mobile-navigation"
           inert={mobileOpen} onClick={() => setMobileOpen(true)}>
           <MaterialIcon name="menu" />

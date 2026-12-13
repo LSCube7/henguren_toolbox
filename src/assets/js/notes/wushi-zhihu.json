@@ -1,0 +1,911 @@
+{
+  "schemaVersion": 1,
+  "id": "wushi-zhihu",
+  "version": 3,
+  "bookId": "selective-upper",
+  "book": "选必上",
+  "title": "五石之瓠",
+  "questions": [
+    {
+      "id": "wushi-zhihu-q001",
+      "revision": 1,
+      "annotationId": "wushi-zhihu-a001",
+      "noteId": "wushi-zhihu-p49-r",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wushi-zhihu",
+      "title": "五石之瓠",
+      "sentence": "五石之瓠",
+      "target": {
+        "text": "瓠",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "wushi-zhihu-a001-o2",
+          "text": "南瓜",
+          "explanation": "“南瓜”不符合此处语境。本篇所种的大瓠是葫芦。"
+        },
+        {
+          "id": "wushi-zhihu-a001-o3",
+          "text": "芦苇",
+          "explanation": "“芦苇”不符合此处语境。本篇所种的大瓠是葫芦。"
+        },
+        {
+          "id": "wushi-zhihu-a001-o4",
+          "text": "陶罐",
+          "explanation": "“陶罐”不符合此处语境。本篇所种的大瓠是葫芦。"
+        },
+        {
+          "id": "wushi-zhihu-a001-o1",
+          "text": "葫芦",
+          "explanation": "本篇所种的大瓠是葫芦。"
+        }
+      ],
+      "correctOptionId": "wushi-zhihu-a001-o1",
+      "explanation": "本篇所种的大瓠是葫芦。",
+      "definition": "葫芦。",
+      "sourceNoteTerm": "五石之瓠",
+      "sourceNoteDefinition": "节选自《庄子·逍遥游》（《庄子集释》，中华书局2004年版）。题目是编者加的。石（shí），计算容量的单位，十斗为一石。瓠（hù），葫芦。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "r",
+      "sourceHash": "12d1f2c5cc04321128d40e58bfb44c740917dd05cceccb8a829fbcfdd7ca13c7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页（PDF第54页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "wushi-zhihu-q002",
+      "revision": 1,
+      "annotationId": "wushi-zhihu-a002",
+      "noteId": "wushi-zhihu-p49-s",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wushi-zhihu",
+      "title": "五石之瓠",
+      "sentence": "魏王贻我大瓠之种，我树之成而实五石。",
+      "target": {
+        "text": "树",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "wushi-zhihu-a002-o3",
+          "text": "竖立",
+          "explanation": "“竖立”与本句语境不符。种植。"
+        },
+        {
+          "id": "wushi-zhihu-a002-o4",
+          "text": "建立",
+          "explanation": "“建立”与本句语境不符。种植。"
+        },
+        {
+          "id": "wushi-zhihu-a002-o1",
+          "text": "种植",
+          "explanation": "种植。"
+        },
+        {
+          "id": "wushi-zhihu-a002-o2",
+          "text": "树木",
+          "explanation": "“树木”与本句语境不符。种植。"
+        }
+      ],
+      "correctOptionId": "wushi-zhihu-a002-o1",
+      "explanation": "种植。",
+      "definition": "种植。",
+      "sourceNoteTerm": "树",
+      "sourceNoteDefinition": "种植。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "s",
+      "sourceHash": "381098e75fa90f138e2d98b21f8beae4f1ad5b2901169cde1509f3bce57a2d1d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wushi-zhihu-q003",
+      "revision": 1,
+      "annotationId": "wushi-zhihu-a003",
+      "noteId": "wushi-zhihu-p49-t",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wushi-zhihu",
+      "title": "五石之瓠",
+      "sentence": "魏王贻我大瓠之种，我树之成而实五石。",
+      "target": {
+        "text": "实五石",
+        "start": 14,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "wushi-zhihu-a003-o4",
+          "text": "装满五块石头",
+          "explanation": "“装满五块石头”与本句语境不符。能容得下五石的东西。"
+        },
+        {
+          "id": "wushi-zhihu-a003-o1",
+          "text": "能容纳五石东西",
+          "explanation": "能容得下五石的东西。"
+        },
+        {
+          "id": "wushi-zhihu-a003-o2",
+          "text": "果实重五石",
+          "explanation": "“果实重五石”与本句语境不符。能容得下五石的东西。"
+        },
+        {
+          "id": "wushi-zhihu-a003-o3",
+          "text": "收获五石种子",
+          "explanation": "“收获五石种子”与本句语境不符。能容得下五石的东西。"
+        }
+      ],
+      "correctOptionId": "wushi-zhihu-a003-o1",
+      "explanation": "能容得下五石的东西。",
+      "definition": "能容得下五石的东西。",
+      "sourceNoteTerm": "实五石",
+      "sourceNoteDefinition": "能容得下五石的东西。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "t",
+      "sourceHash": "bd46646a0c9fadce71ee51996eb320e7df1d45941450ac99ef974e13b1ecec5d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wushi-zhihu-q004",
+      "revision": 1,
+      "annotationId": "wushi-zhihu-a004",
+      "noteId": "wushi-zhihu-p49-u",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wushi-zhihu",
+      "title": "五石之瓠",
+      "sentence": "以盛水浆，其坚不能自举也。",
+      "target": {
+        "text": "坚",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "wushi-zhihu-a004-o1",
+          "text": "大瓠的坚固程度",
+          "explanation": "坚固。这里指大瓠的坚固程度。"
+        },
+        {
+          "id": "wushi-zhihu-a004-o2",
+          "text": "大瓠的体积",
+          "explanation": "“大瓠的体积”与本句语境不符。坚固。这里指大瓠的坚固程度。"
+        },
+        {
+          "id": "wushi-zhihu-a004-o3",
+          "text": "大瓠的种子",
+          "explanation": "“大瓠的种子”与本句语境不符。坚固。这里指大瓠的坚固程度。"
+        },
+        {
+          "id": "wushi-zhihu-a004-o4",
+          "text": "大瓠的重量",
+          "explanation": "“大瓠的重量”与本句语境不符。坚固。这里指大瓠的坚固程度。"
+        }
+      ],
+      "correctOptionId": "wushi-zhihu-a004-o1",
+      "explanation": "坚固。这里指大瓠的坚固程度。",
+      "definition": "坚固。这里指大瓠的坚固程度。",
+      "sourceNoteTerm": "坚",
+      "sourceNoteDefinition": "坚固。这里指大瓠的坚固程度。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "u",
+      "sourceHash": "304b6851bb940ddb1dbdef436253880b6ec1deb498bf10a7cc2bfb14f5c561ed",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wushi-zhihu-q005",
+      "revision": 1,
+      "annotationId": "wushi-zhihu-a005",
+      "noteId": "wushi-zhihu-p49-v",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wushi-zhihu",
+      "title": "五石之瓠",
+      "sentence": "剖之以为瓢，则瓠落无所容。",
+      "target": {
+        "text": "瓠落",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "wushi-zhihu-a005-o2",
+          "text": "瓜熟落地",
+          "explanation": "“瓜熟落地”与本句语境不符。宽大空廓的样子。"
+        },
+        {
+          "id": "wushi-zhihu-a005-o3",
+          "text": "果实饱满",
+          "explanation": "“果实饱满”与本句语境不符。宽大空廓的样子。"
+        },
+        {
+          "id": "wushi-zhihu-a005-o4",
+          "text": "狭小紧密",
+          "explanation": "“狭小紧密”与本句语境不符。宽大空廓的样子。"
+        },
+        {
+          "id": "wushi-zhihu-a005-o1",
+          "text": "宽大空廓的样子",
+          "explanation": "宽大空廓的样子。"
+        }
+      ],
+      "correctOptionId": "wushi-zhihu-a005-o1",
+      "explanation": "宽大空廓的样子。",
+      "definition": "宽大空廓的样子。",
+      "sourceNoteTerm": "瓠落无所容",
+      "sourceNoteDefinition": "宽大而没有什么可盛受的东西。瓠落，宽大空廓的样子。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "v",
+      "sourceHash": "8be144ec4138bbffab0443b8cb573b20508dfbc3842cc8d6c12046571d0f65d8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wushi-zhihu-q006",
+      "revision": 1,
+      "annotationId": "wushi-zhihu-a006",
+      "noteId": "wushi-zhihu-p49-w",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wushi-zhihu",
+      "title": "五石之瓠",
+      "sentence": "非不呺然大也，吾为其无用而掊之。",
+      "target": {
+        "text": "呺然",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "wushi-zhihu-a006-o3",
+          "text": "外形细长而弯曲的样子",
+          "explanation": "“外形细长而弯曲的样子”不符合此处语境。惠子接着嫌它大而不便使用。"
+        },
+        {
+          "id": "wushi-zhihu-a006-o4",
+          "text": "果实厚实而沉重的样子",
+          "explanation": "“果实厚实而沉重的样子”不符合此处语境。惠子接着嫌它大而不便使用。"
+        },
+        {
+          "id": "wushi-zhihu-a006-o1",
+          "text": "内中空虚而宽大的样子",
+          "explanation": "惠子接着嫌它大而不便使用。"
+        },
+        {
+          "id": "wushi-zhihu-a006-o2",
+          "text": "外壳坚硬而光滑的样子",
+          "explanation": "“外壳坚硬而光滑的样子”不符合此处语境。惠子接着嫌它大而不便使用。"
+        }
+      ],
+      "correctOptionId": "wushi-zhihu-a006-o1",
+      "explanation": "惠子接着嫌它大而不便使用。",
+      "definition": "内中空虚而宽大的样子。",
+      "sourceNoteTerm": "呺然",
+      "sourceNoteDefinition": "内中空虚而宽大的样子。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "w",
+      "sourceHash": "826231ac008cdaf07b2600871a4e51b8bb75842b464d02149fcd92af582c3db1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页（PDF第54页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "wushi-zhihu-q007",
+      "revision": 1,
+      "annotationId": "wushi-zhihu-a007",
+      "noteId": "wushi-zhihu-p49-x",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wushi-zhihu",
+      "title": "五石之瓠",
+      "sentence": "非不呺然大也，吾为其无用而掊之。",
+      "target": {
+        "text": "掊",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "wushi-zhihu-a007-o4",
+          "text": "拼接",
+          "explanation": "“拼接”与本句语境不符。击破。"
+        },
+        {
+          "id": "wushi-zhihu-a007-o1",
+          "text": "击破",
+          "explanation": "击破。"
+        },
+        {
+          "id": "wushi-zhihu-a007-o2",
+          "text": "捧起",
+          "explanation": "“捧起”与本句语境不符。击破。"
+        },
+        {
+          "id": "wushi-zhihu-a007-o3",
+          "text": "挖空",
+          "explanation": "“挖空”与本句语境不符。击破。"
+        }
+      ],
+      "correctOptionId": "wushi-zhihu-a007-o1",
+      "explanation": "击破。",
+      "definition": "击破。",
+      "sourceNoteTerm": "掊",
+      "sourceNoteDefinition": "击破。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "x",
+      "sourceHash": "cd882d8340e1ce3172528aaacb3220ffce8a6e979a91d5e57a1c3cf29fc27c34",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wushi-zhihu-q008",
+      "revision": 1,
+      "annotationId": "wushi-zhihu-a008",
+      "noteId": "wushi-zhihu-p49-y",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wushi-zhihu",
+      "title": "五石之瓠",
+      "sentence": "庄子曰：“夫子固拙于用大矣。”",
+      "target": {
+        "text": "拙于用大",
+        "start": 8,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "wushi-zhihu-a008-o1",
+          "text": "不善于发挥大物的功用",
+          "explanation": "不善于使用大的东西，不善于发挥事物的“大”的功用。"
+        },
+        {
+          "id": "wushi-zhihu-a008-o2",
+          "text": "笨拙得做不了大事",
+          "explanation": "“笨拙得做不了大事”与本句语境不符。不善于使用大的东西，不善于发挥事物的“大”的功用。"
+        },
+        {
+          "id": "wushi-zhihu-a008-o3",
+          "text": "不懂得重用年长者",
+          "explanation": "“不懂得重用年长者”与本句语境不符。不善于使用大的东西，不善于发挥事物的“大”的功用。"
+        },
+        {
+          "id": "wushi-zhihu-a008-o4",
+          "text": "只会使用巨大的器物",
+          "explanation": "“只会使用巨大的器物”与本句语境不符。不善于使用大的东西，不善于发挥事物的“大”的功用。"
+        }
+      ],
+      "correctOptionId": "wushi-zhihu-a008-o1",
+      "explanation": "不善于使用大的东西，不善于发挥事物的“大”的功用。",
+      "definition": "不善于使用大的东西，不善于发挥事物的“大”的功用。",
+      "sourceNoteTerm": "拙于用大",
+      "sourceNoteDefinition": "不善于使用大的东西，不善于发挥事物的“大”的功用。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "y",
+      "sourceHash": "859cb252e9a786286194d82489609f1dcb821e477c0a9416c07ace6477e451ce",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wushi-zhihu-q009",
+      "revision": 1,
+      "annotationId": "wushi-zhihu-a009",
+      "noteId": "wushi-zhihu-p49-z",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wushi-zhihu",
+      "title": "五石之瓠",
+      "sentence": "宋人有善为不龟手之药者，世世以洴澼絖为事。",
+      "target": {
+        "text": "龟",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "wushi-zhihu-a009-o2",
+          "text": "乌龟",
+          "explanation": "“乌龟”与本句语境不符。同“皲”，皮肤冻裂。"
+        },
+        {
+          "id": "wushi-zhihu-a009-o3",
+          "text": "占卜",
+          "explanation": "“占卜”与本句语境不符。同“皲”，皮肤冻裂。"
+        },
+        {
+          "id": "wushi-zhihu-a009-o4",
+          "text": "皮肤发热",
+          "explanation": "“皮肤发热”与本句语境不符。同“皲”，皮肤冻裂。"
+        },
+        {
+          "id": "wushi-zhihu-a009-o1",
+          "text": "皮肤冻裂",
+          "explanation": "同“皲”，皮肤冻裂。"
+        }
+      ],
+      "correctOptionId": "wushi-zhihu-a009-o1",
+      "explanation": "同“皲”，皮肤冻裂。",
+      "definition": "同“皲”，皮肤冻裂。",
+      "sourceNoteTerm": "不龟手之药",
+      "sourceNoteDefinition": "防止手冻裂的药物。龟，同“皲”，皮肤冻裂。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "z",
+      "sourceHash": "5a5acabddc09e48a1de59f5da4ea82f9ec954deae1689b924c6dcc46618ae407",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wushi-zhihu-q010",
+      "revision": 1,
+      "annotationId": "wushi-zhihu-a010",
+      "noteId": "wushi-zhihu-p49-@7",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wushi-zhihu",
+      "title": "五石之瓠",
+      "sentence": "宋人有善为不龟手之药者，世世以洴澼絖为事。",
+      "target": {
+        "text": "洴澼",
+        "start": 15,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "wushi-zhihu-a010-o3",
+          "text": "染色",
+          "explanation": "“染色”与本句语境不符。漂洗。"
+        },
+        {
+          "id": "wushi-zhihu-a010-o4",
+          "text": "晾晒",
+          "explanation": "“晾晒”与本句语境不符。漂洗。"
+        },
+        {
+          "id": "wushi-zhihu-a010-o1",
+          "text": "漂洗",
+          "explanation": "漂洗。"
+        },
+        {
+          "id": "wushi-zhihu-a010-o2",
+          "text": "编织",
+          "explanation": "“编织”与本句语境不符。漂洗。"
+        }
+      ],
+      "correctOptionId": "wushi-zhihu-a010-o1",
+      "explanation": "漂洗。",
+      "definition": "漂洗。",
+      "sourceNoteTerm": "洴澼絖",
+      "sourceNoteDefinition": "漂洗丝絮。洴澼，漂洗。絖，同“纩”，丝绵絮。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "f70d207766e625aec51e1b970cc3e0dac2bdb6addf9583c79a253a70961772c2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wushi-zhihu-q011",
+      "revision": 1,
+      "annotationId": "wushi-zhihu-a011",
+      "noteId": "wushi-zhihu-p49-@7",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wushi-zhihu",
+      "title": "五石之瓠",
+      "sentence": "宋人有善为不龟手之药者，世世以洴澼絖为事。",
+      "target": {
+        "text": "絖",
+        "start": 17,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "wushi-zhihu-a011-o4",
+          "text": "棉衣",
+          "explanation": "“棉衣”与本句语境不符。同“纩”，丝绵絮。"
+        },
+        {
+          "id": "wushi-zhihu-a011-o1",
+          "text": "丝绵絮",
+          "explanation": "同“纩”，丝绵絮。"
+        },
+        {
+          "id": "wushi-zhihu-a011-o2",
+          "text": "粗麻布",
+          "explanation": "“粗麻布”与本句语境不符。同“纩”，丝绵絮。"
+        },
+        {
+          "id": "wushi-zhihu-a011-o3",
+          "text": "丝织带",
+          "explanation": "“丝织带”与本句语境不符。同“纩”，丝绵絮。"
+        }
+      ],
+      "correctOptionId": "wushi-zhihu-a011-o1",
+      "explanation": "同“纩”，丝绵絮。",
+      "definition": "同“纩”，丝绵絮。",
+      "sourceNoteTerm": "洴澼絖",
+      "sourceNoteDefinition": "漂洗丝絮。洴澼，漂洗。絖，同“纩”，丝绵絮。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "f1b18be0e47376c67fc30285aaeeea4c46177c087b92df611226cf7ad3ac7f0d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wushi-zhihu-q012",
+      "revision": 1,
+      "annotationId": "wushi-zhihu-a012",
+      "noteId": "wushi-zhihu-p49-@8",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wushi-zhihu",
+      "title": "五石之瓠",
+      "sentence": "今一朝而鬻技百金，请与之。",
+      "target": {
+        "text": "鬻",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "wushi-zhihu-a012-o1",
+          "text": "卖",
+          "explanation": "卖。"
+        },
+        {
+          "id": "wushi-zhihu-a012-o2",
+          "text": "买",
+          "explanation": "“买”与本句语境不符。卖。"
+        },
+        {
+          "id": "wushi-zhihu-a012-o3",
+          "text": "赠",
+          "explanation": "“赠”与本句语境不符。卖。"
+        },
+        {
+          "id": "wushi-zhihu-a012-o4",
+          "text": "借",
+          "explanation": "“借”与本句语境不符。卖。"
+        }
+      ],
+      "correctOptionId": "wushi-zhihu-a012-o1",
+      "explanation": "卖。",
+      "definition": "卖。",
+      "sourceNoteTerm": "鬻",
+      "sourceNoteDefinition": "卖。",
+      "textbookPage": 49,
+      "sourceNoteLabel": "@8",
+      "sourceHash": "53547c8d6a8699ebdb4c466c5d0b000fd2efd51d188f85fd8d7d4182873ce782",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第49页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wushi-zhihu-q013",
+      "revision": 1,
+      "annotationId": "wushi-zhihu-a013",
+      "noteId": "wushi-zhihu-p50-a",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wushi-zhihu",
+      "title": "五石之瓠",
+      "sentence": "客得之，以说吴王。",
+      "target": {
+        "text": "说",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "wushi-zhihu-a013-o2",
+          "text": "谈论往事",
+          "explanation": "“谈论往事”与本句语境不符。劝说别人听从自己的意见。一说，同“悦”，取悦。"
+        },
+        {
+          "id": "wushi-zhihu-a013-o3",
+          "text": "解释词义",
+          "explanation": "“解释词义”与本句语境不符。劝说别人听从自己的意见。一说，同“悦”，取悦。"
+        },
+        {
+          "id": "wushi-zhihu-a013-o4",
+          "text": "讲述故事",
+          "explanation": "“讲述故事”与本句语境不符。劝说别人听从自己的意见。一说，同“悦”，取悦。"
+        },
+        {
+          "id": "wushi-zhihu-a013-o1",
+          "text": "劝说",
+          "explanation": "劝说别人听从自己的意见。一说，同“悦”，取悦。"
+        }
+      ],
+      "correctOptionId": "wushi-zhihu-a013-o1",
+      "explanation": "劝说别人听从自己的意见。一说，同“悦”，取悦。",
+      "definition": "劝说别人听从自己的意见。一说，同“悦”，取悦。",
+      "sourceNoteTerm": "说",
+      "sourceNoteDefinition": "劝说别人听从自己的意见。一说，同“悦”，取悦。",
+      "textbookPage": 50,
+      "sourceNoteLabel": "a",
+      "sourceHash": "2c65cabada73740a8ef0b8436e078b5211387e591c1cb922dfe0ae08be40c3ba",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第50页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wushi-zhihu-q014",
+      "revision": 1,
+      "annotationId": "wushi-zhihu-a014",
+      "noteId": "wushi-zhihu-p50-b",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wushi-zhihu",
+      "title": "五石之瓠",
+      "sentence": "越有难，吴王使之将。",
+      "target": {
+        "text": "越有难",
+        "start": 0,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "wushi-zhihu-a014-o3",
+          "text": "越王遇刺身亡",
+          "explanation": "“越王遇刺身亡”不符合此处语境。下句说吴王命人领兵应对。"
+        },
+        {
+          "id": "wushi-zhihu-a014-o4",
+          "text": "越国向吴进贡",
+          "explanation": "“越国向吴进贡”不符合此处语境。下句说吴王命人领兵应对。"
+        },
+        {
+          "id": "wushi-zhihu-a014-o1",
+          "text": "越人发兵侵吴",
+          "explanation": "下句说吴王命人领兵应对。"
+        },
+        {
+          "id": "wushi-zhihu-a014-o2",
+          "text": "越国遭逢水灾",
+          "explanation": "“越国遭逢水灾”不符合此处语境。下句说吴王命人领兵应对。"
+        }
+      ],
+      "correctOptionId": "wushi-zhihu-a014-o1",
+      "explanation": "下句说吴王命人领兵应对。",
+      "definition": "指越人发兵侵吴。",
+      "sourceNoteTerm": "越有难",
+      "sourceNoteDefinition": "指越人发兵侵吴。",
+      "textbookPage": 50,
+      "sourceNoteLabel": "b",
+      "sourceHash": "4bd32b552e1a80f78ce5e3cb4a91abb874d8a614dd53cc6045f0fdda0295cedb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第50页（PDF第55页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "wushi-zhihu-q015",
+      "revision": 1,
+      "annotationId": "wushi-zhihu-a015",
+      "noteId": "wushi-zhihu-p50-c",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wushi-zhihu",
+      "title": "五石之瓠",
+      "sentence": "今子有五石之瓠，何不虑以为大樽而浮乎江湖，而忧其瓠落无所容？",
+      "target": {
+        "text": "虑",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "wushi-zhihu-a015-o4",
+          "text": "切成两半",
+          "explanation": "“切成两半”与本句语境不符。用绳结缀。一说，考虑。"
+        },
+        {
+          "id": "wushi-zhihu-a015-o1",
+          "text": "用绳结缀",
+          "explanation": "用绳结缀。一说，考虑。"
+        },
+        {
+          "id": "wushi-zhihu-a015-o2",
+          "text": "忧虑不安",
+          "explanation": "“忧虑不安”与本句语境不符。用绳结缀。一说，考虑。"
+        },
+        {
+          "id": "wushi-zhihu-a015-o3",
+          "text": "用水漂洗",
+          "explanation": "“用水漂洗”与本句语境不符。用绳结缀。一说，考虑。"
+        }
+      ],
+      "correctOptionId": "wushi-zhihu-a015-o1",
+      "explanation": "用绳结缀。一说，考虑。",
+      "definition": "用绳结缀。一说，考虑。",
+      "sourceNoteTerm": "虑",
+      "sourceNoteDefinition": "用绳结缀。一说，考虑。",
+      "textbookPage": 50,
+      "sourceNoteLabel": "c",
+      "sourceHash": "67bb787d12decbca4ca986e9d9fa35b2d00fe793e19491efa33c554cdade849c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第50页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wushi-zhihu-q016",
+      "revision": 1,
+      "annotationId": "wushi-zhihu-a016",
+      "noteId": "wushi-zhihu-p50-d",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wushi-zhihu",
+      "title": "五石之瓠",
+      "sentence": "今子有五石之瓠，何不虑以为大樽而浮乎江湖，而忧其瓠落无所容？",
+      "target": {
+        "text": "樽",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "wushi-zhihu-a016-o1",
+          "text": "盛酒器",
+          "explanation": "盛酒器。这是说大瓠像大樽，缚于身，可使人漂浮渡水。"
+        },
+        {
+          "id": "wushi-zhihu-a016-o2",
+          "text": "盛粮器",
+          "explanation": "“盛粮器”与本句语境不符。盛酒器。这是说大瓠像大樽，缚于身，可使人漂浮渡水。"
+        },
+        {
+          "id": "wushi-zhihu-a016-o3",
+          "text": "捕鱼网",
+          "explanation": "“捕鱼网”与本句语境不符。盛酒器。这是说大瓠像大樽，缚于身，可使人漂浮渡水。"
+        },
+        {
+          "id": "wushi-zhihu-a016-o4",
+          "text": "渡船",
+          "explanation": "“渡船”与本句语境不符。盛酒器。这是说大瓠像大樽，缚于身，可使人漂浮渡水。"
+        }
+      ],
+      "correctOptionId": "wushi-zhihu-a016-o1",
+      "explanation": "盛酒器。这是说大瓠像大樽，缚于身，可使人漂浮渡水。",
+      "definition": "盛酒器。这是说大瓠像大樽，缚于身，可使人漂浮渡水。",
+      "sourceNoteTerm": "樽",
+      "sourceNoteDefinition": "盛酒器。这是说大瓠像大樽，缚于身，可使人漂浮渡水。",
+      "textbookPage": 50,
+      "sourceNoteLabel": "d",
+      "sourceHash": "d5c45a3b35284163d7b50b7110143a5306d16f5c20dea09f56167c5eda7b07d4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第50页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "wushi-zhihu-q017",
+      "revision": 1,
+      "annotationId": "wushi-zhihu-a017",
+      "noteId": "wushi-zhihu-p50-e",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "wushi-zhihu",
+      "title": "五石之瓠",
+      "sentence": "则夫子犹有蓬之心也夫！",
+      "target": {
+        "text": "蓬",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "wushi-zhihu-a017-o2",
+          "text": "屋顶的篷布",
+          "explanation": "“屋顶的篷布”与本句语境不符。一种草，弯曲不直。"
+        },
+        {
+          "id": "wushi-zhihu-a017-o3",
+          "text": "水中的浮萍",
+          "explanation": "“水中的浮萍”与本句语境不符。一种草，弯曲不直。"
+        },
+        {
+          "id": "wushi-zhihu-a017-o4",
+          "text": "葫芦的藤蔓",
+          "explanation": "“葫芦的藤蔓”与本句语境不符。一种草，弯曲不直。"
+        },
+        {
+          "id": "wushi-zhihu-a017-o1",
+          "text": "弯曲不直的草",
+          "explanation": "一种草，弯曲不直。"
+        }
+      ],
+      "correctOptionId": "wushi-zhihu-a017-o1",
+      "explanation": "一种草，弯曲不直。",
+      "definition": "一种草，弯曲不直。",
+      "sourceNoteTerm": "蓬之心",
+      "sourceNoteDefinition": "比喻不通达的见识。蓬，一种草，弯曲不直。",
+      "textbookPage": 50,
+      "sourceNoteLabel": "e",
+      "sourceHash": "3d12283bad03390a4c796a88ce8930c964938745cba744beaa9b296791857ed1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第50页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

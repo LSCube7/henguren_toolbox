@@ -1,0 +1,860 @@
+{
+  "schemaVersion": 1,
+  "id": "burenren-zhixin",
+  "version": 3,
+  "bookId": "selective-upper",
+  "book": "选必上",
+  "title": "人皆有不忍人之心",
+  "questions": [
+    {
+      "id": "burenren-zhixin-q001",
+      "revision": 1,
+      "annotationId": "burenren-zhixin-a001",
+      "noteId": "burenren-zhixin-p46-f",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "burenren-zhixin",
+      "title": "人皆有不忍人之心",
+      "sentence": "人皆有不忍人之心",
+      "target": {
+        "text": "忍人",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "burenren-zhixin-a001-o2",
+          "text": "容忍他人",
+          "explanation": "“容忍他人”与本句语境不符。狠心对待别人。"
+        },
+        {
+          "id": "burenren-zhixin-a001-o3",
+          "text": "克制自己",
+          "explanation": "“克制自己”与本句语境不符。狠心对待别人。"
+        },
+        {
+          "id": "burenren-zhixin-a001-o4",
+          "text": "让人忍受",
+          "explanation": "“让人忍受”与本句语境不符。狠心对待别人。"
+        },
+        {
+          "id": "burenren-zhixin-a001-o1",
+          "text": "狠心对待别人",
+          "explanation": "狠心对待别人。"
+        }
+      ],
+      "correctOptionId": "burenren-zhixin-a001-o1",
+      "explanation": "狠心对待别人。",
+      "definition": "狠心对待别人。",
+      "sourceNoteTerm": "不忍人",
+      "sourceNoteDefinition": "选自《孟子·公孙丑上》（《孟子译注》，中华书局2008年版）。题目是编者加的。不忍人，即怜爱别人。忍人，狠心对待别人。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "f",
+      "sourceHash": "d4f08321334889d9ed61ea258d02f7382fbe236944dc26202808dd8a60afea18",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "burenren-zhixin-q002",
+      "revision": 1,
+      "annotationId": "burenren-zhixin-a002",
+      "noteId": "burenren-zhixin-p46-g",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "burenren-zhixin",
+      "title": "人皆有不忍人之心",
+      "sentence": "以不忍人之心行不忍人之政，治天下可运之掌上。",
+      "target": {
+        "text": "运",
+        "start": 17,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "burenren-zhixin-a002-o3",
+          "text": "运气",
+          "explanation": "“运气”与本句语境不符。运转，转动。"
+        },
+        {
+          "id": "burenren-zhixin-a002-o4",
+          "text": "谋划",
+          "explanation": "“谋划”与本句语境不符。运转，转动。"
+        },
+        {
+          "id": "burenren-zhixin-a002-o1",
+          "text": "运转，转动",
+          "explanation": "运转，转动。"
+        },
+        {
+          "id": "burenren-zhixin-a002-o2",
+          "text": "运输",
+          "explanation": "“运输”与本句语境不符。运转，转动。"
+        }
+      ],
+      "correctOptionId": "burenren-zhixin-a002-o1",
+      "explanation": "运转，转动。",
+      "definition": "运转，转动。",
+      "sourceNoteTerm": "运",
+      "sourceNoteDefinition": "运转，转动。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "g",
+      "sourceHash": "c25cf5e4fb215ded8fef5b434ba85931eafdb9642e3eb59daf319af471db84ca",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "burenren-zhixin-q003",
+      "revision": 1,
+      "annotationId": "burenren-zhixin-a003",
+      "noteId": "burenren-zhixin-p46-h",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "burenren-zhixin",
+      "title": "人皆有不忍人之心",
+      "sentence": "今人乍见孺子将入于井，皆有怵惕恻隐之心",
+      "target": {
+        "text": "怵惕",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "burenren-zhixin-a003-o4",
+          "text": "欣喜、感激",
+          "explanation": "“欣喜、感激”不符合此处语境。突然看见小孩将坠井，先产生惊惧。"
+        },
+        {
+          "id": "burenren-zhixin-a003-o1",
+          "text": "惊骇、恐惧",
+          "explanation": "突然看见小孩将坠井，先产生惊惧。"
+        },
+        {
+          "id": "burenren-zhixin-a003-o2",
+          "text": "愤怒、怨恨",
+          "explanation": "“愤怒、怨恨”不符合此处语境。突然看见小孩将坠井，先产生惊惧。"
+        },
+        {
+          "id": "burenren-zhixin-a003-o3",
+          "text": "惭愧、自责",
+          "explanation": "“惭愧、自责”不符合此处语境。突然看见小孩将坠井，先产生惊惧。"
+        }
+      ],
+      "correctOptionId": "burenren-zhixin-a003-o1",
+      "explanation": "突然看见小孩将坠井，先产生惊惧。",
+      "definition": "惊骇，恐惧。",
+      "sourceNoteTerm": "怵惕",
+      "sourceNoteDefinition": "惊骇，恐惧。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "h",
+      "sourceHash": "f56393bebb0727d9ab6843ef5d6d5a04d827080448da34c3fa614b1a1dae9e63",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页（PDF第51页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "burenren-zhixin-q004",
+      "revision": 1,
+      "annotationId": "burenren-zhixin-a004",
+      "noteId": "burenren-zhixin-p46-i",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "burenren-zhixin",
+      "title": "人皆有不忍人之心",
+      "sentence": "今人乍见孺子将入于井，皆有怵惕恻隐之心",
+      "target": {
+        "text": "恻隐",
+        "start": 15,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "burenren-zhixin-a004-o1",
+          "text": "对别人的不幸感到怜悯",
+          "explanation": "“恻隐”是对将入井的孩子产生同情。"
+        },
+        {
+          "id": "burenren-zhixin-a004-o2",
+          "text": "唯恐自己的名声受损",
+          "explanation": "“唯恐自己的名声受损”不符合此处语境。“恻隐”是对将入井的孩子产生同情。"
+        },
+        {
+          "id": "burenren-zhixin-a004-o3",
+          "text": "为别人的成功而羡慕",
+          "explanation": "“为别人的成功而羡慕”不符合此处语境。“恻隐”是对将入井的孩子产生同情。"
+        },
+        {
+          "id": "burenren-zhixin-a004-o4",
+          "text": "因自己的过错而悔恨",
+          "explanation": "“因自己的过错而悔恨”不符合此处语境。“恻隐”是对将入井的孩子产生同情。"
+        }
+      ],
+      "correctOptionId": "burenren-zhixin-a004-o1",
+      "explanation": "“恻隐”是对将入井的孩子产生同情。",
+      "definition": "哀痛，怜悯（别人的不幸）。",
+      "sourceNoteTerm": "恻隐",
+      "sourceNoteDefinition": "哀痛，怜悯（别人的不幸）。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "i",
+      "sourceHash": "b4bade5803acfcd09868634773f06358850e61c28ac06dd2eb4e53e72438c03d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页（PDF第51页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "burenren-zhixin-q005",
+      "revision": 1,
+      "annotationId": "burenren-zhixin-a005",
+      "noteId": "burenren-zhixin-p46-j",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "burenren-zhixin",
+      "title": "人皆有不忍人之心",
+      "sentence": "非所以内交于孺子之父母也，非所以要誉于乡党朋友也，非恶其声而然也。",
+      "target": {
+        "text": "内",
+        "start": 3,
+        "end": 4
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "burenren-zhixin-a005-o2",
+          "text": "那",
+          "explanation": "“那”与本句语境不符。同“纳”。"
+        },
+        {
+          "id": "burenren-zhixin-a005-o3",
+          "text": "讷",
+          "explanation": "“讷”与本句语境不符。同“纳”。"
+        },
+        {
+          "id": "burenren-zhixin-a005-o4",
+          "text": "入",
+          "explanation": "“入”与本句语境不符。同“纳”。"
+        },
+        {
+          "id": "burenren-zhixin-a005-o1",
+          "text": "纳",
+          "explanation": "同“纳”。"
+        }
+      ],
+      "correctOptionId": "burenren-zhixin-a005-o1",
+      "explanation": "同“纳”。",
+      "definition": "同“纳”。",
+      "sourceNoteTerm": "内交",
+      "sourceNoteDefinition": "结交。内，同“纳”。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "j",
+      "sourceHash": "d2a5fc1e098eb35e30b4c9f31426c6d13ab21972cada3fd3af2768d6501d486f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "burenren-zhixin-q006",
+      "revision": 1,
+      "annotationId": "burenren-zhixin-a006",
+      "noteId": "burenren-zhixin-p46-k",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "burenren-zhixin",
+      "title": "人皆有不忍人之心",
+      "sentence": "非所以内交于孺子之父母也，非所以要誉于乡党朋友也，非恶其声而然也。",
+      "target": {
+        "text": "要",
+        "start": 16,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "burenren-zhixin-a006-o3",
+          "text": "约定",
+          "explanation": "“约定”不符合此处语境。“要誉”即求得赞誉，文中排除此动机。"
+        },
+        {
+          "id": "burenren-zhixin-a006-o4",
+          "text": "威逼",
+          "explanation": "“威逼”不符合此处语境。“要誉”即求得赞誉，文中排除此动机。"
+        },
+        {
+          "id": "burenren-zhixin-a006-o1",
+          "text": "求取",
+          "explanation": "“要誉”即求得赞誉，文中排除此动机。"
+        },
+        {
+          "id": "burenren-zhixin-a006-o2",
+          "text": "需要",
+          "explanation": "“需要”不符合此处语境。“要誉”即求得赞誉，文中排除此动机。"
+        }
+      ],
+      "correctOptionId": "burenren-zhixin-a006-o1",
+      "explanation": "“要誉”即求得赞誉，文中排除此动机。",
+      "definition": "求取。",
+      "sourceNoteTerm": "要誉",
+      "sourceNoteDefinition": "博取名誉。要，求取。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "k",
+      "sourceHash": "3e4ea48b4680ae1416e5a6d3ac4e26f2219e7ca73813934d2f874ef322d983d3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页（PDF第51页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "burenren-zhixin-q007",
+      "revision": 1,
+      "annotationId": "burenren-zhixin-a007",
+      "noteId": "burenren-zhixin-p46-l",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "burenren-zhixin",
+      "title": "人皆有不忍人之心",
+      "sentence": "非所以内交于孺子之父母也，非所以要誉于乡党朋友也，非恶其声而然也。",
+      "target": {
+        "text": "乡党",
+        "start": 19,
+        "end": 21
+      },
+      "options": [
+        {
+          "id": "burenren-zhixin-a007-o4",
+          "text": "乡官",
+          "explanation": "“乡官”与本句语境不符。同乡。"
+        },
+        {
+          "id": "burenren-zhixin-a007-o1",
+          "text": "同乡",
+          "explanation": "同乡。"
+        },
+        {
+          "id": "burenren-zhixin-a007-o2",
+          "text": "同党",
+          "explanation": "“同党”与本句语境不符。同乡。"
+        },
+        {
+          "id": "burenren-zhixin-a007-o3",
+          "text": "亲族",
+          "explanation": "“亲族”与本句语境不符。同乡。"
+        }
+      ],
+      "correctOptionId": "burenren-zhixin-a007-o1",
+      "explanation": "同乡。",
+      "definition": "同乡。",
+      "sourceNoteTerm": "乡党",
+      "sourceNoteDefinition": "同乡。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "l",
+      "sourceHash": "80a0e7caf8dd3d03b310e1a738d48fea8ed0112da834a0ea4664a3fa7de3b08d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "burenren-zhixin-q008",
+      "revision": 1,
+      "annotationId": "burenren-zhixin-a008",
+      "noteId": "burenren-zhixin-p46-m",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "burenren-zhixin",
+      "title": "人皆有不忍人之心",
+      "sentence": "非所以内交于孺子之父母也，非所以要誉于乡党朋友也，非恶其声而然也。",
+      "target": {
+        "text": "非恶其声而然",
+        "start": 25,
+        "end": 31
+      },
+      "options": [
+        {
+          "id": "burenren-zhixin-a008-o1",
+          "text": "并非厌恶孩子的哭声才这样",
+          "explanation": "并非因为厌恶孩子的哭声才这样。"
+        },
+        {
+          "id": "burenren-zhixin-a008-o2",
+          "text": "不愿听到别人指责才这样",
+          "explanation": "“不愿听到别人指责才这样”与本句语境不符。并非因为厌恶孩子的哭声才这样。"
+        },
+        {
+          "id": "burenren-zhixin-a008-o3",
+          "text": "因为讨厌孩子哭才这样",
+          "explanation": "“因为讨厌孩子哭才这样”与本句语境不符。并非因为厌恶孩子的哭声才这样。"
+        },
+        {
+          "id": "burenren-zhixin-a008-o4",
+          "text": "因害怕孩子哭才这样",
+          "explanation": "“因害怕孩子哭才这样”与本句语境不符。并非因为厌恶孩子的哭声才这样。"
+        }
+      ],
+      "correctOptionId": "burenren-zhixin-a008-o1",
+      "explanation": "并非因为厌恶孩子的哭声才这样。",
+      "definition": "并非因为厌恶孩子的哭声才这样。",
+      "sourceNoteTerm": "非恶其声而然",
+      "sourceNoteDefinition": "并非因为厌恶孩子的哭声才这样。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "m",
+      "sourceHash": "194e4c207b00d2dcc495e5fd0358163d9456d96476d439fff5b6e68686c67e4b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "burenren-zhixin-q009",
+      "revision": 1,
+      "annotationId": "burenren-zhixin-a009",
+      "noteId": "burenren-zhixin-p46-n",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "burenren-zhixin",
+      "title": "人皆有不忍人之心",
+      "sentence": "无羞恶之心，非人也",
+      "target": {
+        "text": "羞恶",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "burenren-zhixin-a009-o2",
+          "text": "羞于批评别人，厌恶他人意见",
+          "explanation": "“羞于批评别人，厌恶他人意见”与本句语境不符。对自身的不善感到羞耻，对他人的不善感到憎恶。"
+        },
+        {
+          "id": "burenren-zhixin-a009-o3",
+          "text": "因受人侮辱而对人怀恨",
+          "explanation": "“因受人侮辱而对人怀恨”与本句语境不符。对自身的不善感到羞耻，对他人的不善感到憎恶。"
+        },
+        {
+          "id": "burenren-zhixin-a009-o4",
+          "text": "嫌弃自己出身，羡慕他人富贵",
+          "explanation": "“嫌弃自己出身，羡慕他人富贵”与本句语境不符。对自身的不善感到羞耻，对他人的不善感到憎恶。"
+        },
+        {
+          "id": "burenren-zhixin-a009-o1",
+          "text": "羞耻自身不善，憎恶他人不善",
+          "explanation": "对自身的不善感到羞耻，对他人的不善感到憎恶。"
+        }
+      ],
+      "correctOptionId": "burenren-zhixin-a009-o1",
+      "explanation": "对自身的不善感到羞耻，对他人的不善感到憎恶。",
+      "definition": "对自身的不善感到羞耻，对他人的不善感到憎恶。",
+      "sourceNoteTerm": "羞恶",
+      "sourceNoteDefinition": "对自身的不善感到羞耻，对他人的不善感到憎恶。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "n",
+      "sourceHash": "9cd6acca465e69516fd3130a46f63d21d34d2f9a7b9c0dd2cb73d77938ca30e9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "burenren-zhixin-q010",
+      "revision": 1,
+      "annotationId": "burenren-zhixin-a010",
+      "noteId": "burenren-zhixin-p46-o",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "burenren-zhixin",
+      "title": "人皆有不忍人之心",
+      "sentence": "无辞让之心，非人也",
+      "target": {
+        "text": "辞让",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "burenren-zhixin-a010-o3",
+          "text": "推卸",
+          "explanation": "“推卸”与本句语境不符。谦逊推让。"
+        },
+        {
+          "id": "burenren-zhixin-a010-o4",
+          "text": "责备",
+          "explanation": "“责备”与本句语境不符。谦逊推让。"
+        },
+        {
+          "id": "burenren-zhixin-a010-o1",
+          "text": "谦逊推让",
+          "explanation": "谦逊推让。"
+        },
+        {
+          "id": "burenren-zhixin-a010-o2",
+          "text": "辞别",
+          "explanation": "“辞别”与本句语境不符。谦逊推让。"
+        }
+      ],
+      "correctOptionId": "burenren-zhixin-a010-o1",
+      "explanation": "谦逊推让。",
+      "definition": "谦逊推让。",
+      "sourceNoteTerm": "辞让",
+      "sourceNoteDefinition": "谦逊推让。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "o",
+      "sourceHash": "187591985e4b87318bc1262d789240a9535e21a555766c9b022d3b4e13236b49",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "burenren-zhixin-q011",
+      "revision": 1,
+      "annotationId": "burenren-zhixin-a011",
+      "noteId": "burenren-zhixin-p46-p",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "burenren-zhixin",
+      "title": "人皆有不忍人之心",
+      "sentence": "恻隐之心，仁之端也",
+      "target": {
+        "text": "端",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "burenren-zhixin-a011-o4",
+          "text": "方面",
+          "explanation": "“方面”与本句语境不符。萌芽，发端。"
+        },
+        {
+          "id": "burenren-zhixin-a011-o1",
+          "text": "萌芽，发端",
+          "explanation": "萌芽，发端。"
+        },
+        {
+          "id": "burenren-zhixin-a011-o2",
+          "text": "端正",
+          "explanation": "“端正”与本句语境不符。萌芽，发端。"
+        },
+        {
+          "id": "burenren-zhixin-a011-o3",
+          "text": "尽头",
+          "explanation": "“尽头”与本句语境不符。萌芽，发端。"
+        }
+      ],
+      "correctOptionId": "burenren-zhixin-a011-o1",
+      "explanation": "萌芽，发端。",
+      "definition": "萌芽，发端。",
+      "sourceNoteTerm": "端",
+      "sourceNoteDefinition": "萌芽，发端。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "p",
+      "sourceHash": "c4eb7c317286b082fb8e4b7479d69b71c8ca7b71eaa10e6acb2f63faf99b5b8e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "burenren-zhixin-q012",
+      "revision": 1,
+      "annotationId": "burenren-zhixin-a012",
+      "noteId": "burenren-zhixin-p46-q",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "burenren-zhixin",
+      "title": "人皆有不忍人之心",
+      "sentence": "人之有是四端也，犹其有四体也。",
+      "target": {
+        "text": "四体",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "burenren-zhixin-a012-o1",
+          "text": "四肢",
+          "explanation": "四肢。"
+        },
+        {
+          "id": "burenren-zhixin-a012-o2",
+          "text": "四种德行",
+          "explanation": "“四种德行”与本句语境不符。四肢。"
+        },
+        {
+          "id": "burenren-zhixin-a012-o3",
+          "text": "身体躯干",
+          "explanation": "“身体躯干”与本句语境不符。四肢。"
+        },
+        {
+          "id": "burenren-zhixin-a012-o4",
+          "text": "四种体态",
+          "explanation": "“四种体态”与本句语境不符。四肢。"
+        }
+      ],
+      "correctOptionId": "burenren-zhixin-a012-o1",
+      "explanation": "四肢。",
+      "definition": "四肢。",
+      "sourceNoteTerm": "四体",
+      "sourceNoteDefinition": "四肢。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "q",
+      "sourceHash": "e4d7c6f7fc058d4ee7a64b5e2ece87479b7fbac0cd02e1dc7005a35d8f42411b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "burenren-zhixin-q013",
+      "revision": 1,
+      "annotationId": "burenren-zhixin-a013",
+      "noteId": "burenren-zhixin-p46-r",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "burenren-zhixin",
+      "title": "人皆有不忍人之心",
+      "sentence": "有是四端而自谓不能者，自贼者也",
+      "target": {
+        "text": "贼",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "burenren-zhixin-a013-o2",
+          "text": "小偷",
+          "explanation": "“小偷”与本句语境不符。伤害。"
+        },
+        {
+          "id": "burenren-zhixin-a013-o3",
+          "text": "欺骗",
+          "explanation": "“欺骗”与本句语境不符。伤害。"
+        },
+        {
+          "id": "burenren-zhixin-a013-o4",
+          "text": "凶狠",
+          "explanation": "“凶狠”与本句语境不符。伤害。"
+        },
+        {
+          "id": "burenren-zhixin-a013-o1",
+          "text": "伤害",
+          "explanation": "伤害。"
+        }
+      ],
+      "correctOptionId": "burenren-zhixin-a013-o1",
+      "explanation": "伤害。",
+      "definition": "伤害。",
+      "sourceNoteTerm": "贼",
+      "sourceNoteDefinition": "伤害。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "r",
+      "sourceHash": "62d0be869a699b2ca233a0ed1baabc9a3b378791cff2d15d714186462a2f4384",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "burenren-zhixin-q014",
+      "revision": 1,
+      "annotationId": "burenren-zhixin-a014",
+      "noteId": "burenren-zhixin-p46-s",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "burenren-zhixin",
+      "title": "人皆有不忍人之心",
+      "sentence": "若火之始然，泉之始达。",
+      "target": {
+        "text": "然",
+        "start": 4,
+        "end": 5
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "burenren-zhixin-a014-o3",
+          "text": "冉",
+          "explanation": "“冉”与本句语境不符。同“燃”。"
+        },
+        {
+          "id": "burenren-zhixin-a014-o4",
+          "text": "焰",
+          "explanation": "“焰”与本句语境不符。同“燃”。"
+        },
+        {
+          "id": "burenren-zhixin-a014-o1",
+          "text": "燃",
+          "explanation": "同“燃”。"
+        },
+        {
+          "id": "burenren-zhixin-a014-o2",
+          "text": "染",
+          "explanation": "“染”与本句语境不符。同“燃”。"
+        }
+      ],
+      "correctOptionId": "burenren-zhixin-a014-o1",
+      "explanation": "同“燃”。",
+      "definition": "同“燃”。",
+      "sourceNoteTerm": "然",
+      "sourceNoteDefinition": "同“燃”。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "s",
+      "sourceHash": "fb3e0c8965250e4dc6f5b0c6d353715d06d57fdb8e15f43ea1daf5773d7cb4a8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "burenren-zhixin-q015",
+      "revision": 1,
+      "annotationId": "burenren-zhixin-a015",
+      "noteId": "burenren-zhixin-p46-t",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "burenren-zhixin",
+      "title": "人皆有不忍人之心",
+      "sentence": "若火之始然，泉之始达。",
+      "target": {
+        "text": "达",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "burenren-zhixin-a015-o4",
+          "text": "传达",
+          "explanation": "“传达”与本句语境不符。流通，指泉水涌出。"
+        },
+        {
+          "id": "burenren-zhixin-a015-o1",
+          "text": "泉水涌出",
+          "explanation": "流通，指泉水涌出。"
+        },
+        {
+          "id": "burenren-zhixin-a015-o2",
+          "text": "到达",
+          "explanation": "“到达”与本句语境不符。流通，指泉水涌出。"
+        },
+        {
+          "id": "burenren-zhixin-a015-o3",
+          "text": "精通",
+          "explanation": "“精通”与本句语境不符。流通，指泉水涌出。"
+        }
+      ],
+      "correctOptionId": "burenren-zhixin-a015-o1",
+      "explanation": "流通，指泉水涌出。",
+      "definition": "流通，指泉水涌出。",
+      "sourceNoteTerm": "达",
+      "sourceNoteDefinition": "流通，指泉水涌出。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "t",
+      "sourceHash": "3088d3d5cb930f5bedac3e0b99de2f075301ff174f25141979e2093fd1b68ab0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "burenren-zhixin-q016",
+      "revision": 1,
+      "annotationId": "burenren-zhixin-a016",
+      "noteId": "burenren-zhixin-p46-u",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "burenren-zhixin",
+      "title": "人皆有不忍人之心",
+      "sentence": "苟能充之，足以保四海；苟不充之，不足以事父母。",
+      "target": {
+        "text": "保",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "burenren-zhixin-a016-o1",
+          "text": "安定",
+          "explanation": "安定。"
+        },
+        {
+          "id": "burenren-zhixin-a016-o2",
+          "text": "保留",
+          "explanation": "“保留”与本句语境不符。安定。"
+        },
+        {
+          "id": "burenren-zhixin-a016-o3",
+          "text": "保证",
+          "explanation": "“保证”与本句语境不符。安定。"
+        },
+        {
+          "id": "burenren-zhixin-a016-o4",
+          "text": "承担",
+          "explanation": "“承担”与本句语境不符。安定。"
+        }
+      ],
+      "correctOptionId": "burenren-zhixin-a016-o1",
+      "explanation": "安定。",
+      "definition": "安定。",
+      "sourceNoteTerm": "保",
+      "sourceNoteDefinition": "安定。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "u",
+      "sourceHash": "eaa69a60f9b8a547e57ed51587838d8013e4d6c2e02769b42c597a819c85d17f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

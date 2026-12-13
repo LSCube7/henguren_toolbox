@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "id": "jinse",
+  "version": 3,
+  "bookId": "selective-middle",
+  "book": "选必中",
+  "title": "锦瑟",
+  "questions": [
+    {
+      "id": "jinse-q001",
+      "revision": 1,
+      "annotationId": "jinse-a001",
+      "noteId": "jinse-p129-b",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "jinse",
+      "title": "锦瑟",
+      "sentence": "锦瑟无端五十弦，一弦一柱思华年。",
+      "target": {
+        "text": "锦瑟",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "jinse-a001-o2",
+          "text": "以锦缎制弦的琴",
+          "explanation": "“以锦缎制弦的琴”与本句语境不符。漆有织锦纹的瑟。"
+        },
+        {
+          "id": "jinse-a001-o3",
+          "text": "用锦缎包裹的琵琶",
+          "explanation": "“用锦缎包裹的琵琶”与本句语境不符。漆有织锦纹的瑟。"
+        },
+        {
+          "id": "jinse-a001-o4",
+          "text": "绘有花纹的箜篌",
+          "explanation": "“绘有花纹的箜篌”与本句语境不符。漆有织锦纹的瑟。"
+        },
+        {
+          "id": "jinse-a001-o1",
+          "text": "漆有织锦纹的瑟",
+          "explanation": "漆有织锦纹的瑟。"
+        }
+      ],
+      "correctOptionId": "jinse-a001-o1",
+      "explanation": "漆有织锦纹的瑟。",
+      "definition": "漆有织锦纹的瑟。",
+      "sourceNoteTerm": "锦瑟",
+      "sourceNoteDefinition": "漆有织锦纹的瑟。",
+      "textbookPage": 129,
+      "sourceNoteLabel": "b",
+      "sourceHash": "91e5230388faf193c911471b9bf8b00744dc84d5c246a7e0721995891d99b07d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第129页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jinse-q002",
+      "revision": 1,
+      "annotationId": "jinse-a002",
+      "noteId": "jinse-p129-c",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "jinse",
+      "title": "锦瑟",
+      "sentence": "锦瑟无端五十弦，一弦一柱思华年。",
+      "target": {
+        "text": "无端",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "jinse-a002-o3",
+          "text": "没有结局",
+          "explanation": "“没有结局”不符合此处语境。诗人对锦瑟五十弦发出感叹。"
+        },
+        {
+          "id": "jinse-a002-o4",
+          "text": "没有琴弦",
+          "explanation": "“没有琴弦”不符合此处语境。诗人对锦瑟五十弦发出感叹。"
+        },
+        {
+          "id": "jinse-a002-o1",
+          "text": "无缘由",
+          "explanation": "诗人对锦瑟五十弦发出感叹。"
+        },
+        {
+          "id": "jinse-a002-o2",
+          "text": "没有边界",
+          "explanation": "“没有边界”不符合此处语境。诗人对锦瑟五十弦发出感叹。"
+        }
+      ],
+      "correctOptionId": "jinse-a002-o1",
+      "explanation": "诗人对锦瑟五十弦发出感叹。",
+      "definition": "无缘由。",
+      "sourceNoteTerm": "无端",
+      "sourceNoteDefinition": "无缘由。",
+      "textbookPage": 129,
+      "sourceNoteLabel": "c",
+      "sourceHash": "9a10c492868681e0ae16c91108053887fe3540a7b67d08f3d689be387eb3e958",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第129页（PDF第134页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "jinse-q003",
+      "revision": 1,
+      "annotationId": "jinse-a003",
+      "noteId": "jinse-p129-d",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "jinse",
+      "title": "锦瑟",
+      "sentence": "锦瑟无端五十弦，一弦一柱思华年。",
+      "target": {
+        "text": "柱",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "jinse-a003-o4",
+          "text": "琴师演奏时坐的方凳",
+          "explanation": "“琴师演奏时坐的方凳”不符合此处语境。“一弦一柱”指瑟的构件。"
+        },
+        {
+          "id": "jinse-a003-o1",
+          "text": "瑟上系弦的木块",
+          "explanation": "“一弦一柱”指瑟的构件。"
+        },
+        {
+          "id": "jinse-a003-o2",
+          "text": "屋梁下的圆木",
+          "explanation": "“屋梁下的圆木”不符合此处语境。“一弦一柱”指瑟的构件。"
+        },
+        {
+          "id": "jinse-a003-o3",
+          "text": "用来敲击琴弦的竹片",
+          "explanation": "“用来敲击琴弦的竹片”不符合此处语境。“一弦一柱”指瑟的构件。"
+        }
+      ],
+      "correctOptionId": "jinse-a003-o1",
+      "explanation": "“一弦一柱”指瑟的构件。",
+      "definition": "瑟上系弦的木块。",
+      "sourceNoteTerm": "柱",
+      "sourceNoteDefinition": "瑟上系弦的木块。",
+      "textbookPage": 129,
+      "sourceNoteLabel": "d",
+      "sourceHash": "259302b3a5c9982923477fd73cce5a4007f80f88e3c198b3e37100fb5f3e15ac",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第129页（PDF第134页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "jinse-q004",
+      "revision": 1,
+      "annotationId": "jinse-a004",
+      "noteId": "jinse-p129-e",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "jinse",
+      "title": "锦瑟",
+      "sentence": "锦瑟无端五十弦，一弦一柱思华年。",
+      "target": {
+        "text": "华年",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "jinse-a004-o1",
+          "text": "青年时代",
+          "explanation": "弦声引人追念已逝的青春。"
+        },
+        {
+          "id": "jinse-a004-o2",
+          "text": "年终岁尾",
+          "explanation": "“年终岁尾”不符合此处语境。弦声引人追念已逝的青春。"
+        },
+        {
+          "id": "jinse-a004-o3",
+          "text": "晚年时光",
+          "explanation": "“晚年时光”不符合此处语境。弦声引人追念已逝的青春。"
+        },
+        {
+          "id": "jinse-a004-o4",
+          "text": "丰收年景",
+          "explanation": "“丰收年景”不符合此处语境。弦声引人追念已逝的青春。"
+        }
+      ],
+      "correctOptionId": "jinse-a004-o1",
+      "explanation": "弦声引人追念已逝的青春。",
+      "definition": "指青年时代。",
+      "sourceNoteTerm": "华年",
+      "sourceNoteDefinition": "指青年时代。",
+      "textbookPage": 129,
+      "sourceNoteLabel": "e",
+      "sourceHash": "b3e2b694a600a417e138dfdc2e2270136c54e4e8c83363b48a0cd51f4d992aa4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第129页（PDF第134页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "jinse-q005",
+      "revision": 1,
+      "annotationId": "jinse-a005",
+      "noteId": "jinse-p129-f",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "jinse",
+      "title": "锦瑟",
+      "sentence": "庄生晓梦迷蝴蝶，望帝春心托杜鹃。",
+      "target": {
+        "text": "庄生晓梦迷蝴蝶",
+        "start": 0,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "jinse-a005-o2",
+          "text": "庄周追逐蝴蝶，清晨迷路",
+          "explanation": "“庄周追逐蝴蝶，清晨迷路”与本句语境不符。庄周梦到自己变成了蝴蝶，醒来后觉得自己还是庄周，因此困惑不已。典出《庄子·齐物论》。"
+        },
+        {
+          "id": "jinse-a005-o3",
+          "text": "庄周听见蝶声，从梦中惊醒",
+          "explanation": "“庄周听见蝶声，从梦中惊醒”与本句语境不符。庄周梦到自己变成了蝴蝶，醒来后觉得自己还是庄周，因此困惑不已。典出《庄子·齐物论》。"
+        },
+        {
+          "id": "jinse-a005-o4",
+          "text": "庄周梦见蝴蝶飞向故乡",
+          "explanation": "“庄周梦见蝴蝶飞向故乡”与本句语境不符。庄周梦到自己变成了蝴蝶，醒来后觉得自己还是庄周，因此困惑不已。典出《庄子·齐物论》。"
+        },
+        {
+          "id": "jinse-a005-o1",
+          "text": "庄周梦中化蝶，醒后迷惑",
+          "explanation": "庄周梦到自己变成了蝴蝶，醒来后觉得自己还是庄周，因此困惑不已。典出《庄子·齐物论》。"
+        }
+      ],
+      "correctOptionId": "jinse-a005-o1",
+      "explanation": "庄周梦到自己变成了蝴蝶，醒来后觉得自己还是庄周，因此困惑不已。典出《庄子·齐物论》。",
+      "definition": "庄周梦到自己变成了蝴蝶，醒来后觉得自己还是庄周，因此困惑不已。典出《庄子·齐物论》。",
+      "sourceNoteTerm": "庄生晓梦迷蝴蝶",
+      "sourceNoteDefinition": "庄周梦到自己变成了蝴蝶，醒来后觉得自己还是庄周，因此困惑不已。典出《庄子·齐物论》。",
+      "textbookPage": 129,
+      "sourceNoteLabel": "f",
+      "sourceHash": "8be770e54b9bf624fb77b0695c7d2b9d6beced75c731199e1d0cd7d1475f8d27",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第129页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jinse-q006",
+      "revision": 1,
+      "annotationId": "jinse-a006",
+      "noteId": "jinse-p129-g",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "jinse",
+      "title": "锦瑟",
+      "sentence": "庄生晓梦迷蝴蝶，望帝春心托杜鹃。",
+      "target": {
+        "text": "望帝春心托杜鹃",
+        "start": 8,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "jinse-a006-o3",
+          "text": "望帝托杜鹃传达战报",
+          "explanation": "“望帝托杜鹃传达战报”与本句语境不符。望帝把思恋爱慕的情怀寄托在杜鹃哀切的啼鸣之中。"
+        },
+        {
+          "id": "jinse-a006-o4",
+          "text": "望帝劝杜鹃停止悲啼",
+          "explanation": "“望帝劝杜鹃停止悲啼”与本句语境不符。望帝把思恋爱慕的情怀寄托在杜鹃哀切的啼鸣之中。"
+        },
+        {
+          "id": "jinse-a006-o1",
+          "text": "望帝寄情于杜鹃的哀鸣",
+          "explanation": "望帝把思恋爱慕的情怀寄托在杜鹃哀切的啼鸣之中。"
+        },
+        {
+          "id": "jinse-a006-o2",
+          "text": "望帝借杜鹃花赞美春天",
+          "explanation": "“望帝借杜鹃花赞美春天”与本句语境不符。望帝把思恋爱慕的情怀寄托在杜鹃哀切的啼鸣之中。"
+        }
+      ],
+      "correctOptionId": "jinse-a006-o1",
+      "explanation": "望帝把思恋爱慕的情怀寄托在杜鹃哀切的啼鸣之中。",
+      "definition": "望帝把思恋爱慕的情怀寄托在杜鹃哀切的啼鸣之中。",
+      "sourceNoteTerm": "望帝春心托杜鹃",
+      "sourceNoteDefinition": "望帝把思恋爱慕的情怀寄托在杜鹃哀切的啼鸣之中。",
+      "textbookPage": 129,
+      "sourceNoteLabel": "g",
+      "sourceHash": "86a00f82ebc6c3f30827c9d745b0da9f40176f8e277a816cc855804f8c38eb23",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第129页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jinse-q007",
+      "revision": 1,
+      "annotationId": "jinse-a007",
+      "noteId": "jinse-p129-h",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "jinse",
+      "title": "锦瑟",
+      "sentence": "沧海月明珠有泪，蓝田日暖玉生烟。",
+      "target": {
+        "text": "珠有泪",
+        "start": 4,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "jinse-a007-o4",
+          "text": "海上露珠凝成珍珠",
+          "explanation": "“海上露珠凝成珍珠”与本句语境不符。传说海中有鲛人，其泪化为珍珠。"
+        },
+        {
+          "id": "jinse-a007-o1",
+          "text": "鲛人的眼泪化成珍珠",
+          "explanation": "传说海中有鲛人，其泪化为珍珠。"
+        },
+        {
+          "id": "jinse-a007-o2",
+          "text": "月光照得海水像泪珠",
+          "explanation": "“月光照得海水像泪珠”与本句语境不符。传说海中有鲛人，其泪化为珍珠。"
+        },
+        {
+          "id": "jinse-a007-o3",
+          "text": "珍珠入海就化作泪水",
+          "explanation": "“珍珠入海就化作泪水”与本句语境不符。传说海中有鲛人，其泪化为珍珠。"
+        }
+      ],
+      "correctOptionId": "jinse-a007-o1",
+      "explanation": "传说海中有鲛人，其泪化为珍珠。",
+      "definition": "传说海中有鲛人，其泪化为珍珠。",
+      "sourceNoteTerm": "珠有泪",
+      "sourceNoteDefinition": "传说海中有鲛人，其泪化为珍珠。",
+      "textbookPage": 129,
+      "sourceNoteLabel": "h",
+      "sourceHash": "9edfbc33868319e61eb1eb042e34913897a3f13e7b3176e7daf318ff5d448058",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第129页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jinse-q008",
+      "revision": 1,
+      "annotationId": "jinse-a008",
+      "noteId": "jinse-p129-j",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "jinse",
+      "title": "锦瑟",
+      "sentence": "此情可待成追忆，只是当时已惘然。",
+      "target": {
+        "text": "惘然",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "jinse-a008-o1",
+          "text": "模糊不清的样子",
+          "explanation": "模糊不清的样子。"
+        },
+        {
+          "id": "jinse-a008-o2",
+          "text": "清楚明白",
+          "explanation": "“清楚明白”与本句语境不符。模糊不清的样子。"
+        },
+        {
+          "id": "jinse-a008-o3",
+          "text": "欣喜满足",
+          "explanation": "“欣喜满足”与本句语境不符。模糊不清的样子。"
+        },
+        {
+          "id": "jinse-a008-o4",
+          "text": "恍然大悟",
+          "explanation": "“恍然大悟”与本句语境不符。模糊不清的样子。"
+        }
+      ],
+      "correctOptionId": "jinse-a008-o1",
+      "explanation": "模糊不清的样子。",
+      "definition": "模糊不清的样子。",
+      "sourceNoteTerm": "惘然",
+      "sourceNoteDefinition": "模糊不清的样子。",
+      "textbookPage": 129,
+      "sourceNoteLabel": "j",
+      "sourceHash": "a1678f11a3610ac04fc8f0d950374f4d33ad2ff2e2db9f4e8410fc7133d2811f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第129页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

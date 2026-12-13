@@ -1,5 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { readFile } from "node:fs/promises";
+import { parseVocabSnapshot } from "./vocab-sync.ts";
+import { notesCount, notesScope, parseNotesHistory, packNotesHistory, unpackNotesHistory } from "./notes-sync.ts";
 import { saveVocabSnapshot } from "./vocab-sync-store.ts";
 import { learningContentKey } from "./learning-content.ts";
 import { readHeadObjectVersion } from "./r2.ts";
@@ -276,4 +279,82 @@ test("version lookup propagates service errors and rejects missing ETags", async
   await assert.rejects(readHeadObjectVersion(async () => ({}), "bucket", "key"), /R2_INVALID_OBJECT/);
   const denied = new Error("AccessDenied");
   await assert.rejects(readHeadObjectVersion(async () => { throw denied; }, "bucket", "key"), (error) => error === denied);
+});
+
+const notePack = JSON.parse(await readFile(new URL("../assets/js/notes/lunyu-12.json", import.meta.url), "utf8"));
+const noteQuestion = { ...notePack.questions[0], packVersion: notePack.version };
+function noteAttempt(sessionId, mode = "choice") {
+  return {
+    sessionId, id: sessionId + ":" + noteQuestion.id, question: structuredClone(noteQuestion), mode, createdAt: firstDay,
+    ...(mode === "choice" ? { selectedOptionId: noteQuestion.correctOptionId, correct: true } : { rating: "uncertain" })
+  };
+}
+
+test("merges concurrent note-only syncs, retains shuffled options and skips identical retries", async () => {
+  const store = createStore(null, { initialReadBarrier: 2 });
+  const first = noteAttempt("a");
+  const second = noteAttempt("b", "recall");
+  second.question.options.reverse();
+  const data = (a) => ({ ...payload([]), notes: packNotesHistory([a]) });
+  await Promise.all([first, second].map((a) => saveVocabSnapshot(store, userId, data(a), "merge")));
+  const saved = await saveVocabSnapshot(store, userId, data(second), "merge");
+  assert.equal(store.state().writes, 3);
+  assert.equal(store.state().successfulWrites.length, 2);
+  assert.equal(saved.notes.rounds.length, 2);
+  assert.equal("questions" in saved.notes, false);
+  assert.deepEqual(unpackNotesHistory(saved.notes, () => noteQuestion), { schemaVersion: 1, attempts: [first, second], session: null });
+  assert.equal("session" in saved.notes, false);
+  const updated = await saveVocabSnapshot(store, userId, { ...payload([]), notes: packNotesHistory([noteAttempt("c")]) }, "merge");
+  assert.equal(notesCount(updated.notes), 3);
+});
+
+test("legacy merges and vocabulary overwrite cannot discard or replace cloud notes", async () => {
+  const store = createStore();
+  const saved = await saveVocabSnapshot(store, userId, { ...payload([]), notes: packNotesHistory([noteAttempt("a")]) }, "merge");
+  await saveVocabSnapshot(store, userId, payload([record("word")]), "merge");
+  assert.deepEqual(store.state().value.notes, saved.notes);
+  await saveVocabSnapshot(store, userId, { ...payload([]), notes: packNotesHistory([noteAttempt("b")]), masteryRecords: [] }, "overwrite");
+  assert.deepEqual(store.state().value.notes, saved.notes);
+  assert.equal(store.state().value.records.length, 0);
+});
+
+test("older replicas retain future references without grading them or blocking vocabulary merges", async () => {
+  const notes = packNotesHistory([noteAttempt("future", "recall")]);
+  notes.rounds[0].events[0][1] = notePack.version + 1;
+  const incoming = { ...payload([]), notes };
+  const replica = parseVocabSnapshot(incoming, userId);
+  assert.deepEqual(replica.notes, notes);
+  assert.deepEqual(parseNotesHistory(notes, "backup"), notes);
+  assert.equal(notesScope(notes, [notePack], "recall").practiced, 0);
+  const store = createStore(incoming);
+  const synced = await saveVocabSnapshot(store, userId, payload([record("word")]), "merge");
+  assert.equal(synced.records.length, 1);
+  assert.deepEqual(synced.notes, notes);
+  const custom = { ...createStore(), clientReplica: true };
+  assert.deepEqual((await saveVocabSnapshot(custom, userId, replica, "merge")).notes, notes);
+  const changed = structuredClone(incoming);
+  changed.notes.rounds[0].events[0][3] = "0000";
+  assert.throws(() => parseVocabSnapshot(changed, userId), /INVALID_NOTES/);
+  const wrongRevision = packNotesHistory([noteAttempt("invalid")]);
+  wrongRevision.rounds[0].events[0][2]++;
+  assert.throws(() => parseVocabSnapshot({ ...payload([]), notes: wrongRevision }, userId), /INVALID_NOTES/);
+});
+
+test("rejects malformed, conflicting and tampered notes without any cloud write", async () => {
+  const event = noteAttempt("a", "recall");
+  const initial = { ...payload([]), notes: packNotesHistory([event]) };
+  const store = createStore(initial);
+  for (const [index, value] of [[0, "unknown-q001"], [1, 999999], [2, 99], [3, "0122"], [4, -1], [5, "invalid"], [5, 1], [6, "extra"]]) {
+    const bad = structuredClone(initial);
+    bad.notes.rounds[0].events[0][index] = value;
+    await expectSyncError(saveVocabSnapshot(store, userId, bad, "merge"), "INVALID_NOTES", 400);
+  }
+  for (const extra of [{ version: 1 }, { session: {} }, { questions: [noteQuestion] }]) {
+    await expectSyncError(saveVocabSnapshot(store, userId, { ...initial, notes: { ...initial.notes, ...extra } }, "merge"), "INVALID_NOTES", 400);
+  }
+  await expectSyncError(saveVocabSnapshot(store, userId, {
+    ...payload([]), notes: packNotesHistory([{ ...event, rating: "remembered" }])
+  }, "merge"), "NOTES_CONFLICT", 409);
+  assert.equal(store.state().writes, 0);
+  assert.equal(store.state().backups.length, 0);
 });

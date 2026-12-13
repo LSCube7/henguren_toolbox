@@ -6,7 +6,7 @@ import type { MessageKey } from "@/i18n/config";
 import { useI18n } from "../i18n/AppI18nProvider";
 import { localizePath } from "@/lib/localized-routing";
 
-type ToolHref = "/" | "/shici" | "/wenchang" | "/vocab" | "/text" | "/settings" | "/user" | "/license" | "/changelog";
+type ToolHref = "/" | "/shici" | "/wenchang" | "/vocab" | "/text" | "/notes" | "/english" | "/settings" | "/user" | "/license" | "/changelog";
 
 export function ToolCard({
   href,

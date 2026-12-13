@@ -11,7 +11,7 @@ const DATA_CACHE = `${CACHE_PREFIX}-${DATA_VERSION}-data`;
 const CURRENT_CACHES = new Set([APP_CACHE, STATIC_CACHE, DATA_CACHE]);
 const LEGACY_DATA_CACHES = [`${CACHE_PREFIX}-v1-data`];
 
-const APP_SHELL_PATHS = ["/", "/shici", "/wenchang", "/vocab", "/vocab/print", "/text", "/settings", "/developer", "/user", "/onboarding", "/changelog", "/license", "/privacy", "/terms"];
+const APP_SHELL_PATHS = ["/", "/shici", "/wenchang", "/vocab", "/vocab/print", "/text", "/notes", "/notes/history", "/english", "/settings", "/developer", "/user", "/onboarding", "/changelog", "/license", "/privacy", "/terms"];
 const APP_SHELL_ROUTES = [
   ...APP_SHELL_PATHS,
   ...["zh-CN", "en-US"].flatMap((locale) => APP_SHELL_PATHS.map((path) => `/${locale}${path === "/" ? "" : path}`)),

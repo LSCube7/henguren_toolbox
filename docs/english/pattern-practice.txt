@@ -1,0 +1,98 @@
+1|快点，否则你会赶不上火车。|祈使句, or + 结果|Hurry up, [or] you’ll miss the train.|祈使句后用 or 引出不照做可能发生的结果。
+2|坚持练习，你就会进步。|祈使句, and + 结果|Keep practising, [and] you’ll improve.|祈使句后用 and 引出照做的结果。
+3|我们该走了。|It’s time for sb to do sth.|It’s time [for] us [to] leave.|说清谁该行动时，把人放在 for 后，动作放在 to 后。
+4|他们是在六月认识的。|It is / was + 强调部分 + that ...|It was in June [that] they met.|把 in June 放在 It was 和 that 之间，突出时间。
+5|对我来说，早起很难。|It is + adj. + for sb to do sth.|It is difficult [for] me to get up early.|difficult 描述事情的难度，表示对谁而言用 for。
+6|你能帮忙真是太好了。|It is + adj. + of sb to do sth.|It was kind [of] you to help.|kind 评价人的品质，指出这个人用 of。
+7|这是我第一次看到雪。|This is the first time (that) sb has / have done sth.|This is the first time I [have seen] snow. (see)|This is the first time 后通常用现在完成时，表示截至现在的经历。
+8|火车很可能会晚点。|It is likely that ...|It is [likely] that the train will be late.|用 It 作形式主语，that 从句说明可能发生的事。
+9|由你来决定。|It’s up to sb to do sth.|It’s [up] to you to decide.|up to 后接作决定的人，再用不定式说明要做什么。
+10|我突然想起钥匙落在家里了。|It occurred to sb that ... / It struck sb that ...|It occurred [to] me that I had left my keys at home.|occurred 后要用 to 引出想到这件事的人，struck 后直接接人。
+11|结果证明报道属实。|It turned out that ... / It has been proved that ...|It turned [out] that the report was true.|turn out 后接 that 从句表示结果如何，turn out 在这里不用被动语态。
+12|这办法行不行，还有待观察。|It remains to be seen whether ...|It remains [to be seen] whether this will work. (see)|remains to be seen 表示尚无定论，whether 引出尚待确定的事。
+13|我们上次见面已经是一年前了。|It has been + 一段时间 + since + 一般过去时|It has been a year [since] we last met.|since 引出过去的时间起点，主句说明到现在过了多久。
+14|过了好久，公交车才来。|It was a long time before ...|It was a long time [before] the bus arrived.|before 前的时间段表示等了多久事情才发生。
+15|据报道，大桥已经重新开放。|It is reported that ...|It is [reported] that the bridge has reopened. (report)|It is reported that 引述报道，reported 用过去分词。
+16|争论这件事是浪费时间。|It is a waste of time doing sth.|It’s a [waste] of time arguing about it.|a waste of time 后可接动名词，说明做什么浪费时间。
+17|再等下去也没什么道理。|It makes no sense to do sth.|It [makes] no sense to wait any longer. (make)|make sense 表示有道理，否定时用 make no sense。
+18|与其猜，不如问一问。|It is better to do A than to do B.|It is better to ask [than] to guess.|把更好的选择放在 better 后，than 后接另一个选择。
+19|他赢了，让我们很意外。|It comes as a surprise to sb that ...|It came [as] a surprise to us that he won.|come as a surprise 表示出乎意料，to 后接感到意外的人。
+20|覆水难收，后悔也没用。|It is no use doing sth.|It is no use [crying] over spilt milk. (cry)|It is no use 后接动名词。cry over spilt milk 指为无法改变的事懊悔。
+21|提前预订是常见做法。|It is common practice to do sth.|It is common [practice] to book in advance.|common practice 表示惯例，这里不加冠词。
+22|难怪她累了。|It is no wonder (that) ...|It is no [wonder] that she was tired.|no wonder 表示知道原因后不再感到意外。
+23|票卖光了并不奇怪。|It is no surprise that ...|It is [no] surprise that tickets sold out.|no surprise 后用 that 从句说明不足为奇的事。
+24|安全第一，这是不言而喻的。|It goes without saying that ...|It goes [without] saying that safety comes first.|goes without saying 表示不言而喻。
+25|值得注意的是，价格并不统一。|It is worth noting that ...|It is worth [noting] that prices vary. (note)|worth 后接动名词，noting 后接具体内容。
+26|我宁愿走路也不愿等公交车。|would rather do A than do B / prefer doing A to doing B|I would [rather] walk [than] wait for a bus.|would rather 和 than 后都接动词原形。换用 prefer 时也要保持两边形式一致。
+27|有这么好的朋友，我觉得很幸运。|sb is / feels + adj. + to do sth.|I felt lucky [to have] such good friends. (have)|形容词后用不定式说明感到幸运的原因。
+28|我们不能不佩服她的勇气。|sb cannot but do sth.|We cannot [but] admire her courage.|cannot but 后接动词原形，表示不由得如此。
+29|我很高兴你来了。|sb is glad / pleased that ...|I’m glad [that] you came.|glad 后的 that 从句说明高兴的原因，口语中常省略 that。
+30|我发现在这里很难集中注意力。|sb finds it + adj. + to do sth.|I find [it] hard to concentrate here.|find 后用 it 作形式宾语，真正的宾语是后面的不定式。
+31|我讨厌别人打断我说话。|sb hates it when ...|I hate [it] when people interrupt me.|hate it when 表示讨厌某种情形，when 后说明具体情况。
+32|她明确表示自己会留下。|sb makes it clear that ...|She made [it] clear that she would stay.|make it clear 后用 that 从句说明明确表达的内容。
+33|别把他们会帮忙当成理所当然的事。|sb takes it for granted that ...|Don’t take it [for] granted that they will help.|take it for granted 中的 it 指代后面的 that 从句。
+34|如果你今天能回复，我将不胜感激。|I would appreciate it if ...|I would appreciate [it] if you could reply today.|would appreciate it if 用于礼貌请求，注意保留 it。
+35|有了新证据，案子就有可能重审。|sth makes it possible that ...|The new evidence makes [it] possible that the case will be reopened.|makes it possible 中的 it 代指后面 that 从句的内容。
+36|他们认为有必要核实事实。|sb considers it + adj. + to do sth.|They consider [it] necessary to check the facts.|consider 后用 it 代替后面的不定式，necessary 补充说明判断。
+37|请务必把窗户关好。|See to it that ... / Make sure that ...|See [to] it that the windows are closed.|see to it that 表示确保，注意 to 和 it 都要保留。
+38|有消息传来，说球队获胜了。|Word came that ...|Word came [that] the team had won.|Word 表示消息时这里不用冠词，that 从句说明消息的内容。
+39|尽管下着雨，我们还是出门了。|In spite of the fact that ..., ...|In [spite] of the fact that it rained, we went out.|in spite of 是介词短语，后接 the fact that 再引出完整的句子。
+40|为什么不休息一下呢？|Why not do sth?|Why not [take] a break? (take)|Why not 后直接接动词原形，用于提出建议。
+41|无论你去哪儿，我都会陪着你。|No matter + 疑问词 + 从句, 主句|No [matter] where you go, I’ll be there.|no matter 和 where 一起引出让步状语从句。
+42|对我来说，最重要的是你平安。|What matters most to sb is that ...|[What] matters most to me is that you’re safe.|What matters most to me 整体作主语，that 从句说明具体内容。
+43|你觉得她住在哪儿？|疑问词 + do you think + 陈述语序？|Where do you think [she lives]? (she / live)|do you think 后保留陈述语序，主语 she 放在 lives 之前。
+44|他累得说不出话来。|too + adj. / adv. + to do sth.|He was [too] tired [to] speak.|too 后说明程度，to 后说明因此无法完成的动作。
+45|她已经到了可以独自旅行的年纪。|adj. / adv. + enough to do sth.|She is old [enough] to travel alone.|enough 修饰形容词时放在形容词后面。
+46|我非常乐意帮忙。|be only too glad / happy to do sth.|I’m [only] too happy to help.|only too happy to 表示非常乐意，整个短语是肯定含义。
+47|在结冰的路上再小心也不为过。|cannot be too + adj. / cannot do sth too + adv.|You cannot be [too] careful on icy roads.|cannot be too careful 表示无论多小心都不算过分。
+48|我早走是因为身体不舒服。|The reason why ... is that ...|The reason why I left early was [that] I felt ill.|why 引出需要解释的事情，is 或 was 后用 that 引出原因。
+49|她很有可能会赢。|(The) chances are that ...|Chances [are] that she’ll win. (be)|chances 是复数，后接 are，句首的 The 可以省略。
+50|读得越多，学到的就越多。|The + 比较级 ..., the + 比较级 ...|The more you read, [the] more you learn.|两个比较级前都用 the，表示两种变化相互关联。
+51|这个房间是那个房间的三倍大。|A is + 倍数 + as + adj. + as B.|This room is three times [as] large [as] that one.|倍数放在第一个 as 前，两处 as 中间用形容词原级。
+52|新发动机的功率比旧的高好几倍。|A is + 倍数 + 比较级 + than B.|The new engine is several times more powerful [than] the old one.|比较级后接 than。倍数加比较级容易有歧义，要表达精确比例时可改用倍数加 as ... as。
+53|这个箱子的大小是那个的两倍。|A is + 倍数 + the size / length of B.|This box is twice [the] size [of] that one.|用名词表示倍数时，倍数后接 the size of。
+54|他太累了，马上就睡着了。|So + adj. + be + 主语 + that ...|So tired [was] he that he fell asleep immediately. (be)|So 和形容词一起放在句首时，主句部分倒装，that 后用陈述语序。
+55|直到她开口，我才认出她来。|Not until + 从句 + 部分倒装的主句|Not until she spoke [did I recognize/did I recognise] her. (I / recognize)|Not until 放到句首时，后面的主句部分倒装。did 后接动词原形。
+56|他直到半夜才回来。|It was not until ... that ...|It was not until midnight [that] he returned.|用 It was not until ... that ... 突出时间，that 后保持陈述语序。
+57|直到那时，我才意识到自己错了。|Only + 状语 + 助动词 / 情态动词 + 主语 + 谓语其余部分|Only then [did I realize/did I realise] my mistake. (I / realize)|Only 和时间状语一起放在句首时，主句部分倒装，did 放在主语前。
+58|他虽然年纪小，却懂得很多。|表语 + as / though + 主语 + 系动词, 主句|Young [as/though] he is, he knows a lot.|表示让步时，可将形容词提到 as 或 though 前面。
+59|我刚坐下，电话就响了。|No sooner had sb done ... than sb did ...|No sooner had I sat down [than] the phone rang.|No sooner 放在句首时，had 提到主语前，后面用 than 连接另一件事。
+60|我们刚出门就下起雨来。|Hardly had sb done ... when sb did ...|Hardly had we left [when/before] it started to rain.|Hardly 放在句首时，had 提到主语前，后面常用 when，也可用 before。
+61|他不但唱了歌，还跳了舞。|Not only + 部分倒装, but ... also + 正常语序|Not only [did he sing], but he also danced. (he / sing)|Not only 放在句首引出分句时，前一分句部分倒装，后一分句保留陈述语序。
+62|无论在什么情况下，你都不应打开这扇门。|Under no circumstances + 助动词 / 情态动词 + 主语 + 谓语其余部分|Under no circumstances [should you open] this door. (you / should / open)|否定状语 Under no circumstances 放在句首时，把情态动词移到主语前。
+63|这男孩多聪明啊！|How + adj. + 主语 + 谓语!|[How] clever the boy is!|How 直接修饰 clever，后面的主语和谓语保持原顺序。
+64|多美好的一天啊！|What + a / an + adj. + 单数可数名词 + 主语 + 谓语!|[What] a lovely day it is!|What 引出名词短语，day 是单数可数名词，前面要有 a。
+65|我们手写书信的日子一去不复返了。|Gone are the days when ...|Gone [are] the days when we wrote letters by hand. (be)|Gone 位于句首时，主语 the days 放在 are 后，when 从句说明是怎样的日子。
+66|明天要是下雨怎么办？|What if ...?|What [if] it rains tomorrow?|What if 后接完整的句子，用来提出假设。
+67|她一听到这个消息就笑了。|On / Upon doing sth, 主句|On [hearing] the news, she smiled. (hear)|On 后接动名词，听到消息和笑的是同一个人。
+68|说到做饭，她可是行家。|When it comes to (doing) sth, ...|When it comes [to] cooking, she’s an expert.|comes to 中的 to 是介词，后接名词或动名词。
+69|我一看见他就挥了挥手。|The moment + 从句, 主句|[The] moment I saw him, I waved.|The moment 可以直接引出表示时间的从句，不需要再加 when。
+70|我第一次见她时，我们就成了朋友。|The first time + 从句, 主句|[The] first time I met her, we became friends.|The first time 直接引出时间状语从句，前面不用 for。
+71|你怎么还在这儿？|How come + 陈述语序？|How [come] you’re still here?|How come 后接陈述语序。
+72|并非我不愿意，而是我帮不上忙。|not that ... but that ...|It’s not that I’m unwilling, [but] that I’m unable to help.|not that 和 but that 并列，分别引出被排除和真正的原因。
+73|不论你同不同意，都请告诉我。|Whether ... or ..., 主句|Whether you agree [or] disagree, please tell me.|whether 和 or 连用，连接两种可能。
+74|不可否认，他确实很努力。|There is no denying that ...|There is no [denying] that he worked hard. (deny)|There is no denying that 中用 denying，后面接具体事实。
+75|毫无疑问，她是对的。|There is no doubt that ...|There is no doubt [that] she is right.|no doubt 后用 that 引出可以肯定的事。
+76|他不可能改变主意。|There is no possibility that ...|There is no possibility [that] he will change his mind.|possibility 后接 that 从句，说明具体的可能性。
+77|没有证据表明他当时在场。|There is no proof that ...|There is no proof [that] he was there.|proof 后接 that 从句，说明需要证实的内容。
+78|今天没希望做完了。|There is no hope of doing sth.|There is no hope [of] finishing today.|hope of 后接动名词，说明希望做成的事。
+79|在这里等没有意义。|There is no point (in) doing sth.|There is no point in [waiting] here. (wait)|There is no point 后可接 in doing，in 也可以省略。
+80|没必要担心。|There is no need to do sth.|There is no need [to worry]. (worry)|no need 后接不定式。
+81|没有什么比睡个好觉更好的了。|There is nothing + 比较级 + than ...|There is nothing better [than] a good night’s sleep.|nothing 与比较级连用，than 引出比较对象。
+82|志愿者多的是。|There is no shortage of ...|There is no shortage [of] volunteers.|no shortage of 表示某物充足，of 后接名词。
+83|书籍之于心灵，犹如食物之于身体。|A is to B what C is to D.|Books are to the mind [what] food is to the body.|what 连接两组类比关系，两边都用 A is to B 的形式。
+84|随着冬天临近，白天越来越短。|With + 名词 + doing / done / to do, 主句|With winter [approaching], the days grow shorter. (approach)|with 后的 winter 与 approach 是主动关系，用现在分词表示正在发生的变化。
+85|会是谁拿走了我的钥匙呢？|疑问词 + may / might / could + have done ...?|Who could [have taken] my keys? (take)|对已经发生的事作推测时，could 后接 have 加过去分词。
+86|我没去，她也没去。|So / Neither + 助动词 + 主语.|I didn’t go, and [neither/nor] did she.|前句是否定句，neither 或 nor 后用倒装语序，助动词与前句时态一致。
+87|“他赢了！”“他确实赢了！”|So + 主语 + 助动词.|“He won!” “So [he did]!” (he / do)|表示赞同前面的说法时，用 So 加主语再加助动词，语序不倒装。
+88|他喜欢茶，却不喜欢咖啡。我也一样。|So it is / was with sb.|He likes tea but dislikes coffee. So it is [with] me.|前文有肯定也有否定时，可用 So it is with ... 一并说明情况相同。
+89|与其说他害羞，不如说他谨慎。|not so much A as B / more B than A|He is not so much shy [as] cautious.|not so much 后是较次要的描述，as 后才是更贴切的描述。
+90|记得一定要锁门。|make sure that ... / ensure that ...|Make [sure] that you lock the door.|make sure 后的从句表示将来的安排时常用一般现在时。
+91|我每天都坚持散步。|sb makes it a rule to do sth.|I make [it] a rule to walk every day.|make it a rule to do 表示把某事当作惯例，it 指代后面的不定式。
+92|检查自己的工作是一条金科玉律。|It is a golden rule to do sth.|It is a [golden] rule to check your work.|It 作形式主语，真正的主语是后面的不定式。
+93|人需要清洁的水，这是常识。|It is common sense that ...|It is common [sense] that we need clean water.|common sense 表示常识，that 从句说明具体内容。
+94|谁也说不准接下来会发生什么。|There is no telling + 疑问词 + 陈述语序|There is no [telling] what will happen next. (tell)|There is no telling 后接疑问词引出的从句，保持陈述语序。
+95|到底是什么让你改变了主意？|疑问词 + is / was it that ...?|What was [it] that made you change your mind?|特殊疑问句中的强调结构用疑问词加 was it that，后面保留句子的其余部分。
+96|你从什么时候开始住在这里的？|Since when + have / has + 主语 + 过去分词 ...?|[Since] when have you lived here?|Since when 询问延续到现在的情况从何时开始，后面用现在完成时。
+97|能否劳驾您帮个忙？|Would / Could you be so kind as to do sth?|Would you be so kind [as] to help me?|so kind 后接 as to do，表示礼貌请求。
+98|正如植物需要水，人也需要爱。|Just as + 从句, (so) + 主句|Just [as] plants need water, so people need love.|Just as 引出类比，后面主句中的 so 可以省略，主句不倒装。

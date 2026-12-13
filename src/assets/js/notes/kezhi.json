@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "id": "kezhi",
+  "version": 3,
+  "bookId": "selective-lower",
+  "book": "选必下",
+  "title": "客至",
+  "questions": [
+    {
+      "id": "kezhi-q001",
+      "revision": 1,
+      "annotationId": "kezhi-a001",
+      "noteId": "kezhi-p116-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "kezhi",
+      "title": "客至",
+      "sentence": "盘飧市远无兼味，樽酒家贫只旧醅。",
+      "target": {
+        "text": "盘飧",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "kezhi-a001-o2",
+          "text": "盛菜的盘子",
+          "explanation": "“盛菜的盘子”不符合此处语境。市场远，故给主人待客的菜肴种类少。"
+        },
+        {
+          "id": "kezhi-a001-o3",
+          "text": "酿酒的器具",
+          "explanation": "“酿酒的器具”不符合此处语境。市场远，故给主人待客的菜肴种类少。"
+        },
+        {
+          "id": "kezhi-a001-o4",
+          "text": "招待客人的座席",
+          "explanation": "“招待客人的座席”不符合此处语境。市场远，故给主人待客的菜肴种类少。"
+        },
+        {
+          "id": "kezhi-a001-o1",
+          "text": "盘中菜肴",
+          "explanation": "市场远，故给主人待客的菜肴种类少。"
+        }
+      ],
+      "correctOptionId": "kezhi-a001-o1",
+      "explanation": "市场远，故给主人待客的菜肴种类少。",
+      "definition": "盘中菜肴。",
+      "sourceNoteTerm": "盘飧",
+      "sourceNoteDefinition": "盘中菜肴。",
+      "textbookPage": 116,
+      "sourceNoteLabel": "c",
+      "sourceHash": "965f232e0e1483bf78bc411755ff91c5242de2a2a8da56582d8f15e5c23b1e04",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第116页（PDF第121页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "kezhi-q002",
+      "revision": 1,
+      "annotationId": "kezhi-a002",
+      "noteId": "kezhi-p116-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "kezhi",
+      "title": "客至",
+      "sentence": "盘飧市远无兼味，樽酒家贫只旧醅。",
+      "target": {
+        "text": "兼味",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "kezhi-a002-o3",
+          "text": "两种调料",
+          "explanation": "“两种调料”与本句语境不符。两种以上的菜肴。"
+        },
+        {
+          "id": "kezhi-a002-o4",
+          "text": "同尝美味",
+          "explanation": "“同尝美味”与本句语境不符。两种以上的菜肴。"
+        },
+        {
+          "id": "kezhi-a002-o1",
+          "text": "两种以上的菜肴",
+          "explanation": "两种以上的菜肴。"
+        },
+        {
+          "id": "kezhi-a002-o2",
+          "text": "味道浓厚",
+          "explanation": "“味道浓厚”与本句语境不符。两种以上的菜肴。"
+        }
+      ],
+      "correctOptionId": "kezhi-a002-o1",
+      "explanation": "两种以上的菜肴。",
+      "definition": "两种以上的菜肴。",
+      "sourceNoteTerm": "无兼味",
+      "sourceNoteDefinition": "意思是菜肴很简单。兼味，两种以上的菜肴。",
+      "textbookPage": 116,
+      "sourceNoteLabel": "d",
+      "sourceHash": "a91566735d9d1ae3a25c7336e31f56b402b771e4c823654c417581886c8b742c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第116页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "kezhi-q003",
+      "revision": 1,
+      "annotationId": "kezhi-a003",
+      "noteId": "kezhi-p116-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "kezhi",
+      "title": "客至",
+      "sentence": "盘飧市远无兼味，樽酒家贫只旧醅。",
+      "target": {
+        "text": "醅",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "kezhi-a003-o4",
+          "text": "酒杯",
+          "explanation": "“酒杯”与本句语境不符。没有过滤的酒，也泛指酒。"
+        },
+        {
+          "id": "kezhi-a003-o1",
+          "text": "没有过滤的酒，也泛指酒",
+          "explanation": "没有过滤的酒，也泛指酒。"
+        },
+        {
+          "id": "kezhi-a003-o2",
+          "text": "过滤后的清酒",
+          "explanation": "“过滤后的清酒”与本句语境不符。没有过滤的酒，也泛指酒。"
+        },
+        {
+          "id": "kezhi-a003-o3",
+          "text": "酿酒用的米",
+          "explanation": "“酿酒用的米”与本句语境不符。没有过滤的酒，也泛指酒。"
+        }
+      ],
+      "correctOptionId": "kezhi-a003-o1",
+      "explanation": "没有过滤的酒，也泛指酒。",
+      "definition": "没有过滤的酒，也泛指酒。",
+      "sourceNoteTerm": "旧醅",
+      "sourceNoteDefinition": "旧酿之酒。醅，没有过滤的酒，也泛指酒。",
+      "textbookPage": 116,
+      "sourceNoteLabel": "e",
+      "sourceHash": "9e8bdec8b9598ffe8d5c581245ef259d416bdffec6d3d485cd4137e5450a2664",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第116页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "kezhi-q004",
+      "revision": 1,
+      "annotationId": "kezhi-a004",
+      "noteId": "kezhi-p116-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "kezhi",
+      "title": "客至",
+      "sentence": "肯与邻翁相对饮，隔篱呼取尽余杯。",
+      "target": {
+        "text": "肯",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "kezhi-a004-o1",
+          "text": "乐意",
+          "explanation": "主人询问来客是否愿和邻翁对饮。"
+        },
+        {
+          "id": "kezhi-a004-o2",
+          "text": "许可",
+          "explanation": "“许可”不符合此处语境。主人询问来客是否愿和邻翁对饮。"
+        },
+        {
+          "id": "kezhi-a004-o3",
+          "text": "称赞",
+          "explanation": "“称赞”不符合此处语境。主人询问来客是否愿和邻翁对饮。"
+        },
+        {
+          "id": "kezhi-a004-o4",
+          "text": "恳求",
+          "explanation": "“恳求”不符合此处语境。主人询问来客是否愿和邻翁对饮。"
+        }
+      ],
+      "correctOptionId": "kezhi-a004-o1",
+      "explanation": "主人询问来客是否愿和邻翁对饮。",
+      "definition": "乐意。",
+      "sourceNoteTerm": "肯",
+      "sourceNoteDefinition": "乐意。",
+      "textbookPage": 116,
+      "sourceNoteLabel": "f",
+      "sourceHash": "f1ca0da339abac0a7cad2d4b5799aaea46a7c14724b9706d3ab697d4ba23fe64",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第116页（PDF第121页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "kezhi-q005",
+      "revision": 1,
+      "annotationId": "kezhi-a005",
+      "noteId": "kezhi-p116-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "kezhi",
+      "title": "客至",
+      "sentence": "肯与邻翁相对饮，隔篱呼取尽余杯。",
+      "target": {
+        "text": "余杯",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "kezhi-a005-o2",
+          "text": "刚酿出的酒",
+          "explanation": "“刚酿出的酒”不符合此处语境。隔篱叫邻翁来，把杯中余酒喝尽。"
+        },
+        {
+          "id": "kezhi-a005-o3",
+          "text": "洗杯剩的水",
+          "explanation": "“洗杯剩的水”不符合此处语境。隔篱叫邻翁来，把杯中余酒喝尽。"
+        },
+        {
+          "id": "kezhi-a005-o4",
+          "text": "专留待客的新酒",
+          "explanation": "“专留待客的新酒”不符合此处语境。隔篱叫邻翁来，把杯中余酒喝尽。"
+        },
+        {
+          "id": "kezhi-a005-o1",
+          "text": "残酒、未饮完的酒",
+          "explanation": "隔篱叫邻翁来，把杯中余酒喝尽。"
+        }
+      ],
+      "correctOptionId": "kezhi-a005-o1",
+      "explanation": "隔篱叫邻翁来，把杯中余酒喝尽。",
+      "definition": "残酒，未饮完的酒。",
+      "sourceNoteTerm": "余杯",
+      "sourceNoteDefinition": "残酒，未饮完的酒。",
+      "textbookPage": 116,
+      "sourceNoteLabel": "g",
+      "sourceHash": "e2a7d4e91ab9145e2a571bc56776922c24bd77b20276b9d0a4aca3466bb8a3d2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第116页（PDF第121页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    }
+  ]
+}

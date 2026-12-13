@@ -1,0 +1,806 @@
+{
+  "schemaVersion": 1,
+  "id": "jingnv",
+  "version": 3,
+  "bookId": "required-upper",
+  "book": "必修上",
+  "title": "静女",
+  "questions": [
+    {
+      "id": "jingnv-q001",
+      "revision": 1,
+      "annotationId": "jingnv-a001",
+      "noteId": "jingnv-p140-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "jingnv",
+      "title": "静女",
+      "sentence": "静女其姝，俟我于城隅。",
+      "target": {
+        "text": "姝",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "jingnv-a001-o2",
+          "text": "文静",
+          "explanation": "“文静”与本句语境不符。美丽、漂亮。"
+        },
+        {
+          "id": "jingnv-a001-o3",
+          "text": "聪慧",
+          "explanation": "“聪慧”与本句语境不符。美丽、漂亮。"
+        },
+        {
+          "id": "jingnv-a001-o4",
+          "text": "高挑",
+          "explanation": "“高挑”与本句语境不符。美丽、漂亮。"
+        },
+        {
+          "id": "jingnv-a001-o1",
+          "text": "美丽、漂亮",
+          "explanation": "美丽、漂亮。"
+        }
+      ],
+      "correctOptionId": "jingnv-a001-o1",
+      "explanation": "美丽、漂亮。",
+      "definition": "美丽、漂亮。",
+      "sourceNoteTerm": "静女其姝",
+      "sourceNoteDefinition": "娴静的女子很漂亮。姝，美丽、漂亮。",
+      "textbookPage": 140,
+      "sourceNoteLabel": "b",
+      "sourceHash": "b3caad54539b20221359c0ff925effa1544692e695f0d460dcebedbb3e8688b7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第140页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jingnv-q002",
+      "revision": 1,
+      "annotationId": "jingnv-a002",
+      "noteId": "jingnv-p140-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "jingnv",
+      "title": "静女",
+      "sentence": "静女其姝，俟我于城隅。",
+      "target": {
+        "text": "俟",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "jingnv-a002-o3",
+          "text": "跟随",
+          "explanation": "“跟随”不符合此处语境。“俟我”说女子事先在城角等候。"
+        },
+        {
+          "id": "jingnv-a002-o4",
+          "text": "躲避",
+          "explanation": "“躲避”不符合此处语境。“俟我”说女子事先在城角等候。"
+        },
+        {
+          "id": "jingnv-a002-o1",
+          "text": "等待",
+          "explanation": "“俟我”说女子事先在城角等候。"
+        },
+        {
+          "id": "jingnv-a002-o2",
+          "text": "迎接",
+          "explanation": "“迎接”不符合此处语境。“俟我”说女子事先在城角等候。"
+        }
+      ],
+      "correctOptionId": "jingnv-a002-o1",
+      "explanation": "“俟我”说女子事先在城角等候。",
+      "definition": "等待。",
+      "sourceNoteTerm": "俟",
+      "sourceNoteDefinition": "等待。",
+      "textbookPage": 140,
+      "sourceNoteLabel": "c",
+      "sourceHash": "565c2480d39b9f1bc73cadcf95e0c8c91ec8a5d4adfd2ca64de3f6b16671f79e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第140页（PDF第147页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "jingnv-q003",
+      "revision": 1,
+      "annotationId": "jingnv-a003",
+      "noteId": "jingnv-p140-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "jingnv",
+      "title": "静女",
+      "sentence": "静女其姝，俟我于城隅。",
+      "target": {
+        "text": "城隅",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "jingnv-a003-o4",
+          "text": "城内街市",
+          "explanation": "“城内街市”与本句语境不符。城角。一说指城上的角楼。"
+        },
+        {
+          "id": "jingnv-a003-o1",
+          "text": "城角",
+          "explanation": "城角。一说指城上的角楼。"
+        },
+        {
+          "id": "jingnv-a003-o2",
+          "text": "城门正中",
+          "explanation": "“城门正中”与本句语境不符。城角。一说指城上的角楼。"
+        },
+        {
+          "id": "jingnv-a003-o3",
+          "text": "城外旷野",
+          "explanation": "“城外旷野”与本句语境不符。城角。一说指城上的角楼。"
+        }
+      ],
+      "correctOptionId": "jingnv-a003-o1",
+      "explanation": "城角。一说指城上的角楼。",
+      "definition": "城角。一说指城上的角楼。",
+      "sourceNoteTerm": "城隅",
+      "sourceNoteDefinition": "城角。一说指城上的角楼。",
+      "textbookPage": 140,
+      "sourceNoteLabel": "d",
+      "sourceHash": "e8801f6c0b3715fa4669cfcd92c72dd8e1d09baf1d2fa3694f39acbe484e8fa1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第140页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jingnv-q004",
+      "revision": 1,
+      "annotationId": "jingnv-a004",
+      "noteId": "jingnv-p140-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "jingnv",
+      "title": "静女",
+      "sentence": "爱而不见，搔首踟蹰。",
+      "target": {
+        "text": "爱",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "jingnv-a004-o1",
+          "text": "隐藏",
+          "explanation": "“爱”同“薆”，说女子隐藏起来没有露面。"
+        },
+        {
+          "id": "jingnv-a004-o2",
+          "text": "珍惜",
+          "explanation": "“珍惜”与本句语境不符。“爱”同“薆”，说女子隐藏起来没有露面。"
+        },
+        {
+          "id": "jingnv-a004-o3",
+          "text": "仰慕",
+          "explanation": "“仰慕”与本句语境不符。“爱”同“薆”，说女子隐藏起来没有露面。"
+        },
+        {
+          "id": "jingnv-a004-o4",
+          "text": "怜悯",
+          "explanation": "“怜悯”与本句语境不符。“爱”同“薆”，说女子隐藏起来没有露面。"
+        }
+      ],
+      "correctOptionId": "jingnv-a004-o1",
+      "explanation": "“爱”同“薆”，说女子隐藏起来没有露面。",
+      "definition": "同“薆（ài）”，隐藏。",
+      "sourceNoteTerm": "爱",
+      "sourceNoteDefinition": "同“薆（ài）”，隐藏。",
+      "textbookPage": 140,
+      "sourceNoteLabel": "e",
+      "sourceHash": "04cd7ad5f97c242ec5ff76a09450496f669cc4adcaf02e3e0fb978a89ac2200a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第140页。印刷第140页版面可辨“薆”，确认是隐藏的意思。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jingnv-q005",
+      "revision": 1,
+      "annotationId": "jingnv-a005",
+      "noteId": "jingnv-p140-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "jingnv",
+      "title": "静女",
+      "sentence": "爱而不见，搔首踟蹰。",
+      "target": {
+        "text": "搔首踟蹰",
+        "start": 5,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "jingnv-a005-o2",
+          "text": "伸长脖子，向远处眺望",
+          "explanation": "“伸长脖子，向远处眺望”不符合此处语境。看不到女子时，男子焦急在原处打转。"
+        },
+        {
+          "id": "jingnv-a005-o3",
+          "text": "低头掩面，转身离开",
+          "explanation": "“低头掩面，转身离开”不符合此处语境。看不到女子时，男子焦急在原处打转。"
+        },
+        {
+          "id": "jingnv-a005-o4",
+          "text": "举手招呼，大步向前",
+          "explanation": "“举手招呼，大步向前”不符合此处语境。看不到女子时，男子焦急在原处打转。"
+        },
+        {
+          "id": "jingnv-a005-o1",
+          "text": "用手挠头，徘徊不进",
+          "explanation": "看不到女子时，男子焦急在原处打转。"
+        }
+      ],
+      "correctOptionId": "jingnv-a005-o1",
+      "explanation": "看不到女子时，男子焦急在原处打转。",
+      "definition": "以手指挠头，徘徊不进。",
+      "sourceNoteTerm": "搔首踟蹰",
+      "sourceNoteDefinition": "以手指挠头，徘徊不进。",
+      "textbookPage": 140,
+      "sourceNoteLabel": "f",
+      "sourceHash": "8160225777560f4dc367df61d6b1f8306eb18b8efe9730d9e0878667cf4e33b7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第140页（PDF第147页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "jingnv-q006",
+      "revision": 1,
+      "annotationId": "jingnv-a006",
+      "noteId": "jingnv-p140-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "jingnv",
+      "title": "静女",
+      "sentence": "静女其娈，贻我彤管。",
+      "target": {
+        "text": "娈",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "jingnv-a006-o3",
+          "text": "亲近",
+          "explanation": "“亲近”与本句语境不符。美好。"
+        },
+        {
+          "id": "jingnv-a006-o4",
+          "text": "害羞",
+          "explanation": "“害羞”与本句语境不符。美好。"
+        },
+        {
+          "id": "jingnv-a006-o1",
+          "text": "美好",
+          "explanation": "美好。"
+        },
+        {
+          "id": "jingnv-a006-o2",
+          "text": "年轻",
+          "explanation": "“年轻”与本句语境不符。美好。"
+        }
+      ],
+      "correctOptionId": "jingnv-a006-o1",
+      "explanation": "美好。",
+      "definition": "美好。",
+      "sourceNoteTerm": "娈",
+      "sourceNoteDefinition": "美好。",
+      "textbookPage": 140,
+      "sourceNoteLabel": "g",
+      "sourceHash": "4dcf38220b0a785e5021fd90118b3b73a1fcfd04bfbd7bea3cc31ee19dd4e142",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第140页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jingnv-q007",
+      "revision": 1,
+      "annotationId": "jingnv-a007",
+      "noteId": "jingnv-p140-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "jingnv",
+      "title": "静女",
+      "sentence": "静女其娈，贻我彤管。",
+      "target": {
+        "text": "彤管",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "jingnv-a007-o4",
+          "text": "青色的竹简",
+          "explanation": "“青色的竹简”与本句语境不符。红色的管状物。一说指初生时呈红色的管状的草，即下一章所说的“荑（tí）”。"
+        },
+        {
+          "id": "jingnv-a007-o1",
+          "text": "红色的管状物",
+          "explanation": "红色的管状物。一说指初生时呈红色的管状的草，即下一章所说的“荑（tí）”。"
+        },
+        {
+          "id": "jingnv-a007-o2",
+          "text": "白色的玉环",
+          "explanation": "“白色的玉环”与本句语境不符。红色的管状物。一说指初生时呈红色的管状的草，即下一章所说的“荑（tí）”。"
+        },
+        {
+          "id": "jingnv-a007-o3",
+          "text": "红色的丝带",
+          "explanation": "“红色的丝带”与本句语境不符。红色的管状物。一说指初生时呈红色的管状的草，即下一章所说的“荑（tí）”。"
+        }
+      ],
+      "correctOptionId": "jingnv-a007-o1",
+      "explanation": "红色的管状物。一说指初生时呈红色的管状的草，即下一章所说的“荑（tí）”。",
+      "definition": "红色的管状物。一说指初生时呈红色的管状的草，即下一章所说的“荑（tí）”。",
+      "sourceNoteTerm": "彤管",
+      "sourceNoteDefinition": "红色的管状物。一说指初生时呈红色的管状的草，即下一章所说的“荑（tí）”。",
+      "textbookPage": 140,
+      "sourceNoteLabel": "h",
+      "sourceHash": "0357c3f8de626a94d31b9b6e637d4b841d5a03e3617bc958b31bd87dbbcd7b19",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第140页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jingnv-q008",
+      "revision": 1,
+      "annotationId": "jingnv-a008",
+      "noteId": "jingnv-p140-i",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "jingnv",
+      "title": "静女",
+      "sentence": "彤管有炜，说怿女美。",
+      "target": {
+        "text": "炜",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "jingnv-a008-o1",
+          "text": "色红而光亮",
+          "explanation": "“炜”描写彤管色泽红亮。"
+        },
+        {
+          "id": "jingnv-a008-o2",
+          "text": "色白而温润",
+          "explanation": "“色白而温润”不符合此处语境。“炜”描写彤管色泽红亮。"
+        },
+        {
+          "id": "jingnv-a008-o3",
+          "text": "色青而暗淡",
+          "explanation": "“色青而暗淡”不符合此处语境。“炜”描写彤管色泽红亮。"
+        },
+        {
+          "id": "jingnv-a008-o4",
+          "text": "色黄而斑驳",
+          "explanation": "“色黄而斑驳”不符合此处语境。“炜”描写彤管色泽红亮。"
+        }
+      ],
+      "correctOptionId": "jingnv-a008-o1",
+      "explanation": "“炜”描写彤管色泽红亮。",
+      "definition": "色红而光亮。",
+      "sourceNoteTerm": "炜",
+      "sourceNoteDefinition": "色红而光亮。",
+      "textbookPage": 140,
+      "sourceNoteLabel": "i",
+      "sourceHash": "c449b4060fe4493b7c292ce16aefa6980c141fe2db0791bfa427b18fac5ac26b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第140页（PDF第147页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "jingnv-q009",
+      "revision": 1,
+      "annotationId": "jingnv-a009",
+      "noteId": "jingnv-p140-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "jingnv",
+      "title": "静女",
+      "sentence": "彤管有炜，说怿女美。",
+      "target": {
+        "text": "说",
+        "start": 5,
+        "end": 6
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "jingnv-a009-o2",
+          "text": "阅",
+          "explanation": "“阅”与本句语境不符。同“悦”。"
+        },
+        {
+          "id": "jingnv-a009-o3",
+          "text": "越",
+          "explanation": "“越”与本句语境不符。同“悦”。"
+        },
+        {
+          "id": "jingnv-a009-o4",
+          "text": "兑",
+          "explanation": "“兑”与本句语境不符。同“悦”。"
+        },
+        {
+          "id": "jingnv-a009-o1",
+          "text": "悦",
+          "explanation": "同“悦”。"
+        }
+      ],
+      "correctOptionId": "jingnv-a009-o1",
+      "explanation": "同“悦”。",
+      "definition": "同“悦”。",
+      "sourceNoteTerm": "说怿女美",
+      "sourceNoteDefinition": "喜爱你的美丽。说，同“悦”。怿，喜悦。女，同“汝”，第二人称代词。下文的“匪女之为美”的“女”同此。",
+      "textbookPage": 140,
+      "sourceNoteLabel": "j",
+      "sourceHash": "0843c8dc8e41cc980a5273654980645ae710660cec0d041afa4205732e0e28d7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第140页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jingnv-q010",
+      "revision": 1,
+      "annotationId": "jingnv-a010",
+      "noteId": "jingnv-p140-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "jingnv",
+      "title": "静女",
+      "sentence": "彤管有炜，说怿女美。",
+      "target": {
+        "text": "怿",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "jingnv-a010-o3",
+          "text": "惊讶",
+          "explanation": "“惊讶”与本句语境不符。喜悦。"
+        },
+        {
+          "id": "jingnv-a010-o4",
+          "text": "愤怒",
+          "explanation": "“愤怒”与本句语境不符。喜悦。"
+        },
+        {
+          "id": "jingnv-a010-o1",
+          "text": "喜悦",
+          "explanation": "喜悦。"
+        },
+        {
+          "id": "jingnv-a010-o2",
+          "text": "忧虑",
+          "explanation": "“忧虑”与本句语境不符。喜悦。"
+        }
+      ],
+      "correctOptionId": "jingnv-a010-o1",
+      "explanation": "喜悦。",
+      "definition": "喜悦。",
+      "sourceNoteTerm": "说怿女美",
+      "sourceNoteDefinition": "喜爱你的美丽。说，同“悦”。怿，喜悦。女，同“汝”，第二人称代词。下文的“匪女之为美”的“女”同此。",
+      "textbookPage": 140,
+      "sourceNoteLabel": "j",
+      "sourceHash": "6479d2379380ce32d1029b5f721a7454a21840b87336cb14ec12d89875386100",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第140页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jingnv-q011",
+      "revision": 1,
+      "annotationId": "jingnv-a011",
+      "noteId": "jingnv-p140-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "jingnv",
+      "title": "静女",
+      "sentence": "彤管有炜，说怿女美。",
+      "target": {
+        "text": "女",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "jingnv-a011-o4",
+          "text": "她",
+          "explanation": "“她”与本句语境不符。同“汝”，第二人称代词。"
+        },
+        {
+          "id": "jingnv-a011-o1",
+          "text": "你",
+          "explanation": "同“汝”，第二人称代词。"
+        },
+        {
+          "id": "jingnv-a011-o2",
+          "text": "女子",
+          "explanation": "“女子”与本句语境不符。同“汝”，第二人称代词。"
+        },
+        {
+          "id": "jingnv-a011-o3",
+          "text": "女儿",
+          "explanation": "“女儿”与本句语境不符。同“汝”，第二人称代词。"
+        }
+      ],
+      "correctOptionId": "jingnv-a011-o1",
+      "explanation": "同“汝”，第二人称代词。",
+      "definition": "同“汝”，第二人称代词。",
+      "sourceNoteTerm": "说怿女美",
+      "sourceNoteDefinition": "喜爱你的美丽。说，同“悦”。怿，喜悦。女，同“汝”，第二人称代词。下文的“匪女之为美”的“女”同此。",
+      "textbookPage": 140,
+      "sourceNoteLabel": "j",
+      "sourceHash": "61c4aa39ad753e3320b40540a89b0b5598dbd28a69a340f90a4067edb4e2ad94",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第140页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jingnv-q012",
+      "revision": 1,
+      "annotationId": "jingnv-a012",
+      "noteId": "jingnv-p140-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "jingnv",
+      "title": "静女",
+      "sentence": "自牧归荑，洵美且异。",
+      "target": {
+        "text": "牧",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "jingnv-a012-o1",
+          "text": "城邑的远郊",
+          "explanation": "城邑的远郊。"
+        },
+        {
+          "id": "jingnv-a012-o2",
+          "text": "放牧",
+          "explanation": "“放牧”与本句语境不符。城邑的远郊。"
+        },
+        {
+          "id": "jingnv-a012-o3",
+          "text": "牧人",
+          "explanation": "“牧人”与本句语境不符。城邑的远郊。"
+        },
+        {
+          "id": "jingnv-a012-o4",
+          "text": "城内",
+          "explanation": "“城内”与本句语境不符。城邑的远郊。"
+        }
+      ],
+      "correctOptionId": "jingnv-a012-o1",
+      "explanation": "城邑的远郊。",
+      "definition": "城邑的远郊。",
+      "sourceNoteTerm": "自牧归荑",
+      "sourceNoteDefinition": "从远郊归来赠送我初生的茅草。牧，城邑的远郊。归，同“馈”，赠送。",
+      "textbookPage": 140,
+      "sourceNoteLabel": "k",
+      "sourceHash": "41fea5c11631dff98ebb48f334ca9e195da0c4f7504d8861483d70529966daf0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第140页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jingnv-q013",
+      "revision": 1,
+      "annotationId": "jingnv-a013",
+      "noteId": "jingnv-p140-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "jingnv",
+      "title": "静女",
+      "sentence": "自牧归荑，洵美且异。",
+      "target": {
+        "text": "归",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "jingnv-a013-o2",
+          "text": "回家",
+          "explanation": "“回家”与本句语境不符。同“馈”，赠送。"
+        },
+        {
+          "id": "jingnv-a013-o3",
+          "text": "归还原物",
+          "explanation": "“归还原物”与本句语境不符。同“馈”，赠送。"
+        },
+        {
+          "id": "jingnv-a013-o4",
+          "text": "出嫁",
+          "explanation": "“出嫁”与本句语境不符。同“馈”，赠送。"
+        },
+        {
+          "id": "jingnv-a013-o1",
+          "text": "同“馈”，赠送",
+          "explanation": "同“馈”，赠送。"
+        }
+      ],
+      "correctOptionId": "jingnv-a013-o1",
+      "explanation": "同“馈”，赠送。",
+      "definition": "同“馈”，赠送。",
+      "sourceNoteTerm": "自牧归荑",
+      "sourceNoteDefinition": "从远郊归来赠送我初生的茅草。牧，城邑的远郊。归，同“馈”，赠送。",
+      "textbookPage": 140,
+      "sourceNoteLabel": "k",
+      "sourceHash": "d01657644d83e9e323a3dff06d085c2130913dadc052b030b325fb4a1b140cad",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第140页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jingnv-q014",
+      "revision": 1,
+      "annotationId": "jingnv-a014",
+      "noteId": "jingnv-p140-l",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "jingnv",
+      "title": "静女",
+      "sentence": "自牧归荑，洵美且异。",
+      "target": {
+        "text": "洵",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "jingnv-a014-o3",
+          "text": "询问",
+          "explanation": "“询问”与本句语境不符。诚然、实在。"
+        },
+        {
+          "id": "jingnv-a014-o4",
+          "text": "水流",
+          "explanation": "“水流”与本句语境不符。诚然、实在。"
+        },
+        {
+          "id": "jingnv-a014-o1",
+          "text": "诚然、实在",
+          "explanation": "诚然、实在。"
+        },
+        {
+          "id": "jingnv-a014-o2",
+          "text": "迅速",
+          "explanation": "“迅速”与本句语境不符。诚然、实在。"
+        }
+      ],
+      "correctOptionId": "jingnv-a014-o1",
+      "explanation": "诚然、实在。",
+      "definition": "诚然、实在。",
+      "sourceNoteTerm": "洵美且异",
+      "sourceNoteDefinition": "确实美好而且与众不同。洵，诚然、实在。",
+      "textbookPage": 140,
+      "sourceNoteLabel": "l",
+      "sourceHash": "9537d76548028de8c9fd9a153ec14eec63fe60ccc4a356a83af630fe0ad57296",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第140页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "jingnv-q015",
+      "revision": 1,
+      "annotationId": "jingnv-a015",
+      "noteId": "jingnv-p140-m",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "jingnv",
+      "title": "静女",
+      "sentence": "匪女之为美，美人之贻。",
+      "target": {
+        "text": "匪",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "jingnv-a015-o4",
+          "text": "表示假设",
+          "explanation": "“表示假设”与本句语境不符。同“非”，表示否定判断。"
+        },
+        {
+          "id": "jingnv-a015-o1",
+          "text": "表示否定",
+          "explanation": "同“非”，表示否定判断。"
+        },
+        {
+          "id": "jingnv-a015-o2",
+          "text": "指强盗",
+          "explanation": "“指强盗”与本句语境不符。同“非”，表示否定判断。"
+        },
+        {
+          "id": "jingnv-a015-o3",
+          "text": "表示惊叹",
+          "explanation": "“表示惊叹”与本句语境不符。同“非”，表示否定判断。"
+        }
+      ],
+      "correctOptionId": "jingnv-a015-o1",
+      "explanation": "同“非”，表示否定判断。",
+      "definition": "同“非”，表示否定判断。",
+      "sourceNoteTerm": "匪女之为美",
+      "sourceNoteDefinition": "并非你这荑草美。匪，同“非”，表示否定判断。",
+      "textbookPage": 140,
+      "sourceNoteLabel": "m",
+      "sourceHash": "8fd1fb34234ad1d516a13f1c07e115ae120792d56349636a5babde7e610254b6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第140页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

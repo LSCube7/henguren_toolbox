@@ -1,0 +1,4361 @@
+{
+  "schemaVersion": 1,
+  "id": "hongmen-yan",
+  "version": 3,
+  "bookId": "required-lower",
+  "book": "必修下",
+  "title": "鸿门宴",
+  "questions": [
+    {
+      "id": "hongmen-yan-q001",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a001",
+      "noteId": "hongmen-yan-p13-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "沛公左司马曹无伤使人言于项羽曰",
+      "target": {
+        "text": "左司马",
+        "start": 2,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a001-o2",
+          "text": "替君王驾车的人员",
+          "explanation": "“替君王驾车的人员”与本句语境不符。官名，将军下面的属官，参掌军政。"
+        },
+        {
+          "id": "hongmen-yan-a001-o3",
+          "text": "掌管礼乐的官员",
+          "explanation": "“掌管礼乐的官员”与本句语境不符。官名，将军下面的属官，参掌军政。"
+        },
+        {
+          "id": "hongmen-yan-a001-o4",
+          "text": "负责征税的地方官",
+          "explanation": "“负责征税的地方官”与本句语境不符。官名，将军下面的属官，参掌军政。"
+        },
+        {
+          "id": "hongmen-yan-a001-o1",
+          "text": "将军属下参掌军政的官员",
+          "explanation": "官名，将军下面的属官，参掌军政。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a001-o1",
+      "explanation": "官名，将军下面的属官，参掌军政。",
+      "definition": "官名，将军下面的属官，参掌军政。",
+      "sourceNoteTerm": "左司马",
+      "sourceNoteDefinition": "官名，将军下面的属官，参掌军政。",
+      "textbookPage": 13,
+      "sourceNoteLabel": "d",
+      "sourceHash": "3b425488068c44d31222c257daa826381e034ecbc29d106d857fb7b37c1b3114",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第13页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q002",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a002",
+      "noteId": "hongmen-yan-p13-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "“沛公欲王关中，使子婴为相",
+      "target": {
+        "text": "王",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a002-o3",
+          "text": "辅佐君王",
+          "explanation": "“辅佐君王”与本句语境不符。称王。"
+        },
+        {
+          "id": "hongmen-yan-a002-o4",
+          "text": "封别人为王",
+          "explanation": "“封别人为王”与本句语境不符。称王。"
+        },
+        {
+          "id": "hongmen-yan-a002-o1",
+          "text": "称王",
+          "explanation": "称王。"
+        },
+        {
+          "id": "hongmen-yan-a002-o2",
+          "text": "朝见君主",
+          "explanation": "“朝见君主”与本句语境不符。称王。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a002-o1",
+      "explanation": "称王。",
+      "definition": "称王。",
+      "sourceNoteTerm": "王",
+      "sourceNoteDefinition": "称王。",
+      "textbookPage": 13,
+      "sourceNoteLabel": "e",
+      "sourceHash": "eadedb2b87e15ec3b820e8beceffd14cc26ac3b4b3e02a0e7d435bf7b793a9f3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第13页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q003",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a003",
+      "noteId": "hongmen-yan-p13-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "“旦日飨士卒，为击破沛公军！”",
+      "target": {
+        "text": "飨",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a003-o4",
+          "text": "祭祀",
+          "explanation": "“祭祀”与本句语境不符。用酒食款待宾客。这里是“犒劳”的意思。"
+        },
+        {
+          "id": "hongmen-yan-a003-o1",
+          "text": "犒劳",
+          "explanation": "用酒食款待宾客。这里是“犒劳”的意思。"
+        },
+        {
+          "id": "hongmen-yan-a003-o2",
+          "text": "享受",
+          "explanation": "“享受”与本句语境不符。用酒食款待宾客。这里是“犒劳”的意思。"
+        },
+        {
+          "id": "hongmen-yan-a003-o3",
+          "text": "进献",
+          "explanation": "“进献”与本句语境不符。用酒食款待宾客。这里是“犒劳”的意思。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a003-o1",
+      "explanation": "用酒食款待宾客。这里是“犒劳”的意思。",
+      "definition": "用酒食款待宾客。这里是“犒劳”的意思。",
+      "sourceNoteTerm": "飨",
+      "sourceNoteDefinition": "用酒食款待宾客。这里是“犒劳”的意思。",
+      "textbookPage": 13,
+      "sourceNoteLabel": "h",
+      "sourceHash": "5fac168b86801cfe27e5edcff91868436309b5c16b6feb2cc49f1cb47f2ad1fd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第13页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q004",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a004",
+      "noteId": "hongmen-yan-p13-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "范增说项羽曰：“沛公居山东时",
+      "target": {
+        "text": "范增",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a004-o1",
+          "text": "项羽的主要谋士",
+          "explanation": "项羽的主要谋士。"
+        },
+        {
+          "id": "hongmen-yan-a004-o2",
+          "text": "刘邦的主要谋士",
+          "explanation": "“刘邦的主要谋士”与本句语境不符。项羽的主要谋士。"
+        },
+        {
+          "id": "hongmen-yan-a004-o3",
+          "text": "项羽的叔父",
+          "explanation": "“项羽的叔父”与本句语境不符。项羽的主要谋士。"
+        },
+        {
+          "id": "hongmen-yan-a004-o4",
+          "text": "刘邦的车夫",
+          "explanation": "“刘邦的车夫”与本句语境不符。项羽的主要谋士。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a004-o1",
+      "explanation": "项羽的主要谋士。",
+      "definition": "项羽的主要谋士。",
+      "sourceNoteTerm": "范增",
+      "sourceNoteDefinition": "项羽的主要谋士。",
+      "textbookPage": 13,
+      "sourceNoteLabel": "i",
+      "sourceHash": "ab610b58b10aed0539c047f233997f2d0dd1666f0a03cb1ea4ff5def43ba832c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第13页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q005",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a005",
+      "noteId": "hongmen-yan-p13-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "范增说项羽曰：“沛公居山东时",
+      "target": {
+        "text": "说",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a005-o2",
+          "text": "解释",
+          "explanation": "“解释”与本句语境不符。劝说。"
+        },
+        {
+          "id": "hongmen-yan-a005-o3",
+          "text": "喜悦",
+          "explanation": "“喜悦”与本句语境不符。劝说。"
+        },
+        {
+          "id": "hongmen-yan-a005-o4",
+          "text": "学说",
+          "explanation": "“学说”与本句语境不符。劝说。"
+        },
+        {
+          "id": "hongmen-yan-a005-o1",
+          "text": "劝说",
+          "explanation": "劝说。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a005-o1",
+      "explanation": "劝说。",
+      "definition": "劝说。",
+      "sourceNoteTerm": "说",
+      "sourceNoteDefinition": "劝说。",
+      "textbookPage": 13,
+      "sourceNoteLabel": "j",
+      "sourceHash": "b34acedf44638bea4db6118f04fe4d329db8329368dbe647d76e863408ba6b3a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第13页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q006",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a006",
+      "noteId": "hongmen-yan-p13-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "“沛公居山东时，贪于财货",
+      "target": {
+        "text": "山东",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a006-o3",
+          "text": "太行山以东的地区",
+          "explanation": "“太行山以东的地区”与本句语境不符。崤（xiáo）山以东，泛指东方六国之地。"
+        },
+        {
+          "id": "hongmen-yan-a006-o4",
+          "text": "华山以西的关中",
+          "explanation": "“华山以西的关中”与本句语境不符。崤（xiáo）山以东，泛指东方六国之地。"
+        },
+        {
+          "id": "hongmen-yan-a006-o1",
+          "text": "崤山以东的六国之地",
+          "explanation": "崤（xiáo）山以东，泛指东方六国之地。"
+        },
+        {
+          "id": "hongmen-yan-a006-o2",
+          "text": "今天的山东省",
+          "explanation": "“今天的山东省”与本句语境不符。崤（xiáo）山以东，泛指东方六国之地。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a006-o1",
+      "explanation": "崤（xiáo）山以东，泛指东方六国之地。",
+      "definition": "崤（xiáo）山以东，泛指东方六国之地。",
+      "sourceNoteTerm": "山东",
+      "sourceNoteDefinition": "崤（xiáo）山以东，泛指东方六国之地。",
+      "textbookPage": 13,
+      "sourceNoteLabel": "k",
+      "sourceHash": "f66b7f310e776fa273f427605fce8fdf448df0d07e509437d9ae2e400a6afb42",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第13页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q007",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a007",
+      "noteId": "hongmen-yan-p13-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "财物无所取，妇女无所幸",
+      "target": {
+        "text": "幸",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a007-o4",
+          "text": "女子有幸得赏",
+          "explanation": "“女子有幸得赏”不符合此处语境。这一项和“财物无所取”并列，表明沛公未占有财色。"
+        },
+        {
+          "id": "hongmen-yan-a007-o1",
+          "text": "君主宠爱女子",
+          "explanation": "这一项和“财物无所取”并列，表明沛公未占有财色。"
+        },
+        {
+          "id": "hongmen-yan-a007-o2",
+          "text": "女子侥幸逃脱",
+          "explanation": "“女子侥幸逃脱”不符合此处语境。这一项和“财物无所取”并列，表明沛公未占有财色。"
+        },
+        {
+          "id": "hongmen-yan-a007-o3",
+          "text": "君主亲临军中",
+          "explanation": "“君主亲临军中”不符合此处语境。这一项和“财物无所取”并列，表明沛公未占有财色。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a007-o1",
+      "explanation": "这一项和“财物无所取”并列，表明沛公未占有财色。",
+      "definition": "指君主宠爱女子。",
+      "sourceNoteTerm": "幸",
+      "sourceNoteDefinition": "指君主宠爱女子。",
+      "textbookPage": 13,
+      "sourceNoteLabel": "l",
+      "sourceHash": "3ef5d74bf90659840eea11ae62db2c732a512897adc2933ea6facd3823dcfa1d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第13页（PDF第20页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q008",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a008",
+      "noteId": "hongmen-yan-p13-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "吾令人望其气，皆为龙虎",
+      "target": {
+        "text": "望其气",
+        "start": 3,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a008-o1",
+          "text": "观察云气预测吉凶",
+          "explanation": "观察他的云气（以预测吉凶穷达）。望气是古代方士的一种占候之术，据说“真龙天子”所在的地方，天空中有一种异样的祥云，方士能够看出来。"
+        },
+        {
+          "id": "hongmen-yan-a008-o2",
+          "text": "看脸色判断喜怒",
+          "explanation": "“看脸色判断喜怒”与本句语境不符。观察他的云气（以预测吉凶穷达）。望气是古代方士的一种占候之术，据说“真龙天子”所在的地方，天空中有一种异样的祥云，方士能够看出来。"
+        },
+        {
+          "id": "hongmen-yan-a008-o3",
+          "text": "察看天气决定行期",
+          "explanation": "“察看天气决定行期”与本句语境不符。观察他的云气（以预测吉凶穷达）。望气是古代方士的一种占候之术，据说“真龙天子”所在的地方，天空中有一种异样的祥云，方士能够看出来。"
+        },
+        {
+          "id": "hongmen-yan-a008-o4",
+          "text": "观测军队的士气",
+          "explanation": "“观测军队的士气”与本句语境不符。观察他的云气（以预测吉凶穷达）。望气是古代方士的一种占候之术，据说“真龙天子”所在的地方，天空中有一种异样的祥云，方士能够看出来。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a008-o1",
+      "explanation": "观察他的云气（以预测吉凶穷达）。望气是古代方士的一种占候之术，据说“真龙天子”所在的地方，天空中有一种异样的祥云，方士能够看出来。",
+      "definition": "观察他的云气（以预测吉凶穷达）。望气是古代方士的一种占候之术，据说“真龙天子”所在的地方，天空中有一种异样的祥云，方士能够看出来。",
+      "sourceNoteTerm": "望其气",
+      "sourceNoteDefinition": "观察他的云气（以预测吉凶穷达）。望气是古代方士的一种占候之术，据说“真龙天子”所在的地方，天空中有一种异样的祥云，方士能够看出来。",
+      "textbookPage": 13,
+      "sourceNoteLabel": "m",
+      "sourceHash": "74db2d09ca0079d0736634f3621f89a3019a204921140be4cd61d6c64bd47abb",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第13页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q009",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a009",
+      "noteId": "hongmen-yan-p13-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "吾令人望其气，皆为龙虎，成五采，此天子气也。急击勿失！",
+      "target": {
+        "text": "失",
+        "start": 25,
+        "end": 26
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a009-o2",
+          "text": "丢失财物",
+          "explanation": "“丢失财物”不符合此处语境。范增要求立即进攻，勿错过机会。"
+        },
+        {
+          "id": "hongmen-yan-a009-o3",
+          "text": "违背军令",
+          "explanation": "“违背军令”不符合此处语境。范增要求立即进攻，勿错过机会。"
+        },
+        {
+          "id": "hongmen-yan-a009-o4",
+          "text": "迷失方向",
+          "explanation": "“迷失方向”不符合此处语境。范增要求立即进攻，勿错过机会。"
+        },
+        {
+          "id": "hongmen-yan-a009-o1",
+          "text": "失去时机",
+          "explanation": "范增要求立即进攻，勿错过机会。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a009-o1",
+      "explanation": "范增要求立即进攻，勿错过机会。",
+      "definition": "指失去时机。",
+      "sourceNoteTerm": "失",
+      "sourceNoteDefinition": "指失去时机。",
+      "textbookPage": 13,
+      "sourceNoteLabel": "n",
+      "sourceHash": "26867f91711ab6379130e4794ca8b6b670549e0b25e44d88fd6c5ac566d7b5ab",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第13页（PDF第20页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q010",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a010",
+      "noteId": "hongmen-yan-p13-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "楚左尹项伯者，项羽季父也",
+      "target": {
+        "text": "左尹",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a010-o3",
+          "text": "主管祭礼的官职",
+          "explanation": "“主管祭礼的官职”与本句语境不符。官名，多以亲贵任之，掌军事。"
+        },
+        {
+          "id": "hongmen-yan-a010-o4",
+          "text": "管理赋税的官职",
+          "explanation": "“管理赋税的官职”与本句语境不符。官名，多以亲贵任之，掌军事。"
+        },
+        {
+          "id": "hongmen-yan-a010-o1",
+          "text": "多由亲贵担任的军事官职",
+          "explanation": "官名，多以亲贵任之，掌军事。"
+        },
+        {
+          "id": "hongmen-yan-a010-o2",
+          "text": "掌管文书的官职",
+          "explanation": "“掌管文书的官职”与本句语境不符。官名，多以亲贵任之，掌军事。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a010-o1",
+      "explanation": "官名，多以亲贵任之，掌军事。",
+      "definition": "官名，多以亲贵任之，掌军事。",
+      "sourceNoteTerm": "楚左尹项伯",
+      "sourceNoteDefinition": "左尹，官名，多以亲贵任之，掌军事。项伯，名缠，字伯。",
+      "textbookPage": 13,
+      "sourceNoteLabel": "o",
+      "sourceHash": "ca9d87f6fa34cfb2758215c4d6211c09e362af664520fb1ede139cd8e730a892",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第13页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q012",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a012",
+      "noteId": "hongmen-yan-p13-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "项羽季父也，素善留侯张良。",
+      "target": {
+        "text": "季父",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a012-o1",
+          "text": "叔父",
+          "explanation": "叔父。"
+        },
+        {
+          "id": "hongmen-yan-a012-o2",
+          "text": "伯父",
+          "explanation": "“伯父”与本句语境不符。叔父。"
+        },
+        {
+          "id": "hongmen-yan-a012-o3",
+          "text": "岳父",
+          "explanation": "“岳父”与本句语境不符。叔父。"
+        },
+        {
+          "id": "hongmen-yan-a012-o4",
+          "text": "舅父",
+          "explanation": "“舅父”与本句语境不符。叔父。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a012-o1",
+      "explanation": "叔父。",
+      "definition": "叔父。",
+      "sourceNoteTerm": "季父",
+      "sourceNoteDefinition": "叔父。",
+      "textbookPage": 13,
+      "sourceNoteLabel": "p",
+      "sourceHash": "25dafed37281e20559545075f5581dc8831db0cfa89fb233f6e2c67199e3c93c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第13页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q013",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a013",
+      "noteId": "hongmen-yan-p13-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "项羽季父也，素善留侯张良。",
+      "target": {
+        "text": "善",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a013-o2",
+          "text": "擅长",
+          "explanation": "“擅长”与本句语境不符。交好、友善。"
+        },
+        {
+          "id": "hongmen-yan-a013-o3",
+          "text": "善良",
+          "explanation": "“善良”与本句语境不符。交好、友善。"
+        },
+        {
+          "id": "hongmen-yan-a013-o4",
+          "text": "好好地",
+          "explanation": "“好好地”与本句语境不符。交好、友善。"
+        },
+        {
+          "id": "hongmen-yan-a013-o1",
+          "text": "交好、友善",
+          "explanation": "交好、友善。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a013-o1",
+      "explanation": "交好、友善。",
+      "definition": "交好、友善。",
+      "sourceNoteTerm": "素善留侯张良",
+      "sourceNoteDefinition": "一向与张良交好。善，交好、友善。张良，字子房，刘邦的主要谋士。刘邦得天下后，封他为留侯。留，地名，在今江苏沛县东南。",
+      "textbookPage": 13,
+      "sourceNoteLabel": "q",
+      "sourceHash": "26c373be5c9c3a3716cbbbfa4cf4594c4970dd041d67bd05b6ba8b7ab09dbf60",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第13页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q014",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a014",
+      "noteId": "hongmen-yan-p13-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "项伯乃夜驰之沛公军",
+      "target": {
+        "text": "之",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a014-o3",
+          "text": "这",
+          "explanation": "“这”与本句语境不符。往。"
+        },
+        {
+          "id": "hongmen-yan-a014-o4",
+          "text": "他",
+          "explanation": "“他”与本句语境不符。往。"
+        },
+        {
+          "id": "hongmen-yan-a014-o1",
+          "text": "往",
+          "explanation": "往。"
+        },
+        {
+          "id": "hongmen-yan-a014-o2",
+          "text": "的",
+          "explanation": "“的”与本句语境不符。往。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a014-o1",
+      "explanation": "往。",
+      "definition": "往。",
+      "sourceNoteTerm": "之沛公军",
+      "sourceNoteDefinition": "到刘邦驻军地。之，往。",
+      "textbookPage": 13,
+      "sourceNoteLabel": "r",
+      "sourceHash": "ea55823c612567fe3771b0c3c5ec4119e48c6a6b10be551dcaa1e44cf7a64738",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第13页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q015",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a015",
+      "noteId": "hongmen-yan-p13-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "“鲰生说我曰：‘距关，毋内诸侯",
+      "target": {
+        "text": "鲰",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a015-o4",
+          "text": "勇猛",
+          "explanation": "“勇猛”与本句语境不符。浅陋、卑微。"
+        },
+        {
+          "id": "hongmen-yan-a015-o1",
+          "text": "浅陋、卑微",
+          "explanation": "浅陋、卑微。"
+        },
+        {
+          "id": "hongmen-yan-a015-o2",
+          "text": "聪敏",
+          "explanation": "“聪敏”与本句语境不符。浅陋、卑微。"
+        },
+        {
+          "id": "hongmen-yan-a015-o3",
+          "text": "富贵",
+          "explanation": "“富贵”与本句语境不符。浅陋、卑微。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a015-o1",
+      "explanation": "浅陋、卑微。",
+      "definition": "浅陋、卑微。",
+      "sourceNoteTerm": "鲰生",
+      "sourceNoteDefinition": "浅陋无知的小人。鲰，浅陋、卑微。",
+      "textbookPage": 13,
+      "sourceNoteLabel": "t",
+      "sourceHash": "1f3fbcf77c7cdd3c6ca8ac385e1e87ff7fb36c9a8dfce66915ee9ba97e021e96",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第13页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q016",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a016",
+      "noteId": "hongmen-yan-p13-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "曰：“鲰生说我曰：‘距关，毋内诸侯，秦地可尽王也。’”",
+      "target": {
+        "text": "距",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a016-o1",
+          "text": "据守",
+          "explanation": "同“拒”，据守。"
+        },
+        {
+          "id": "hongmen-yan-a016-o2",
+          "text": "距离",
+          "explanation": "“距离”与本句语境不符。同“拒”，据守。"
+        },
+        {
+          "id": "hongmen-yan-a016-o3",
+          "text": "离开",
+          "explanation": "“离开”与本句语境不符。同“拒”，据守。"
+        },
+        {
+          "id": "hongmen-yan-a016-o4",
+          "text": "抗议",
+          "explanation": "“抗议”与本句语境不符。同“拒”，据守。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a016-o1",
+      "explanation": "同“拒”，据守。",
+      "definition": "同“拒”，据守。",
+      "sourceNoteTerm": "距",
+      "sourceNoteDefinition": "同“拒”，据守。",
+      "textbookPage": 13,
+      "sourceNoteLabel": "u",
+      "sourceHash": "83d48c54f22549a29795e860708abfb918f090dde87f30efcb02a4f3d75bce61",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第13页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q017",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a017",
+      "noteId": "hongmen-yan-p13-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "曰：“鲰生说我曰：‘距关，毋内诸侯，秦地可尽王也。’”",
+      "target": {
+        "text": "内",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a017-o2",
+          "text": "里面",
+          "explanation": "“里面”与本句语境不符。同“纳”，接纳。"
+        },
+        {
+          "id": "hongmen-yan-a017-o3",
+          "text": "内心",
+          "explanation": "“内心”与本句语境不符。同“纳”，接纳。"
+        },
+        {
+          "id": "hongmen-yan-a017-o4",
+          "text": "退回",
+          "explanation": "“退回”与本句语境不符。同“纳”，接纳。"
+        },
+        {
+          "id": "hongmen-yan-a017-o1",
+          "text": "接纳",
+          "explanation": "同“纳”，接纳。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a017-o1",
+      "explanation": "同“纳”，接纳。",
+      "definition": "同“纳”，接纳。",
+      "sourceNoteTerm": "毋内诸侯",
+      "sourceNoteDefinition": "不要让诸侯进来。内，同“纳”，接纳。诸侯，指其他率兵攻秦的人。",
+      "textbookPage": 13,
+      "sourceNoteLabel": "v",
+      "sourceHash": "4373177957ed7c9ea2afaa0c12bdbe9d59ae879871c9fc32dd692124e694b2b3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第13页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q018",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a018",
+      "noteId": "hongmen-yan-p13-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "曰：“鲰生说我曰：‘距关，毋内诸侯，秦地可尽王也。’”",
+      "target": {
+        "text": "诸侯",
+        "start": 15,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a018-o3",
+          "text": "刘邦属下的谋士",
+          "explanation": "“刘邦属下的谋士”与本句语境不符。指其他率兵攻秦的人。"
+        },
+        {
+          "id": "hongmen-yan-a018-o4",
+          "text": "各地的地方官员",
+          "explanation": "“各地的地方官员”与本句语境不符。指其他率兵攻秦的人。"
+        },
+        {
+          "id": "hongmen-yan-a018-o1",
+          "text": "其他率兵攻秦的人",
+          "explanation": "指其他率兵攻秦的人。"
+        },
+        {
+          "id": "hongmen-yan-a018-o2",
+          "text": "秦国的守关将领",
+          "explanation": "“秦国的守关将领”与本句语境不符。指其他率兵攻秦的人。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a018-o1",
+      "explanation": "指其他率兵攻秦的人。",
+      "definition": "指其他率兵攻秦的人。",
+      "sourceNoteTerm": "毋内诸侯",
+      "sourceNoteDefinition": "不要让诸侯进来。内，同“纳”，接纳。诸侯，指其他率兵攻秦的人。",
+      "textbookPage": 13,
+      "sourceNoteLabel": "v",
+      "sourceHash": "a9a8c4a55c7f748f278708527e90f33fb3baee0251534c23c7ccbfae93655ae4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第13页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q019",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a019",
+      "noteId": "hongmen-yan-p14-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "“料大王士卒足以当项王乎？”",
+      "target": {
+        "text": "当",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a019-o4",
+          "text": "承受惩罚",
+          "explanation": "“承受惩罚”不符合此处语境。比较双方的士卒和实力。"
+        },
+        {
+          "id": "hongmen-yan-a019-o1",
+          "text": "对等、比得上",
+          "explanation": "比较双方的士卒和实力。"
+        },
+        {
+          "id": "hongmen-yan-a019-o2",
+          "text": "占据",
+          "explanation": "“占据”不符合此处语境。比较双方的士卒和实力。"
+        },
+        {
+          "id": "hongmen-yan-a019-o3",
+          "text": "阻挡道路",
+          "explanation": "“阻挡道路”不符合此处语境。比较双方的士卒和实力。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a019-o1",
+      "explanation": "比较双方的士卒和实力。",
+      "definition": "对等，比得上。",
+      "sourceNoteTerm": "当",
+      "sourceNoteDefinition": "对等，比得上。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "a",
+      "sourceHash": "c35c13bc27e14cfca78482cd3ade7908ff17bc71d1ec237bbea4ba0b21a46e03",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页（PDF第21页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q020",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a020",
+      "noteId": "hongmen-yan-p14-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "沛公曰：“君安与项伯有故？”",
+      "target": {
+        "text": "有故",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a020-o1",
+          "text": "有旧交",
+          "explanation": "有旧，有交情。"
+        },
+        {
+          "id": "hongmen-yan-a020-o2",
+          "text": "有事故",
+          "explanation": "“有事故”与本句语境不符。有旧，有交情。"
+        },
+        {
+          "id": "hongmen-yan-a020-o3",
+          "text": "有原因",
+          "explanation": "“有原因”与本句语境不符。有旧，有交情。"
+        },
+        {
+          "id": "hongmen-yan-a020-o4",
+          "text": "有仇怨",
+          "explanation": "“有仇怨”与本句语境不符。有旧，有交情。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a020-o1",
+      "explanation": "有旧，有交情。",
+      "definition": "有旧，有交情。",
+      "sourceNoteTerm": "有故",
+      "sourceNoteDefinition": "有旧，有交情。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "b",
+      "sourceHash": "ae6a0d8b6e226441c6989be7169d0c638df34738b2a9088e4e52b0221334e348",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q021",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a021",
+      "noteId": "hongmen-yan-p14-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "“秦时与臣游，项伯杀人，臣活之。",
+      "target": {
+        "text": "活",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a021-o2",
+          "text": "自己逃生",
+          "explanation": "“自己逃生”与本句语境不符。使……活命。"
+        },
+        {
+          "id": "hongmen-yan-a021-o3",
+          "text": "生活富裕",
+          "explanation": "“生活富裕”与本句语境不符。使……活命。"
+        },
+        {
+          "id": "hongmen-yan-a021-o4",
+          "text": "恢复活力",
+          "explanation": "“恢复活力”与本句语境不符。使……活命。"
+        },
+        {
+          "id": "hongmen-yan-a021-o1",
+          "text": "使人活命",
+          "explanation": "使……活命。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a021-o1",
+      "explanation": "使……活命。",
+      "definition": "使……活命。",
+      "sourceNoteTerm": "活之",
+      "sourceNoteDefinition": "救了他。活，使……活命。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "c",
+      "sourceHash": "7326240d3f2468b790df0609eac9541319d76a817a9e50a7ffc59d121d3b7c21",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q022",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a022",
+      "noteId": "hongmen-yan-p14-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "今事有急，故幸来告良。”",
+      "target": {
+        "text": "幸",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a022-o3",
+          "text": "希望",
+          "explanation": "“希望”与本句语境不符。幸亏，幸而。"
+        },
+        {
+          "id": "hongmen-yan-a022-o4",
+          "text": "亲临",
+          "explanation": "“亲临”与本句语境不符。幸亏，幸而。"
+        },
+        {
+          "id": "hongmen-yan-a022-o1",
+          "text": "幸亏，幸而",
+          "explanation": "幸亏，幸而。"
+        },
+        {
+          "id": "hongmen-yan-a022-o2",
+          "text": "宠爱",
+          "explanation": "“宠爱”与本句语境不符。幸亏，幸而。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a022-o1",
+      "explanation": "幸亏，幸而。",
+      "definition": "幸亏，幸而。",
+      "sourceNoteTerm": "幸",
+      "sourceNoteDefinition": "幸亏，幸而。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "d",
+      "sourceHash": "37d129d7e9f55a60f87fb5bccd993883f028bec2e45e0708d5a7427c38015b2d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q023",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a023",
+      "noteId": "hongmen-yan-p14-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "沛公曰：“孰与君少长？”",
+      "target": {
+        "text": "孰与君少长",
+        "start": 5,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a023-o4",
+          "text": "您兄长如今几岁",
+          "explanation": "“您兄长如今几岁”与本句语境不符。即“与君孰少孰长”。"
+        },
+        {
+          "id": "hongmen-yan-a023-o1",
+          "text": "他和您谁年长",
+          "explanation": "即“与君孰少孰长”。"
+        },
+        {
+          "id": "hongmen-yan-a023-o2",
+          "text": "您和他谁地位高",
+          "explanation": "“您和他谁地位高”与本句语境不符。即“与君孰少孰长”。"
+        },
+        {
+          "id": "hongmen-yan-a023-o3",
+          "text": "他比您年轻多少岁",
+          "explanation": "“他比您年轻多少岁”与本句语境不符。即“与君孰少孰长”。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a023-o1",
+      "explanation": "即“与君孰少孰长”。",
+      "definition": "即“与君孰少孰长”。",
+      "sourceNoteTerm": "孰与君少长",
+      "sourceNoteDefinition": "即“与君孰少孰长”。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "e",
+      "sourceHash": "234967e17a794f69ab043d67412b3785b4a39fabc5dd241005ad3c692eccf54f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q024",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a024",
+      "noteId": "hongmen-yan-p14-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "“君为我呼入，吾得兄事之。”",
+      "target": {
+        "text": "兄事之",
+        "start": 9,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a024-o1",
+          "text": "像侍奉兄长那样对待他",
+          "explanation": "用侍奉兄长的礼节对待他。"
+        },
+        {
+          "id": "hongmen-yan-a024-o2",
+          "text": "让兄长替自己做事",
+          "explanation": "“让兄长替自己做事”与本句语境不符。用侍奉兄长的礼节对待他。"
+        },
+        {
+          "id": "hongmen-yan-a024-o3",
+          "text": "把他当弟弟照顾",
+          "explanation": "“把他当弟弟照顾”与本句语境不符。用侍奉兄长的礼节对待他。"
+        },
+        {
+          "id": "hongmen-yan-a024-o4",
+          "text": "让他侍奉自己的兄长",
+          "explanation": "“让他侍奉自己的兄长”与本句语境不符。用侍奉兄长的礼节对待他。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a024-o1",
+      "explanation": "用侍奉兄长的礼节对待他。",
+      "definition": "用侍奉兄长的礼节对待他。",
+      "sourceNoteTerm": "兄事之",
+      "sourceNoteDefinition": "用侍奉兄长的礼节对待他。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "f",
+      "sourceHash": "5eef36b78be2d5da903c7c3b5ac742194d22107ccf8a8e7a7ca883a3329f3081",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q025",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a025",
+      "noteId": "hongmen-yan-p14-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "张良出，要项伯。",
+      "target": {
+        "text": "要",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a025-o2",
+          "text": "要求",
+          "explanation": "“要求”与本句语境不符。同“邀”，邀请。"
+        },
+        {
+          "id": "hongmen-yan-a025-o3",
+          "text": "要害",
+          "explanation": "“要害”与本句语境不符。同“邀”，邀请。"
+        },
+        {
+          "id": "hongmen-yan-a025-o4",
+          "text": "将要",
+          "explanation": "“将要”与本句语境不符。同“邀”，邀请。"
+        },
+        {
+          "id": "hongmen-yan-a025-o1",
+          "text": "邀请",
+          "explanation": "同“邀”，邀请。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a025-o1",
+      "explanation": "同“邀”，邀请。",
+      "definition": "同“邀”，邀请。",
+      "sourceNoteTerm": "要",
+      "sourceNoteDefinition": "同“邀”，邀请。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "g",
+      "sourceHash": "54d0e038a937db159064bd2abf579616b303bb01a92aff60cff9a61b7ed42289",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q026",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a026",
+      "noteId": "hongmen-yan-p14-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "沛公奉卮酒为寿，约为婚姻",
+      "target": {
+        "text": "卮",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a026-o3",
+          "text": "乐器",
+          "explanation": "“乐器”与本句语境不符。酒器。"
+        },
+        {
+          "id": "hongmen-yan-a026-o4",
+          "text": "量粮器具",
+          "explanation": "“量粮器具”与本句语境不符。酒器。"
+        },
+        {
+          "id": "hongmen-yan-a026-o1",
+          "text": "酒器",
+          "explanation": "酒器。"
+        },
+        {
+          "id": "hongmen-yan-a026-o2",
+          "text": "食器",
+          "explanation": "“食器”与本句语境不符。酒器。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a026-o1",
+      "explanation": "酒器。",
+      "definition": "酒器。",
+      "sourceNoteTerm": "奉卮酒为寿",
+      "sourceNoteDefinition": "奉上一杯酒，祝（项伯）健康长寿。卮，酒器。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "h",
+      "sourceHash": "07d17ee3e2277ac7fd3f5236ce65678d092527792ebe7e9c69b8c7910a9967d5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q027",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a027",
+      "noteId": "hongmen-yan-p14-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "沛公奉卮酒为寿，约为婚姻",
+      "target": {
+        "text": "婚姻",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a027-o4",
+          "text": "订婚的礼物",
+          "explanation": "“订婚的礼物”与本句语境不符。亲家，有婚姻关系的亲戚。"
+        },
+        {
+          "id": "hongmen-yan-a027-o1",
+          "text": "亲家",
+          "explanation": "亲家，有婚姻关系的亲戚。"
+        },
+        {
+          "id": "hongmen-yan-a027-o2",
+          "text": "结婚的仪式",
+          "explanation": "“结婚的仪式”与本句语境不符。亲家，有婚姻关系的亲戚。"
+        },
+        {
+          "id": "hongmen-yan-a027-o3",
+          "text": "夫妻关系",
+          "explanation": "“夫妻关系”与本句语境不符。亲家，有婚姻关系的亲戚。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a027-o1",
+      "explanation": "亲家，有婚姻关系的亲戚。",
+      "definition": "亲家，有婚姻关系的亲戚。",
+      "sourceNoteTerm": "婚姻",
+      "sourceNoteDefinition": "亲家，有婚姻关系的亲戚。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "i",
+      "sourceHash": "19038732bf4244acd1f7720cee9cf6d4ffb232d9aae1e4eee50448d813687c73",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q028",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a028",
+      "noteId": "hongmen-yan-p14-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "秋毫不敢有所近，籍吏民",
+      "target": {
+        "text": "秋毫不敢有所近",
+        "start": 0,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a028-o1",
+          "text": "丝毫不敢占有财物",
+          "explanation": "意思是财物丝毫不敢据为己有。"
+        },
+        {
+          "id": "hongmen-yan-a028-o2",
+          "text": "不敢接近秋天的野兽",
+          "explanation": "“不敢接近秋天的野兽”与本句语境不符。意思是财物丝毫不敢据为己有。"
+        },
+        {
+          "id": "hongmen-yan-a028-o3",
+          "text": "不敢靠近敌军一步",
+          "explanation": "“不敢靠近敌军一步”与本句语境不符。意思是财物丝毫不敢据为己有。"
+        },
+        {
+          "id": "hongmen-yan-a028-o4",
+          "text": "不敢触碰宫中兵器",
+          "explanation": "“不敢触碰宫中兵器”与本句语境不符。意思是财物丝毫不敢据为己有。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a028-o1",
+      "explanation": "意思是财物丝毫不敢据为己有。",
+      "definition": "意思是财物丝毫不敢据为己有。",
+      "sourceNoteTerm": "秋毫不敢有所近",
+      "sourceNoteDefinition": "意思是财物丝毫不敢据为己有。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "j",
+      "sourceHash": "750271227d838b259313a87c2a6260a7c30bd167e595e80d4d9d2f91c043e9ff",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q029",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a029",
+      "noteId": "hongmen-yan-p14-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "秋毫不敢有所近，籍吏民",
+      "target": {
+        "text": "籍吏民",
+        "start": 8,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a029-o2",
+          "text": "征集百姓当兵",
+          "explanation": "“征集百姓当兵”与本句语境不符。造册登记官吏、百姓。"
+        },
+        {
+          "id": "hongmen-yan-a029-o3",
+          "text": "没收官员财产",
+          "explanation": "“没收官员财产”与本句语境不符。造册登记官吏、百姓。"
+        },
+        {
+          "id": "hongmen-yan-a029-o4",
+          "text": "让官吏管理百姓",
+          "explanation": "“让官吏管理百姓”与本句语境不符。造册登记官吏、百姓。"
+        },
+        {
+          "id": "hongmen-yan-a029-o1",
+          "text": "登记官吏百姓",
+          "explanation": "造册登记官吏、百姓。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a029-o1",
+      "explanation": "造册登记官吏、百姓。",
+      "definition": "造册登记官吏、百姓。",
+      "sourceNoteTerm": "籍吏民",
+      "sourceNoteDefinition": "造册登记官吏、百姓。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "k",
+      "sourceHash": "839783559b46812f776ae6f141be042e02301a0837f5a5faa2f636fb4e5b6240",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q030",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a030",
+      "noteId": "hongmen-yan-p14-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "籍吏民，封府库，而待将军。",
+      "target": {
+        "text": "将军",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a030-o3",
+          "text": "张良",
+          "explanation": "“张良”与本句语境不符。指项羽。"
+        },
+        {
+          "id": "hongmen-yan-a030-o4",
+          "text": "樊哙",
+          "explanation": "“樊哙”与本句语境不符。指项羽。"
+        },
+        {
+          "id": "hongmen-yan-a030-o1",
+          "text": "项羽",
+          "explanation": "指项羽。"
+        },
+        {
+          "id": "hongmen-yan-a030-o2",
+          "text": "刘邦",
+          "explanation": "“刘邦”与本句语境不符。指项羽。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a030-o1",
+      "explanation": "指项羽。",
+      "definition": "指项羽。",
+      "sourceNoteTerm": "将军",
+      "sourceNoteDefinition": "指项羽。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "l",
+      "sourceHash": "e7fca799be98d65056b8b593e12e53479d00e11783332e7342f9a7efb554b199",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q031",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a031",
+      "noteId": "hongmen-yan-p14-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "备他盗之出入与非常也。",
+      "target": {
+        "text": "非常",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a031-o4",
+          "text": "不合常理",
+          "explanation": "“不合常理”与本句语境不符。指意外的变故。"
+        },
+        {
+          "id": "hongmen-yan-a031-o1",
+          "text": "意外的变故",
+          "explanation": "指意外的变故。"
+        },
+        {
+          "id": "hongmen-yan-a031-o2",
+          "text": "十分",
+          "explanation": "“十分”与本句语境不符。指意外的变故。"
+        },
+        {
+          "id": "hongmen-yan-a031-o3",
+          "text": "非凡的才能",
+          "explanation": "“非凡的才能”与本句语境不符。指意外的变故。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a031-o1",
+      "explanation": "指意外的变故。",
+      "definition": "指意外的变故。",
+      "sourceNoteTerm": "非常",
+      "sourceNoteDefinition": "指意外的变故。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "m",
+      "sourceHash": "8462b9dfdfdd0358a9d271325079f52f85f45141d9d304f418a75e7d27cc5b95",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q032",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a032",
+      "noteId": "hongmen-yan-p14-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "愿伯具言臣之不敢倍德也。”",
+      "target": {
+        "text": "倍",
+        "start": 8,
+        "end": 9
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "hongmen-yan-a032-o1",
+          "text": "背",
+          "explanation": "同“背”。"
+        },
+        {
+          "id": "hongmen-yan-a032-o2",
+          "text": "悲",
+          "explanation": "“悲”与本句语境不符。同“背”。"
+        },
+        {
+          "id": "hongmen-yan-a032-o3",
+          "text": "备",
+          "explanation": "“备”与本句语境不符。同“背”。"
+        },
+        {
+          "id": "hongmen-yan-a032-o4",
+          "text": "被",
+          "explanation": "“被”与本句语境不符。同“背”。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a032-o1",
+      "explanation": "同“背”。",
+      "definition": "同“背”。",
+      "sourceNoteTerm": "倍德",
+      "sourceNoteDefinition": "背弃恩德。倍，同“背”。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "n",
+      "sourceHash": "bd05c807f8533531331deb456632beaed8ced43282e737a54ce0762cc92248a9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q033",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a033",
+      "noteId": "hongmen-yan-p14-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "“旦日不可不蚤自来谢项王。”",
+      "target": {
+        "text": "蚤",
+        "start": 6,
+        "end": 7
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "hongmen-yan-a033-o2",
+          "text": "枣",
+          "explanation": "“枣”与本句语境不符。同“早”。"
+        },
+        {
+          "id": "hongmen-yan-a033-o3",
+          "text": "躁",
+          "explanation": "“躁”与本句语境不符。同“早”。"
+        },
+        {
+          "id": "hongmen-yan-a033-o4",
+          "text": "造",
+          "explanation": "“造”与本句语境不符。同“早”。"
+        },
+        {
+          "id": "hongmen-yan-a033-o1",
+          "text": "早",
+          "explanation": "同“早”。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a033-o1",
+      "explanation": "同“早”。",
+      "definition": "同“早”。",
+      "sourceNoteTerm": "蚤",
+      "sourceNoteDefinition": "同“早”。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "o",
+      "sourceHash": "c8b30328fc818f61579c11876315d2decc5d79510160cd5e696b5dd09fa1e5da",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q034",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a034",
+      "noteId": "hongmen-yan-p14-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "“旦日不可不蚤自来谢项王。”",
+      "target": {
+        "text": "谢",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a034-o3",
+          "text": "感谢",
+          "explanation": "“感谢”与本句语境不符。道歉。"
+        },
+        {
+          "id": "hongmen-yan-a034-o4",
+          "text": "拒绝",
+          "explanation": "“拒绝”与本句语境不符。道歉。"
+        },
+        {
+          "id": "hongmen-yan-a034-o1",
+          "text": "道歉",
+          "explanation": "道歉。"
+        },
+        {
+          "id": "hongmen-yan-a034-o2",
+          "text": "辞别",
+          "explanation": "“辞别”与本句语境不符。道歉。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a034-o1",
+      "explanation": "道歉。",
+      "definition": "道歉。",
+      "sourceNoteTerm": "谢",
+      "sourceNoteDefinition": "道歉。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "p",
+      "sourceHash": "5bdec1a34b32c431f1f522568821fa13df22575e433b451916c241c5552543bc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q035",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a035",
+      "noteId": "hongmen-yan-p14-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "因言曰：“沛公不先破关中",
+      "target": {
+        "text": "因",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a035-o4",
+          "text": "依靠",
+          "explanation": "“依靠”与本句语境不符。趁着（机会）。"
+        },
+        {
+          "id": "hongmen-yan-a035-o1",
+          "text": "趁着（机会）",
+          "explanation": "趁着（机会）。"
+        },
+        {
+          "id": "hongmen-yan-a035-o2",
+          "text": "因为",
+          "explanation": "“因为”与本句语境不符。趁着（机会）。"
+        },
+        {
+          "id": "hongmen-yan-a035-o3",
+          "text": "于是",
+          "explanation": "“于是”与本句语境不符。趁着（机会）。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a035-o1",
+      "explanation": "趁着（机会）。",
+      "definition": "趁着（机会）。",
+      "sourceNoteTerm": "因",
+      "sourceNoteDefinition": "趁着（机会）。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "q",
+      "sourceHash": "33b483dae280fb3f4cf8ce718f834339c63c79ebe7048972c6a7877cbefe856b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q036",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a036",
+      "noteId": "hongmen-yan-p14-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "沛公旦日从百余骑来见项王",
+      "target": {
+        "text": "从",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a036-o1",
+          "text": "率领、带领",
+          "explanation": "率领、带领。"
+        },
+        {
+          "id": "hongmen-yan-a036-o2",
+          "text": "跟随",
+          "explanation": "“跟随”与本句语境不符。率领、带领。"
+        },
+        {
+          "id": "hongmen-yan-a036-o3",
+          "text": "服从",
+          "explanation": "“服从”与本句语境不符。率领、带领。"
+        },
+        {
+          "id": "hongmen-yan-a036-o4",
+          "text": "由此",
+          "explanation": "“由此”与本句语境不符。率领、带领。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a036-o1",
+      "explanation": "率领、带领。",
+      "definition": "率领、带领。",
+      "sourceNoteTerm": "从百余骑",
+      "sourceNoteDefinition": "率领一百多人马。从，率领、带领。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "r",
+      "sourceHash": "8a7c6b743cf4854afd916c1705374e9024b21d51f253aa10439c593433dbcd41",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q037",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a037",
+      "noteId": "hongmen-yan-p14-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "“臣与将军戮力而攻秦",
+      "target": {
+        "text": "戮",
+        "start": 5,
+        "end": 6
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "hongmen-yan-a037-o2",
+          "text": "陆",
+          "explanation": "“陆”与本句语境不符。同“勠”。"
+        },
+        {
+          "id": "hongmen-yan-a037-o3",
+          "text": "录",
+          "explanation": "“录”与本句语境不符。同“勠”。"
+        },
+        {
+          "id": "hongmen-yan-a037-o4",
+          "text": "禄",
+          "explanation": "“禄”与本句语境不符。同“勠”。"
+        },
+        {
+          "id": "hongmen-yan-a037-o1",
+          "text": "勠",
+          "explanation": "同“勠”。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a037-o1",
+      "explanation": "同“勠”。",
+      "definition": "同“勠”。",
+      "sourceNoteTerm": "戮力",
+      "sourceNoteDefinition": "合力。戮，同“勠”。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "s",
+      "sourceHash": "b65c94e653e84717ff9dc29381ff05f37a6d4466ec00bb66419b3cf7c6cf7e1c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q038",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a038",
+      "noteId": "hongmen-yan-p14-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "将军战河北，臣战河南",
+      "target": {
+        "text": "河",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a038-o3",
+          "text": "渭河",
+          "explanation": "“渭河”与本句语境不符。句中的“河北”“河南”以黄河作为地理分界。"
+        },
+        {
+          "id": "hongmen-yan-a038-o4",
+          "text": "洛水",
+          "explanation": "“洛水”与本句语境不符。句中的“河北”“河南”以黄河作为地理分界。"
+        },
+        {
+          "id": "hongmen-yan-a038-o1",
+          "text": "黄河",
+          "explanation": "句中的“河北”“河南”以黄河作为地理分界。"
+        },
+        {
+          "id": "hongmen-yan-a038-o2",
+          "text": "淮河",
+          "explanation": "“淮河”与本句语境不符。句中的“河北”“河南”以黄河作为地理分界。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a038-o1",
+      "explanation": "句中的“河北”“河南”以黄河作为地理分界。",
+      "definition": "黄河。",
+      "sourceNoteTerm": "将军战河北，臣战河南",
+      "sourceNoteDefinition": "秦二世三年（前207），楚怀王命项羽渡黄河救赵，又命刘邦沿黄河南进攻秦。河，黄河。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "t",
+      "sourceHash": "b3b50a2dae6d55ab987e15e6fc40dc0f244e1bb27c4a993537b855c106ef2dc5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q039",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a039",
+      "noteId": "hongmen-yan-p14-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "然不自意能先入关破秦",
+      "target": {
+        "text": "意",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a039-o4",
+          "text": "神态",
+          "explanation": "“神态”与本句语境不符。料想。"
+        },
+        {
+          "id": "hongmen-yan-a039-o1",
+          "text": "料想",
+          "explanation": "料想。"
+        },
+        {
+          "id": "hongmen-yan-a039-o2",
+          "text": "意愿",
+          "explanation": "“意愿”与本句语境不符。料想。"
+        },
+        {
+          "id": "hongmen-yan-a039-o3",
+          "text": "意思",
+          "explanation": "“意思”与本句语境不符。料想。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a039-o1",
+      "explanation": "料想。",
+      "definition": "料想。",
+      "sourceNoteTerm": "意",
+      "sourceNoteDefinition": "料想。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "u",
+      "sourceHash": "6baecda92830fd4e4916a7bb8e33f4566ddd3eb38c50168fec63c2406662ca26",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q040",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a040",
+      "noteId": "hongmen-yan-p14-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "今者有小人之言，令将军与臣有郤。”",
+      "target": {
+        "text": "郤",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a040-o1",
+          "text": "嫌怨",
+          "explanation": "同“隙”，隔阂、嫌怨。"
+        },
+        {
+          "id": "hongmen-yan-a040-o2",
+          "text": "空隙",
+          "explanation": "“空隙”与本句语境不符。同“隙”，隔阂、嫌怨。"
+        },
+        {
+          "id": "hongmen-yan-a040-o3",
+          "text": "空闲",
+          "explanation": "“空闲”与本句语境不符。同“隙”，隔阂、嫌怨。"
+        },
+        {
+          "id": "hongmen-yan-a040-o4",
+          "text": "机会",
+          "explanation": "“机会”与本句语境不符。同“隙”，隔阂、嫌怨。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a040-o1",
+      "explanation": "同“隙”，隔阂、嫌怨。",
+      "definition": "同“隙”，隔阂、嫌怨。",
+      "sourceNoteTerm": "郤",
+      "sourceNoteDefinition": "同“隙”，隔阂、嫌怨。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "v",
+      "sourceHash": "3eee6e044382af464f81fc3b39a9b056ab4aea78affba4b901781861fc70a1ff",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q041",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a041",
+      "noteId": "hongmen-yan-p14-w",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "亚父南向坐，——亚父者",
+      "target": {
+        "text": "亚",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a041-o2",
+          "text": "低下头",
+          "explanation": "“低下头”与本句语境不符。次、次于。"
+        },
+        {
+          "id": "hongmen-yan-a041-o3",
+          "text": "亚洲",
+          "explanation": "“亚洲”与本句语境不符。次、次于。"
+        },
+        {
+          "id": "hongmen-yan-a041-o4",
+          "text": "年幼",
+          "explanation": "“年幼”与本句语境不符。次、次于。"
+        },
+        {
+          "id": "hongmen-yan-a041-o1",
+          "text": "次、次于",
+          "explanation": "次、次于。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a041-o1",
+      "explanation": "次、次于。",
+      "definition": "次、次于。",
+      "sourceNoteTerm": "亚父",
+      "sourceNoteDefinition": "项羽对范增的尊称。意思是仅次于父亲。亚，次、次于。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "w",
+      "sourceHash": "e68c5a1f1a2e97e65174376d07b41715a5c3601bfe625952753c8f5872b8276f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q042",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a042",
+      "noteId": "hongmen-yan-p14-x",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "范增数目项王，举所佩玉玦以示之者三",
+      "target": {
+        "text": "数",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a042-o3",
+          "text": "几次而已",
+          "explanation": "“几次而已”与本句语境不符。屡次，多次。"
+        },
+        {
+          "id": "hongmen-yan-a042-o4",
+          "text": "数目",
+          "explanation": "“数目”与本句语境不符。屡次，多次。"
+        },
+        {
+          "id": "hongmen-yan-a042-o1",
+          "text": "屡次，多次",
+          "explanation": "屡次，多次。"
+        },
+        {
+          "id": "hongmen-yan-a042-o2",
+          "text": "计算",
+          "explanation": "“计算”与本句语境不符。屡次，多次。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a042-o1",
+      "explanation": "屡次，多次。",
+      "definition": "屡次，多次。",
+      "sourceNoteTerm": "数",
+      "sourceNoteDefinition": "屡次，多次。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "x",
+      "sourceHash": "35d09dcbc6624fe5377b9e3e28b50fb1f10f3055c3b6a2c3c7bf3e0445234402",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q043",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a043",
+      "noteId": "hongmen-yan-p14-y",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "范增数目项王，举所佩玉玦以示之者三",
+      "target": {
+        "text": "目",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a043-o4",
+          "text": "闭上眼睛",
+          "explanation": "“闭上眼睛”与本句语境不符。递眼色。"
+        },
+        {
+          "id": "hongmen-yan-a043-o1",
+          "text": "递眼色",
+          "explanation": "递眼色。"
+        },
+        {
+          "id": "hongmen-yan-a043-o2",
+          "text": "盯着看",
+          "explanation": "“盯着看”与本句语境不符。递眼色。"
+        },
+        {
+          "id": "hongmen-yan-a043-o3",
+          "text": "用眼睛衡量",
+          "explanation": "“用眼睛衡量”与本句语境不符。递眼色。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a043-o1",
+      "explanation": "递眼色。",
+      "definition": "递眼色。",
+      "sourceNoteTerm": "目",
+      "sourceNoteDefinition": "递眼色。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "y",
+      "sourceHash": "d6a7672069b1836d585bbee1fb0274e39b105bdb5907286a7f07a706d562e95d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q044",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a044",
+      "noteId": "hongmen-yan-p14-z",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "举所佩玉玦以示之者三",
+      "target": {
+        "text": "玉玦",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a044-o1",
+          "text": "有缺口的环形佩玉",
+          "explanation": "环形有缺口的佩玉。“玦”与“决”同音，范增用玦暗示项羽要下决心除掉刘邦。"
+        },
+        {
+          "id": "hongmen-yan-a044-o2",
+          "text": "中心有孔的圆玉",
+          "explanation": "“中心有孔的圆玉”与本句语境不符。环形有缺口的佩玉。“玦”与“决”同音，范增用玦暗示项羽要下决心除掉刘邦。"
+        },
+        {
+          "id": "hongmen-yan-a044-o3",
+          "text": "玉制酒器",
+          "explanation": "“玉制酒器”与本句语境不符。环形有缺口的佩玉。“玦”与“决”同音，范增用玦暗示项羽要下决心除掉刘邦。"
+        },
+        {
+          "id": "hongmen-yan-a044-o4",
+          "text": "成对的玉镯",
+          "explanation": "“成对的玉镯”与本句语境不符。环形有缺口的佩玉。“玦”与“决”同音，范增用玦暗示项羽要下决心除掉刘邦。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a044-o1",
+      "explanation": "环形有缺口的佩玉。“玦”与“决”同音，范增用玦暗示项羽要下决心除掉刘邦。",
+      "definition": "环形有缺口的佩玉。“玦”与“决”同音，范增用玦暗示项羽要下决心除掉刘邦。",
+      "sourceNoteTerm": "玉玦",
+      "sourceNoteDefinition": "环形有缺口的佩玉。“玦”与“决”同音，范增用玦暗示项羽要下决心除掉刘邦。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "z",
+      "sourceHash": "c8581a08d8c7843489cc53c859bc2cd81c31e1069b2ef502c5b36f54800bbeb7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q045",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a045",
+      "noteId": "hongmen-yan-p14-@7",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "举所佩玉玦以示之者三",
+      "target": {
+        "text": "三",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a045-o2",
+          "text": "正好三次",
+          "explanation": "“正好三次”与本句语境不符。多次。"
+        },
+        {
+          "id": "hongmen-yan-a045-o3",
+          "text": "第三次",
+          "explanation": "“第三次”与本句语境不符。多次。"
+        },
+        {
+          "id": "hongmen-yan-a045-o4",
+          "text": "三个人",
+          "explanation": "“三个人”与本句语境不符。多次。"
+        },
+        {
+          "id": "hongmen-yan-a045-o1",
+          "text": "多次",
+          "explanation": "多次。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a045-o1",
+      "explanation": "多次。",
+      "definition": "多次。",
+      "sourceNoteTerm": "三",
+      "sourceNoteDefinition": "多次。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "cfe75d76de87e7c144a8c567a60be865258480d6d1b8932f7b22b3b2d6e71db1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q046",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a046",
+      "noteId": "hongmen-yan-p14-@8",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "召项庄，谓曰：“君王为人不忍。",
+      "target": {
+        "text": "项庄",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a046-o3",
+          "text": "项羽的外祖父",
+          "explanation": "“项羽的外祖父”与本句语境不符。项羽的堂弟。"
+        },
+        {
+          "id": "hongmen-yan-a046-o4",
+          "text": "刘邦的堂弟",
+          "explanation": "“刘邦的堂弟”与本句语境不符。项羽的堂弟。"
+        },
+        {
+          "id": "hongmen-yan-a046-o1",
+          "text": "项羽的堂弟",
+          "explanation": "项羽的堂弟。"
+        },
+        {
+          "id": "hongmen-yan-a046-o2",
+          "text": "项羽的叔父",
+          "explanation": "“项羽的叔父”与本句语境不符。项羽的堂弟。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a046-o1",
+      "explanation": "项羽的堂弟。",
+      "definition": "项羽的堂弟。",
+      "sourceNoteTerm": "项庄",
+      "sourceNoteDefinition": "项羽的堂弟。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "@8",
+      "sourceHash": "7d44a35e11f2433a5b48d7f9c531a11038eac6964f9f38e8cefa159cdc630758",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q047",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a047",
+      "noteId": "hongmen-yan-p14-@9",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "不者，若属皆且为所虏！”",
+      "target": {
+        "text": "若属",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a047-o4",
+          "text": "如果属于他",
+          "explanation": "“如果属于他”与本句语境不符。你们这些人。"
+        },
+        {
+          "id": "hongmen-yan-a047-o1",
+          "text": "你们这些人",
+          "explanation": "你们这些人。"
+        },
+        {
+          "id": "hongmen-yan-a047-o2",
+          "text": "像你一样的人",
+          "explanation": "“像你一样的人”与本句语境不符。你们这些人。"
+        },
+        {
+          "id": "hongmen-yan-a047-o3",
+          "text": "你的亲属",
+          "explanation": "“你的亲属”与本句语境不符。你们这些人。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a047-o1",
+      "explanation": "你们这些人。",
+      "definition": "你们这些人。",
+      "sourceNoteTerm": "若属",
+      "sourceNoteDefinition": "你们这些人。",
+      "textbookPage": 14,
+      "sourceNoteLabel": "@9",
+      "sourceHash": "3f48bac452fbf3448937a6c5454eba03795f0f1eef8f12f73c093d32b4573be5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第14页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q048",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a048",
+      "noteId": "hongmen-yan-p15-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "常以身翼蔽沛公，庄不得击。",
+      "target": {
+        "text": "翼蔽",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a048-o1",
+          "text": "遮护",
+          "explanation": "遮护。"
+        },
+        {
+          "id": "hongmen-yan-a048-o2",
+          "text": "展开双臂起舞",
+          "explanation": "“展开双臂起舞”与本句语境不符。遮护。"
+        },
+        {
+          "id": "hongmen-yan-a048-o3",
+          "text": "遮掩自己的面孔",
+          "explanation": "“遮掩自己的面孔”与本句语境不符。遮护。"
+        },
+        {
+          "id": "hongmen-yan-a048-o4",
+          "text": "从侧面进攻",
+          "explanation": "“从侧面进攻”与本句语境不符。遮护。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a048-o1",
+      "explanation": "遮护。",
+      "definition": "遮护。",
+      "sourceNoteTerm": "翼蔽",
+      "sourceNoteDefinition": "遮护。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "a",
+      "sourceHash": "6ff0a53be698206ebef5bef70db6013a755178cea92a7862febb8775c711b460",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第15页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q049",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a049",
+      "noteId": "hongmen-yan-p15-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "于是张良至军门见樊哙。",
+      "target": {
+        "text": "樊哙",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a049-o2",
+          "text": "项羽的谋士",
+          "explanation": "“项羽的谋士”与本句语境不符。刘邦的部下。"
+        },
+        {
+          "id": "hongmen-yan-a049-o3",
+          "text": "秦军的部将",
+          "explanation": "“秦军的部将”与本句语境不符。刘邦的部下。"
+        },
+        {
+          "id": "hongmen-yan-a049-o4",
+          "text": "项伯的门客",
+          "explanation": "“项伯的门客”与本句语境不符。刘邦的部下。"
+        },
+        {
+          "id": "hongmen-yan-a049-o1",
+          "text": "刘邦的部下",
+          "explanation": "刘邦的部下。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a049-o1",
+      "explanation": "刘邦的部下。",
+      "definition": "刘邦的部下。",
+      "sourceNoteTerm": "樊哙",
+      "sourceNoteDefinition": "刘邦的部下。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "b",
+      "sourceHash": "621a92b316093075dc3be38606b4c5706cfed855b5a532c46abca8b4b828f594",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第15页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q050",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a050",
+      "noteId": "hongmen-yan-p15-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "臣请入，与之同命。”",
+      "target": {
+        "text": "之",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a050-o3",
+          "text": "项庄",
+          "explanation": "“项庄”与本句语境不符。指刘邦。"
+        },
+        {
+          "id": "hongmen-yan-a050-o4",
+          "text": "张良",
+          "explanation": "“张良”与本句语境不符。指刘邦。"
+        },
+        {
+          "id": "hongmen-yan-a050-o1",
+          "text": "刘邦",
+          "explanation": "指刘邦。"
+        },
+        {
+          "id": "hongmen-yan-a050-o2",
+          "text": "项羽",
+          "explanation": "“项羽”与本句语境不符。指刘邦。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a050-o1",
+      "explanation": "指刘邦。",
+      "definition": "指刘邦。",
+      "sourceNoteTerm": "与之同命",
+      "sourceNoteDefinition": "跟他同生死。意思是要守卫在刘邦身旁，竭力保护他。之，指刘邦。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "c",
+      "sourceHash": "648ec504087a022a256ed32c231ebc0a5ca79f126427556949ff3a59bd970e44",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第15页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q051",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a051",
+      "noteId": "hongmen-yan-p15-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "交戟之卫士欲止不内。",
+      "target": {
+        "text": "交戟之卫士",
+        "start": 0,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a051-o4",
+          "text": "手持军旗的侍从",
+          "explanation": "“手持军旗的侍从”与本句语境不符。用戟交叉着守卫营门的兵士。"
+        },
+        {
+          "id": "hongmen-yan-a051-o1",
+          "text": "交叉持戟守门的士兵",
+          "explanation": "用戟交叉着守卫营门的兵士。"
+        },
+        {
+          "id": "hongmen-yan-a051-o2",
+          "text": "交换武器的士兵",
+          "explanation": "“交换武器的士兵”与本句语境不符。用戟交叉着守卫营门的兵士。"
+        },
+        {
+          "id": "hongmen-yan-a051-o3",
+          "text": "接受兵器的守卫",
+          "explanation": "“接受兵器的守卫”与本句语境不符。用戟交叉着守卫营门的兵士。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a051-o1",
+      "explanation": "用戟交叉着守卫营门的兵士。",
+      "definition": "用戟交叉着守卫营门的兵士。",
+      "sourceNoteTerm": "交戟之卫士",
+      "sourceNoteDefinition": "用戟交叉着守卫营门的兵士。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "d",
+      "sourceHash": "04dbecaf70e23b7c80036fb222ce237d43d440c1526f80b04dc0982b163ddcc7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第15页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q052",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a052",
+      "noteId": "hongmen-yan-p15-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "披帷西向立，瞋目视项王",
+      "target": {
+        "text": "披",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a052-o1",
+          "text": "分开",
+          "explanation": "分开。"
+        },
+        {
+          "id": "hongmen-yan-a052-o2",
+          "text": "披上",
+          "explanation": "“披上”与本句语境不符。分开。"
+        },
+        {
+          "id": "hongmen-yan-a052-o3",
+          "text": "打开书卷",
+          "explanation": "“打开书卷”与本句语境不符。分开。"
+        },
+        {
+          "id": "hongmen-yan-a052-o4",
+          "text": "倾倒",
+          "explanation": "“倾倒”与本句语境不符。分开。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a052-o1",
+      "explanation": "分开。",
+      "definition": "分开。",
+      "sourceNoteTerm": "披帷",
+      "sourceNoteDefinition": "掀开帷幕。披，分开。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "e",
+      "sourceHash": "aeca8cc6966b3d55a94bc526bb4f490f0d8f8250ddc4c619e87228a4061f88fd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第15页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q053",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a053",
+      "noteId": "hongmen-yan-p15-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "瞋目视项王，头发上指，目眦尽裂。",
+      "target": {
+        "text": "目眦",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a053-o2",
+          "text": "眉毛",
+          "explanation": "“眉毛”与本句语境不符。眼眶。"
+        },
+        {
+          "id": "hongmen-yan-a053-o3",
+          "text": "眼珠",
+          "explanation": "“眼珠”与本句语境不符。眼眶。"
+        },
+        {
+          "id": "hongmen-yan-a053-o4",
+          "text": "眼泪",
+          "explanation": "“眼泪”与本句语境不符。眼眶。"
+        },
+        {
+          "id": "hongmen-yan-a053-o1",
+          "text": "眼眶",
+          "explanation": "眼眶。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a053-o1",
+      "explanation": "眼眶。",
+      "definition": "眼眶。",
+      "sourceNoteTerm": "目眦",
+      "sourceNoteDefinition": "眼眶。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "f",
+      "sourceHash": "2e259b5b3224b1cf1b3a7bee40ebb5c89bc981d62a21a78a17d4a37124ba6b7c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第15页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q054",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a054",
+      "noteId": "hongmen-yan-p15-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "项王按剑而跽曰：“客何为者？”",
+      "target": {
+        "text": "按剑而跽",
+        "start": 2,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a054-o3",
+          "text": "放下剑跪地行礼",
+          "explanation": "“放下剑跪地行礼”与本句语境不符。握着剑，挺直身子。这是一种警备的姿势。古人席地而坐，两膝着地，要起身先得挺直上身。"
+        },
+        {
+          "id": "hongmen-yan-a054-o4",
+          "text": "把剑横在膝上",
+          "explanation": "“把剑横在膝上”与本句语境不符。握着剑，挺直身子。这是一种警备的姿势。古人席地而坐，两膝着地，要起身先得挺直上身。"
+        },
+        {
+          "id": "hongmen-yan-a054-o1",
+          "text": "握剑挺直上身",
+          "explanation": "握着剑，挺直身子。这是一种警备的姿势。古人席地而坐，两膝着地，要起身先得挺直上身。"
+        },
+        {
+          "id": "hongmen-yan-a054-o2",
+          "text": "拔剑站起身来",
+          "explanation": "“拔剑站起身来”与本句语境不符。握着剑，挺直身子。这是一种警备的姿势。古人席地而坐，两膝着地，要起身先得挺直上身。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a054-o1",
+      "explanation": "握着剑，挺直身子。这是一种警备的姿势。古人席地而坐，两膝着地，要起身先得挺直上身。",
+      "definition": "握着剑，挺直身子。这是一种警备的姿势。古人席地而坐，两膝着地，要起身先得挺直上身。",
+      "sourceNoteTerm": "按剑而跽",
+      "sourceNoteDefinition": "握着剑，挺直身子。这是一种警备的姿势。古人席地而坐，两膝着地，要起身先得挺直上身。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "g",
+      "sourceHash": "baf08421d2172102ca5fe14d812190f3a1fff2e6571be0691a16a3e2e3ab30c7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第15页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q055",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a055",
+      "noteId": "hongmen-yan-p15-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "“沛公之参乘樊哙者也。”",
+      "target": {
+        "text": "参乘",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a055-o4",
+          "text": "牵马引路的人",
+          "explanation": "“牵马引路的人”与本句语境不符。即“骖乘”，古时站在车右陪乘或担任警卫的人。"
+        },
+        {
+          "id": "hongmen-yan-a055-o1",
+          "text": "车右陪乘或警卫的人",
+          "explanation": "即“骖乘”，古时站在车右陪乘或担任警卫的人。"
+        },
+        {
+          "id": "hongmen-yan-a055-o2",
+          "text": "驾车的人",
+          "explanation": "“驾车的人”与本句语境不符。即“骖乘”，古时站在车右陪乘或担任警卫的人。"
+        },
+        {
+          "id": "hongmen-yan-a055-o3",
+          "text": "骑马传令的人",
+          "explanation": "“骑马传令的人”与本句语境不符。即“骖乘”，古时站在车右陪乘或担任警卫的人。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a055-o1",
+      "explanation": "即“骖乘”，古时站在车右陪乘或担任警卫的人。",
+      "definition": "即“骖乘”，古时站在车右陪乘或担任警卫的人。",
+      "sourceNoteTerm": "参乘",
+      "sourceNoteDefinition": "即“骖乘”，古时站在车右陪乘或担任警卫的人。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "h",
+      "sourceHash": "cc6f467988244af6ee237b77b11a179b9f994230f8d9334d7e2672abe8cd57e3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第15页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q056",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a056",
+      "noteId": "hongmen-yan-p15-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "项王曰：“壮士！赐之卮酒。”则与斗卮酒。",
+      "target": {
+        "text": "斗卮",
+        "start": 16,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a056-o1",
+          "text": "大酒杯",
+          "explanation": "大酒杯。"
+        },
+        {
+          "id": "hongmen-yan-a056-o2",
+          "text": "量粮器",
+          "explanation": "“量粮器”与本句语境不符。大酒杯。"
+        },
+        {
+          "id": "hongmen-yan-a056-o3",
+          "text": "小茶盏",
+          "explanation": "“小茶盏”与本句语境不符。大酒杯。"
+        },
+        {
+          "id": "hongmen-yan-a056-o4",
+          "text": "盛肉的盘",
+          "explanation": "“盛肉的盘”与本句语境不符。大酒杯。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a056-o1",
+      "explanation": "大酒杯。",
+      "definition": "大酒杯。",
+      "sourceNoteTerm": "斗卮",
+      "sourceNoteDefinition": "大酒杯。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "i",
+      "sourceHash": "c383cf71e8546149a0ddbcd0594bb129a48290424131db4571099ee9c9a8efc7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第15页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q057",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a057",
+      "noteId": "hongmen-yan-p15-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "项王曰：“赐之彘肩。”",
+      "target": {
+        "text": "彘肩",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a057-o2",
+          "text": "牛肩肉",
+          "explanation": "“牛肩肉”与本句语境不符。猪的前腿根部。"
+        },
+        {
+          "id": "hongmen-yan-a057-o3",
+          "text": "羊后腿",
+          "explanation": "“羊后腿”与本句语境不符。猪的前腿根部。"
+        },
+        {
+          "id": "hongmen-yan-a057-o4",
+          "text": "猪的肋骨",
+          "explanation": "“猪的肋骨”与本句语境不符。猪的前腿根部。"
+        },
+        {
+          "id": "hongmen-yan-a057-o1",
+          "text": "猪前腿根部",
+          "explanation": "猪的前腿根部。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a057-o1",
+      "explanation": "猪的前腿根部。",
+      "definition": "猪的前腿根部。",
+      "sourceNoteTerm": "彘肩",
+      "sourceNoteDefinition": "猪的前腿根部。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "j",
+      "sourceHash": "620a6cdd3f37bf189539e20a2f4248a2e8d2e73394c0dcdb019598f3aa0be88e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第15页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q058",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a058",
+      "noteId": "hongmen-yan-p15-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "加彘肩上，拔剑切而啖之。",
+      "target": {
+        "text": "加彘肩上",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a058-o3",
+          "text": "把盾盖在彘肩上",
+          "explanation": "“把盾盖在彘肩上”与本句语境不符。把彘肩放（在盾）上。"
+        },
+        {
+          "id": "hongmen-yan-a058-o4",
+          "text": "在肩上放一面盾",
+          "explanation": "“在肩上放一面盾”与本句语境不符。把彘肩放（在盾）上。"
+        },
+        {
+          "id": "hongmen-yan-a058-o1",
+          "text": "把彘肩放在盾上",
+          "explanation": "把彘肩放（在盾）上。"
+        },
+        {
+          "id": "hongmen-yan-a058-o2",
+          "text": "再添一份彘肩",
+          "explanation": "“再添一份彘肩”与本句语境不符。把彘肩放（在盾）上。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a058-o1",
+      "explanation": "把彘肩放（在盾）上。",
+      "definition": "把彘肩放（在盾）上。",
+      "sourceNoteTerm": "加彘肩上",
+      "sourceNoteDefinition": "把彘肩放（在盾）上。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "k",
+      "sourceHash": "574349a132bdcca608f1c9745eb004da81f6aba0a62297703c667bf54d14e40a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第15页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q059",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a059",
+      "noteId": "hongmen-yan-p15-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "加彘肩上，拔剑切而啖之。",
+      "target": {
+        "text": "啖",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a059-o4",
+          "text": "喂给",
+          "explanation": "“喂给”与本句语境不符。吃。"
+        },
+        {
+          "id": "hongmen-yan-a059-o1",
+          "text": "吃",
+          "explanation": "吃。"
+        },
+        {
+          "id": "hongmen-yan-a059-o2",
+          "text": "喝",
+          "explanation": "“喝”与本句语境不符。吃。"
+        },
+        {
+          "id": "hongmen-yan-a059-o3",
+          "text": "切开",
+          "explanation": "“切开”与本句语境不符。吃。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a059-o1",
+      "explanation": "吃。",
+      "definition": "吃。",
+      "sourceNoteTerm": "啖",
+      "sourceNoteDefinition": "吃。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "l",
+      "sourceHash": "a521466c7abbf4d66206f2d372cbb2453a5e1a5d2168c8ad267937d2ef700658",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第15页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q060",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a060",
+      "noteId": "hongmen-yan-p15-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "夫秦王有虎狼之心，杀人如不能举，刑人如恐不胜，天下皆叛之。",
+      "target": {
+        "text": "杀人如不能举，刑人如恐不胜",
+        "start": 9,
+        "end": 22
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "hongmen-yan-a060-o1",
+          "text": "杀人唯恐杀不尽，用刑唯恐用不尽",
+          "explanation": "杀人像是怕不能杀尽，给人用刑像是怕不能用尽。举、胜，都有“尽”的意思。"
+        },
+        {
+          "id": "hongmen-yan-a060-o2",
+          "text": "杀人怕担责，用刑怕不能服众",
+          "explanation": "“杀人怕担责，用刑怕不能服众”与本句语境不符。杀人像是怕不能杀尽，给人用刑像是怕不能用尽。举、胜，都有“尽”的意思。"
+        },
+        {
+          "id": "hongmen-yan-a060-o3",
+          "text": "杀人不肯举刀，用刑不敢过重",
+          "explanation": "“杀人不肯举刀，用刑不敢过重”与本句语境不符。杀人像是怕不能杀尽，给人用刑像是怕不能用尽。举、胜，都有“尽”的意思。"
+        },
+        {
+          "id": "hongmen-yan-a060-o4",
+          "text": "杀人不能尽数，用刑难分胜负",
+          "explanation": "“杀人不能尽数，用刑难分胜负”与本句语境不符。杀人像是怕不能杀尽，给人用刑像是怕不能用尽。举、胜，都有“尽”的意思。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a060-o1",
+      "explanation": "杀人像是怕不能杀尽，给人用刑像是怕不能用尽。举、胜，都有“尽”的意思。",
+      "definition": "杀人像是怕不能杀尽，给人用刑像是怕不能用尽。举、胜，都有“尽”的意思。",
+      "sourceNoteTerm": "杀人如不能举，刑人如恐不胜",
+      "sourceNoteDefinition": "杀人像是怕不能杀尽，给人用刑像是怕不能用尽。举、胜，都有“尽”的意思。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "m",
+      "sourceHash": "1a8826c09c4e7376ffe10b968d8ae48d0d5bee126745c14d7897bf5aa49140e6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第15页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q061",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a061",
+      "noteId": "hongmen-yan-p15-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "而听细说，欲诛有功之人",
+      "target": {
+        "text": "细说",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a061-o2",
+          "text": "详细的解释",
+          "explanation": "“详细的解释”与本句语境不符。小人的谗言。"
+        },
+        {
+          "id": "hongmen-yan-a061-o3",
+          "text": "轻声的交谈",
+          "explanation": "“轻声的交谈”与本句语境不符。小人的谗言。"
+        },
+        {
+          "id": "hongmen-yan-a061-o4",
+          "text": "琐碎的故事",
+          "explanation": "“琐碎的故事”与本句语境不符。小人的谗言。"
+        },
+        {
+          "id": "hongmen-yan-a061-o1",
+          "text": "小人的谗言",
+          "explanation": "小人的谗言。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a061-o1",
+      "explanation": "小人的谗言。",
+      "definition": "小人的谗言。",
+      "sourceNoteTerm": "细说",
+      "sourceNoteDefinition": "小人的谗言。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "o",
+      "sourceHash": "d9542495774c6d81169ea3732b3c503eaef116070d864bb4bffb24e348850c25",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第15页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q062",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a062",
+      "noteId": "hongmen-yan-p15-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "欲诛有功之人，此亡秦之续耳。",
+      "target": {
+        "text": "亡秦之续",
+        "start": 8,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a062-o3",
+          "text": "延续秦朝的历法",
+          "explanation": "“延续秦朝的历法”与本句语境不符。已亡的秦朝的后继者。意思是蹈秦朝灭亡的覆辙。"
+        },
+        {
+          "id": "hongmen-yan-a062-o4",
+          "text": "让秦朝宗室复国",
+          "explanation": "“让秦朝宗室复国”与本句语境不符。已亡的秦朝的后继者。意思是蹈秦朝灭亡的覆辙。"
+        },
+        {
+          "id": "hongmen-yan-a062-o1",
+          "text": "重蹈秦朝灭亡的覆辙",
+          "explanation": "已亡的秦朝的后继者。意思是蹈秦朝灭亡的覆辙。"
+        },
+        {
+          "id": "hongmen-yan-a062-o2",
+          "text": "继承秦朝的爵位",
+          "explanation": "“继承秦朝的爵位”与本句语境不符。已亡的秦朝的后继者。意思是蹈秦朝灭亡的覆辙。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a062-o1",
+      "explanation": "已亡的秦朝的后继者。意思是蹈秦朝灭亡的覆辙。",
+      "definition": "已亡的秦朝的后继者。意思是蹈秦朝灭亡的覆辙。",
+      "sourceNoteTerm": "亡秦之续",
+      "sourceNoteDefinition": "已亡的秦朝的后继者。意思是蹈秦朝灭亡的覆辙。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "p",
+      "sourceHash": "e89e9e706a8a921bb69d759cba5ee7fabbb8642f90159b65192b302e88797a06",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第15页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q063",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a063",
+      "noteId": "hongmen-yan-p15-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "窃为大王不取也！”",
+      "target": {
+        "text": "窃",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a063-o4",
+          "text": "背地议论",
+          "explanation": "“背地议论”与本句语境不符。表示个人意见的谦辞。"
+        },
+        {
+          "id": "hongmen-yan-a063-o1",
+          "text": "自谦之辞",
+          "explanation": "表示个人意见的谦辞。"
+        },
+        {
+          "id": "hongmen-yan-a063-o2",
+          "text": "暗中盗取",
+          "explanation": "“暗中盗取”与本句语境不符。表示个人意见的谦辞。"
+        },
+        {
+          "id": "hongmen-yan-a063-o3",
+          "text": "私下密谋",
+          "explanation": "“私下密谋”与本句语境不符。表示个人意见的谦辞。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a063-o1",
+      "explanation": "表示个人意见的谦辞。",
+      "definition": "表示个人意见的谦辞。",
+      "sourceNoteTerm": "窃为大王不取也",
+      "sourceNoteDefinition": "私意认为大王不应采用（这种做法）。窃，表示个人意见的谦辞。",
+      "textbookPage": 15,
+      "sourceNoteLabel": "q",
+      "sourceHash": "b2ee605d585d66f20834312d3d3647ebab53796bc0caff6e9f5ec4473ab1bfac",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第15页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q064",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a064",
+      "noteId": "hongmen-yan-p16-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "项王使都尉陈平召沛公。",
+      "target": {
+        "text": "陈平",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a064-o1",
+          "text": "当时项羽的部下",
+          "explanation": "项羽的部下，后来成为刘邦的谋士，是西汉的开国功臣之一。"
+        },
+        {
+          "id": "hongmen-yan-a064-o2",
+          "text": "当时刘邦的车夫",
+          "explanation": "“当时刘邦的车夫”与本句语境不符。项羽的部下，后来成为刘邦的谋士，是西汉的开国功臣之一。"
+        },
+        {
+          "id": "hongmen-yan-a064-o3",
+          "text": "秦朝的丞相",
+          "explanation": "“秦朝的丞相”与本句语境不符。项羽的部下，后来成为刘邦的谋士，是西汉的开国功臣之一。"
+        },
+        {
+          "id": "hongmen-yan-a064-o4",
+          "text": "项羽的堂弟",
+          "explanation": "“项羽的堂弟”与本句语境不符。项羽的部下，后来成为刘邦的谋士，是西汉的开国功臣之一。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a064-o1",
+      "explanation": "项羽的部下，后来成为刘邦的谋士，是西汉的开国功臣之一。",
+      "definition": "项羽的部下，后来成为刘邦的谋士，是西汉的开国功臣之一。",
+      "sourceNoteTerm": "陈平",
+      "sourceNoteDefinition": "项羽的部下，后来成为刘邦的谋士，是西汉的开国功臣之一。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "a",
+      "sourceHash": "fb3a7e13d11653ecd4963313866ed3320b1c32b5e09a7401b5e204698a2b464b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q065",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a065",
+      "noteId": "hongmen-yan-p16-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "“大行不顾细谨，大礼不辞小让。",
+      "target": {
+        "text": "让",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a065-o2",
+          "text": "谦让",
+          "explanation": "“谦让”与本句语境不符。责备。"
+        },
+        {
+          "id": "hongmen-yan-a065-o3",
+          "text": "许可",
+          "explanation": "“许可”与本句语境不符。责备。"
+        },
+        {
+          "id": "hongmen-yan-a065-o4",
+          "text": "避开",
+          "explanation": "“避开”与本句语境不符。责备。"
+        },
+        {
+          "id": "hongmen-yan-a065-o1",
+          "text": "责备",
+          "explanation": "责备。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a065-o1",
+      "explanation": "责备。",
+      "definition": "责备。",
+      "sourceNoteTerm": "大行不顾细谨，大礼不辞小让",
+      "sourceNoteDefinition": "做大事不必理会细枝末节，行大礼不用回避小的责备。让，责备。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "b",
+      "sourceHash": "de2339bbaf2dd5264f3e9b3ca46f813a9f21e353d003035542c1c9ba7d37f26f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q066",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a066",
+      "noteId": "hongmen-yan-p16-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "如今人方为刀俎，我为鱼肉",
+      "target": {
+        "text": "刀俎",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a066-o3",
+          "text": "刀和盾牌",
+          "explanation": "“刀和盾牌”与本句语境不符。刀和砧板。"
+        },
+        {
+          "id": "hongmen-yan-a066-o4",
+          "text": "锅和灶台",
+          "explanation": "“锅和灶台”与本句语境不符。刀和砧板。"
+        },
+        {
+          "id": "hongmen-yan-a066-o1",
+          "text": "刀和砧板",
+          "explanation": "刀和砧板。"
+        },
+        {
+          "id": "hongmen-yan-a066-o2",
+          "text": "刀和剑鞘",
+          "explanation": "“刀和剑鞘”与本句语境不符。刀和砧板。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a066-o1",
+      "explanation": "刀和砧板。",
+      "definition": "刀和砧板。",
+      "sourceNoteTerm": "刀俎",
+      "sourceNoteDefinition": "刀和砧板。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "c",
+      "sourceHash": "538c5bc0e7b596fb3d7dc0f00ce596c864f85e620a7f4ce4fbc91b99afc9ec68",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q067",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a067",
+      "noteId": "hongmen-yan-p16-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "如今人方为刀俎，我为鱼肉，何辞为？”",
+      "target": {
+        "text": "何辞为",
+        "start": 13,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a067-o4",
+          "text": "说什么告别的话",
+          "explanation": "“说什么告别的话”与本句语境不符。何必告辞呢？为，语气助词，用于句末，表示反问。"
+        },
+        {
+          "id": "hongmen-yan-a067-o1",
+          "text": "何必告辞",
+          "explanation": "何必告辞呢？为，语气助词，用于句末，表示反问。"
+        },
+        {
+          "id": "hongmen-yan-a067-o2",
+          "text": "为什么推辞",
+          "explanation": "“为什么推辞”与本句语境不符。何必告辞呢？为，语气助词，用于句末，表示反问。"
+        },
+        {
+          "id": "hongmen-yan-a067-o3",
+          "text": "拿什么道歉",
+          "explanation": "“拿什么道歉”与本句语境不符。何必告辞呢？为，语气助词，用于句末，表示反问。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a067-o1",
+      "explanation": "何必告辞呢？为，语气助词，用于句末，表示反问。",
+      "definition": "何必告辞呢？为，语气助词，用于句末，表示反问。",
+      "sourceNoteTerm": "何辞为",
+      "sourceNoteDefinition": "何必告辞呢？为，语气助词，用于句末，表示反问。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "d",
+      "sourceHash": "6a47bb60b9778fc655b05578d5d994ce3f21059036bddc428af53dcb68dbbfe7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q068",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a068",
+      "noteId": "hongmen-yan-p16-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "良问曰：“大王来何操？”",
+      "target": {
+        "text": "操",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a068-o1",
+          "text": "拿",
+          "explanation": "拿。"
+        },
+        {
+          "id": "hongmen-yan-a068-o2",
+          "text": "操练",
+          "explanation": "“操练”与本句语境不符。拿。"
+        },
+        {
+          "id": "hongmen-yan-a068-o3",
+          "text": "掌管",
+          "explanation": "“掌管”与本句语境不符。拿。"
+        },
+        {
+          "id": "hongmen-yan-a068-o4",
+          "text": "品德",
+          "explanation": "“品德”与本句语境不符。拿。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a068-o1",
+      "explanation": "拿。",
+      "definition": "拿。",
+      "sourceNoteTerm": "操",
+      "sourceNoteDefinition": "拿。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "e",
+      "sourceHash": "04644590e09c704b8d5e1f997403e34f8e982a7e85ed20be5257756634dc0327",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q069",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a069",
+      "noteId": "hongmen-yan-p16-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "“我持白璧一双，欲献项王",
+      "target": {
+        "text": "璧",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a069-o2",
+          "text": "有缺口的环形玉",
+          "explanation": "“有缺口的环形玉”与本句语境不符。平而圆、中心有孔的玉。"
+        },
+        {
+          "id": "hongmen-yan-a069-o3",
+          "text": "用玉制成的酒杯",
+          "explanation": "“用玉制成的酒杯”与本句语境不符。平而圆、中心有孔的玉。"
+        },
+        {
+          "id": "hongmen-yan-a069-o4",
+          "text": "镶在剑上的玉饰",
+          "explanation": "“镶在剑上的玉饰”与本句语境不符。平而圆、中心有孔的玉。"
+        },
+        {
+          "id": "hongmen-yan-a069-o1",
+          "text": "扁平圆形且中间有孔的玉",
+          "explanation": "平而圆、中心有孔的玉。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a069-o1",
+      "explanation": "平而圆、中心有孔的玉。",
+      "definition": "平而圆、中心有孔的玉。",
+      "sourceNoteTerm": "璧",
+      "sourceNoteDefinition": "平而圆、中心有孔的玉。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "f",
+      "sourceHash": "6b65bc33ff3ac6118d7e460ad657186973c2040bfdc2f877027bbec1fb51c3dd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q070",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a070",
+      "noteId": "hongmen-yan-p16-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "欲献项王，玉斗一双，欲与亚父。",
+      "target": {
+        "text": "玉斗",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a070-o3",
+          "text": "佩在身上的玉饰",
+          "explanation": "“佩在身上的玉饰”与本句语境不符。一种玉制饮酒器皿。"
+        },
+        {
+          "id": "hongmen-yan-a070-o4",
+          "text": "镶玉的兵器",
+          "explanation": "“镶玉的兵器”与本句语境不符。一种玉制饮酒器皿。"
+        },
+        {
+          "id": "hongmen-yan-a070-o1",
+          "text": "玉制酒器",
+          "explanation": "一种玉制饮酒器皿。"
+        },
+        {
+          "id": "hongmen-yan-a070-o2",
+          "text": "玉制量器",
+          "explanation": "“玉制量器”与本句语境不符。一种玉制饮酒器皿。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a070-o1",
+      "explanation": "一种玉制饮酒器皿。",
+      "definition": "一种玉制饮酒器皿。",
+      "sourceNoteTerm": "玉斗",
+      "sourceNoteDefinition": "一种玉制饮酒器皿。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "g",
+      "sourceHash": "b020fb138b3154145e53139c49b0ca5becc4a89d6c36214e915f7744668cb022",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q071",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a071",
+      "noteId": "hongmen-yan-p16-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "曰：“我持白璧一双，欲献项王，玉斗一双，欲与亚父。会其怒，不敢献。公为我献之。”张良曰：“谨诺。”",
+      "target": {
+        "text": "谨诺",
+        "start": 45,
+        "end": 47
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a071-o4",
+          "text": "婉言谢绝",
+          "explanation": "“婉言谢绝”与本句语境不符。敬语，表示应允、遵命。"
+        },
+        {
+          "id": "hongmen-yan-a071-o1",
+          "text": "恭敬答应",
+          "explanation": "敬语，表示应允、遵命。"
+        },
+        {
+          "id": "hongmen-yan-a071-o2",
+          "text": "谨慎许诺将来",
+          "explanation": "“谨慎许诺将来”与本句语境不符。敬语，表示应允、遵命。"
+        },
+        {
+          "id": "hongmen-yan-a071-o3",
+          "text": "郑重道歉",
+          "explanation": "“郑重道歉”与本句语境不符。敬语，表示应允、遵命。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a071-o1",
+      "explanation": "敬语，表示应允、遵命。",
+      "definition": "敬语，表示应允、遵命。",
+      "sourceNoteTerm": "谨诺",
+      "sourceNoteDefinition": "敬语，表示应允、遵命。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "h",
+      "sourceHash": "24b28da80d682cf554897992e3517ccbc158799fdaf8023dcab9efc890cdaba2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q072",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a072",
+      "noteId": "hongmen-yan-p16-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "沛公则置车骑，脱身独骑",
+      "target": {
+        "text": "置",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a072-o1",
+          "text": "放弃，丢下",
+          "explanation": "放弃，丢下。"
+        },
+        {
+          "id": "hongmen-yan-a072-o2",
+          "text": "安放",
+          "explanation": "“安放”与本句语境不符。放弃，丢下。"
+        },
+        {
+          "id": "hongmen-yan-a072-o3",
+          "text": "设置",
+          "explanation": "“设置”与本句语境不符。放弃，丢下。"
+        },
+        {
+          "id": "hongmen-yan-a072-o4",
+          "text": "购买",
+          "explanation": "“购买”与本句语境不符。放弃，丢下。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a072-o1",
+      "explanation": "放弃，丢下。",
+      "definition": "放弃，丢下。",
+      "sourceNoteTerm": "置",
+      "sourceNoteDefinition": "放弃，丢下。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "i",
+      "sourceHash": "a3b33650e8b39ff9564f7ec533bcea9473e96152848b85b5a407068fbb50c370",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q073",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a073",
+      "noteId": "hongmen-yan-p16-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "与樊哙、夏侯婴、靳强、纪信等四人持剑盾步走",
+      "target": {
+        "text": "夏侯婴、靳强、纪信",
+        "start": 4,
+        "end": 13
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "hongmen-yan-a073-o2",
+          "text": "项羽的部下",
+          "explanation": "“项羽的部下”与本句语境不符。三人都是刘邦的部下。"
+        },
+        {
+          "id": "hongmen-yan-a073-o3",
+          "text": "秦国的旧臣",
+          "explanation": "“秦国的旧臣”与本句语境不符。三人都是刘邦的部下。"
+        },
+        {
+          "id": "hongmen-yan-a073-o4",
+          "text": "诸侯的使者",
+          "explanation": "“诸侯的使者”与本句语境不符。三人都是刘邦的部下。"
+        },
+        {
+          "id": "hongmen-yan-a073-o1",
+          "text": "刘邦的部下",
+          "explanation": "三人都是刘邦的部下。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a073-o1",
+      "explanation": "三人都是刘邦的部下。",
+      "definition": "三人都是刘邦的部下。",
+      "sourceNoteTerm": "夏侯婴、靳强、纪信",
+      "sourceNoteDefinition": "三人都是刘邦的部下。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "j",
+      "sourceHash": "9cab86e9186b329c949712cebcbbb4048a8877377a06fbc546dfa78ff22ecf52",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q074",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a074",
+      "noteId": "hongmen-yan-p16-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "从郦山下，道芷阳间行。",
+      "target": {
+        "text": "道",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a074-o3",
+          "text": "讲述",
+          "explanation": "“讲述”与本句语境不符。取道。"
+        },
+        {
+          "id": "hongmen-yan-a074-o4",
+          "text": "引导",
+          "explanation": "“引导”与本句语境不符。取道。"
+        },
+        {
+          "id": "hongmen-yan-a074-o1",
+          "text": "取道",
+          "explanation": "取道。"
+        },
+        {
+          "id": "hongmen-yan-a074-o2",
+          "text": "道路",
+          "explanation": "“道路”与本句语境不符。取道。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a074-o1",
+      "explanation": "取道。",
+      "definition": "取道。",
+      "sourceNoteTerm": "道",
+      "sourceNoteDefinition": "取道。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "l",
+      "sourceHash": "7ecffa99105421313b0b46a715a99fbf4ea4c3f74bcf114483db862976451bc6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q075",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a075",
+      "noteId": "hongmen-yan-p16-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "从郦山下，道芷阳间行。",
+      "target": {
+        "text": "间",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a075-o4",
+          "text": "一会儿",
+          "explanation": "“一会儿”与本句语境不符。秘密地。"
+        },
+        {
+          "id": "hongmen-yan-a075-o1",
+          "text": "秘密地",
+          "explanation": "秘密地。"
+        },
+        {
+          "id": "hongmen-yan-a075-o2",
+          "text": "间隔",
+          "explanation": "“间隔”与本句语境不符。秘密地。"
+        },
+        {
+          "id": "hongmen-yan-a075-o3",
+          "text": "偶尔",
+          "explanation": "“偶尔”与本句语境不符。秘密地。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a075-o1",
+      "explanation": "秘密地。",
+      "definition": "秘密地。",
+      "sourceNoteTerm": "间行",
+      "sourceNoteDefinition": "秘密地走。间，秘密地。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "n",
+      "sourceHash": "62d1bcb11283c389028a8ef5d84f91cc13151ce1406dee68353ddb53e0a79e48",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q076",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a076",
+      "noteId": "hongmen-yan-p16-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "度我至军中，公乃入。”",
+      "target": {
+        "text": "度",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a076-o1",
+          "text": "估计",
+          "explanation": "估计。"
+        },
+        {
+          "id": "hongmen-yan-a076-o2",
+          "text": "测量长度",
+          "explanation": "“测量长度”与本句语境不符。估计。"
+        },
+        {
+          "id": "hongmen-yan-a076-o3",
+          "text": "越过",
+          "explanation": "“越过”与本句语境不符。估计。"
+        },
+        {
+          "id": "hongmen-yan-a076-o4",
+          "text": "法度",
+          "explanation": "“法度”与本句语境不符。估计。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a076-o1",
+      "explanation": "估计。",
+      "definition": "估计。",
+      "sourceNoteTerm": "度",
+      "sourceNoteDefinition": "估计。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "o",
+      "sourceHash": "eaf626afce028cc23041f08ef9bcc4986698a1e7c4e326e783f4ba792a23b12b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q077",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a077",
+      "noteId": "hongmen-yan-p16-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "“沛公不胜杯杓，不能辞。",
+      "target": {
+        "text": "胜",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a077-o2",
+          "text": "战胜",
+          "explanation": "“战胜”与本句语境不符。承受。"
+        },
+        {
+          "id": "hongmen-yan-a077-o3",
+          "text": "超过",
+          "explanation": "“超过”与本句语境不符。承受。"
+        },
+        {
+          "id": "hongmen-yan-a077-o4",
+          "text": "美好",
+          "explanation": "“美好”与本句语境不符。承受。"
+        },
+        {
+          "id": "hongmen-yan-a077-o1",
+          "text": "承受",
+          "explanation": "承受。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a077-o1",
+      "explanation": "承受。",
+      "definition": "承受。",
+      "sourceNoteTerm": "不胜杯杓",
+      "sourceNoteDefinition": "禁不起多喝酒。意思是醉了。胜，承受。杯杓，酒器，借指饮酒。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "p",
+      "sourceHash": "6d6026583db409f7b3d5b3570c16ce7bc122b084e4896f7f4ae854875d24411c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q078",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a078",
+      "noteId": "hongmen-yan-p16-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "“沛公不胜杯杓，不能辞。",
+      "target": {
+        "text": "杯杓",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a078-o3",
+          "text": "宴会的礼仪",
+          "explanation": "“宴会的礼仪”与本句语境不符。酒器，借指饮酒。"
+        },
+        {
+          "id": "hongmen-yan-a078-o4",
+          "text": "盛饭的器具",
+          "explanation": "“盛饭的器具”与本句语境不符。酒器，借指饮酒。"
+        },
+        {
+          "id": "hongmen-yan-a078-o1",
+          "text": "饮酒",
+          "explanation": "酒器，借指饮酒。"
+        },
+        {
+          "id": "hongmen-yan-a078-o2",
+          "text": "酒量的单位",
+          "explanation": "“酒量的单位”与本句语境不符。酒器，借指饮酒。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a078-o1",
+      "explanation": "酒器，借指饮酒。",
+      "definition": "酒器，借指饮酒。",
+      "sourceNoteTerm": "不胜杯杓",
+      "sourceNoteDefinition": "禁不起多喝酒。意思是醉了。胜，承受。杯杓，酒器，借指饮酒。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "p",
+      "sourceHash": "d62da732f82a20b5a9b2c09386fcf1cdd3f1143ec2bb18b42bb4fa21a590815c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q079",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a079",
+      "noteId": "hongmen-yan-p16-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "再拜献大王足下，玉斗一双",
+      "target": {
+        "text": "再拜",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a079-o4",
+          "text": "只行一次礼",
+          "explanation": "“只行一次礼”与本句语境不符。连拜两次，古代一种较重的礼节。"
+        },
+        {
+          "id": "hongmen-yan-a079-o1",
+          "text": "连拜两次",
+          "explanation": "连拜两次，古代一种较重的礼节。"
+        },
+        {
+          "id": "hongmen-yan-a079-o2",
+          "text": "再次拜访",
+          "explanation": "“再次拜访”与本句语境不符。连拜两次，古代一种较重的礼节。"
+        },
+        {
+          "id": "hongmen-yan-a079-o3",
+          "text": "拜见两人",
+          "explanation": "“拜见两人”与本句语境不符。连拜两次，古代一种较重的礼节。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a079-o1",
+      "explanation": "连拜两次，古代一种较重的礼节。",
+      "definition": "连拜两次，古代一种较重的礼节。",
+      "sourceNoteTerm": "再拜",
+      "sourceNoteDefinition": "连拜两次，古代一种较重的礼节。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "q",
+      "sourceHash": "aa55c6c8a98eee47f5fb3f9474c33a9ed90f14dc1215c48655e7e61011281eee",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q080",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a080",
+      "noteId": "hongmen-yan-p16-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "玉斗一双，再拜奉大将军足下。”",
+      "target": {
+        "text": "大将军",
+        "start": 8,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a080-o1",
+          "text": "范增",
+          "explanation": "指范增。"
+        },
+        {
+          "id": "hongmen-yan-a080-o2",
+          "text": "项羽",
+          "explanation": "“项羽”与本句语境不符。指范增。"
+        },
+        {
+          "id": "hongmen-yan-a080-o3",
+          "text": "张良",
+          "explanation": "“张良”与本句语境不符。指范增。"
+        },
+        {
+          "id": "hongmen-yan-a080-o4",
+          "text": "韩信",
+          "explanation": "“韩信”与本句语境不符。指范增。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a080-o1",
+      "explanation": "指范增。",
+      "definition": "指范增。",
+      "sourceNoteTerm": "大将军",
+      "sourceNoteDefinition": "指范增。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "r",
+      "sourceHash": "23d47d43225493398417fe612d1be00b1dd5c66d952c2aa740d274b3b4d4795d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q081",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a081",
+      "noteId": "hongmen-yan-p16-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "“闻大王有意督过之，脱身独去",
+      "target": {
+        "text": "督过",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a081-o2",
+          "text": "监督过路",
+          "explanation": "“监督过路”与本句语境不符。责备，责罚。"
+        },
+        {
+          "id": "hongmen-yan-a081-o3",
+          "text": "检查行装",
+          "explanation": "“检查行装”与本句语境不符。责备，责罚。"
+        },
+        {
+          "id": "hongmen-yan-a081-o4",
+          "text": "亲自拜访",
+          "explanation": "“亲自拜访”与本句语境不符。责备，责罚。"
+        },
+        {
+          "id": "hongmen-yan-a081-o1",
+          "text": "责备，责罚",
+          "explanation": "责备，责罚。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a081-o1",
+      "explanation": "责备，责罚。",
+      "definition": "责备，责罚。",
+      "sourceNoteTerm": "督过",
+      "sourceNoteDefinition": "责备，责罚。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "s",
+      "sourceHash": "af78608443a8b2e0b4725c0514ee8069c5c78df6d70b544e045ac766de1187bd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q082",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a082",
+      "noteId": "hongmen-yan-p16-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "置之地，拔剑撞而破之",
+      "target": {
+        "text": "撞",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a082-o3",
+          "text": "冲撞别人",
+          "explanation": "“冲撞别人”与本句语境不符。敲击。"
+        },
+        {
+          "id": "hongmen-yan-a082-o4",
+          "text": "闯入",
+          "explanation": "“闯入”与本句语境不符。敲击。"
+        },
+        {
+          "id": "hongmen-yan-a082-o1",
+          "text": "敲击",
+          "explanation": "敲击。"
+        },
+        {
+          "id": "hongmen-yan-a082-o2",
+          "text": "偶遇",
+          "explanation": "“偶遇”与本句语境不符。敲击。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a082-o1",
+      "explanation": "敲击。",
+      "definition": "敲击。",
+      "sourceNoteTerm": "撞",
+      "sourceNoteDefinition": "敲击。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "t",
+      "sourceHash": "c689fa87259b0fa907b22b8d06279d3806f6b8440b7bc210ca5da29ec1c52925",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "hongmen-yan-q083",
+      "revision": 1,
+      "annotationId": "hongmen-yan-a083",
+      "noteId": "hongmen-yan-p16-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "hongmen-yan",
+      "title": "鸿门宴",
+      "sentence": "竖子不足与谋！",
+      "target": {
+        "text": "竖子",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "hongmen-yan-a083-o4",
+          "text": "对晚辈的敬称",
+          "explanation": "“对晚辈的敬称”与本句语境不符。骂人的话，相当于“小子”。"
+        },
+        {
+          "id": "hongmen-yan-a083-o1",
+          "text": "骂人的“小子”",
+          "explanation": "骂人的话，相当于“小子”。"
+        },
+        {
+          "id": "hongmen-yan-a083-o2",
+          "text": "年幼的儿子",
+          "explanation": "“年幼的儿子”与本句语境不符。骂人的话，相当于“小子”。"
+        },
+        {
+          "id": "hongmen-yan-a083-o3",
+          "text": "侍立的童仆",
+          "explanation": "“侍立的童仆”与本句语境不符。骂人的话，相当于“小子”。"
+        }
+      ],
+      "correctOptionId": "hongmen-yan-a083-o1",
+      "explanation": "骂人的话，相当于“小子”。",
+      "definition": "骂人的话，相当于“小子”。",
+      "sourceNoteTerm": "竖子",
+      "sourceNoteDefinition": "骂人的话，相当于“小子”。",
+      "textbookPage": 16,
+      "sourceNoteLabel": "u",
+      "sourceHash": "4592367bbe364fc55f2bb1ba3e100e5229bdaf3488446da867fdd8604cdbdd0a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第16页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

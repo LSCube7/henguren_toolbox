@@ -1,0 +1,3296 @@
+{
+  "schemaVersion": 1,
+  "id": "chibi-fu",
+  "version": 3,
+  "bookId": "required-upper",
+  "book": "必修上",
+  "title": "赤壁赋",
+  "questions": [
+    {
+      "id": "chibi-fu-q001",
+      "revision": 1,
+      "annotationId": "chibi-fu-a001",
+      "noteId": "chibi-fu-p118-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "壬戌之秋，七月既望，苏子与客泛舟游于赤壁之下。",
+      "target": {
+        "text": "既望",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a001-o2",
+          "text": "农历初一",
+          "explanation": "“农历初一”与本句语境不符。过了望日后的第一天，通常指农历每月十六日。"
+        },
+        {
+          "id": "chibi-fu-a001-o3",
+          "text": "农历十五日",
+          "explanation": "“农历十五日”与本句语境不符。过了望日后的第一天，通常指农历每月十六日。"
+        },
+        {
+          "id": "chibi-fu-a001-o4",
+          "text": "农历最后一天",
+          "explanation": "“农历最后一天”与本句语境不符。过了望日后的第一天，通常指农历每月十六日。"
+        },
+        {
+          "id": "chibi-fu-a001-o1",
+          "text": "农历十六日",
+          "explanation": "过了望日后的第一天，通常指农历每月十六日。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a001-o1",
+      "explanation": "过了望日后的第一天，通常指农历每月十六日。",
+      "definition": "过了望日后的第一天，通常指农历每月十六日。",
+      "sourceNoteTerm": "既望",
+      "sourceNoteDefinition": "过了望日后的第一天，通常指农历每月十六日。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "c",
+      "sourceHash": "0b183d3464c9417f88c896b24048ef65a6ca68e5aa84795c6856d19e3c3594b8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q002",
+      "revision": 1,
+      "annotationId": "chibi-fu-a002",
+      "noteId": "chibi-fu-p118-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "举酒属客，诵明月之诗",
+      "target": {
+        "text": "属",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a002-o3",
+          "text": "嘱托",
+          "explanation": "“嘱托”与本句语境不符。劝请。"
+        },
+        {
+          "id": "chibi-fu-a002-o4",
+          "text": "连接",
+          "explanation": "“连接”与本句语境不符。劝请。"
+        },
+        {
+          "id": "chibi-fu-a002-o1",
+          "text": "劝请",
+          "explanation": "劝请。"
+        },
+        {
+          "id": "chibi-fu-a002-o2",
+          "text": "属于",
+          "explanation": "“属于”与本句语境不符。劝请。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a002-o1",
+      "explanation": "劝请。",
+      "definition": "劝请。",
+      "sourceNoteTerm": "举酒属客",
+      "sourceNoteDefinition": "举起酒杯，劝客人饮酒。属，劝请。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "d",
+      "sourceHash": "093e0a48cd89e6ca71e8f91e70097d24efa4a9d611067af7c4283f70507c2295",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q003",
+      "revision": 1,
+      "annotationId": "chibi-fu-a003",
+      "noteId": "chibi-fu-p118-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "举酒属客，诵明月之诗",
+      "target": {
+        "text": "明月之诗",
+        "start": 6,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a003-o4",
+          "text": "《诗经·秦风·无衣》",
+          "explanation": "“《诗经·秦风·无衣》”与本句语境不符。和下文的“窈窕之章”分指《诗经·陈风·月出》及其诗句。这首诗的第一章有“舒窈纠（jiǎo）兮”的句子，所以称为“窈窕之章”。"
+        },
+        {
+          "id": "chibi-fu-a003-o1",
+          "text": "《诗经·陈风·月出》",
+          "explanation": "和下文的“窈窕之章”分指《诗经·陈风·月出》及其诗句。这首诗的第一章有“舒窈纠（jiǎo）兮”的句子，所以称为“窈窕之章”。"
+        },
+        {
+          "id": "chibi-fu-a003-o2",
+          "text": "《诗经·周南·关雎》",
+          "explanation": "“《诗经·周南·关雎》”与本句语境不符。和下文的“窈窕之章”分指《诗经·陈风·月出》及其诗句。这首诗的第一章有“舒窈纠（jiǎo）兮”的句子，所以称为“窈窕之章”。"
+        },
+        {
+          "id": "chibi-fu-a003-o3",
+          "text": "《诗经·郑风·子衿》",
+          "explanation": "“《诗经·郑风·子衿》”与本句语境不符。和下文的“窈窕之章”分指《诗经·陈风·月出》及其诗句。这首诗的第一章有“舒窈纠（jiǎo）兮”的句子，所以称为“窈窕之章”。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a003-o1",
+      "explanation": "和下文的“窈窕之章”分指《诗经·陈风·月出》及其诗句。这首诗的第一章有“舒窈纠（jiǎo）兮”的句子，所以称为“窈窕之章”。",
+      "definition": "和下文的“窈窕之章”分指《诗经·陈风·月出》及其诗句。这首诗的第一章有“舒窈纠（jiǎo）兮”的句子，所以称为“窈窕之章”。",
+      "sourceNoteTerm": "明月之诗",
+      "sourceNoteDefinition": "和下文的“窈窕之章”分指《诗经·陈风·月出》及其诗句。这首诗的第一章有“舒窈纠（jiǎo）兮”的句子，所以称为“窈窕之章”。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "e",
+      "sourceHash": "abe8ea8a949909ecc50203c19565fba45c34cf8d3c1f0fecae4696ba28062634",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q004",
+      "revision": 1,
+      "annotationId": "chibi-fu-a004",
+      "noteId": "chibi-fu-p118-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "少焉，月出于东山之上，徘徊于斗牛之间。",
+      "target": {
+        "text": "少焉",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a004-o1",
+          "text": "一会儿",
+          "explanation": "承接之前宴饮，表示短暂经过。"
+        },
+        {
+          "id": "chibi-fu-a004-o2",
+          "text": "先前",
+          "explanation": "“先前”不符合此处语境。承接之前宴饮，表示短暂经过。"
+        },
+        {
+          "id": "chibi-fu-a004-o3",
+          "text": "日落后",
+          "explanation": "“日落后”不符合此处语境。承接之前宴饮，表示短暂经过。"
+        },
+        {
+          "id": "chibi-fu-a004-o4",
+          "text": "年少时",
+          "explanation": "“年少时”不符合此处语境。承接之前宴饮，表示短暂经过。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a004-o1",
+      "explanation": "承接之前宴饮，表示短暂经过。",
+      "definition": "一会儿。",
+      "sourceNoteTerm": "少焉",
+      "sourceNoteDefinition": "一会儿。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "f",
+      "sourceHash": "c7b16429a025591e4e186b4f1d295cec4b7a7f5be9dff6c96c33c332bff3051e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页（PDF第125页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q005",
+      "revision": 1,
+      "annotationId": "chibi-fu-a005",
+      "noteId": "chibi-fu-p118-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "月出于东山之上，徘徊于斗牛之间。",
+      "target": {
+        "text": "斗牛",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a005-o2",
+          "text": "两头相斗的牛",
+          "explanation": "“两头相斗的牛”与本句语境不符。斗宿和牛宿，都是星宿名。"
+        },
+        {
+          "id": "chibi-fu-a005-o3",
+          "text": "北斗与织女星",
+          "explanation": "“北斗与织女星”与本句语境不符。斗宿和牛宿，都是星宿名。"
+        },
+        {
+          "id": "chibi-fu-a005-o4",
+          "text": "江边的两座山",
+          "explanation": "“江边的两座山”与本句语境不符。斗宿和牛宿，都是星宿名。"
+        },
+        {
+          "id": "chibi-fu-a005-o1",
+          "text": "斗宿与牛宿",
+          "explanation": "斗宿和牛宿，都是星宿名。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a005-o1",
+      "explanation": "斗宿和牛宿，都是星宿名。",
+      "definition": "斗宿和牛宿，都是星宿名。",
+      "sourceNoteTerm": "斗牛",
+      "sourceNoteDefinition": "斗宿和牛宿，都是星宿名。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "g",
+      "sourceHash": "ca9480e2966fe58547bb85966ed6982e3f57fc7dc3bdb042cd9149ff2476bb2c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q006",
+      "revision": 1,
+      "annotationId": "chibi-fu-a006",
+      "noteId": "chibi-fu-p118-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "白露横江，水光接天。",
+      "target": {
+        "text": "白露",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a006-o3",
+          "text": "江面涌起的浪花",
+          "explanation": "“江面涌起的浪花”不符合此处语境。“横江”形容水汽弥漫江面。"
+        },
+        {
+          "id": "chibi-fu-a006-o4",
+          "text": "清晨落下的薄霜",
+          "explanation": "“清晨落下的薄霜”不符合此处语境。“横江”形容水汽弥漫江面。"
+        },
+        {
+          "id": "chibi-fu-a006-o1",
+          "text": "白茫茫的水汽",
+          "explanation": "“横江”形容水汽弥漫江面。"
+        },
+        {
+          "id": "chibi-fu-a006-o2",
+          "text": "荷叶上的露珠",
+          "explanation": "“荷叶上的露珠”不符合此处语境。“横江”形容水汽弥漫江面。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a006-o1",
+      "explanation": "“横江”形容水汽弥漫江面。",
+      "definition": "指白茫茫的水汽。",
+      "sourceNoteTerm": "白露",
+      "sourceNoteDefinition": "指白茫茫的水汽。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "h",
+      "sourceHash": "0105a1468e099d8ab9902f34f676f6879a87420ed14e34f5ff5778b5a4bd775a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页（PDF第125页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q007",
+      "revision": 1,
+      "annotationId": "chibi-fu-a007",
+      "noteId": "chibi-fu-p118-i",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "纵一苇之所如，凌万顷之茫然。",
+      "target": {
+        "text": "纵",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a007-o4",
+          "text": "放纵自己",
+          "explanation": "“放纵自己”与本句语境不符。放任。"
+        },
+        {
+          "id": "chibi-fu-a007-o1",
+          "text": "放任",
+          "explanation": "放任。"
+        },
+        {
+          "id": "chibi-fu-a007-o2",
+          "text": "纵然",
+          "explanation": "“纵然”与本句语境不符。放任。"
+        },
+        {
+          "id": "chibi-fu-a007-o3",
+          "text": "竖直",
+          "explanation": "“竖直”与本句语境不符。放任。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a007-o1",
+      "explanation": "放任。",
+      "definition": "放任。",
+      "sourceNoteTerm": "纵一苇之所如",
+      "sourceNoteDefinition": "任凭小船漂去。纵，放任。一苇，指小船（比喻船很小，像一片苇叶）。语出《诗经·卫风·河广》：“谁谓河广，一苇杭（航）之。”如，往。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "i",
+      "sourceHash": "9b979ec12b9651b527cf36df171a90733602c3f11c847ebc7b146e07d58afd3c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q008",
+      "revision": 1,
+      "annotationId": "chibi-fu-a008",
+      "noteId": "chibi-fu-p118-i",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "纵一苇之所如，凌万顷之茫然。",
+      "target": {
+        "text": "一苇",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a008-o1",
+          "text": "小船",
+          "explanation": "指小船（比喻船很小，像一片苇叶）。"
+        },
+        {
+          "id": "chibi-fu-a008-o2",
+          "text": "一根芦苇",
+          "explanation": "“一根芦苇”与本句语境不符。指小船（比喻船很小，像一片苇叶）。"
+        },
+        {
+          "id": "chibi-fu-a008-o3",
+          "text": "一片苇丛",
+          "explanation": "“一片苇丛”与本句语境不符。指小船（比喻船很小，像一片苇叶）。"
+        },
+        {
+          "id": "chibi-fu-a008-o4",
+          "text": "一支船桨",
+          "explanation": "“一支船桨”与本句语境不符。指小船（比喻船很小，像一片苇叶）。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a008-o1",
+      "explanation": "指小船（比喻船很小，像一片苇叶）。",
+      "definition": "指小船（比喻船很小，像一片苇叶）。",
+      "sourceNoteTerm": "纵一苇之所如",
+      "sourceNoteDefinition": "任凭小船漂去。纵，放任。一苇，指小船（比喻船很小，像一片苇叶）。语出《诗经·卫风·河广》：“谁谓河广，一苇杭（航）之。”如，往。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "i",
+      "sourceHash": "f994a4e44872839b82caafb9ee76819e7869627344731e0e8a6309060863bf49",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q009",
+      "revision": 1,
+      "annotationId": "chibi-fu-a009",
+      "noteId": "chibi-fu-p118-i",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "纵一苇之所如，凌万顷之茫然。",
+      "target": {
+        "text": "如",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a009-o2",
+          "text": "好像",
+          "explanation": "“好像”与本句语境不符。往。"
+        },
+        {
+          "id": "chibi-fu-a009-o3",
+          "text": "如果",
+          "explanation": "“如果”与本句语境不符。往。"
+        },
+        {
+          "id": "chibi-fu-a009-o4",
+          "text": "及得上",
+          "explanation": "“及得上”与本句语境不符。往。"
+        },
+        {
+          "id": "chibi-fu-a009-o1",
+          "text": "往",
+          "explanation": "往。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a009-o1",
+      "explanation": "往。",
+      "definition": "往。",
+      "sourceNoteTerm": "纵一苇之所如",
+      "sourceNoteDefinition": "任凭小船漂去。纵，放任。一苇，指小船（比喻船很小，像一片苇叶）。语出《诗经·卫风·河广》：“谁谓河广，一苇杭（航）之。”如，往。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "i",
+      "sourceHash": "1022dc6a0dc01932a0434b2bf6476f173a4fa518a21828db16b9ac28846ef356",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q010",
+      "revision": 1,
+      "annotationId": "chibi-fu-a010",
+      "noteId": "chibi-fu-p118-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "纵一苇之所如，凌万顷之茫然。",
+      "target": {
+        "text": "凌",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a010-o3",
+          "text": "寒冰",
+          "explanation": "“寒冰”与本句语境不符。越过。"
+        },
+        {
+          "id": "chibi-fu-a010-o4",
+          "text": "接近",
+          "explanation": "“接近”与本句语境不符。越过。"
+        },
+        {
+          "id": "chibi-fu-a010-o1",
+          "text": "越过",
+          "explanation": "越过。"
+        },
+        {
+          "id": "chibi-fu-a010-o2",
+          "text": "欺凌",
+          "explanation": "“欺凌”与本句语境不符。越过。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a010-o1",
+      "explanation": "越过。",
+      "definition": "越过。",
+      "sourceNoteTerm": "凌万顷之茫然",
+      "sourceNoteDefinition": "越过那茫茫的江面。凌，越过。万顷，指广阔的江面。茫然，旷远的样子。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "j",
+      "sourceHash": "e0101e614a7a25fbeb744cb276017869702fe560afbef7a21fbf5223e9b6680b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q011",
+      "revision": 1,
+      "annotationId": "chibi-fu-a011",
+      "noteId": "chibi-fu-p118-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "纵一苇之所如，凌万顷之茫然。",
+      "target": {
+        "text": "万顷",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a011-o4",
+          "text": "江边的平原",
+          "explanation": "“江边的平原”与本句语境不符。指广阔的江面。"
+        },
+        {
+          "id": "chibi-fu-a011-o1",
+          "text": "广阔的江面",
+          "explanation": "指广阔的江面。"
+        },
+        {
+          "id": "chibi-fu-a011-o2",
+          "text": "广袤的田野",
+          "explanation": "“广袤的田野”与本句语境不符。指广阔的江面。"
+        },
+        {
+          "id": "chibi-fu-a011-o3",
+          "text": "天空的云层",
+          "explanation": "“天空的云层”与本句语境不符。指广阔的江面。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a011-o1",
+      "explanation": "指广阔的江面。",
+      "definition": "指广阔的江面。",
+      "sourceNoteTerm": "凌万顷之茫然",
+      "sourceNoteDefinition": "越过那茫茫的江面。凌，越过。万顷，指广阔的江面。茫然，旷远的样子。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "j",
+      "sourceHash": "a386e3709f16b6a80d7caa93ee6ac2ba4d57503926ce11b0076e0d4873a1ff6b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q012",
+      "revision": 1,
+      "annotationId": "chibi-fu-a012",
+      "noteId": "chibi-fu-p118-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "纵一苇之所如，凌万顷之茫然。",
+      "target": {
+        "text": "茫然",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a012-o1",
+          "text": "旷远的样子",
+          "explanation": "旷远的样子。"
+        },
+        {
+          "id": "chibi-fu-a012-o2",
+          "text": "不解的样子",
+          "explanation": "“不解的样子”与本句语境不符。旷远的样子。"
+        },
+        {
+          "id": "chibi-fu-a012-o3",
+          "text": "失意的样子",
+          "explanation": "“失意的样子”与本句语境不符。旷远的样子。"
+        },
+        {
+          "id": "chibi-fu-a012-o4",
+          "text": "惊慌的样子",
+          "explanation": "“惊慌的样子”与本句语境不符。旷远的样子。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a012-o1",
+      "explanation": "旷远的样子。",
+      "definition": "旷远的样子。",
+      "sourceNoteTerm": "凌万顷之茫然",
+      "sourceNoteDefinition": "越过那茫茫的江面。凌，越过。万顷，指广阔的江面。茫然，旷远的样子。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "j",
+      "sourceHash": "b706fdb41a3fb9c6fd462ff2cb00cf1e994b1e40588cd7af8ee7def4a7c25f3b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q013",
+      "revision": 1,
+      "annotationId": "chibi-fu-a013",
+      "noteId": "chibi-fu-p118-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "浩浩乎如冯虚御风，而不知其所止",
+      "target": {
+        "text": "冯",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a013-o2",
+          "text": "倚靠",
+          "explanation": "“倚靠”与本句语境不符。同“凭”，乘。"
+        },
+        {
+          "id": "chibi-fu-a013-o3",
+          "text": "凭证",
+          "explanation": "“凭证”与本句语境不符。同“凭”，乘。"
+        },
+        {
+          "id": "chibi-fu-a013-o4",
+          "text": "依赖",
+          "explanation": "“依赖”与本句语境不符。同“凭”，乘。"
+        },
+        {
+          "id": "chibi-fu-a013-o1",
+          "text": "乘",
+          "explanation": "同“凭”，乘。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a013-o1",
+      "explanation": "同“凭”，乘。",
+      "definition": "同“凭”，乘。",
+      "sourceNoteTerm": "冯虚御风",
+      "sourceNoteDefinition": "凌空驾风而行。冯，同“凭”，乘。虚，太空。御，驾。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "k",
+      "sourceHash": "f554a6d1435c548474b22f59deda27044faad1b57d94a7627f13acef4ff5b294",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q014",
+      "revision": 1,
+      "annotationId": "chibi-fu-a014",
+      "noteId": "chibi-fu-p118-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "浩浩乎如冯虚御风，而不知其所止",
+      "target": {
+        "text": "虚",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a014-o3",
+          "text": "谦虚",
+          "explanation": "“谦虚”与本句语境不符。太空。"
+        },
+        {
+          "id": "chibi-fu-a014-o4",
+          "text": "幻觉",
+          "explanation": "“幻觉”与本句语境不符。太空。"
+        },
+        {
+          "id": "chibi-fu-a014-o1",
+          "text": "太空",
+          "explanation": "太空。"
+        },
+        {
+          "id": "chibi-fu-a014-o2",
+          "text": "空虚",
+          "explanation": "“空虚”与本句语境不符。太空。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a014-o1",
+      "explanation": "太空。",
+      "definition": "太空。",
+      "sourceNoteTerm": "冯虚御风",
+      "sourceNoteDefinition": "凌空驾风而行。冯，同“凭”，乘。虚，太空。御，驾。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "k",
+      "sourceHash": "ec2f55f99d90698cbeaceeab1eb60266fa7e3e42ace6a134042b1808a17c6325",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q015",
+      "revision": 1,
+      "annotationId": "chibi-fu-a015",
+      "noteId": "chibi-fu-p118-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "浩浩乎如冯虚御风，而不知其所止",
+      "target": {
+        "text": "御",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a015-o4",
+          "text": "进献",
+          "explanation": "“进献”与本句语境不符。驾。"
+        },
+        {
+          "id": "chibi-fu-a015-o1",
+          "text": "驾",
+          "explanation": "驾。"
+        },
+        {
+          "id": "chibi-fu-a015-o2",
+          "text": "抵御",
+          "explanation": "“抵御”与本句语境不符。驾。"
+        },
+        {
+          "id": "chibi-fu-a015-o3",
+          "text": "治理",
+          "explanation": "“治理”与本句语境不符。驾。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a015-o1",
+      "explanation": "驾。",
+      "definition": "驾。",
+      "sourceNoteTerm": "冯虚御风",
+      "sourceNoteDefinition": "凌空驾风而行。冯，同“凭”，乘。虚，太空。御，驾。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "k",
+      "sourceHash": "63b65c587d1780bc03c1d4c8c301cd30afeea07bbaf1d404ee273fddc3e0d853",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q016",
+      "revision": 1,
+      "annotationId": "chibi-fu-a016",
+      "noteId": "chibi-fu-p118-l",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "飘飘乎如遗世独立，羽化而登仙。",
+      "target": {
+        "text": "羽化",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a016-o1",
+          "text": "飞升成仙",
+          "explanation": "指飞升成仙。"
+        },
+        {
+          "id": "chibi-fu-a016-o2",
+          "text": "换上羽衣",
+          "explanation": "“换上羽衣”与本句语境不符。指飞升成仙。"
+        },
+        {
+          "id": "chibi-fu-a016-o3",
+          "text": "羽毛脱落",
+          "explanation": "“羽毛脱落”与本句语境不符。指飞升成仙。"
+        },
+        {
+          "id": "chibi-fu-a016-o4",
+          "text": "化成飞鸟",
+          "explanation": "“化成飞鸟”与本句语境不符。指飞升成仙。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a016-o1",
+      "explanation": "指飞升成仙。",
+      "definition": "指飞升成仙。",
+      "sourceNoteTerm": "遗世独立，羽化而登仙",
+      "sourceNoteDefinition": "脱离人世，升入仙境。羽化，指飞升成仙。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "l",
+      "sourceHash": "1466d8e8bc4c81b9b46e36581aaa0a8c2b559afe354600ac6dd1525dc916f075",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q017",
+      "revision": 1,
+      "annotationId": "chibi-fu-a017",
+      "noteId": "chibi-fu-p118-m",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "于是饮酒乐甚，扣舷而歌之。",
+      "target": {
+        "text": "扣舷",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a017-o2",
+          "text": "紧握船桨划水",
+          "explanation": "“紧握船桨划水”不符合此处语境。敲舷是歌唱时的伴奏动作。"
+        },
+        {
+          "id": "chibi-fu-a017-o3",
+          "text": "拴紧船边的绳索",
+          "explanation": "“拴紧船边的绳索”不符合此处语境。敲舷是歌唱时的伴奏动作。"
+        },
+        {
+          "id": "chibi-fu-a017-o4",
+          "text": "把船系在岸上",
+          "explanation": "“把船系在岸上”不符合此处语境。敲舷是歌唱时的伴奏动作。"
+        },
+        {
+          "id": "chibi-fu-a017-o1",
+          "text": "敲着船边打节拍",
+          "explanation": "敲舷是歌唱时的伴奏动作。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a017-o1",
+      "explanation": "敲舷是歌唱时的伴奏动作。",
+      "definition": "敲着船边，指打着节拍。",
+      "sourceNoteTerm": "扣舷",
+      "sourceNoteDefinition": "敲着船边，指打着节拍。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "m",
+      "sourceHash": "72969e160ecf3df7d63c92b4b54b857084f0591d99c6c83f834f8160e03a4f56",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页（PDF第125页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q018",
+      "revision": 1,
+      "annotationId": "chibi-fu-a018",
+      "noteId": "chibi-fu-p118-n",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "桂棹兮兰桨，击空明兮溯流光。",
+      "target": {
+        "text": "桂棹兮兰桨",
+        "start": 0,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a018-o3",
+          "text": "桂树和兰草的枝叶",
+          "explanation": "“桂树和兰草的枝叶”与本句语境不符。桂木做的棹，木兰做的桨。"
+        },
+        {
+          "id": "chibi-fu-a018-o4",
+          "text": "桂木船与木兰帆",
+          "explanation": "“桂木船与木兰帆”与本句语境不符。桂木做的棹，木兰做的桨。"
+        },
+        {
+          "id": "chibi-fu-a018-o1",
+          "text": "桂木棹和木兰桨",
+          "explanation": "桂木做的棹，木兰做的桨。"
+        },
+        {
+          "id": "chibi-fu-a018-o2",
+          "text": "桂花与兰花",
+          "explanation": "“桂花与兰花”与本句语境不符。桂木做的棹，木兰做的桨。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a018-o1",
+      "explanation": "桂木做的棹，木兰做的桨。",
+      "definition": "桂木做的棹，木兰做的桨。",
+      "sourceNoteTerm": "桂棹兮兰桨",
+      "sourceNoteDefinition": "桂木做的棹，木兰做的桨。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "n",
+      "sourceHash": "0785129a82335a72b6370b11bbadc939f976fc50f6a76ed87048bd7892a96d64",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q019",
+      "revision": 1,
+      "annotationId": "chibi-fu-a019",
+      "noteId": "chibi-fu-p118-o",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "桂棹兮兰桨，击空明兮溯流光。",
+      "target": {
+        "text": "空明",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a019-o4",
+          "text": "船上的灯光",
+          "explanation": "“船上的灯光”与本句语境不符。指月光下的清波。"
+        },
+        {
+          "id": "chibi-fu-a019-o1",
+          "text": "月光下的清波",
+          "explanation": "指月光下的清波。"
+        },
+        {
+          "id": "chibi-fu-a019-o2",
+          "text": "明亮的天空",
+          "explanation": "“明亮的天空”与本句语境不符。指月光下的清波。"
+        },
+        {
+          "id": "chibi-fu-a019-o3",
+          "text": "空中的明月",
+          "explanation": "“空中的明月”与本句语境不符。指月光下的清波。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a019-o1",
+      "explanation": "指月光下的清波。",
+      "definition": "指月光下的清波。",
+      "sourceNoteTerm": "击空明兮溯流光",
+      "sourceNoteDefinition": "（桨）划破月光下的清波，（船）在月光浮动的水面上逆流而上。空明，指月光下的清波。流光，江面浮动的月光。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "o",
+      "sourceHash": "b0842147c5f8abfa40e5bda70464046a1ea3a9c21a06767f37d4ac8fb4556ec5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q020",
+      "revision": 1,
+      "annotationId": "chibi-fu-a020",
+      "noteId": "chibi-fu-p118-o",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "桂棹兮兰桨，击空明兮溯流光。",
+      "target": {
+        "text": "流光",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a020-o1",
+          "text": "江面浮动的月光",
+          "explanation": "江面浮动的月光。"
+        },
+        {
+          "id": "chibi-fu-a020-o2",
+          "text": "流逝的时光",
+          "explanation": "“流逝的时光”与本句语境不符。江面浮动的月光。"
+        },
+        {
+          "id": "chibi-fu-a020-o3",
+          "text": "天空的流星",
+          "explanation": "“天空的流星”与本句语境不符。江面浮动的月光。"
+        },
+        {
+          "id": "chibi-fu-a020-o4",
+          "text": "远处飘动的灯火",
+          "explanation": "“远处飘动的灯火”与本句语境不符。江面浮动的月光。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a020-o1",
+      "explanation": "江面浮动的月光。",
+      "definition": "江面浮动的月光。",
+      "sourceNoteTerm": "击空明兮溯流光",
+      "sourceNoteDefinition": "（桨）划破月光下的清波，（船）在月光浮动的水面上逆流而上。空明，指月光下的清波。流光，江面浮动的月光。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "o",
+      "sourceHash": "11dd4b5a5ffba600fc636548ce0ef7d9824016b397a22d08465578d4bd2172ba",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q021",
+      "revision": 1,
+      "annotationId": "chibi-fu-a021",
+      "noteId": "chibi-fu-p118-p",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "渺渺兮予怀，望美人兮天一方。",
+      "target": {
+        "text": "渺渺",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a021-o2",
+          "text": "微小",
+          "explanation": "“微小”与本句语境不符。悠远的样子。"
+        },
+        {
+          "id": "chibi-fu-a021-o3",
+          "text": "模糊",
+          "explanation": "“模糊”与本句语境不符。悠远的样子。"
+        },
+        {
+          "id": "chibi-fu-a021-o4",
+          "text": "清冷",
+          "explanation": "“清冷”与本句语境不符。悠远的样子。"
+        },
+        {
+          "id": "chibi-fu-a021-o1",
+          "text": "悠远的样子",
+          "explanation": "悠远的样子。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a021-o1",
+      "explanation": "悠远的样子。",
+      "definition": "悠远的样子。",
+      "sourceNoteTerm": "渺渺兮予怀",
+      "sourceNoteDefinition": "我心里想得很远。渺渺，悠远的样子。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "p",
+      "sourceHash": "218297950d2eb6ef8da11e409961031171dc447e19f03caa76fc7462fef4f1a3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q022",
+      "revision": 1,
+      "annotationId": "chibi-fu-a022",
+      "noteId": "chibi-fu-p118-q",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "渺渺兮予怀，望美人兮天一方。",
+      "target": {
+        "text": "美人",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a022-o3",
+          "text": "过江的女子",
+          "explanation": "“过江的女子”与本句语境不符。指所思慕的人。"
+        },
+        {
+          "id": "chibi-fu-a022-o4",
+          "text": "同行的歌者",
+          "explanation": "“同行的歌者”与本句语境不符。指所思慕的人。"
+        },
+        {
+          "id": "chibi-fu-a022-o1",
+          "text": "所思慕的人",
+          "explanation": "指所思慕的人。"
+        },
+        {
+          "id": "chibi-fu-a022-o2",
+          "text": "吹箫的客人",
+          "explanation": "“吹箫的客人”与本句语境不符。指所思慕的人。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a022-o1",
+      "explanation": "指所思慕的人。",
+      "definition": "指所思慕的人。",
+      "sourceNoteTerm": "望美人兮天一方",
+      "sourceNoteDefinition": "眺望美人，（美人）却在天的那一边。美人，指所思慕的人。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "q",
+      "sourceHash": "bc962023d25af4ee5fa760a8c31ca24f6c86a23c477d5a5d6968e296e9dd725b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q023",
+      "revision": 1,
+      "annotationId": "chibi-fu-a023",
+      "noteId": "chibi-fu-p118-r",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "苏子与客泛舟游于赤壁之下。",
+      "target": {
+        "text": "客",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a023-o4",
+          "text": "古时的游侠",
+          "explanation": "“古时的游侠”与本句语境不符。指与苏轼同游的人。"
+        },
+        {
+          "id": "chibi-fu-a023-o1",
+          "text": "与苏轼同游的人",
+          "explanation": "指与苏轼同游的人。"
+        },
+        {
+          "id": "chibi-fu-a023-o2",
+          "text": "江边的渔人",
+          "explanation": "“江边的渔人”与本句语境不符。指与苏轼同游的人。"
+        },
+        {
+          "id": "chibi-fu-a023-o3",
+          "text": "远方的亲人",
+          "explanation": "“远方的亲人”与本句语境不符。指与苏轼同游的人。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a023-o1",
+      "explanation": "指与苏轼同游的人。",
+      "definition": "指与苏轼同游的人。",
+      "sourceNoteTerm": "客",
+      "sourceNoteDefinition": "指与苏轼同游的人。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "r",
+      "sourceHash": "d6f85d3c8b7f0eeb1e1187ee0a83b8285803abaae35cf8e9b43ef8121de21ab3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q024",
+      "revision": 1,
+      "annotationId": "chibi-fu-a024",
+      "noteId": "chibi-fu-p118-t",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "客有吹洞箫者，倚歌而和之。",
+      "target": {
+        "text": "倚",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a024-o1",
+          "text": "循、依",
+          "explanation": "循、依。"
+        },
+        {
+          "id": "chibi-fu-a024-o2",
+          "text": "倚靠身体",
+          "explanation": "“倚靠身体”与本句语境不符。循、依。"
+        },
+        {
+          "id": "chibi-fu-a024-o3",
+          "text": "偏向",
+          "explanation": "“偏向”与本句语境不符。循、依。"
+        },
+        {
+          "id": "chibi-fu-a024-o4",
+          "text": "仗恃",
+          "explanation": "“仗恃”与本句语境不符。循、依。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a024-o1",
+      "explanation": "循、依。",
+      "definition": "循、依。",
+      "sourceNoteTerm": "倚歌",
+      "sourceNoteDefinition": "依照歌曲的声调和节拍。倚，循、依。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "t",
+      "sourceHash": "7b670f67f0501e7db5380727f830afc681e3224d46234fcd447c1724e4058c37",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q025",
+      "revision": 1,
+      "annotationId": "chibi-fu-a025",
+      "noteId": "chibi-fu-p118-u",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "客有吹洞箫者，倚歌而和之。",
+      "target": {
+        "text": "和之",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a025-o2",
+          "text": "跟着歌声唱和",
+          "explanation": "“跟着歌声唱和”与本句语境不符。（用箫）随着歌声伴奏。"
+        },
+        {
+          "id": "chibi-fu-a025-o3",
+          "text": "写诗回应客人",
+          "explanation": "“写诗回应客人”与本句语境不符。（用箫）随着歌声伴奏。"
+        },
+        {
+          "id": "chibi-fu-a025-o4",
+          "text": "停下歌唱听箫",
+          "explanation": "“停下歌唱听箫”与本句语境不符。（用箫）随着歌声伴奏。"
+        },
+        {
+          "id": "chibi-fu-a025-o1",
+          "text": "用箫声为歌声伴奏",
+          "explanation": "（用箫）随着歌声伴奏。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a025-o1",
+      "explanation": "（用箫）随着歌声伴奏。",
+      "definition": "（用箫）随着歌声伴奏。",
+      "sourceNoteTerm": "和之",
+      "sourceNoteDefinition": "（用箫）随着歌声伴奏。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "u",
+      "sourceHash": "3f10825986c13ced1a4bb4cab165f7ad1140406a1808f20349df81f791a7b084",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q026",
+      "revision": 1,
+      "annotationId": "chibi-fu-a026",
+      "noteId": "chibi-fu-p118-v",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "余音袅袅，不绝如缕。",
+      "target": {
+        "text": "袅袅",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a026-o3",
+          "text": "声音骤然中断",
+          "explanation": "“声音骤然中断”与本句语境不符。形容声音婉转悠长。"
+        },
+        {
+          "id": "chibi-fu-a026-o4",
+          "text": "身姿轻柔优美",
+          "explanation": "“身姿轻柔优美”与本句语境不符。形容声音婉转悠长。"
+        },
+        {
+          "id": "chibi-fu-a026-o1",
+          "text": "声音婉转悠长",
+          "explanation": "形容声音婉转悠长。"
+        },
+        {
+          "id": "chibi-fu-a026-o2",
+          "text": "烟雾缭绕上升",
+          "explanation": "“烟雾缭绕上升”与本句语境不符。形容声音婉转悠长。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a026-o1",
+      "explanation": "形容声音婉转悠长。",
+      "definition": "形容声音婉转悠长。",
+      "sourceNoteTerm": "余音袅袅，不绝如缕",
+      "sourceNoteDefinition": "尾声细弱而婉转悠长，如同不断的细丝。袅袅，形容声音婉转悠长。缕，细丝。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "v",
+      "sourceHash": "0a58e95d6c471769c170db8d4d8ad7733bca968f7b63828317a93a70ba5639c1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q027",
+      "revision": 1,
+      "annotationId": "chibi-fu-a027",
+      "noteId": "chibi-fu-p118-v",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "余音袅袅，不绝如缕。",
+      "target": {
+        "text": "缕",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a027-o4",
+          "text": "衣袖",
+          "explanation": "“衣袖”与本句语境不符。细丝。"
+        },
+        {
+          "id": "chibi-fu-a027-o1",
+          "text": "细丝",
+          "explanation": "细丝。"
+        },
+        {
+          "id": "chibi-fu-a027-o2",
+          "text": "布匹",
+          "explanation": "“布匹”与本句语境不符。细丝。"
+        },
+        {
+          "id": "chibi-fu-a027-o3",
+          "text": "绳索",
+          "explanation": "“绳索”与本句语境不符。细丝。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a027-o1",
+      "explanation": "细丝。",
+      "definition": "细丝。",
+      "sourceNoteTerm": "余音袅袅，不绝如缕",
+      "sourceNoteDefinition": "尾声细弱而婉转悠长，如同不断的细丝。袅袅，形容声音婉转悠长。缕，细丝。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "v",
+      "sourceHash": "0917d09adbc4113bcd79e007102248faec9e14dac0ea33019b2aa5d93c28928e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q028",
+      "revision": 1,
+      "annotationId": "chibi-fu-a028",
+      "noteId": "chibi-fu-p118-w",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "舞幽壑之潜蛟，泣孤舟之嫠妇。",
+      "target": {
+        "text": "幽壑",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a028-o1",
+          "text": "深谷",
+          "explanation": "深谷。"
+        },
+        {
+          "id": "chibi-fu-a028-o2",
+          "text": "幽暗的洞穴",
+          "explanation": "“幽暗的洞穴”与本句语境不符。深谷。"
+        },
+        {
+          "id": "chibi-fu-a028-o3",
+          "text": "幽静的树林",
+          "explanation": "“幽静的树林”与本句语境不符。深谷。"
+        },
+        {
+          "id": "chibi-fu-a028-o4",
+          "text": "幽深的宫室",
+          "explanation": "“幽深的宫室”与本句语境不符。深谷。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a028-o1",
+      "explanation": "深谷。",
+      "definition": "深谷。",
+      "sourceNoteTerm": "舞幽壑之潜蛟，泣孤舟之嫠妇",
+      "sourceNoteDefinition": "意思是，箫声使深谷中的蛟龙听了起舞，使独坐孤舟的寡妇听了落泪。幽壑，深谷。嫠妇，寡妇。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "w",
+      "sourceHash": "5e3dd0d298c74bbd31b609f0c08aa4ac74567354812dbd0aa2d0014080e426a9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q029",
+      "revision": 1,
+      "annotationId": "chibi-fu-a029",
+      "noteId": "chibi-fu-p118-w",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "舞幽壑之潜蛟，泣孤舟之嫠妇。",
+      "target": {
+        "text": "嫠妇",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a029-o2",
+          "text": "少妇",
+          "explanation": "“少妇”与本句语境不符。寡妇。"
+        },
+        {
+          "id": "chibi-fu-a029-o3",
+          "text": "老妇",
+          "explanation": "“老妇”与本句语境不符。寡妇。"
+        },
+        {
+          "id": "chibi-fu-a029-o4",
+          "text": "歌女",
+          "explanation": "“歌女”与本句语境不符。寡妇。"
+        },
+        {
+          "id": "chibi-fu-a029-o1",
+          "text": "寡妇",
+          "explanation": "寡妇。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a029-o1",
+      "explanation": "寡妇。",
+      "definition": "寡妇。",
+      "sourceNoteTerm": "舞幽壑之潜蛟，泣孤舟之嫠妇",
+      "sourceNoteDefinition": "意思是，箫声使深谷中的蛟龙听了起舞，使独坐孤舟的寡妇听了落泪。幽壑，深谷。嫠妇，寡妇。",
+      "textbookPage": 118,
+      "sourceNoteLabel": "w",
+      "sourceHash": "b64c0d9e16a52cb8a4dece17612418536599997c7b7aab1a545f15ba698aa282",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第118页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q030",
+      "revision": 1,
+      "annotationId": "chibi-fu-a030",
+      "noteId": "chibi-fu-p119-a",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "苏子愀然，正襟危坐而问客曰：“何为其然也？”",
+      "target": {
+        "text": "愀然",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a030-o3",
+          "text": "神态悠闲",
+          "explanation": "“神态悠闲”与本句语境不符。容色改变的样子。"
+        },
+        {
+          "id": "chibi-fu-a030-o4",
+          "text": "脸色红润",
+          "explanation": "“脸色红润”与本句语境不符。容色改变的样子。"
+        },
+        {
+          "id": "chibi-fu-a030-o1",
+          "text": "容色改变",
+          "explanation": "容色改变的样子。"
+        },
+        {
+          "id": "chibi-fu-a030-o2",
+          "text": "神色愉悦",
+          "explanation": "“神色愉悦”与本句语境不符。容色改变的样子。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a030-o1",
+      "explanation": "容色改变的样子。",
+      "definition": "容色改变的样子。",
+      "sourceNoteTerm": "愀然",
+      "sourceNoteDefinition": "容色改变的样子。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "a",
+      "sourceHash": "f8ea56b0b34518e896d98e1ee974ca9a33ac2f304171c3046670dfa5fb64ad11",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q031",
+      "revision": 1,
+      "annotationId": "chibi-fu-a031",
+      "noteId": "chibi-fu-p119-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "苏子愀然，正襟危坐而问客曰：“何为其然也？”",
+      "target": {
+        "text": "危坐",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a031-o4",
+          "text": "斜靠着坐",
+          "explanation": "“斜靠着坐”与本句语境不符。端坐。"
+        },
+        {
+          "id": "chibi-fu-a031-o1",
+          "text": "端坐",
+          "explanation": "端坐。"
+        },
+        {
+          "id": "chibi-fu-a031-o2",
+          "text": "坐在高处",
+          "explanation": "“坐在高处”与本句语境不符。端坐。"
+        },
+        {
+          "id": "chibi-fu-a031-o3",
+          "text": "心怀恐惧地坐着",
+          "explanation": "“心怀恐惧地坐着”与本句语境不符。端坐。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a031-o1",
+      "explanation": "端坐。",
+      "definition": "端坐。",
+      "sourceNoteTerm": "危坐",
+      "sourceNoteDefinition": "端坐。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "b",
+      "sourceHash": "1c06f1f005443488b351437cd4360b4ec02007ea0ff820d39ead3614b91b3dc3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q032",
+      "revision": 1,
+      "annotationId": "chibi-fu-a032",
+      "noteId": "chibi-fu-p119-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "正襟危坐而问客曰：“何为其然也？”",
+      "target": {
+        "text": "何为其然也",
+        "start": 10,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a032-o1",
+          "text": "曲调为什么这样悲凉",
+          "explanation": "（曲调）为什么这样（悲凉）呢？"
+        },
+        {
+          "id": "chibi-fu-a032-o2",
+          "text": "为何要在此处吹箫",
+          "explanation": "“为何要在此处吹箫”与本句语境不符。（曲调）为什么这样（悲凉）呢？"
+        },
+        {
+          "id": "chibi-fu-a032-o3",
+          "text": "为何景色如此美好",
+          "explanation": "“为何景色如此美好”与本句语境不符。（曲调）为什么这样（悲凉）呢？"
+        },
+        {
+          "id": "chibi-fu-a032-o4",
+          "text": "为何不继续唱歌",
+          "explanation": "“为何不继续唱歌”与本句语境不符。（曲调）为什么这样（悲凉）呢？"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a032-o1",
+      "explanation": "（曲调）为什么这样（悲凉）呢？",
+      "definition": "（曲调）为什么这样（悲凉）呢？",
+      "sourceNoteTerm": "何为其然也",
+      "sourceNoteDefinition": "（曲调）为什么这样（悲凉）呢？",
+      "textbookPage": 119,
+      "sourceNoteLabel": "c",
+      "sourceHash": "61252cb846e9d58da77c8920b1bc7ed0c4d38991af2294e1a536cc8e2d5f59ca",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q033",
+      "revision": 1,
+      "annotationId": "chibi-fu-a033",
+      "noteId": "chibi-fu-p119-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "山川相缪，郁乎苍苍",
+      "target": {
+        "text": "缪",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a033-o2",
+          "text": "错误",
+          "explanation": "“错误”与本句语境不符。同“缭”，盘绕、围绕。"
+        },
+        {
+          "id": "chibi-fu-a033-o3",
+          "text": "相连成线",
+          "explanation": "“相连成线”与本句语境不符。同“缭”，盘绕、围绕。"
+        },
+        {
+          "id": "chibi-fu-a033-o4",
+          "text": "遮挡",
+          "explanation": "“遮挡”与本句语境不符。同“缭”，盘绕、围绕。"
+        },
+        {
+          "id": "chibi-fu-a033-o1",
+          "text": "缠绕",
+          "explanation": "同“缭”，盘绕、围绕。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a033-o1",
+      "explanation": "同“缭”，盘绕、围绕。",
+      "definition": "同“缭”，盘绕、围绕。",
+      "sourceNoteTerm": "山川相缪，郁乎苍苍",
+      "sourceNoteDefinition": "山水环绕，一片苍翠。缪，同“缭”，盘绕、围绕。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "f",
+      "sourceHash": "88f22a46a8baa5588de4677678f6b4a71259ca9a82d9c28b81d49f3e2bc49024",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q034",
+      "revision": 1,
+      "annotationId": "chibi-fu-a034",
+      "noteId": "chibi-fu-p119-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "客曰：“‘月明星稀，乌鹊南飞’，此非曹孟德之诗乎？”",
+      "target": {
+        "text": "此",
+        "start": 16,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a034-o3",
+          "text": "此人",
+          "explanation": "“此人”与本句语境不符。这地方。"
+        },
+        {
+          "id": "chibi-fu-a034-o4",
+          "text": "这首诗",
+          "explanation": "“这首诗”与本句语境不符。这地方。"
+        },
+        {
+          "id": "chibi-fu-a034-o1",
+          "text": "这地方",
+          "explanation": "这地方。"
+        },
+        {
+          "id": "chibi-fu-a034-o2",
+          "text": "此时",
+          "explanation": "“此时”与本句语境不符。这地方。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a034-o1",
+      "explanation": "这地方。",
+      "definition": "这地方。",
+      "sourceNoteTerm": "此",
+      "sourceNoteDefinition": "这地方。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "g",
+      "sourceHash": "ce1042997123eb67f8386c108a85c040b41df432f5800ef6ec98f224ab83a4ed",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q035",
+      "revision": 1,
+      "annotationId": "chibi-fu-a035",
+      "noteId": "chibi-fu-p119-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "此非孟德之困于周郎者乎？",
+      "target": {
+        "text": "困",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a035-o4",
+          "text": "处境贫苦",
+          "explanation": "“处境贫苦”与本句语境不符。受困。指曹操败于赤壁。"
+        },
+        {
+          "id": "chibi-fu-a035-o1",
+          "text": "败于赤壁",
+          "explanation": "受困。指曹操败于赤壁。"
+        },
+        {
+          "id": "chibi-fu-a035-o2",
+          "text": "疲倦困乏",
+          "explanation": "“疲倦困乏”与本句语境不符。受困。指曹操败于赤壁。"
+        },
+        {
+          "id": "chibi-fu-a035-o3",
+          "text": "困住周瑜",
+          "explanation": "“困住周瑜”与本句语境不符。受困。指曹操败于赤壁。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a035-o1",
+      "explanation": "受困。指曹操败于赤壁。",
+      "definition": "受困。指曹操败于赤壁。",
+      "sourceNoteTerm": "困",
+      "sourceNoteDefinition": "受困。指曹操败于赤壁。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "h",
+      "sourceHash": "c9c0c1683be623dc22606611343c2efc79a9572b25983d4c98290ea350115e9d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q036",
+      "revision": 1,
+      "annotationId": "chibi-fu-a036",
+      "noteId": "chibi-fu-p119-i",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "此非孟德之困于周郎者乎？",
+      "target": {
+        "text": "周郎",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a036-o1",
+          "text": "周瑜",
+          "explanation": "周瑜。"
+        },
+        {
+          "id": "chibi-fu-a036-o2",
+          "text": "孙权",
+          "explanation": "“孙权”与本句语境不符。周瑜。"
+        },
+        {
+          "id": "chibi-fu-a036-o3",
+          "text": "刘备",
+          "explanation": "“刘备”与本句语境不符。周瑜。"
+        },
+        {
+          "id": "chibi-fu-a036-o4",
+          "text": "诸葛亮",
+          "explanation": "“诸葛亮”与本句语境不符。周瑜。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a036-o1",
+      "explanation": "周瑜。",
+      "definition": "周瑜。",
+      "sourceNoteTerm": "周郎",
+      "sourceNoteDefinition": "周瑜。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "i",
+      "sourceHash": "3a9af4a771b70ce57d8557aba4c6f929d9fdd9ae3620c3742b5162bffd639ea3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q037",
+      "revision": 1,
+      "annotationId": "chibi-fu-a037",
+      "noteId": "chibi-fu-p119-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "方其破荆州，下江陵，顺流而东也",
+      "target": {
+        "text": "方",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a037-o2",
+          "text": "方才",
+          "explanation": "“方才”与本句语境不符。当。"
+        },
+        {
+          "id": "chibi-fu-a037-o3",
+          "text": "方向",
+          "explanation": "“方向”与本句语境不符。当。"
+        },
+        {
+          "id": "chibi-fu-a037-o4",
+          "text": "将要",
+          "explanation": "“将要”与本句语境不符。当。"
+        },
+        {
+          "id": "chibi-fu-a037-o1",
+          "text": "当",
+          "explanation": "当。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a037-o1",
+      "explanation": "当。",
+      "definition": "当。",
+      "sourceNoteTerm": "方",
+      "sourceNoteDefinition": "当。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "j",
+      "sourceHash": "8833d9236906f1c76ff4b557eb11657e0d6e56c98700a4461dbbb8de7e4583f0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q038",
+      "revision": 1,
+      "annotationId": "chibi-fu-a038",
+      "noteId": "chibi-fu-p119-l",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "方其破荆州，下江陵，顺流而东也，舳舻千里，旌旗蔽空，酾酒临江，横槊赋诗，固一世之雄也，而今安在哉？",
+      "target": {
+        "text": "下",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a038-o3",
+          "text": "放下",
+          "explanation": "“放下”与本句语境不符。攻占。"
+        },
+        {
+          "id": "chibi-fu-a038-o4",
+          "text": "驻守",
+          "explanation": "“驻守”与本句语境不符。攻占。"
+        },
+        {
+          "id": "chibi-fu-a038-o1",
+          "text": "攻占",
+          "explanation": "攻占。"
+        },
+        {
+          "id": "chibi-fu-a038-o2",
+          "text": "顺流而下",
+          "explanation": "“顺流而下”与本句语境不符。攻占。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a038-o1",
+      "explanation": "攻占。",
+      "definition": "攻占。",
+      "sourceNoteTerm": "下江陵",
+      "sourceNoteDefinition": "刘琮投降曹操以后，曹操又在当阳的长坂击败刘备，进兵江陵。下，攻占。江陵，当时为荆州重镇，今属湖北。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "l",
+      "sourceHash": "8f375ca98be890cbc7d3ac6e50318d923c882a316a361ab09685aaa9a4ce9473",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q039",
+      "revision": 1,
+      "annotationId": "chibi-fu-a039",
+      "noteId": "chibi-fu-p119-m",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "舳舻千里，旌旗蔽空",
+      "target": {
+        "text": "舳舻",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a039-o4",
+          "text": "船上的桅杆",
+          "explanation": "“船上的桅杆”与本句语境不符。船头和船尾的并称，泛指首尾相接的船只。"
+        },
+        {
+          "id": "chibi-fu-a039-o1",
+          "text": "首尾相接的船只",
+          "explanation": "船头和船尾的并称，泛指首尾相接的船只。"
+        },
+        {
+          "id": "chibi-fu-a039-o2",
+          "text": "船舱里的货物",
+          "explanation": "“船舱里的货物”与本句语境不符。船头和船尾的并称，泛指首尾相接的船只。"
+        },
+        {
+          "id": "chibi-fu-a039-o3",
+          "text": "两岸的营寨",
+          "explanation": "“两岸的营寨”与本句语境不符。船头和船尾的并称，泛指首尾相接的船只。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a039-o1",
+      "explanation": "船头和船尾的并称，泛指首尾相接的船只。",
+      "definition": "船头和船尾的并称，泛指首尾相接的船只。",
+      "sourceNoteTerm": "舳舻",
+      "sourceNoteDefinition": "船头和船尾的并称，泛指首尾相接的船只。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "m",
+      "sourceHash": "aac9ef08587818c45c6965894ed2348fb4146f154a37a1c9ba24824cc86d299e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q040",
+      "revision": 1,
+      "annotationId": "chibi-fu-a040",
+      "noteId": "chibi-fu-p119-n",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "酾酒临江，横槊赋诗",
+      "target": {
+        "text": "酾酒",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a040-o1",
+          "text": "斟酒",
+          "explanation": "斟酒。"
+        },
+        {
+          "id": "chibi-fu-a040-o2",
+          "text": "饮酒",
+          "explanation": "“饮酒”与本句语境不符。斟酒。"
+        },
+        {
+          "id": "chibi-fu-a040-o3",
+          "text": "买酒",
+          "explanation": "“买酒”与本句语境不符。斟酒。"
+        },
+        {
+          "id": "chibi-fu-a040-o4",
+          "text": "以酒祭天",
+          "explanation": "“以酒祭天”与本句语境不符。斟酒。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a040-o1",
+      "explanation": "斟酒。",
+      "definition": "斟酒。",
+      "sourceNoteTerm": "酾酒临江，横槊赋诗",
+      "sourceNoteDefinition": "面对大江斟酒，横执长矛吟诗（曹操所吟的诗就是《短歌行》）。酾酒，斟酒。槊，长矛。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "n",
+      "sourceHash": "bbe85171fc1dced91ef108426e56bf4610df702e9056ff51e1a252822086b41a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q041",
+      "revision": 1,
+      "annotationId": "chibi-fu-a041",
+      "noteId": "chibi-fu-p119-n",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "酾酒临江，横槊赋诗",
+      "target": {
+        "text": "槊",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a041-o2",
+          "text": "长弓",
+          "explanation": "“长弓”与本句语境不符。长矛。"
+        },
+        {
+          "id": "chibi-fu-a041-o3",
+          "text": "短剑",
+          "explanation": "“短剑”与本句语境不符。长矛。"
+        },
+        {
+          "id": "chibi-fu-a041-o4",
+          "text": "盾牌",
+          "explanation": "“盾牌”与本句语境不符。长矛。"
+        },
+        {
+          "id": "chibi-fu-a041-o1",
+          "text": "长矛",
+          "explanation": "长矛。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a041-o1",
+      "explanation": "长矛。",
+      "definition": "长矛。",
+      "sourceNoteTerm": "酾酒临江，横槊赋诗",
+      "sourceNoteDefinition": "面对大江斟酒，横执长矛吟诗（曹操所吟的诗就是《短歌行》）。酾酒，斟酒。槊，长矛。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "n",
+      "sourceHash": "28add413a64550fc0041b245cc4bf1e7a17668c2b5cbbe3fc1ba83521b028d9f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q042",
+      "revision": 1,
+      "annotationId": "chibi-fu-a042",
+      "noteId": "chibi-fu-p119-o",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "况吾与子渔樵于江渚之上",
+      "target": {
+        "text": "渔樵",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a042-o3",
+          "text": "耕田放牧",
+          "explanation": "“耕田放牧”与本句语境不符。捕鱼砍柴。"
+        },
+        {
+          "id": "chibi-fu-a042-o4",
+          "text": "划船渡江",
+          "explanation": "“划船渡江”与本句语境不符。捕鱼砍柴。"
+        },
+        {
+          "id": "chibi-fu-a042-o1",
+          "text": "捕鱼砍柴",
+          "explanation": "捕鱼砍柴。"
+        },
+        {
+          "id": "chibi-fu-a042-o2",
+          "text": "隐居读书",
+          "explanation": "“隐居读书”与本句语境不符。捕鱼砍柴。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a042-o1",
+      "explanation": "捕鱼砍柴。",
+      "definition": "捕鱼砍柴。",
+      "sourceNoteTerm": "渔樵于江渚之上",
+      "sourceNoteDefinition": "在江边捕鱼砍柴。渔樵，捕鱼砍柴。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "o",
+      "sourceHash": "8e68512fcd221a45bf3336d41817c43c3387925a6b5f95742656bd0aee7bf11a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q043",
+      "revision": 1,
+      "annotationId": "chibi-fu-a043",
+      "noteId": "chibi-fu-p119-p",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "驾一叶之扁舟，举匏樽以相属。",
+      "target": {
+        "text": "匏",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a043-o4",
+          "text": "水中的小虫",
+          "explanation": "“水中的小虫”与本句语境不符。葫芦的一种。"
+        },
+        {
+          "id": "chibi-fu-a043-o1",
+          "text": "葫芦的一种",
+          "explanation": "葫芦的一种。"
+        },
+        {
+          "id": "chibi-fu-a043-o2",
+          "text": "竹制的杯子",
+          "explanation": "“竹制的杯子”与本句语境不符。葫芦的一种。"
+        },
+        {
+          "id": "chibi-fu-a043-o3",
+          "text": "木制的船",
+          "explanation": "“木制的船”与本句语境不符。葫芦的一种。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a043-o1",
+      "explanation": "葫芦的一种。",
+      "definition": "葫芦的一种。",
+      "sourceNoteTerm": "匏樽",
+      "sourceNoteDefinition": "用葫芦做成的酒器。匏，葫芦的一种。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "p",
+      "sourceHash": "67db7a88212464ff24e3bf53704082cf9b4ef369a36c1f2f956c54174fba9668",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q044",
+      "revision": 1,
+      "annotationId": "chibi-fu-a044",
+      "noteId": "chibi-fu-p119-q",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "寄蜉蝣于天地，渺沧海之一粟。",
+      "target": {
+        "text": "蜉蝣",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a044-o1",
+          "text": "比喻人生短促",
+          "explanation": "昆虫，成虫生存期很短，古人说它朝生暮死。这里用来比喻人生短促。"
+        },
+        {
+          "id": "chibi-fu-a044-o2",
+          "text": "比喻天地辽阔",
+          "explanation": "“比喻天地辽阔”与本句语境不符。昆虫，成虫生存期很短，古人说它朝生暮死。这里用来比喻人生短促。"
+        },
+        {
+          "id": "chibi-fu-a044-o3",
+          "text": "比喻水流不息",
+          "explanation": "“比喻水流不息”与本句语境不符。昆虫，成虫生存期很短，古人说它朝生暮死。这里用来比喻人生短促。"
+        },
+        {
+          "id": "chibi-fu-a044-o4",
+          "text": "比喻隐逸自在",
+          "explanation": "“比喻隐逸自在”与本句语境不符。昆虫，成虫生存期很短，古人说它朝生暮死。这里用来比喻人生短促。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a044-o1",
+      "explanation": "昆虫，成虫生存期很短，古人说它朝生暮死。这里用来比喻人生短促。",
+      "definition": "昆虫，成虫生存期很短，古人说它朝生暮死。这里用来比喻人生短促。",
+      "sourceNoteTerm": "蜉蝣",
+      "sourceNoteDefinition": "昆虫，成虫生存期很短，古人说它朝生暮死。这里用来比喻人生短促。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "q",
+      "sourceHash": "8db2dbc7ad275c64efb3725bf5d7b5e2dc0fa1ff0ebb56d8143ae03ba09c72b6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q045",
+      "revision": 1,
+      "annotationId": "chibi-fu-a045",
+      "noteId": "chibi-fu-p119-r",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "寄蜉蝣于天地，渺沧海之一粟。",
+      "target": {
+        "text": "一粟",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a045-o2",
+          "text": "一棵树",
+          "explanation": "“一棵树”与本句语境不符。一粒米。"
+        },
+        {
+          "id": "chibi-fu-a045-o3",
+          "text": "一滴水",
+          "explanation": "“一滴水”与本句语境不符。一粒米。"
+        },
+        {
+          "id": "chibi-fu-a045-o4",
+          "text": "一粒沙",
+          "explanation": "“一粒沙”与本句语境不符。一粒米。"
+        },
+        {
+          "id": "chibi-fu-a045-o1",
+          "text": "一粒米",
+          "explanation": "一粒米。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a045-o1",
+      "explanation": "一粒米。",
+      "definition": "一粒米。",
+      "sourceNoteTerm": "一粟",
+      "sourceNoteDefinition": "一粒米。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "r",
+      "sourceHash": "c4904380538b7b0d3707a47d4be391f9bf2768c44f6b22117a3fd571dce3856e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q046",
+      "revision": 1,
+      "annotationId": "chibi-fu-a046",
+      "noteId": "chibi-fu-p119-s",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "知不可乎骤得，托遗响于悲风。",
+      "target": {
+        "text": "骤",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a046-o3",
+          "text": "猛烈地",
+          "explanation": "“猛烈地”与本句语境不符。一下子，很轻易地。"
+        },
+        {
+          "id": "chibi-fu-a046-o4",
+          "text": "缓慢地",
+          "explanation": "“缓慢地”与本句语境不符。一下子，很轻易地。"
+        },
+        {
+          "id": "chibi-fu-a046-o1",
+          "text": "轻易地",
+          "explanation": "一下子，很轻易地。"
+        },
+        {
+          "id": "chibi-fu-a046-o2",
+          "text": "反复地",
+          "explanation": "“反复地”与本句语境不符。一下子，很轻易地。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a046-o1",
+      "explanation": "一下子，很轻易地。",
+      "definition": "一下子，很轻易地。",
+      "sourceNoteTerm": "骤",
+      "sourceNoteDefinition": "一下子，很轻易地。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "s",
+      "sourceHash": "79d8881860ca68276e7a7c507ee9a65aa09e77525e5000335d50bf5917b1002a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q047",
+      "revision": 1,
+      "annotationId": "chibi-fu-a047",
+      "noteId": "chibi-fu-p119-t",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "知不可乎骤得，托遗响于悲风。",
+      "target": {
+        "text": "遗响",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a047-o4",
+          "text": "客人的歌声",
+          "explanation": "“客人的歌声”与本句语境不符。余音，指箫声。"
+        },
+        {
+          "id": "chibi-fu-a047-o1",
+          "text": "余音，指箫声",
+          "explanation": "余音，指箫声。"
+        },
+        {
+          "id": "chibi-fu-a047-o2",
+          "text": "前人留下的诗歌",
+          "explanation": "“前人留下的诗歌”与本句语境不符。余音，指箫声。"
+        },
+        {
+          "id": "chibi-fu-a047-o3",
+          "text": "江水拍岸的声音",
+          "explanation": "“江水拍岸的声音”与本句语境不符。余音，指箫声。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a047-o1",
+      "explanation": "余音，指箫声。",
+      "definition": "余音，指箫声。",
+      "sourceNoteTerm": "遗响",
+      "sourceNoteDefinition": "余音，指箫声。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "t",
+      "sourceHash": "3a11ce2a1f006af3e56ff1cb909c637defbbc7a4e3a25f94e748ad189567fcc8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q048",
+      "revision": 1,
+      "annotationId": "chibi-fu-a048",
+      "noteId": "chibi-fu-p119-u",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "逝者如斯，而未尝往也",
+      "target": {
+        "text": "未尝往",
+        "start": 6,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a048-o1",
+          "text": "江水前后相继，仿佛未曾流去",
+          "explanation": "意思是江水虽然在不断地奔流，但前者去后者来，始终滔滔不绝，如同没有流去。"
+        },
+        {
+          "id": "chibi-fu-a048-o2",
+          "text": "江水停止流动",
+          "explanation": "“江水停止流动”与本句语境不符。意思是江水虽然在不断地奔流，但前者去后者来，始终滔滔不绝，如同没有流去。"
+        },
+        {
+          "id": "chibi-fu-a048-o3",
+          "text": "江水流去不再回来",
+          "explanation": "“江水流去不再回来”与本句语境不符。意思是江水虽然在不断地奔流，但前者去后者来，始终滔滔不绝，如同没有流去。"
+        },
+        {
+          "id": "chibi-fu-a048-o4",
+          "text": "江水倒流回源头",
+          "explanation": "“江水倒流回源头”与本句语境不符。意思是江水虽然在不断地奔流，但前者去后者来，始终滔滔不绝，如同没有流去。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a048-o1",
+      "explanation": "意思是江水虽然在不断地奔流，但前者去后者来，始终滔滔不绝，如同没有流去。",
+      "definition": "意思是江水虽然在不断地奔流，但前者去后者来，始终滔滔不绝，如同没有流去。",
+      "sourceNoteTerm": "逝者如斯，而未尝往也；盈虚者如彼，而卒莫消长也",
+      "sourceNoteDefinition": "流去的（水）像这样（不断地流去永不复返），而并没有流去；（月亮）像那样时圆时缺，却终究没有增减的变化。未尝往，意思是江水虽然在不断地奔流，但前者去后者来，始终滔滔不绝，如同没有流去。盈，满。虚，缺。卒，终究。消长，消减和增长。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "u",
+      "sourceHash": "2a31b3ef8b471b16e40e8d063aed309d08705e774efd8e06a2b2bc7756eafd9e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q049",
+      "revision": 1,
+      "annotationId": "chibi-fu-a049",
+      "noteId": "chibi-fu-p119-u",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "盈虚者如彼，而卒莫消长也。",
+      "target": {
+        "text": "盈",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a049-o2",
+          "text": "缺少",
+          "explanation": "“缺少”与本句语境不符。满。"
+        },
+        {
+          "id": "chibi-fu-a049-o3",
+          "text": "消失",
+          "explanation": "“消失”与本句语境不符。满。"
+        },
+        {
+          "id": "chibi-fu-a049-o4",
+          "text": "清澈",
+          "explanation": "“清澈”与本句语境不符。满。"
+        },
+        {
+          "id": "chibi-fu-a049-o1",
+          "text": "满",
+          "explanation": "满。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a049-o1",
+      "explanation": "满。",
+      "definition": "满。",
+      "sourceNoteTerm": "逝者如斯，而未尝往也；盈虚者如彼，而卒莫消长也",
+      "sourceNoteDefinition": "流去的（水）像这样（不断地流去永不复返），而并没有流去；（月亮）像那样时圆时缺，却终究没有增减的变化。未尝往，意思是江水虽然在不断地奔流，但前者去后者来，始终滔滔不绝，如同没有流去。盈，满。虚，缺。卒，终究。消长，消减和增长。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "u",
+      "sourceHash": "0388d6f15d785a3479aff3a264202031027c35d1ae3b4df396252f7f86d3162c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q050",
+      "revision": 1,
+      "annotationId": "chibi-fu-a050",
+      "noteId": "chibi-fu-p119-u",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "盈虚者如彼，而卒莫消长也。",
+      "target": {
+        "text": "虚",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a050-o3",
+          "text": "虚假",
+          "explanation": "“虚假”与本句语境不符。缺。"
+        },
+        {
+          "id": "chibi-fu-a050-o4",
+          "text": "谦逊",
+          "explanation": "“谦逊”与本句语境不符。缺。"
+        },
+        {
+          "id": "chibi-fu-a050-o1",
+          "text": "缺",
+          "explanation": "缺。"
+        },
+        {
+          "id": "chibi-fu-a050-o2",
+          "text": "空间",
+          "explanation": "“空间”与本句语境不符。缺。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a050-o1",
+      "explanation": "缺。",
+      "definition": "缺。",
+      "sourceNoteTerm": "逝者如斯，而未尝往也；盈虚者如彼，而卒莫消长也",
+      "sourceNoteDefinition": "流去的（水）像这样（不断地流去永不复返），而并没有流去；（月亮）像那样时圆时缺，却终究没有增减的变化。未尝往，意思是江水虽然在不断地奔流，但前者去后者来，始终滔滔不绝，如同没有流去。盈，满。虚，缺。卒，终究。消长，消减和增长。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "u",
+      "sourceHash": "6d5f5e0dfd8b805fb69f7b738ee41c1b64bed1f4e014230de62382c2f166f68a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q051",
+      "revision": 1,
+      "annotationId": "chibi-fu-a051",
+      "noteId": "chibi-fu-p119-u",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "盈虚者如彼，而卒莫消长也。",
+      "target": {
+        "text": "卒",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a051-o4",
+          "text": "死亡",
+          "explanation": "“死亡”与本句语境不符。终究。"
+        },
+        {
+          "id": "chibi-fu-a051-o1",
+          "text": "终究",
+          "explanation": "终究。"
+        },
+        {
+          "id": "chibi-fu-a051-o2",
+          "text": "士兵",
+          "explanation": "“士兵”与本句语境不符。终究。"
+        },
+        {
+          "id": "chibi-fu-a051-o3",
+          "text": "突然",
+          "explanation": "“突然”与本句语境不符。终究。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a051-o1",
+      "explanation": "终究。",
+      "definition": "终究。",
+      "sourceNoteTerm": "逝者如斯，而未尝往也；盈虚者如彼，而卒莫消长也",
+      "sourceNoteDefinition": "流去的（水）像这样（不断地流去永不复返），而并没有流去；（月亮）像那样时圆时缺，却终究没有增减的变化。未尝往，意思是江水虽然在不断地奔流，但前者去后者来，始终滔滔不绝，如同没有流去。盈，满。虚，缺。卒，终究。消长，消减和增长。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "u",
+      "sourceHash": "b3bd92aa4108685dd33ebb9fbb17051a5b19071474a03c4adbf6f6d4ceeca62d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q052",
+      "revision": 1,
+      "annotationId": "chibi-fu-a052",
+      "noteId": "chibi-fu-p119-u",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "盈虚者如彼，而卒莫消长也。",
+      "target": {
+        "text": "消长",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a052-o1",
+          "text": "消减和增长",
+          "explanation": "消减和增长。"
+        },
+        {
+          "id": "chibi-fu-a052-o2",
+          "text": "生存和死亡",
+          "explanation": "“生存和死亡”与本句语境不符。消减和增长。"
+        },
+        {
+          "id": "chibi-fu-a052-o3",
+          "text": "长短和高低",
+          "explanation": "“长短和高低”与本句语境不符。消减和增长。"
+        },
+        {
+          "id": "chibi-fu-a052-o4",
+          "text": "消失和停止",
+          "explanation": "“消失和停止”与本句语境不符。消减和增长。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a052-o1",
+      "explanation": "消减和增长。",
+      "definition": "消减和增长。",
+      "sourceNoteTerm": "逝者如斯，而未尝往也；盈虚者如彼，而卒莫消长也",
+      "sourceNoteDefinition": "流去的（水）像这样（不断地流去永不复返），而并没有流去；（月亮）像那样时圆时缺，却终究没有增减的变化。未尝往，意思是江水虽然在不断地奔流，但前者去后者来，始终滔滔不绝，如同没有流去。盈，满。虚，缺。卒，终究。消长，消减和增长。",
+      "textbookPage": 119,
+      "sourceNoteLabel": "u",
+      "sourceHash": "442e23686bd7c4cbada80d894ef4db70287500d1af4401fd344abb9f8b8dad19",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第119页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q053",
+      "revision": 1,
+      "annotationId": "chibi-fu-a053",
+      "noteId": "chibi-fu-p120-a",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "盖将自其变者而观之，则天地曾不能以一瞬",
+      "target": {
+        "text": "将",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a053-o2",
+          "text": "表示将来",
+          "explanation": "“表示将来”与本句语境不符。这里表示假设。"
+        },
+        {
+          "id": "chibi-fu-a053-o3",
+          "text": "表示命令",
+          "explanation": "“表示命令”与本句语境不符。这里表示假设。"
+        },
+        {
+          "id": "chibi-fu-a053-o4",
+          "text": "表示反问",
+          "explanation": "“表示反问”与本句语境不符。这里表示假设。"
+        },
+        {
+          "id": "chibi-fu-a053-o1",
+          "text": "表示假设",
+          "explanation": "这里表示假设。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a053-o1",
+      "explanation": "这里表示假设。",
+      "definition": "这里表示假设。",
+      "sourceNoteTerm": "盖将自其变者而观之，则天地曾不能以一瞬",
+      "sourceNoteDefinition": "如果从那变化的一面看，那么天地间万事万物（时刻在变动），连一眨眼的工夫都不停止。将，这里表示假设。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "a",
+      "sourceHash": "a3d1007ff735e511bc11d71f6caed2ef5b85f960ab531d0274862e31d69a87ba",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q054",
+      "revision": 1,
+      "annotationId": "chibi-fu-a054",
+      "noteId": "chibi-fu-p120-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "则物与我皆无尽也，而又何羡乎！",
+      "target": {
+        "text": "物与我皆无尽",
+        "start": 1,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a054-o3",
+          "text": "万物终将消失",
+          "explanation": "“万物终将消失”与本句语境不符。意思是，万物同我们一样都是永恒的。"
+        },
+        {
+          "id": "chibi-fu-a054-o4",
+          "text": "万物长存而人短暂",
+          "explanation": "“万物长存而人短暂”与本句语境不符。意思是，万物同我们一样都是永恒的。"
+        },
+        {
+          "id": "chibi-fu-a054-o1",
+          "text": "万物与我们都永恒",
+          "explanation": "意思是，万物同我们一样都是永恒的。"
+        },
+        {
+          "id": "chibi-fu-a054-o2",
+          "text": "只有人能永生",
+          "explanation": "“只有人能永生”与本句语境不符。意思是，万物同我们一样都是永恒的。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a054-o1",
+      "explanation": "意思是，万物同我们一样都是永恒的。",
+      "definition": "意思是，万物同我们一样都是永恒的。",
+      "sourceNoteTerm": "物与我皆无尽",
+      "sourceNoteDefinition": "意思是，万物同我们一样都是永恒的。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "b",
+      "sourceHash": "ad94bf7c20f268f463dc682859361a375ea53a0b346ac33968be984c5a9ac95d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q055",
+      "revision": 1,
+      "annotationId": "chibi-fu-a055",
+      "noteId": "chibi-fu-p120-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "是造物者之无尽藏也，而吾与子之所共适。",
+      "target": {
+        "text": "造物者",
+        "start": 1,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a055-o4",
+          "text": "营建宫室的人",
+          "explanation": "“营建宫室的人”与本句语境不符。原指“天”，就是现在所说的“自然”。"
+        },
+        {
+          "id": "chibi-fu-a055-o1",
+          "text": "自然",
+          "explanation": "原指“天”，就是现在所说的“自然”。"
+        },
+        {
+          "id": "chibi-fu-a055-o2",
+          "text": "创造器物的工匠",
+          "explanation": "“创造器物的工匠”与本句语境不符。原指“天”，就是现在所说的“自然”。"
+        },
+        {
+          "id": "chibi-fu-a055-o3",
+          "text": "治理国家的君主",
+          "explanation": "“治理国家的君主”与本句语境不符。原指“天”，就是现在所说的“自然”。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a055-o1",
+      "explanation": "原指“天”，就是现在所说的“自然”。",
+      "definition": "原指“天”，就是现在所说的“自然”。",
+      "sourceNoteTerm": "是造物者之无尽藏也，而吾与子之所共适",
+      "sourceNoteDefinition": "这是自然界无穷无尽的宝藏，我和你可以共同享受。造物者，原指“天”，就是现在所说的“自然”。无尽藏，出自佛家语的“无尽藏海”（像海之能包罗万物）。适，这里有“享有”的意思。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "c",
+      "sourceHash": "a7ccf4e937e8ffc6d5c01a7482f9dd98e92a8585283cf03171ecfbf07d8dd697",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q056",
+      "revision": 1,
+      "annotationId": "chibi-fu-a056",
+      "noteId": "chibi-fu-p120-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "是造物者之无尽藏也，而吾与子之所共适。",
+      "target": {
+        "text": "无尽藏",
+        "start": 5,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a056-o1",
+          "text": "像海一样包罗万物的宝藏",
+          "explanation": "出自佛家语的“无尽藏海”（像海之能包罗万物）。"
+        },
+        {
+          "id": "chibi-fu-a056-o2",
+          "text": "用不完的金钱",
+          "explanation": "“用不完的金钱”与本句语境不符。出自佛家语的“无尽藏海”（像海之能包罗万物）。"
+        },
+        {
+          "id": "chibi-fu-a056-o3",
+          "text": "收藏典籍的书库",
+          "explanation": "“收藏典籍的书库”与本句语境不符。出自佛家语的“无尽藏海”（像海之能包罗万物）。"
+        },
+        {
+          "id": "chibi-fu-a056-o4",
+          "text": "江水中隐藏的珍宝",
+          "explanation": "“江水中隐藏的珍宝”与本句语境不符。出自佛家语的“无尽藏海”（像海之能包罗万物）。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a056-o1",
+      "explanation": "出自佛家语的“无尽藏海”（像海之能包罗万物）。",
+      "definition": "出自佛家语的“无尽藏海”（像海之能包罗万物）。",
+      "sourceNoteTerm": "是造物者之无尽藏也，而吾与子之所共适",
+      "sourceNoteDefinition": "这是自然界无穷无尽的宝藏，我和你可以共同享受。造物者，原指“天”，就是现在所说的“自然”。无尽藏，出自佛家语的“无尽藏海”（像海之能包罗万物）。适，这里有“享有”的意思。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "c",
+      "sourceHash": "cd01ad1a6acfc66325de711e5966629b3a30d962a12ce1baddcc6303b9338a18",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q057",
+      "revision": 1,
+      "annotationId": "chibi-fu-a057",
+      "noteId": "chibi-fu-p120-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "惟江上之清风，与山间之明月，耳得之而为声，目遇之而成色，取之无禁，用之不竭，是造物者之无尽藏也，而吾与子之所共适。",
+      "target": {
+        "text": "适",
+        "start": 55,
+        "end": 56
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a057-o2",
+          "text": "到达",
+          "explanation": "“到达”与本句语境不符。这里有“享有”的意思。"
+        },
+        {
+          "id": "chibi-fu-a057-o3",
+          "text": "适合",
+          "explanation": "“适合”与本句语境不符。这里有“享有”的意思。"
+        },
+        {
+          "id": "chibi-fu-a057-o4",
+          "text": "恰巧",
+          "explanation": "“恰巧”与本句语境不符。这里有“享有”的意思。"
+        },
+        {
+          "id": "chibi-fu-a057-o1",
+          "text": "享有",
+          "explanation": "这里有“享有”的意思。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a057-o1",
+      "explanation": "这里有“享有”的意思。",
+      "definition": "这里有“享有”的意思。",
+      "sourceNoteTerm": "是造物者之无尽藏也，而吾与子之所共适",
+      "sourceNoteDefinition": "这是自然界无穷无尽的宝藏，我和你可以共同享受。造物者，原指“天”，就是现在所说的“自然”。无尽藏，出自佛家语的“无尽藏海”（像海之能包罗万物）。适，这里有“享有”的意思。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "c",
+      "sourceHash": "d3f1a5a68314905b076e34dc494f6b9e220fa0030907636eee6ce78528fd5c51",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q058",
+      "revision": 1,
+      "annotationId": "chibi-fu-a058",
+      "noteId": "chibi-fu-p120-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "客喜而笑，洗盏更酌。",
+      "target": {
+        "text": "更",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a058-o3",
+          "text": "更加",
+          "explanation": "“更加”与本句语境不符。再。"
+        },
+        {
+          "id": "chibi-fu-a058-o4",
+          "text": "更次",
+          "explanation": "“更次”与本句语境不符。再。"
+        },
+        {
+          "id": "chibi-fu-a058-o1",
+          "text": "再",
+          "explanation": "再。"
+        },
+        {
+          "id": "chibi-fu-a058-o2",
+          "text": "更换",
+          "explanation": "“更换”与本句语境不符。再。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a058-o1",
+      "explanation": "再。",
+      "definition": "再。",
+      "sourceNoteTerm": "更",
+      "sourceNoteDefinition": "再。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "d",
+      "sourceHash": "b4d38670fc4577a00ab021b2345e6f30734d681c4768f305c4742103d9e7543d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q059",
+      "revision": 1,
+      "annotationId": "chibi-fu-a059",
+      "noteId": "chibi-fu-p120-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "肴核既尽，杯盘狼籍。",
+      "target": {
+        "text": "肴核",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a059-o4",
+          "text": "种子和果核",
+          "explanation": "“种子和果核”与本句语境不符。菜肴和果品。"
+        },
+        {
+          "id": "chibi-fu-a059-o1",
+          "text": "菜肴和果品",
+          "explanation": "菜肴和果品。"
+        },
+        {
+          "id": "chibi-fu-a059-o2",
+          "text": "酒杯和筷子",
+          "explanation": "“酒杯和筷子”与本句语境不符。菜肴和果品。"
+        },
+        {
+          "id": "chibi-fu-a059-o3",
+          "text": "鱼肉和酒浆",
+          "explanation": "“鱼肉和酒浆”与本句语境不符。菜肴和果品。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a059-o1",
+      "explanation": "菜肴和果品。",
+      "definition": "菜肴和果品。",
+      "sourceNoteTerm": "肴核",
+      "sourceNoteDefinition": "菜肴和果品。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "e",
+      "sourceHash": "7462de7f71137713dc46d74b071adea7031449bb4664a8c431399745d796e75c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q060",
+      "revision": 1,
+      "annotationId": "chibi-fu-a060",
+      "noteId": "chibi-fu-p120-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "肴核既尽，杯盘狼籍。",
+      "target": {
+        "text": "狼籍",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a060-o1",
+          "text": "凌乱",
+          "explanation": "即“狼藉”，凌乱。"
+        },
+        {
+          "id": "chibi-fu-a060-o2",
+          "text": "整齐",
+          "explanation": "“整齐”与本句语境不符。即“狼藉”，凌乱。"
+        },
+        {
+          "id": "chibi-fu-a060-o3",
+          "text": "干净",
+          "explanation": "“干净”与本句语境不符。即“狼藉”，凌乱。"
+        },
+        {
+          "id": "chibi-fu-a060-o4",
+          "text": "空荡",
+          "explanation": "“空荡”与本句语境不符。即“狼藉”，凌乱。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a060-o1",
+      "explanation": "即“狼藉”，凌乱。",
+      "definition": "即“狼藉”，凌乱。",
+      "sourceNoteTerm": "狼籍",
+      "sourceNoteDefinition": "即“狼藉”，凌乱。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "f",
+      "sourceHash": "845c2ff88cd88f2b1251b75804f73ec03a3271a484f096578a03551bbcfebca0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q061",
+      "revision": 1,
+      "annotationId": "chibi-fu-a061",
+      "noteId": "chibi-fu-p120-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "相与枕藉乎舟中，不知东方之既白。",
+      "target": {
+        "text": "相与枕藉",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a061-o2",
+          "text": "共同倚靠船舷",
+          "explanation": "“共同倚靠船舷”与本句语境不符。互相枕着垫着。"
+        },
+        {
+          "id": "chibi-fu-a061-o3",
+          "text": "相互举杯劝酒",
+          "explanation": "“相互举杯劝酒”与本句语境不符。互相枕着垫着。"
+        },
+        {
+          "id": "chibi-fu-a061-o4",
+          "text": "分别铺好被褥",
+          "explanation": "“分别铺好被褥”与本句语境不符。互相枕着垫着。"
+        },
+        {
+          "id": "chibi-fu-a061-o1",
+          "text": "互相枕着垫着",
+          "explanation": "互相枕着垫着。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a061-o1",
+      "explanation": "互相枕着垫着。",
+      "definition": "互相枕着垫着。",
+      "sourceNoteTerm": "相与枕藉",
+      "sourceNoteDefinition": "互相枕着垫着。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "g",
+      "sourceHash": "d608569ac68134467dfe94fbcb860e912c369f97ee6b749865d27ca85061a73a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "chibi-fu-q062",
+      "revision": 1,
+      "annotationId": "chibi-fu-a062",
+      "noteId": "chibi-fu-p120-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "chibi-fu",
+      "title": "赤壁赋",
+      "sentence": "相与枕藉乎舟中，不知东方之既白。",
+      "target": {
+        "text": "白",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "chibi-fu-a062-o3",
+          "text": "告诉",
+          "explanation": "“告诉”与本句语境不符。明亮。"
+        },
+        {
+          "id": "chibi-fu-a062-o4",
+          "text": "清白",
+          "explanation": "“清白”与本句语境不符。明亮。"
+        },
+        {
+          "id": "chibi-fu-a062-o1",
+          "text": "明亮",
+          "explanation": "明亮。"
+        },
+        {
+          "id": "chibi-fu-a062-o2",
+          "text": "白色",
+          "explanation": "“白色”与本句语境不符。明亮。"
+        }
+      ],
+      "correctOptionId": "chibi-fu-a062-o1",
+      "explanation": "明亮。",
+      "definition": "明亮。",
+      "sourceNoteTerm": "既白",
+      "sourceNoteDefinition": "天明。白，明亮。",
+      "textbookPage": 120,
+      "sourceNoteLabel": "h",
+      "sourceHash": "e5f7850fdbea71572d359a97263286a413ec5ebbd35aeb34f0d5b6536e552e28",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第120页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

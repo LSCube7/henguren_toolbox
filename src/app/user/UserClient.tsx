@@ -1,4 +1,6 @@
 "use client";
+import { englishCount } from "@/lib/english-sync";
+import { notesCount } from "@/lib/notes-sync";
 
 import { Dialog as M3eDialog } from "@/app/components/Dialog";
 import { M3eButton } from "@m3e/react/button";
@@ -55,7 +57,7 @@ export function UserClient() {
   const [accountChanging, setAccountChanging] = useState(false);
 
   useEffect(() => {
-    void readLearningPartition(guestLearningOwner, true).then((partition) => setGuestCount(partition.wrongbook.records.length + partition.masteryRecords.length + partition.wrongbook.deletedRecords.length + partition.wrongbook.deletedBatches.length))
+    void readLearningPartition(guestLearningOwner, true).then((partition) => setGuestCount(partition.wrongbook.records.length + partition.masteryRecords.length + partition.wrongbook.deletedRecords.length + partition.wrongbook.deletedBatches.length + englishCount(partition.english) + Number(Boolean(partition.english?.deleted?.length || partition.english?.rounds.some(r => !r.responses.length))) + (notesCount(partition.noteRounds)) + Number(Boolean(partition.noteRounds?.session))))
       .catch(() => showSnackbar(t("user.localOwner.error"), "error"));
   }, [showSnackbar, t]);
 

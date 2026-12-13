@@ -1,0 +1,805 @@
+{
+  "schemaVersion": 1,
+  "id": "daxue-zhidao",
+  "version": 3,
+  "bookId": "selective-upper",
+  "book": "选必上",
+  "title": "大学之道",
+  "questions": [
+    {
+      "id": "daxue-zhidao-q001",
+      "revision": 1,
+      "annotationId": "daxue-zhidao-a001",
+      "noteId": "daxue-zhidao-p45-o",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "daxue-zhidao",
+      "title": "大学之道",
+      "sentence": "大学之道",
+      "target": {
+        "text": "大学之道",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "daxue-zhidao-a001-o2",
+          "text": "进入学校求学的途径",
+          "explanation": "“进入学校求学的途径”与本句语境不符。指穷理、正心、修身、治人的根本原则。"
+        },
+        {
+          "id": "daxue-zhidao-a001-o3",
+          "text": "大人传授给孩子的技艺",
+          "explanation": "“大人传授给孩子的技艺”与本句语境不符。指穷理、正心、修身、治人的根本原则。"
+        },
+        {
+          "id": "daxue-zhidao-a001-o4",
+          "text": "研习礼乐的具体方法",
+          "explanation": "“研习礼乐的具体方法”与本句语境不符。指穷理、正心、修身、治人的根本原则。"
+        },
+        {
+          "id": "daxue-zhidao-a001-o1",
+          "text": "穷理正心、修身治人的根本原则",
+          "explanation": "指穷理、正心、修身、治人的根本原则。"
+        }
+      ],
+      "correctOptionId": "daxue-zhidao-a001-o1",
+      "explanation": "指穷理、正心、修身、治人的根本原则。",
+      "definition": "指穷理、正心、修身、治人的根本原则。",
+      "sourceNoteTerm": "大学之道",
+      "sourceNoteDefinition": "节选自《礼记·大学》（《礼记正义》，上海古籍出版社2008年版）。题目是编者加的。大学之道，指穷理、正心、修身、治人的根本原则。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "o",
+      "sourceHash": "97a5305da42693e5d5271c4c44d31fcccb72826bb730e566ebc269455b30608f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第45页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "daxue-zhidao-q002",
+      "revision": 1,
+      "annotationId": "daxue-zhidao-a002",
+      "noteId": "daxue-zhidao-p45-p",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "daxue-zhidao",
+      "title": "大学之道",
+      "sentence": "大学之道，在明明德，在亲民，在止于至善。",
+      "target": {
+        "text": "明",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "daxue-zhidao-a002-o3",
+          "text": "识别",
+          "explanation": "“识别”与本句语境不符。第一处“明”是动词，指彰明美好的德行。"
+        },
+        {
+          "id": "daxue-zhidao-a002-o4",
+          "text": "说明",
+          "explanation": "“说明”与本句语境不符。第一处“明”是动词，指彰明美好的德行。"
+        },
+        {
+          "id": "daxue-zhidao-a002-o1",
+          "text": "彰明",
+          "explanation": "第一处“明”是动词，指彰明美好的德行。"
+        },
+        {
+          "id": "daxue-zhidao-a002-o2",
+          "text": "明智",
+          "explanation": "“明智”与本句语境不符。第一处“明”是动词，指彰明美好的德行。"
+        }
+      ],
+      "correctOptionId": "daxue-zhidao-a002-o1",
+      "explanation": "第一处“明”是动词，指彰明美好的德行。",
+      "definition": "前一个“明”是动词，彰明。",
+      "sourceNoteTerm": "明明德",
+      "sourceNoteDefinition": "彰明美德。前一个“明”是动词，彰明。明德，美好的德行。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "p",
+      "sourceHash": "1ea14035c2d85872c8512148d13b33bcf32c79d7130939615ce33ca057a22733",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第45页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "daxue-zhidao-q003",
+      "revision": 1,
+      "annotationId": "daxue-zhidao-a003",
+      "noteId": "daxue-zhidao-p45-p",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "daxue-zhidao",
+      "title": "大学之道",
+      "sentence": "大学之道，在明明德，在亲民，在止于至善。",
+      "target": {
+        "text": "明德",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "daxue-zhidao-a003-o4",
+          "text": "聪明的才智",
+          "explanation": "“聪明的才智”与本句语境不符。美好的德行。"
+        },
+        {
+          "id": "daxue-zhidao-a003-o1",
+          "text": "美好的德行",
+          "explanation": "美好的德行。"
+        },
+        {
+          "id": "daxue-zhidao-a003-o2",
+          "text": "光明的前途",
+          "explanation": "“光明的前途”与本句语境不符。美好的德行。"
+        },
+        {
+          "id": "daxue-zhidao-a003-o3",
+          "text": "显赫的名声",
+          "explanation": "“显赫的名声”与本句语境不符。美好的德行。"
+        }
+      ],
+      "correctOptionId": "daxue-zhidao-a003-o1",
+      "explanation": "美好的德行。",
+      "definition": "美好的德行。",
+      "sourceNoteTerm": "明明德",
+      "sourceNoteDefinition": "彰明美德。前一个“明”是动词，彰明。明德，美好的德行。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "p",
+      "sourceHash": "c0e23fa403d3d0de290eb89af95ffe7267989ba43db1e314261fa9fa192eb9ab",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第45页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "daxue-zhidao-q004",
+      "revision": 1,
+      "annotationId": "daxue-zhidao-a004",
+      "noteId": "daxue-zhidao-p45-q",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "daxue-zhidao",
+      "title": "大学之道",
+      "sentence": "大学之道，在明明德，在亲民，在止于至善。",
+      "target": {
+        "text": "亲民",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "daxue-zhidao-a004-o1",
+          "text": "亲近爱抚民众",
+          "explanation": "亲近爱抚民众。一说“亲”当作“新”，“新民”即使天下人去旧立新，去恶向善。"
+        },
+        {
+          "id": "daxue-zhidao-a004-o2",
+          "text": "让亲属治理百姓",
+          "explanation": "“让亲属治理百姓”与本句语境不符。亲近爱抚民众。一说“亲”当作“新”，“新民”即使天下人去旧立新，去恶向善。"
+        },
+        {
+          "id": "daxue-zhidao-a004-o3",
+          "text": "仅仅爱护自己的亲人",
+          "explanation": "“仅仅爱护自己的亲人”与本句语境不符。亲近爱抚民众。一说“亲”当作“新”，“新民”即使天下人去旧立新，去恶向善。"
+        },
+        {
+          "id": "daxue-zhidao-a004-o4",
+          "text": "亲自从事农耕",
+          "explanation": "“亲自从事农耕”与本句语境不符。亲近爱抚民众。一说“亲”当作“新”，“新民”即使天下人去旧立新，去恶向善。"
+        }
+      ],
+      "correctOptionId": "daxue-zhidao-a004-o1",
+      "explanation": "亲近爱抚民众。一说“亲”当作“新”，“新民”即使天下人去旧立新，去恶向善。",
+      "definition": "亲近爱抚民众。一说“亲”当作“新”，“新民”即使天下人去旧立新，去恶向善。",
+      "sourceNoteTerm": "亲民",
+      "sourceNoteDefinition": "亲近爱抚民众。一说“亲”当作“新”，“新民”即使天下人去旧立新，去恶向善。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "q",
+      "sourceHash": "ac8dc5ee7bc6273835966436125423673a8e3202a28fd602f5a06e283ef2b676",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第45页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "daxue-zhidao-q005",
+      "revision": 1,
+      "annotationId": "daxue-zhidao-a005",
+      "noteId": "daxue-zhidao-p45-r",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "daxue-zhidao",
+      "title": "大学之道",
+      "sentence": "大学之道，在明明德，在亲民，在止于至善。",
+      "target": {
+        "text": "止于至善",
+        "start": 15,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "daxue-zhidao-a005-o2",
+          "text": "停止一切政务",
+          "explanation": "“停止一切政务”不符合此处语境。“止于”意在达到，“至善”说修养的最高目标。"
+        },
+        {
+          "id": "daxue-zhidao-a005-o3",
+          "text": "只求博学多闻",
+          "explanation": "“只求博学多闻”不符合此处语境。“止于”意在达到，“至善”说修养的最高目标。"
+        },
+        {
+          "id": "daxue-zhidao-a005-o4",
+          "text": "守住家族原有地位",
+          "explanation": "“守住家族原有地位”不符合此处语境。“止于”意在达到，“至善”说修养的最高目标。"
+        },
+        {
+          "id": "daxue-zhidao-a005-o1",
+          "text": "达到道德修养的最高境界",
+          "explanation": "“止于”意在达到，“至善”说修养的最高目标。"
+        }
+      ],
+      "correctOptionId": "daxue-zhidao-a005-o1",
+      "explanation": "“止于”意在达到，“至善”说修养的最高目标。",
+      "definition": "达到道德修养的最高境界。",
+      "sourceNoteTerm": "止于至善",
+      "sourceNoteDefinition": "达到道德修养的最高境界。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "r",
+      "sourceHash": "a02e686d86ff102d608a1bc555fe4700113f3b4f210c9bc3053ea0041e9f0df1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第45页（PDF第50页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "daxue-zhidao-q006",
+      "revision": 1,
+      "annotationId": "daxue-zhidao-a006",
+      "noteId": "daxue-zhidao-p45-s",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "daxue-zhidao",
+      "title": "大学之道",
+      "sentence": "知止而后有定，定而后能静，静而后能安，安而后能虑，虑而后能得。",
+      "target": {
+        "text": "知止而后有定",
+        "start": 0,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "daxue-zhidao-a006-o3",
+          "text": "懂得克制才能定下规矩",
+          "explanation": "“懂得克制才能定下规矩”与本句语境不符。知道要达到的“至善”境界，则志向坚定不移。"
+        },
+        {
+          "id": "daxue-zhidao-a006-o4",
+          "text": "确立志向以后才知道停止",
+          "explanation": "“确立志向以后才知道停止”与本句语境不符。知道要达到的“至善”境界，则志向坚定不移。"
+        },
+        {
+          "id": "daxue-zhidao-a006-o1",
+          "text": "知道至善的目标才会志向坚定",
+          "explanation": "知道要达到的“至善”境界，则志向坚定不移。"
+        },
+        {
+          "id": "daxue-zhidao-a006-o2",
+          "text": "停止学习便能心神安定",
+          "explanation": "“停止学习便能心神安定”与本句语境不符。知道要达到的“至善”境界，则志向坚定不移。"
+        }
+      ],
+      "correctOptionId": "daxue-zhidao-a006-o1",
+      "explanation": "知道要达到的“至善”境界，则志向坚定不移。",
+      "definition": "知道要达到的“至善”境界，则志向坚定不移。",
+      "sourceNoteTerm": "知止而后有定",
+      "sourceNoteDefinition": "知道要达到的“至善”境界，则志向坚定不移。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "s",
+      "sourceHash": "a25f6f86c8006c67acb863cc3b77700e119ba0c581fcc9ffc8345aba373f3fef",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第45页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "daxue-zhidao-q007",
+      "revision": 1,
+      "annotationId": "daxue-zhidao-a007",
+      "noteId": "daxue-zhidao-p45-t",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "daxue-zhidao",
+      "title": "大学之道",
+      "sentence": "知止而后有定，定而后能静，静而后能安，安而后能虑，虑而后能得。",
+      "target": {
+        "text": "静",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "daxue-zhidao-a007-o4",
+          "text": "默不作声",
+          "explanation": "“默不作声”与本句语境不符。心不妄动。"
+        },
+        {
+          "id": "daxue-zhidao-a007-o1",
+          "text": "心不妄动",
+          "explanation": "心不妄动。"
+        },
+        {
+          "id": "daxue-zhidao-a007-o2",
+          "text": "环境寂静",
+          "explanation": "“环境寂静”与本句语境不符。心不妄动。"
+        },
+        {
+          "id": "daxue-zhidao-a007-o3",
+          "text": "停止行动",
+          "explanation": "“停止行动”与本句语境不符。心不妄动。"
+        }
+      ],
+      "correctOptionId": "daxue-zhidao-a007-o1",
+      "explanation": "心不妄动。",
+      "definition": "心不妄动。",
+      "sourceNoteTerm": "静",
+      "sourceNoteDefinition": "心不妄动。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "t",
+      "sourceHash": "f37da4dcb22826d787f30ce055aa008aa6675088bb4437a432f6c28993e67e77",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第45页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "daxue-zhidao-q008",
+      "revision": 1,
+      "annotationId": "daxue-zhidao-a008",
+      "noteId": "daxue-zhidao-p45-u",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "daxue-zhidao",
+      "title": "大学之道",
+      "sentence": "知止而后有定，定而后能静，静而后能安，安而后能虑，虑而后能得。",
+      "target": {
+        "text": "安",
+        "start": 17,
+        "end": 18
+      },
+      "options": [
+        {
+          "id": "daxue-zhidao-a008-o1",
+          "text": "性情安和",
+          "explanation": "性情安和。"
+        },
+        {
+          "id": "daxue-zhidao-a008-o2",
+          "text": "居住安稳",
+          "explanation": "“居住安稳”与本句语境不符。性情安和。"
+        },
+        {
+          "id": "daxue-zhidao-a008-o3",
+          "text": "安排妥当",
+          "explanation": "“安排妥当”与本句语境不符。性情安和。"
+        },
+        {
+          "id": "daxue-zhidao-a008-o4",
+          "text": "安于现状",
+          "explanation": "“安于现状”与本句语境不符。性情安和。"
+        }
+      ],
+      "correctOptionId": "daxue-zhidao-a008-o1",
+      "explanation": "性情安和。",
+      "definition": "性情安和。",
+      "sourceNoteTerm": "安",
+      "sourceNoteDefinition": "性情安和。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "u",
+      "sourceHash": "ae1f4a6c3cea14961c3d286a1c5ddee94ac6e319eedbe17686869dfc96d04132",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第45页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "daxue-zhidao-q009",
+      "revision": 1,
+      "annotationId": "daxue-zhidao-a009",
+      "noteId": "daxue-zhidao-p45-v",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "daxue-zhidao",
+      "title": "大学之道",
+      "sentence": "知止而后有定，定而后能静，静而后能安，安而后能虑，虑而后能得。",
+      "target": {
+        "text": "虑",
+        "start": 23,
+        "end": 24
+      },
+      "options": [
+        {
+          "id": "daxue-zhidao-a009-o2",
+          "text": "内心忧愁",
+          "explanation": "“内心忧愁”与本句语境不符。思虑精详。"
+        },
+        {
+          "id": "daxue-zhidao-a009-o3",
+          "text": "反复犹豫",
+          "explanation": "“反复犹豫”与本句语境不符。思虑精详。"
+        },
+        {
+          "id": "daxue-zhidao-a009-o4",
+          "text": "虑及危险",
+          "explanation": "“虑及危险”与本句语境不符。思虑精详。"
+        },
+        {
+          "id": "daxue-zhidao-a009-o1",
+          "text": "思虑精详",
+          "explanation": "思虑精详。"
+        }
+      ],
+      "correctOptionId": "daxue-zhidao-a009-o1",
+      "explanation": "思虑精详。",
+      "definition": "思虑精详。",
+      "sourceNoteTerm": "虑",
+      "sourceNoteDefinition": "思虑精详。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "v",
+      "sourceHash": "1d34d22ff0bdb9359e74c87d42d674ad186a9054634e403c7c63d6bec84fba58",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第45页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "daxue-zhidao-q010",
+      "revision": 1,
+      "annotationId": "daxue-zhidao-a010",
+      "noteId": "daxue-zhidao-p45-w",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "daxue-zhidao",
+      "title": "大学之道",
+      "sentence": "知止而后有定，定而后能静，静而后能安，安而后能虑，虑而后能得。",
+      "target": {
+        "text": "得",
+        "start": 29,
+        "end": 30
+      },
+      "options": [
+        {
+          "id": "daxue-zhidao-a010-o3",
+          "text": "获取名声",
+          "explanation": "“获取名声”与本句语境不符。处事合宜。"
+        },
+        {
+          "id": "daxue-zhidao-a010-o4",
+          "text": "实现欲望",
+          "explanation": "“实现欲望”与本句语境不符。处事合宜。"
+        },
+        {
+          "id": "daxue-zhidao-a010-o1",
+          "text": "处事合宜",
+          "explanation": "处事合宜。"
+        },
+        {
+          "id": "daxue-zhidao-a010-o2",
+          "text": "得到财物",
+          "explanation": "“得到财物”与本句语境不符。处事合宜。"
+        }
+      ],
+      "correctOptionId": "daxue-zhidao-a010-o1",
+      "explanation": "处事合宜。",
+      "definition": "处事合宜。",
+      "sourceNoteTerm": "得",
+      "sourceNoteDefinition": "处事合宜。",
+      "textbookPage": 45,
+      "sourceNoteLabel": "w",
+      "sourceHash": "2d6ac9bd6ad39275aa4010b15ed44b4d8e6fe46bff2a7880ea31a3653a8313e0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第45页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "daxue-zhidao-q011",
+      "revision": 1,
+      "annotationId": "daxue-zhidao-a011",
+      "noteId": "daxue-zhidao-p46-a",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "daxue-zhidao",
+      "title": "大学之道",
+      "sentence": "欲治其国者，先齐其家。",
+      "target": {
+        "text": "齐其家",
+        "start": 7,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "daxue-zhidao-a011-o4",
+          "text": "使家族富足",
+          "explanation": "“使家族富足”与本句语境不符。使家族中的各种关系整齐有序。"
+        },
+        {
+          "id": "daxue-zhidao-a011-o1",
+          "text": "使家族关系有序",
+          "explanation": "使家族中的各种关系整齐有序。"
+        },
+        {
+          "id": "daxue-zhidao-a011-o2",
+          "text": "使家人意见相同",
+          "explanation": "“使家人意见相同”与本句语境不符。使家族中的各种关系整齐有序。"
+        },
+        {
+          "id": "daxue-zhidao-a011-o3",
+          "text": "让家人聚集一处",
+          "explanation": "“让家人聚集一处”与本句语境不符。使家族中的各种关系整齐有序。"
+        }
+      ],
+      "correctOptionId": "daxue-zhidao-a011-o1",
+      "explanation": "使家族中的各种关系整齐有序。",
+      "definition": "使家族中的各种关系整齐有序。",
+      "sourceNoteTerm": "齐其家",
+      "sourceNoteDefinition": "使家族中的各种关系整齐有序。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "a",
+      "sourceHash": "cac0c686abc8161d330e790f0b79e7830859dd187cbc10b44b3dcf66bacffd5b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "daxue-zhidao-q012",
+      "revision": 1,
+      "annotationId": "daxue-zhidao-a012",
+      "noteId": "daxue-zhidao-p46-b",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "daxue-zhidao",
+      "title": "大学之道",
+      "sentence": "欲诚其意者，先致其知。",
+      "target": {
+        "text": "致其知",
+        "start": 7,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "daxue-zhidao-a012-o1",
+          "text": "获得知识",
+          "explanation": "获得知识。一说，把自己对事物的认识推到极致。"
+        },
+        {
+          "id": "daxue-zhidao-a012-o2",
+          "text": "把知识传给别人",
+          "explanation": "“把知识传给别人”与本句语境不符。获得知识。一说，把自己对事物的认识推到极致。"
+        },
+        {
+          "id": "daxue-zhidao-a012-o3",
+          "text": "让别人知道自己",
+          "explanation": "“让别人知道自己”与本句语境不符。获得知识。一说，把自己对事物的认识推到极致。"
+        },
+        {
+          "id": "daxue-zhidao-a012-o4",
+          "text": "使人了解礼节",
+          "explanation": "“使人了解礼节”与本句语境不符。获得知识。一说，把自己对事物的认识推到极致。"
+        }
+      ],
+      "correctOptionId": "daxue-zhidao-a012-o1",
+      "explanation": "获得知识。一说，把自己对事物的认识推到极致。",
+      "definition": "获得知识。一说，把自己对事物的认识推到极致。",
+      "sourceNoteTerm": "致其知",
+      "sourceNoteDefinition": "获得知识。一说，把自己对事物的认识推到极致。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "b",
+      "sourceHash": "7e2d91a9757aa4a2cf0c544a89579d718fcf76c77d717d6cdcf6a4b48cf52063",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "daxue-zhidao-q013",
+      "revision": 1,
+      "annotationId": "daxue-zhidao-a013",
+      "noteId": "daxue-zhidao-p46-c",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "daxue-zhidao",
+      "title": "大学之道",
+      "sentence": "致知在格物。",
+      "target": {
+        "text": "格物",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "daxue-zhidao-a013-o2",
+          "text": "把物品摆放整齐",
+          "explanation": "“把物品摆放整齐”不符合此处语境。“格物”是此处“致知”的途径。"
+        },
+        {
+          "id": "daxue-zhidao-a013-o3",
+          "text": "背诵历代规章",
+          "explanation": "“背诵历代规章”不符合此处语境。“格物”是此处“致知”的途径。"
+        },
+        {
+          "id": "daxue-zhidao-a013-o4",
+          "text": "收集天下珍宝",
+          "explanation": "“收集天下珍宝”不符合此处语境。“格物”是此处“致知”的途径。"
+        },
+        {
+          "id": "daxue-zhidao-a013-o1",
+          "text": "推究事物的原理",
+          "explanation": "“格物”是此处“致知”的途径。"
+        }
+      ],
+      "correctOptionId": "daxue-zhidao-a013-o1",
+      "explanation": "“格物”是此处“致知”的途径。",
+      "definition": "推究事物的原理。",
+      "sourceNoteTerm": "格物",
+      "sourceNoteDefinition": "推究事物的原理。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "c",
+      "sourceHash": "d033d6c9751f16bac7b0c068a4373def00fa495a028e9f1895b40deea07edfc3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页（PDF第51页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "daxue-zhidao-q014",
+      "revision": 1,
+      "annotationId": "daxue-zhidao-a014",
+      "noteId": "daxue-zhidao-p46-d",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "daxue-zhidao",
+      "title": "大学之道",
+      "sentence": "物格而后知至，知至而后意诚",
+      "target": {
+        "text": "知至",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "daxue-zhidao-a014-o3",
+          "text": "知道何时停止",
+          "explanation": "“知道何时停止”与本句语境不符。对外物之理认识充分。"
+        },
+        {
+          "id": "daxue-zhidao-a014-o4",
+          "text": "智慧达到顶峰",
+          "explanation": "“智慧达到顶峰”与本句语境不符。对外物之理认识充分。"
+        },
+        {
+          "id": "daxue-zhidao-a014-o1",
+          "text": "对外物之理认识充分",
+          "explanation": "对外物之理认识充分。"
+        },
+        {
+          "id": "daxue-zhidao-a014-o2",
+          "text": "知识传给他人",
+          "explanation": "“知识传给他人”与本句语境不符。对外物之理认识充分。"
+        }
+      ],
+      "correctOptionId": "daxue-zhidao-a014-o1",
+      "explanation": "对外物之理认识充分。",
+      "definition": "对外物之理认识充分。",
+      "sourceNoteTerm": "知至",
+      "sourceNoteDefinition": "对外物之理认识充分。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "d",
+      "sourceHash": "336f91350e99b4abbd3a961ef2ada99b00ece92360c9e67d8cd9e0cb7a09e2c9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "daxue-zhidao-q015",
+      "revision": 1,
+      "annotationId": "daxue-zhidao-a015",
+      "noteId": "daxue-zhidao-p46-e",
+      "bookId": "selective-upper",
+      "book": "选必上",
+      "workId": "daxue-zhidao",
+      "title": "大学之道",
+      "sentence": "自天子以至于庶人，壹是皆以修身为本。",
+      "target": {
+        "text": "壹是",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "daxue-zhidao-a015-o4",
+          "text": "总要改正",
+          "explanation": "“总要改正”不符合此处语境。天子到庶人都以修身为本。"
+        },
+        {
+          "id": "daxue-zhidao-a015-o1",
+          "text": "一概、一律",
+          "explanation": "天子到庶人都以修身为本。"
+        },
+        {
+          "id": "daxue-zhidao-a015-o2",
+          "text": "只有一个人",
+          "explanation": "“只有一个人”不符合此处语境。天子到庶人都以修身为本。"
+        },
+        {
+          "id": "daxue-zhidao-a015-o3",
+          "text": "始终守信",
+          "explanation": "“始终守信”不符合此处语境。天子到庶人都以修身为本。"
+        }
+      ],
+      "correctOptionId": "daxue-zhidao-a015-o1",
+      "explanation": "天子到庶人都以修身为本。",
+      "definition": "一概，一律。",
+      "sourceNoteTerm": "壹是",
+      "sourceNoteDefinition": "一概，一律。",
+      "textbookPage": 46,
+      "sourceNoteLabel": "e",
+      "sourceHash": "a50ef5154608638f547f36e6adcf4c88e2a137bfaa14642f3e9a327814a8d881",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必上印刷第46页（PDF第51页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    }
+  ]
+}

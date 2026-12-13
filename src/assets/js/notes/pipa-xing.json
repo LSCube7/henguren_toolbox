@@ -1,0 +1,3774 @@
+{
+  "schemaVersion": 1,
+  "id": "pipa-xing",
+  "version": 3,
+  "bookId": "required-upper",
+  "book": "必修上",
+  "title": "琵琶行并序",
+  "questions": [
+    {
+      "id": "pipa-xing-q001",
+      "revision": 1,
+      "annotationId": "pipa-xing-a001",
+      "noteId": "pipa-xing-p62-a",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "琵琶行并序",
+      "target": {
+        "text": "行",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a001-o2",
+          "text": "行旅记录",
+          "explanation": "“行旅记录”与本句语境不符。古诗的一种体裁。"
+        },
+        {
+          "id": "pipa-xing-a001-o3",
+          "text": "乐曲节拍",
+          "explanation": "“乐曲节拍”与本句语境不符。古诗的一种体裁。"
+        },
+        {
+          "id": "pipa-xing-a001-o4",
+          "text": "演奏顺序",
+          "explanation": "“演奏顺序”与本句语境不符。古诗的一种体裁。"
+        },
+        {
+          "id": "pipa-xing-a001-o1",
+          "text": "古诗体裁",
+          "explanation": "古诗的一种体裁。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a001-o1",
+      "explanation": "古诗的一种体裁。",
+      "definition": "古诗的一种体裁。",
+      "sourceNoteTerm": "行",
+      "sourceNoteDefinition": "选自《白居易集笺校》卷十二（上海古籍出版社1988年版）。行，古诗的一种体裁。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "a",
+      "sourceHash": "c96db34a1031c1bd98e0d8d27f6f22edb16ae8e20a20a27c937e1ef927106926",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q002",
+      "revision": 1,
+      "annotationId": "pipa-xing-a002",
+      "noteId": "pipa-xing-p62-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "明年秋，送客湓浦口，闻舟中夜弹琵琶者，听其音，铮铮然有京都声。",
+      "target": {
+        "text": "湓浦",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a002-o3",
+          "text": "湘江",
+          "explanation": "“湘江”与本句语境不符。又叫湓江，源出江西瑞昌清湓山。"
+        },
+        {
+          "id": "pipa-xing-a002-o4",
+          "text": "浔阳城",
+          "explanation": "“浔阳城”与本句语境不符。又叫湓江，源出江西瑞昌清湓山。"
+        },
+        {
+          "id": "pipa-xing-a002-o1",
+          "text": "湓江",
+          "explanation": "又叫湓江，源出江西瑞昌清湓山。"
+        },
+        {
+          "id": "pipa-xing-a002-o2",
+          "text": "赣江",
+          "explanation": "“赣江”与本句语境不符。又叫湓江，源出江西瑞昌清湓山。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a002-o1",
+      "explanation": "又叫湓江，源出江西瑞昌清湓山。",
+      "definition": "又叫湓江，源出江西瑞昌清湓山。",
+      "sourceNoteTerm": "湓浦口",
+      "sourceNoteDefinition": "湓江流入长江的地方，在今九江西。湓浦，又叫湓江，源出江西瑞昌清湓山。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "f",
+      "sourceHash": "08709bfc701b9f9fab613471064843c244df082838c0d8c42c70285a46e3aa71",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q003",
+      "revision": 1,
+      "annotationId": "pipa-xing-a003",
+      "noteId": "pipa-xing-p62-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "问其人，本长安倡女，尝学琵琶于穆、曹二善才，年长色衰，委身为贾人妇。",
+      "target": {
+        "text": "倡女",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a003-o4",
+          "text": "商妇",
+          "explanation": "“商妇”与本句语境不符。歌女。"
+        },
+        {
+          "id": "pipa-xing-a003-o1",
+          "text": "歌女",
+          "explanation": "歌女。"
+        },
+        {
+          "id": "pipa-xing-a003-o2",
+          "text": "舞女",
+          "explanation": "“舞女”与本句语境不符。歌女。"
+        },
+        {
+          "id": "pipa-xing-a003-o3",
+          "text": "侍女",
+          "explanation": "“侍女”与本句语境不符。歌女。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a003-o1",
+      "explanation": "歌女。",
+      "definition": "歌女。",
+      "sourceNoteTerm": "倡女",
+      "sourceNoteDefinition": "歌女。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "h",
+      "sourceHash": "c146d58dc24346f42df76efb584e17fe6f5bff18f66bb9258302cdae302b8226",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q004",
+      "revision": 1,
+      "annotationId": "pipa-xing-a004",
+      "noteId": "pipa-xing-p62-i",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "问其人，本长安倡女，尝学琵琶于穆、曹二善才，年长色衰，委身为贾人妇。",
+      "target": {
+        "text": "善才",
+        "start": 19,
+        "end": 21
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a004-o1",
+          "text": "对技艺高超的乐师的称呼",
+          "explanation": "她曾向穆、曹学习琵琶。"
+        },
+        {
+          "id": "pipa-xing-a004-o2",
+          "text": "对长安商贾的称呼",
+          "explanation": "“对长安商贾的称呼”不符合此处语境。她曾向穆、曹学习琵琶。"
+        },
+        {
+          "id": "pipa-xing-a004-o3",
+          "text": "对宫廷厨师的称呼",
+          "explanation": "“对宫廷厨师的称呼”不符合此处语境。她曾向穆、曹学习琵琶。"
+        },
+        {
+          "id": "pipa-xing-a004-o4",
+          "text": "对朝中官员的称呼",
+          "explanation": "“对朝中官员的称呼”不符合此处语境。她曾向穆、曹学习琵琶。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a004-o1",
+      "explanation": "她曾向穆、曹学习琵琶。",
+      "definition": "当时对技艺高超的乐师的称呼。",
+      "sourceNoteTerm": "善才",
+      "sourceNoteDefinition": "当时对技艺高超的乐师的称呼。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "i",
+      "sourceHash": "3894bc20d2e0ee5b558ebb18e6d3d25bcc22872e89f42fc47b6fd6105edb8f91",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页（PDF第69页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q005",
+      "revision": 1,
+      "annotationId": "pipa-xing-a005",
+      "noteId": "pipa-xing-p62-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "问其人，本长安倡女，尝学琵琶于穆、曹二善才，年长色衰，委身为贾人妇。",
+      "target": {
+        "text": "委身",
+        "start": 27,
+        "end": 29
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a005-o2",
+          "text": "寄居",
+          "explanation": "“寄居”与本句语境不符。托身。这里是嫁人的意思。"
+        },
+        {
+          "id": "pipa-xing-a005-o3",
+          "text": "卖身为奴",
+          "explanation": "“卖身为奴”与本句语境不符。托身。这里是嫁人的意思。"
+        },
+        {
+          "id": "pipa-xing-a005-o4",
+          "text": "托人办事",
+          "explanation": "“托人办事”与本句语境不符。托身。这里是嫁人的意思。"
+        },
+        {
+          "id": "pipa-xing-a005-o1",
+          "text": "嫁人",
+          "explanation": "托身。这里是嫁人的意思。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a005-o1",
+      "explanation": "托身。这里是嫁人的意思。",
+      "definition": "托身。这里是嫁人的意思。",
+      "sourceNoteTerm": "委身",
+      "sourceNoteDefinition": "托身。这里是嫁人的意思。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "j",
+      "sourceHash": "ded60f10a34b0838fbcbcc54c4a6240e69bd014b8f0f0e9344efa89dadb056ba",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q006",
+      "revision": 1,
+      "annotationId": "pipa-xing-a006",
+      "noteId": "pipa-xing-p62-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "问其人，本长安倡女，尝学琵琶于穆、曹二善才，年长色衰，委身为贾人妇。",
+      "target": {
+        "text": "贾人",
+        "start": 30,
+        "end": 32
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a006-o3",
+          "text": "艺人",
+          "explanation": "“艺人”与本句语境不符。商人。"
+        },
+        {
+          "id": "pipa-xing-a006-o4",
+          "text": "船夫",
+          "explanation": "“船夫”与本句语境不符。商人。"
+        },
+        {
+          "id": "pipa-xing-a006-o1",
+          "text": "商人",
+          "explanation": "商人。"
+        },
+        {
+          "id": "pipa-xing-a006-o2",
+          "text": "官员",
+          "explanation": "“官员”与本句语境不符。商人。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a006-o1",
+      "explanation": "商人。",
+      "definition": "商人。",
+      "sourceNoteTerm": "贾人",
+      "sourceNoteDefinition": "商人。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "k",
+      "sourceHash": "3137e91c3e005c6e7693d02ee4de208f74ced2da6935c46c7edc3271bb92aa19",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q007",
+      "revision": 1,
+      "annotationId": "pipa-xing-a007",
+      "noteId": "pipa-xing-p62-l",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "遂命酒，使快弹数曲。",
+      "target": {
+        "text": "命酒",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a007-o4",
+          "text": "向人借酒",
+          "explanation": "“向人借酒”不符合此处语境。夜里邀琵琶女演奏，先吩咐设酒。"
+        },
+        {
+          "id": "pipa-xing-a007-o1",
+          "text": "叫人摆酒",
+          "explanation": "夜里邀琵琶女演奏，先吩咐设酒。"
+        },
+        {
+          "id": "pipa-xing-a007-o2",
+          "text": "叫人收酒",
+          "explanation": "“叫人收酒”不符合此处语境。夜里邀琵琶女演奏，先吩咐设酒。"
+        },
+        {
+          "id": "pipa-xing-a007-o3",
+          "text": "向人劝酒",
+          "explanation": "“向人劝酒”不符合此处语境。夜里邀琵琶女演奏，先吩咐设酒。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a007-o1",
+      "explanation": "夜里邀琵琶女演奏，先吩咐设酒。",
+      "definition": "叫人摆酒。",
+      "sourceNoteTerm": "命酒",
+      "sourceNoteDefinition": "叫人摆酒。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "l",
+      "sourceHash": "231b754e118fb825e824e0cb849f9fbe1633d752cc0e2c5bf2735f8888407d2a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页（PDF第69页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q008",
+      "revision": 1,
+      "annotationId": "pipa-xing-a008",
+      "noteId": "pipa-xing-p62-m",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "遂命酒，使快弹数曲。",
+      "target": {
+        "text": "快",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a008-o1",
+          "text": "畅快",
+          "explanation": "畅快。"
+        },
+        {
+          "id": "pipa-xing-a008-o2",
+          "text": "迅速",
+          "explanation": "“迅速”与本句语境不符。畅快。"
+        },
+        {
+          "id": "pipa-xing-a008-o3",
+          "text": "锋利",
+          "explanation": "“锋利”与本句语境不符。畅快。"
+        },
+        {
+          "id": "pipa-xing-a008-o4",
+          "text": "爽直",
+          "explanation": "“爽直”与本句语境不符。畅快。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a008-o1",
+      "explanation": "畅快。",
+      "definition": "畅快。",
+      "sourceNoteTerm": "快",
+      "sourceNoteDefinition": "畅快。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "m",
+      "sourceHash": "2f460b054ec5e3b0399d26b26bc3974655500b0861dc905d800d9c435d59237a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q009",
+      "revision": 1,
+      "annotationId": "pipa-xing-a009",
+      "noteId": "pipa-xing-p62-n",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "曲罢悯然，自叙少小时欢乐事，今漂沦憔悴，转徙于江湖间。",
+      "target": {
+        "text": "悯然",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a009-o2",
+          "text": "同情的样子",
+          "explanation": "“同情的样子”与本句语境不符。忧郁的样子。"
+        },
+        {
+          "id": "pipa-xing-a009-o3",
+          "text": "羞怯的样子",
+          "explanation": "“羞怯的样子”与本句语境不符。忧郁的样子。"
+        },
+        {
+          "id": "pipa-xing-a009-o4",
+          "text": "欣喜的样子",
+          "explanation": "“欣喜的样子”与本句语境不符。忧郁的样子。"
+        },
+        {
+          "id": "pipa-xing-a009-o1",
+          "text": "忧郁的样子",
+          "explanation": "忧郁的样子。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a009-o1",
+      "explanation": "忧郁的样子。",
+      "definition": "忧郁的样子。",
+      "sourceNoteTerm": "悯然",
+      "sourceNoteDefinition": "忧郁的样子。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "n",
+      "sourceHash": "52e0812537e0ca33c8e3cdc24303c9f30005585875f9c85f1c68eacc498f06e3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q010",
+      "revision": 1,
+      "annotationId": "pipa-xing-a010",
+      "noteId": "pipa-xing-p62-o",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "曲罢悯然，自叙少小时欢乐事，今漂沦憔悴，转徙于江湖间。",
+      "target": {
+        "text": "漂沦",
+        "start": 15,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a010-o3",
+          "text": "游泳潜水",
+          "explanation": "“游泳潜水”不符合此处语境。“转徙于江湖间”交代四处迁徙。"
+        },
+        {
+          "id": "pipa-xing-a010-o4",
+          "text": "随船捕鱼",
+          "explanation": "“随船捕鱼”不符合此处语境。“转徙于江湖间”交代四处迁徙。"
+        },
+        {
+          "id": "pipa-xing-a010-o1",
+          "text": "漂泊流落",
+          "explanation": "“转徙于江湖间”交代四处迁徙。"
+        },
+        {
+          "id": "pipa-xing-a010-o2",
+          "text": "安居乡里",
+          "explanation": "“安居乡里”不符合此处语境。“转徙于江湖间”交代四处迁徙。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a010-o1",
+      "explanation": "“转徙于江湖间”交代四处迁徙。",
+      "definition": "漂泊流落。",
+      "sourceNoteTerm": "漂沦",
+      "sourceNoteDefinition": "漂泊流落。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "o",
+      "sourceHash": "d4bf33afc42cb70fa1e97a4cfb62b1ab4ddb58274c2958255a2799a80cf93729",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页（PDF第69页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q011",
+      "revision": 1,
+      "annotationId": "pipa-xing-a011",
+      "noteId": "pipa-xing-p62-p",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "予出官二年，恬然自安，感斯人言，是夕始觉有迁谪意。",
+      "target": {
+        "text": "出官",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a011-o4",
+          "text": "初次入朝任职",
+          "explanation": "“初次入朝任职”与本句语境不符。京官贬黜往地方任职。"
+        },
+        {
+          "id": "pipa-xing-a011-o1",
+          "text": "由京官贬往地方任职",
+          "explanation": "京官贬黜往地方任职。"
+        },
+        {
+          "id": "pipa-xing-a011-o2",
+          "text": "由地方升任京官",
+          "explanation": "“由地方升任京官”与本句语境不符。京官贬黜往地方任职。"
+        },
+        {
+          "id": "pipa-xing-a011-o3",
+          "text": "辞官回乡",
+          "explanation": "“辞官回乡”与本句语境不符。京官贬黜往地方任职。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a011-o1",
+      "explanation": "京官贬黜往地方任职。",
+      "definition": "京官贬黜往地方任职。",
+      "sourceNoteTerm": "出官",
+      "sourceNoteDefinition": "京官贬黜往地方任职。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "p",
+      "sourceHash": "bc5ae29cd4c1ed67e2e310a22fb06cbe19632edf43707d9a90fade2ad9993d5a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q012",
+      "revision": 1,
+      "annotationId": "pipa-xing-a012",
+      "noteId": "pipa-xing-p62-q",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "予出官二年，恬然自安，感斯人言，是夕始觉有迁谪意。",
+      "target": {
+        "text": "恬然",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a012-o1",
+          "text": "宁静安适的样子",
+          "explanation": "宁静安适的样子。"
+        },
+        {
+          "id": "pipa-xing-a012-o2",
+          "text": "悲伤失意",
+          "explanation": "“悲伤失意”与本句语境不符。宁静安适的样子。"
+        },
+        {
+          "id": "pipa-xing-a012-o3",
+          "text": "冷漠无情",
+          "explanation": "“冷漠无情”与本句语境不符。宁静安适的样子。"
+        },
+        {
+          "id": "pipa-xing-a012-o4",
+          "text": "神情慌张",
+          "explanation": "“神情慌张”与本句语境不符。宁静安适的样子。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a012-o1",
+      "explanation": "宁静安适的样子。",
+      "definition": "宁静安适的样子。",
+      "sourceNoteTerm": "恬然",
+      "sourceNoteDefinition": "宁静安适的样子。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "q",
+      "sourceHash": "f8dbb40d60025f126c34487e815f389058311c48f82ab5aa9ee7a1c3caa067df",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q013",
+      "revision": 1,
+      "annotationId": "pipa-xing-a013",
+      "noteId": "pipa-xing-p62-r",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "予出官二年，恬然自安，感斯人言，是夕始觉有迁谪意。",
+      "target": {
+        "text": "迁谪",
+        "start": 21,
+        "end": 23
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a013-o2",
+          "text": "奉命调任京城",
+          "explanation": "“奉命调任京城”与本句语境不符。官吏因罪降职并流放。"
+        },
+        {
+          "id": "pipa-xing-a013-o3",
+          "text": "年老辞官归乡",
+          "explanation": "“年老辞官归乡”与本句语境不符。官吏因罪降职并流放。"
+        },
+        {
+          "id": "pipa-xing-a013-o4",
+          "text": "升迁到外地任职",
+          "explanation": "“升迁到外地任职”与本句语境不符。官吏因罪降职并流放。"
+        },
+        {
+          "id": "pipa-xing-a013-o1",
+          "text": "因罪降职流放",
+          "explanation": "官吏因罪降职并流放。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a013-o1",
+      "explanation": "官吏因罪降职并流放。",
+      "definition": "官吏因罪降职并流放。",
+      "sourceNoteTerm": "迁谪",
+      "sourceNoteDefinition": "官吏因罪降职并流放。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "r",
+      "sourceHash": "3df3fe8e9fb1c6e14127407ef10dd2b753cec636f8a0055bfe935e2d0f455797",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q014",
+      "revision": 1,
+      "annotationId": "pipa-xing-a014",
+      "noteId": "pipa-xing-p62-s",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "问其人，本长安倡女，尝学琵琶于穆、曹二善才，年长色衰，委身为贾人妇。",
+      "target": {
+        "text": "为",
+        "start": 29,
+        "end": 30
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a014-o3",
+          "text": "成为",
+          "explanation": "“成为”与本句语境不符。创作。"
+        },
+        {
+          "id": "pipa-xing-a014-o4",
+          "text": "演奏",
+          "explanation": "“演奏”与本句语境不符。创作。"
+        },
+        {
+          "id": "pipa-xing-a014-o1",
+          "text": "创作",
+          "explanation": "创作。"
+        },
+        {
+          "id": "pipa-xing-a014-o2",
+          "text": "为了",
+          "explanation": "“为了”与本句语境不符。创作。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a014-o1",
+      "explanation": "创作。",
+      "definition": "创作。",
+      "sourceNoteTerm": "为",
+      "sourceNoteDefinition": "创作。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "s",
+      "sourceHash": "58cf04ab80a9ae3daff2103384b8efc60a166679bf6d2b4fc4c029bf4bd8f225",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q015",
+      "revision": 1,
+      "annotationId": "pipa-xing-a015",
+      "noteId": "pipa-xing-p62-t",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "因为长句，歌以赠之，凡六百一十六言，命曰《琵琶行》。",
+      "target": {
+        "text": "长句",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a015-o4",
+          "text": "多字的乐句",
+          "explanation": "“多字的乐句”与本句语境不符。指七言诗。唐代的习惯说法。"
+        },
+        {
+          "id": "pipa-xing-a015-o1",
+          "text": "七言诗",
+          "explanation": "指七言诗。唐代的习惯说法。"
+        },
+        {
+          "id": "pipa-xing-a015-o2",
+          "text": "五言诗",
+          "explanation": "“五言诗”与本句语境不符。指七言诗。唐代的习惯说法。"
+        },
+        {
+          "id": "pipa-xing-a015-o3",
+          "text": "长篇散文",
+          "explanation": "“长篇散文”与本句语境不符。指七言诗。唐代的习惯说法。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a015-o1",
+      "explanation": "指七言诗。唐代的习惯说法。",
+      "definition": "指七言诗。唐代的习惯说法。",
+      "sourceNoteTerm": "长句",
+      "sourceNoteDefinition": "指七言诗。唐代的习惯说法。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "t",
+      "sourceHash": "caf1a25a12aa49f64e88f9f0bec133bfe490625097c70398af70c98b85e4a69a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q016",
+      "revision": 1,
+      "annotationId": "pipa-xing-a016",
+      "noteId": "pipa-xing-p62-u",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "浔阳江头夜送客，枫叶荻花秋瑟瑟。",
+      "target": {
+        "text": "江头",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a016-o1",
+          "text": "江边",
+          "explanation": "江边。"
+        },
+        {
+          "id": "pipa-xing-a016-o2",
+          "text": "江源",
+          "explanation": "“江源”与本句语境不符。江边。"
+        },
+        {
+          "id": "pipa-xing-a016-o3",
+          "text": "江心",
+          "explanation": "“江心”与本句语境不符。江边。"
+        },
+        {
+          "id": "pipa-xing-a016-o4",
+          "text": "江口",
+          "explanation": "“江口”与本句语境不符。江边。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a016-o1",
+      "explanation": "江边。",
+      "definition": "江边。",
+      "sourceNoteTerm": "江头",
+      "sourceNoteDefinition": "江边。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "u",
+      "sourceHash": "57eef90dfe5954f5ec856f87859bb63bdd00fa963bb4afeaa067c01bda66ef2b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q017",
+      "revision": 1,
+      "annotationId": "pipa-xing-a017",
+      "noteId": "pipa-xing-p62-v",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "浔阳江头夜送客，枫叶荻花秋瑟瑟。",
+      "target": {
+        "text": "荻",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a017-o2",
+          "text": "山间常绿的乔木",
+          "explanation": "“山间常绿的乔木”与本句语境不符。多年生草本植物，形状像芦苇，生长在水边。"
+        },
+        {
+          "id": "pipa-xing-a017-o3",
+          "text": "生在水面的浮草",
+          "explanation": "“生在水面的浮草”与本句语境不符。多年生草本植物，形状像芦苇，生长在水边。"
+        },
+        {
+          "id": "pipa-xing-a017-o4",
+          "text": "田间栽种的谷物",
+          "explanation": "“田间栽种的谷物”与本句语境不符。多年生草本植物，形状像芦苇，生长在水边。"
+        },
+        {
+          "id": "pipa-xing-a017-o1",
+          "text": "水边形似芦苇的草本植物",
+          "explanation": "多年生草本植物，形状像芦苇，生长在水边。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a017-o1",
+      "explanation": "多年生草本植物，形状像芦苇，生长在水边。",
+      "definition": "多年生草本植物，形状像芦苇，生长在水边。",
+      "sourceNoteTerm": "荻",
+      "sourceNoteDefinition": "多年生草本植物，形状像芦苇，生长在水边。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "v",
+      "sourceHash": "962c5887652f79eb852167bd9d53c99a4a25579dff18bfb304b0ee58eef2e957",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q018",
+      "revision": 1,
+      "annotationId": "pipa-xing-a018",
+      "noteId": "pipa-xing-p62-w",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "浔阳江头夜送客，枫叶荻花秋瑟瑟。",
+      "target": {
+        "text": "瑟瑟",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a018-o3",
+          "text": "鸟鸣婉转的声音",
+          "explanation": "“鸟鸣婉转的声音”与本句语境不符。形容微风吹动的声音。"
+        },
+        {
+          "id": "pipa-xing-a018-o4",
+          "text": "船桨击水的声音",
+          "explanation": "“船桨击水的声音”与本句语境不符。形容微风吹动的声音。"
+        },
+        {
+          "id": "pipa-xing-a018-o1",
+          "text": "微风吹动的声音",
+          "explanation": "形容微风吹动的声音。"
+        },
+        {
+          "id": "pipa-xing-a018-o2",
+          "text": "流水奔涌的声音",
+          "explanation": "“流水奔涌的声音”与本句语境不符。形容微风吹动的声音。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a018-o1",
+      "explanation": "形容微风吹动的声音。",
+      "definition": "形容微风吹动的声音。",
+      "sourceNoteTerm": "瑟瑟",
+      "sourceNoteDefinition": "形容微风吹动的声音。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "w",
+      "sourceHash": "37b2f0df06618b4789912d71d1790e71bfc07161c1085df8f5c6496cbd5a9712",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q019",
+      "revision": 1,
+      "annotationId": "pipa-xing-a019",
+      "noteId": "pipa-xing-p62-@5",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "主人下马客在船，举酒欲饮无管弦。",
+      "target": {
+        "text": "管",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a019-o4",
+          "text": "歌者的嗓音",
+          "explanation": "“歌者的嗓音”与本句语境不符。箫、笛之类的管乐。"
+        },
+        {
+          "id": "pipa-xing-a019-o1",
+          "text": "箫笛类管乐",
+          "explanation": "箫、笛之类的管乐。"
+        },
+        {
+          "id": "pipa-xing-a019-o2",
+          "text": "琴瑟类弦乐",
+          "explanation": "“琴瑟类弦乐”与本句语境不符。箫、笛之类的管乐。"
+        },
+        {
+          "id": "pipa-xing-a019-o3",
+          "text": "钟磬类打击乐",
+          "explanation": "“钟磬类打击乐”与本句语境不符。箫、笛之类的管乐。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a019-o1",
+      "explanation": "箫、笛之类的管乐。",
+      "definition": "箫、笛之类的管乐。",
+      "sourceNoteTerm": "管弦",
+      "sourceNoteDefinition": "指音乐。管，箫、笛之类的管乐。弦，琴、瑟、琵琶之类的弦乐。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "@5",
+      "sourceHash": "413ae91a124599fe837226053f6d69a8ceb9bb9b26b1efb78f4f8124ac766ee5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q020",
+      "revision": 1,
+      "annotationId": "pipa-xing-a020",
+      "noteId": "pipa-xing-p62-@5",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "主人下马客在船，举酒欲饮无管弦。",
+      "target": {
+        "text": "弦",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a020-o1",
+          "text": "琴瑟类弦乐",
+          "explanation": "琴、瑟、琵琶之类的弦乐。"
+        },
+        {
+          "id": "pipa-xing-a020-o2",
+          "text": "箫笛类管乐",
+          "explanation": "“箫笛类管乐”与本句语境不符。琴、瑟、琵琶之类的弦乐。"
+        },
+        {
+          "id": "pipa-xing-a020-o3",
+          "text": "钟鼓类打击乐",
+          "explanation": "“钟鼓类打击乐”与本句语境不符。琴、瑟、琵琶之类的弦乐。"
+        },
+        {
+          "id": "pipa-xing-a020-o4",
+          "text": "舞者的伴唱",
+          "explanation": "“舞者的伴唱”与本句语境不符。琴、瑟、琵琶之类的弦乐。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a020-o1",
+      "explanation": "琴、瑟、琵琶之类的弦乐。",
+      "definition": "琴、瑟、琵琶之类的弦乐。",
+      "sourceNoteTerm": "管弦",
+      "sourceNoteDefinition": "指音乐。管，箫、笛之类的管乐。弦，琴、瑟、琵琶之类的弦乐。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "@5",
+      "sourceHash": "a2f794ae3861e9d0eabee6fd0c94dd0986bc70654d8ccac414bbb1ea7ff13ffe",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q021",
+      "revision": 1,
+      "annotationId": "pipa-xing-a021",
+      "noteId": "pipa-xing-p62-@6",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "寻声暗问弹者谁，琵琶声停欲语迟。",
+      "target": {
+        "text": "暗问",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a021-o2",
+          "text": "暗中打听",
+          "explanation": "“暗中打听”与本句语境不符。低声询问。"
+        },
+        {
+          "id": "pipa-xing-a021-o3",
+          "text": "反复盘问",
+          "explanation": "“反复盘问”与本句语境不符。低声询问。"
+        },
+        {
+          "id": "pipa-xing-a021-o4",
+          "text": "夜里呼喊",
+          "explanation": "“夜里呼喊”与本句语境不符。低声询问。"
+        },
+        {
+          "id": "pipa-xing-a021-o1",
+          "text": "低声询问",
+          "explanation": "低声询问。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a021-o1",
+      "explanation": "低声询问。",
+      "definition": "低声询问。",
+      "sourceNoteTerm": "暗问",
+      "sourceNoteDefinition": "低声询问。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "@6",
+      "sourceHash": "26faaf7ed2ec46c61f79e9110027129a623705ed7a1d44be5cbbc7f5288281c0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q022",
+      "revision": 1,
+      "annotationId": "pipa-xing-a022",
+      "noteId": "pipa-xing-p62-@7",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "寻声暗问弹者谁，琵琶声停欲语迟。",
+      "target": {
+        "text": "欲语迟",
+        "start": 12,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a022-o3",
+          "text": "回答得很晚",
+          "explanation": "“回答得很晚”与本句语境不符。将要回答，又有些迟疑。"
+        },
+        {
+          "id": "pipa-xing-a022-o4",
+          "text": "已经不愿开口",
+          "explanation": "“已经不愿开口”与本句语境不符。将要回答，又有些迟疑。"
+        },
+        {
+          "id": "pipa-xing-a022-o1",
+          "text": "想说又迟疑",
+          "explanation": "将要回答，又有些迟疑。"
+        },
+        {
+          "id": "pipa-xing-a022-o2",
+          "text": "说话声音低微",
+          "explanation": "“说话声音低微”与本句语境不符。将要回答，又有些迟疑。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a022-o1",
+      "explanation": "将要回答，又有些迟疑。",
+      "definition": "将要回答，又有些迟疑。",
+      "sourceNoteTerm": "欲语迟",
+      "sourceNoteDefinition": "将要回答，又有些迟疑。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "bcec309fc798fd3f9514538b5ac385ca716eca4fe095cf808d0a811bb651bb24",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q023",
+      "revision": 1,
+      "annotationId": "pipa-xing-a023",
+      "noteId": "pipa-xing-p62-@8",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "移船相近邀相见，添酒回灯重开宴。",
+      "target": {
+        "text": "回灯",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a023-o4",
+          "text": "借用灯火",
+          "explanation": "“借用灯火”与本句语境不符。重新掌灯。一说“移灯”。"
+        },
+        {
+          "id": "pipa-xing-a023-o1",
+          "text": "重新掌灯",
+          "explanation": "重新掌灯。一说“移灯”。"
+        },
+        {
+          "id": "pipa-xing-a023-o2",
+          "text": "吹灭灯火",
+          "explanation": "“吹灭灯火”与本句语境不符。重新掌灯。一说“移灯”。"
+        },
+        {
+          "id": "pipa-xing-a023-o3",
+          "text": "回头看灯",
+          "explanation": "“回头看灯”与本句语境不符。重新掌灯。一说“移灯”。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a023-o1",
+      "explanation": "重新掌灯。一说“移灯”。",
+      "definition": "重新掌灯。一说“移灯”。",
+      "sourceNoteTerm": "回灯",
+      "sourceNoteDefinition": "重新掌灯。一说“移灯”。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "@8",
+      "sourceHash": "d99973eee0cbaf4f2fbedf48a905ba7075fada13598c8206e2431a16752ce8de",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q024",
+      "revision": 1,
+      "annotationId": "pipa-xing-a024",
+      "noteId": "pipa-xing-p62-@9",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "转轴拨弦三两声，未成曲调先有情。",
+      "target": {
+        "text": "转轴拨弦",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a024-o1",
+          "text": "调弦校音",
+          "explanation": "拧转弦轴，拨动弦丝。这里指调弦校音。"
+        },
+        {
+          "id": "pipa-xing-a024-o2",
+          "text": "收拾乐器",
+          "explanation": "“收拾乐器”与本句语境不符。拧转弦轴，拨动弦丝。这里指调弦校音。"
+        },
+        {
+          "id": "pipa-xing-a024-o3",
+          "text": "拨断琴弦",
+          "explanation": "“拨断琴弦”与本句语境不符。拧转弦轴，拨动弦丝。这里指调弦校音。"
+        },
+        {
+          "id": "pipa-xing-a024-o4",
+          "text": "弹完整曲",
+          "explanation": "“弹完整曲”与本句语境不符。拧转弦轴，拨动弦丝。这里指调弦校音。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a024-o1",
+      "explanation": "拧转弦轴，拨动弦丝。这里指调弦校音。",
+      "definition": "拧转弦轴，拨动弦丝。这里指调弦校音。",
+      "sourceNoteTerm": "转轴拨弦",
+      "sourceNoteDefinition": "拧转弦轴，拨动弦丝。这里指调弦校音。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "@9",
+      "sourceHash": "1ad228a2a23b0bd162bc0d2b79473f61eca2079aaf183370cc2d4b28066f206c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q025",
+      "revision": 1,
+      "annotationId": "pipa-xing-a025",
+      "noteId": "pipa-xing-p62-#0",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "弦弦掩抑声声思，似诉平生不得志。",
+      "target": {
+        "text": "掩抑",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a025-o2",
+          "text": "声音尖锐",
+          "explanation": "“声音尖锐”与本句语境不符。“掩抑”写弦音低沉，下一句用“似诉”表现含蓄的情思。"
+        },
+        {
+          "id": "pipa-xing-a025-o3",
+          "text": "琴声骤停",
+          "explanation": "“琴声骤停”与本句语境不符。“掩抑”写弦音低沉，下一句用“似诉”表现含蓄的情思。"
+        },
+        {
+          "id": "pipa-xing-a025-o4",
+          "text": "音调轻快",
+          "explanation": "“音调轻快”与本句语境不符。“掩抑”写弦音低沉，下一句用“似诉”表现含蓄的情思。"
+        },
+        {
+          "id": "pipa-xing-a025-o1",
+          "text": "声音低沉",
+          "explanation": "“掩抑”写弦音低沉，下一句用“似诉”表现含蓄的情思。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a025-o1",
+      "explanation": "“掩抑”写弦音低沉，下一句用“似诉”表现含蓄的情思。",
+      "definition": "声音低沉。",
+      "sourceNoteTerm": "掩抑",
+      "sourceNoteDefinition": "声音低沉。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "#0",
+      "sourceHash": "bd148a5c02b2400bf73e1e8dadf547c25fc6b259c4ac207cccace0af46988097",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q026",
+      "revision": 1,
+      "annotationId": "pipa-xing-a026",
+      "noteId": "pipa-xing-p62-#1",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "弦弦掩抑声声思，似诉平生不得志。",
+      "target": {
+        "text": "思",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a026-o3",
+          "text": "思念家乡",
+          "explanation": "“思念家乡”与本句语境不符。深长的情思。"
+        },
+        {
+          "id": "pipa-xing-a026-o4",
+          "text": "悲伤的声音",
+          "explanation": "“悲伤的声音”与本句语境不符。深长的情思。"
+        },
+        {
+          "id": "pipa-xing-a026-o1",
+          "text": "深长的情思",
+          "explanation": "深长的情思。"
+        },
+        {
+          "id": "pipa-xing-a026-o2",
+          "text": "思考曲调",
+          "explanation": "“思考曲调”与本句语境不符。深长的情思。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a026-o1",
+      "explanation": "深长的情思。",
+      "definition": "深长的情思。",
+      "sourceNoteTerm": "思",
+      "sourceNoteDefinition": "深长的情思。",
+      "textbookPage": 62,
+      "sourceNoteLabel": "#1",
+      "sourceHash": "41b3c574fafda088c4820d8585038162834c16168ab5023f6195855ace856cf1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第62页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q027",
+      "revision": 1,
+      "annotationId": "pipa-xing-a027",
+      "noteId": "pipa-xing-p63-a",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "低眉信手续续弹，说尽心中无限事。",
+      "target": {
+        "text": "信手",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a027-o4",
+          "text": "放手",
+          "explanation": "“放手”与本句语境不符。随手。"
+        },
+        {
+          "id": "pipa-xing-a027-o1",
+          "text": "随手",
+          "explanation": "随手。"
+        },
+        {
+          "id": "pipa-xing-a027-o2",
+          "text": "亲手",
+          "explanation": "“亲手”与本句语境不符。随手。"
+        },
+        {
+          "id": "pipa-xing-a027-o3",
+          "text": "相信",
+          "explanation": "“相信”与本句语境不符。随手。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a027-o1",
+      "explanation": "随手。",
+      "definition": "随手。",
+      "sourceNoteTerm": "信手",
+      "sourceNoteDefinition": "随手。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "a",
+      "sourceHash": "992de7147cfa06936cce00a3de9251a855b48e19b085e3cda60dfb744db10a92",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q028",
+      "revision": 1,
+      "annotationId": "pipa-xing-a028",
+      "noteId": "pipa-xing-p63-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "低眉信手续续弹，说尽心中无限事。",
+      "target": {
+        "text": "续续",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a028-o1",
+          "text": "连续",
+          "explanation": "连续。"
+        },
+        {
+          "id": "pipa-xing-a028-o2",
+          "text": "断断续续",
+          "explanation": "“断断续续”与本句语境不符。连续。"
+        },
+        {
+          "id": "pipa-xing-a028-o3",
+          "text": "轻柔",
+          "explanation": "“轻柔”与本句语境不符。连续。"
+        },
+        {
+          "id": "pipa-xing-a028-o4",
+          "text": "迟缓",
+          "explanation": "“迟缓”与本句语境不符。连续。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a028-o1",
+      "explanation": "连续。",
+      "definition": "连续。",
+      "sourceNoteTerm": "续续",
+      "sourceNoteDefinition": "连续。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "b",
+      "sourceHash": "7455dad0bb185e157d94d5da073b8e020438de6d192587e633211552c5950e5e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q029",
+      "revision": 1,
+      "annotationId": "pipa-xing-a029",
+      "noteId": "pipa-xing-p63-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "轻拢慢捻抹复挑，初为《霓裳》后《六幺》。",
+      "target": {
+        "text": "拢",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a029-o2",
+          "text": "揉弦",
+          "explanation": "“揉弦”与本句语境不符。扣弦。"
+        },
+        {
+          "id": "pipa-xing-a029-o3",
+          "text": "下拨",
+          "explanation": "“下拨”与本句语境不符。扣弦。"
+        },
+        {
+          "id": "pipa-xing-a029-o4",
+          "text": "回拨",
+          "explanation": "“回拨”与本句语境不符。扣弦。"
+        },
+        {
+          "id": "pipa-xing-a029-o1",
+          "text": "扣弦",
+          "explanation": "扣弦。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a029-o1",
+      "explanation": "扣弦。",
+      "definition": "扣弦。",
+      "sourceNoteTerm": "轻拢慢捻抹复挑",
+      "sourceNoteDefinition": "轻轻地拢，慢慢地捻，一会儿抹，一会儿挑。拢，扣弦。捻，揉弦。抹，顺手下拨。挑，反手回拨。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "c",
+      "sourceHash": "98c306d0659ff63adbd9da82cd7bbae3ed4c29573ffc355dd3cf95f972eddd8d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q030",
+      "revision": 1,
+      "annotationId": "pipa-xing-a030",
+      "noteId": "pipa-xing-p63-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "轻拢慢捻抹复挑，初为《霓裳》后《六幺》。",
+      "target": {
+        "text": "捻",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a030-o3",
+          "text": "下拨",
+          "explanation": "“下拨”与本句语境不符。揉弦。"
+        },
+        {
+          "id": "pipa-xing-a030-o4",
+          "text": "回拨",
+          "explanation": "“回拨”与本句语境不符。揉弦。"
+        },
+        {
+          "id": "pipa-xing-a030-o1",
+          "text": "揉弦",
+          "explanation": "揉弦。"
+        },
+        {
+          "id": "pipa-xing-a030-o2",
+          "text": "扣弦",
+          "explanation": "“扣弦”与本句语境不符。揉弦。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a030-o1",
+      "explanation": "揉弦。",
+      "definition": "揉弦。",
+      "sourceNoteTerm": "轻拢慢捻抹复挑",
+      "sourceNoteDefinition": "轻轻地拢，慢慢地捻，一会儿抹，一会儿挑。拢，扣弦。捻，揉弦。抹，顺手下拨。挑，反手回拨。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "c",
+      "sourceHash": "a8e7ba6fb6fd709524313c7cabca7ecfc992486c5e492ac229d84d761e88f3d1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q031",
+      "revision": 1,
+      "annotationId": "pipa-xing-a031",
+      "noteId": "pipa-xing-p63-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "轻拢慢捻抹复挑，初为《霓裳》后《六幺》。",
+      "target": {
+        "text": "抹",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a031-o4",
+          "text": "揉动弦丝",
+          "explanation": "“揉动弦丝”与本句语境不符。顺手下拨。"
+        },
+        {
+          "id": "pipa-xing-a031-o1",
+          "text": "顺手下拨",
+          "explanation": "顺手下拨。"
+        },
+        {
+          "id": "pipa-xing-a031-o2",
+          "text": "反手回拨",
+          "explanation": "“反手回拨”与本句语境不符。顺手下拨。"
+        },
+        {
+          "id": "pipa-xing-a031-o3",
+          "text": "按住弦丝",
+          "explanation": "“按住弦丝”与本句语境不符。顺手下拨。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a031-o1",
+      "explanation": "顺手下拨。",
+      "definition": "顺手下拨。",
+      "sourceNoteTerm": "轻拢慢捻抹复挑",
+      "sourceNoteDefinition": "轻轻地拢，慢慢地捻，一会儿抹，一会儿挑。拢，扣弦。捻，揉弦。抹，顺手下拨。挑，反手回拨。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "c",
+      "sourceHash": "e2f9053805f53d5d429dfd4ba0747a12f5e839dbf663335001b332783d484797",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q032",
+      "revision": 1,
+      "annotationId": "pipa-xing-a032",
+      "noteId": "pipa-xing-p63-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "轻拢慢捻抹复挑，初为《霓裳》后《六幺》。",
+      "target": {
+        "text": "挑",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a032-o1",
+          "text": "反手回拨",
+          "explanation": "反手回拨。"
+        },
+        {
+          "id": "pipa-xing-a032-o2",
+          "text": "顺手下拨",
+          "explanation": "“顺手下拨”与本句语境不符。反手回拨。"
+        },
+        {
+          "id": "pipa-xing-a032-o3",
+          "text": "扣住弦丝",
+          "explanation": "“扣住弦丝”与本句语境不符。反手回拨。"
+        },
+        {
+          "id": "pipa-xing-a032-o4",
+          "text": "揉动弦丝",
+          "explanation": "“揉动弦丝”与本句语境不符。反手回拨。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a032-o1",
+      "explanation": "反手回拨。",
+      "definition": "反手回拨。",
+      "sourceNoteTerm": "轻拢慢捻抹复挑",
+      "sourceNoteDefinition": "轻轻地拢，慢慢地捻，一会儿抹，一会儿挑。拢，扣弦。捻，揉弦。抹，顺手下拨。挑，反手回拨。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "c",
+      "sourceHash": "068bdcb9250d0c33b5da91ab9fa6550f8fc95e62cca25665e0075d8544f6e696",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q033",
+      "revision": 1,
+      "annotationId": "pipa-xing-a033",
+      "noteId": "pipa-xing-p63-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "轻拢慢捻抹复挑，初为《霓裳》后《六幺》。",
+      "target": {
+        "text": "霓裳",
+        "start": 11,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a033-o2",
+          "text": "歌女身穿的彩衣",
+          "explanation": "“歌女身穿的彩衣”与本句语境不符。即《霓裳羽衣曲》，唐代乐曲名，相传为唐玄宗所制。"
+        },
+        {
+          "id": "pipa-xing-a033-o3",
+          "text": "琵琶上的装饰",
+          "explanation": "“琵琶上的装饰”与本句语境不符。即《霓裳羽衣曲》，唐代乐曲名，相传为唐玄宗所制。"
+        },
+        {
+          "id": "pipa-xing-a033-o4",
+          "text": "教坊中歌女的称谓",
+          "explanation": "“教坊中歌女的称谓”与本句语境不符。即《霓裳羽衣曲》，唐代乐曲名，相传为唐玄宗所制。"
+        },
+        {
+          "id": "pipa-xing-a033-o1",
+          "text": "唐代乐曲《霓裳羽衣曲》",
+          "explanation": "即《霓裳羽衣曲》，唐代乐曲名，相传为唐玄宗所制。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a033-o1",
+      "explanation": "即《霓裳羽衣曲》，唐代乐曲名，相传为唐玄宗所制。",
+      "definition": "即《霓裳羽衣曲》，唐代乐曲名，相传为唐玄宗所制。",
+      "sourceNoteTerm": "霓裳",
+      "sourceNoteDefinition": "即《霓裳羽衣曲》，唐代乐曲名，相传为唐玄宗所制。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "d",
+      "sourceHash": "23597136b0bb8effd8cda9583b819786e257b7bed8bf59312780d425156b1bf4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q034",
+      "revision": 1,
+      "annotationId": "pipa-xing-a034",
+      "noteId": "pipa-xing-p63-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "大弦嘈嘈如急雨，小弦切切如私语。",
+      "target": {
+        "text": "大弦",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a034-o3",
+          "text": "琵琶的细弦",
+          "explanation": "“琵琶的细弦”与本句语境不符。指琵琶四根弦中的粗弦。"
+        },
+        {
+          "id": "pipa-xing-a034-o4",
+          "text": "琵琶的弦轴",
+          "explanation": "“琵琶的弦轴”与本句语境不符。指琵琶四根弦中的粗弦。"
+        },
+        {
+          "id": "pipa-xing-a034-o1",
+          "text": "琵琶的粗弦",
+          "explanation": "指琵琶四根弦中的粗弦。"
+        },
+        {
+          "id": "pipa-xing-a034-o2",
+          "text": "整把琵琶",
+          "explanation": "“整把琵琶”与本句语境不符。指琵琶四根弦中的粗弦。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a034-o1",
+      "explanation": "指琵琶四根弦中的粗弦。",
+      "definition": "指琵琶四根弦中的粗弦。",
+      "sourceNoteTerm": "大弦",
+      "sourceNoteDefinition": "指琵琶四根弦中的粗弦。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "f",
+      "sourceHash": "ccb0f79c9f93518a585528368ffc2da8fc167d311e04f0130216f042d5e339f4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q035",
+      "revision": 1,
+      "annotationId": "pipa-xing-a035",
+      "noteId": "pipa-xing-p63-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "大弦嘈嘈如急雨，小弦切切如私语。",
+      "target": {
+        "text": "嘈嘈",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a035-o4",
+          "text": "声音尖锐短促",
+          "explanation": "“声音尖锐短促”与本句语境不符。形容声音沉重舒长。"
+        },
+        {
+          "id": "pipa-xing-a035-o1",
+          "text": "声音沉重舒长",
+          "explanation": "形容声音沉重舒长。"
+        },
+        {
+          "id": "pipa-xing-a035-o2",
+          "text": "声音轻细急促",
+          "explanation": "“声音轻细急促”与本句语境不符。形容声音沉重舒长。"
+        },
+        {
+          "id": "pipa-xing-a035-o3",
+          "text": "声音低微断续",
+          "explanation": "“声音低微断续”与本句语境不符。形容声音沉重舒长。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a035-o1",
+      "explanation": "形容声音沉重舒长。",
+      "definition": "形容声音沉重舒长。",
+      "sourceNoteTerm": "嘈嘈",
+      "sourceNoteDefinition": "形容声音沉重舒长。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "g",
+      "sourceHash": "fbf4915d97d0f26372600c15a796036aacf712a076639603b2596a8b5bc3162c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q036",
+      "revision": 1,
+      "annotationId": "pipa-xing-a036",
+      "noteId": "pipa-xing-p63-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "大弦嘈嘈如急雨，小弦切切如私语。",
+      "target": {
+        "text": "小弦",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a036-o1",
+          "text": "琵琶的细弦",
+          "explanation": "指琵琶上的细弦。"
+        },
+        {
+          "id": "pipa-xing-a036-o2",
+          "text": "琵琶的粗弦",
+          "explanation": "“琵琶的粗弦”与本句语境不符。指琵琶上的细弦。"
+        },
+        {
+          "id": "pipa-xing-a036-o3",
+          "text": "琵琶的拨子",
+          "explanation": "“琵琶的拨子”与本句语境不符。指琵琶上的细弦。"
+        },
+        {
+          "id": "pipa-xing-a036-o4",
+          "text": "小型的琵琶",
+          "explanation": "“小型的琵琶”与本句语境不符。指琵琶上的细弦。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a036-o1",
+      "explanation": "指琵琶上的细弦。",
+      "definition": "指琵琶上的细弦。",
+      "sourceNoteTerm": "小弦",
+      "sourceNoteDefinition": "指琵琶上的细弦。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "h",
+      "sourceHash": "3dbba7dd801259747af192da3b23acfa4dfc623cfed5df12b69458f44ec2ec27",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q037",
+      "revision": 1,
+      "annotationId": "pipa-xing-a037",
+      "noteId": "pipa-xing-p63-i",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "大弦嘈嘈如急雨，小弦切切如私语。",
+      "target": {
+        "text": "切切",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a037-o2",
+          "text": "声音沉重舒长",
+          "explanation": "“声音沉重舒长”与本句语境不符。形容声音轻细急促。"
+        },
+        {
+          "id": "pipa-xing-a037-o3",
+          "text": "声音洪亮悠远",
+          "explanation": "“声音洪亮悠远”与本句语境不符。形容声音轻细急促。"
+        },
+        {
+          "id": "pipa-xing-a037-o4",
+          "text": "声音渐弱停顿",
+          "explanation": "“声音渐弱停顿”与本句语境不符。形容声音轻细急促。"
+        },
+        {
+          "id": "pipa-xing-a037-o1",
+          "text": "声音轻细急促",
+          "explanation": "形容声音轻细急促。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a037-o1",
+      "explanation": "形容声音轻细急促。",
+      "definition": "形容声音轻细急促。",
+      "sourceNoteTerm": "切切",
+      "sourceNoteDefinition": "形容声音轻细急促。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "i",
+      "sourceHash": "b15c5e550d3fb71a25a3d2544d3cac5c0927d50b8cdbc703357466e70d22f37f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q038",
+      "revision": 1,
+      "annotationId": "pipa-xing-a038",
+      "noteId": "pipa-xing-p63-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "嘈嘈切切错杂弹，大珠小珠落玉盘。",
+      "target": {
+        "text": "大珠小珠落玉盘",
+        "start": 8,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a038-o3",
+          "text": "乐声始终尖利刺耳",
+          "explanation": "“乐声始终尖利刺耳”与本句语境不符。分别比喻乐声的重浊和清脆。一说，形容声音的清脆圆润。"
+        },
+        {
+          "id": "pipa-xing-a038-o4",
+          "text": "乐声时断时续难以成调",
+          "explanation": "“乐声时断时续难以成调”与本句语境不符。分别比喻乐声的重浊和清脆。一说，形容声音的清脆圆润。"
+        },
+        {
+          "id": "pipa-xing-a038-o1",
+          "text": "乐声重浊与清脆交错",
+          "explanation": "分别比喻乐声的重浊和清脆。一说，形容声音的清脆圆润。"
+        },
+        {
+          "id": "pipa-xing-a038-o2",
+          "text": "乐声越来越低直至消失",
+          "explanation": "“乐声越来越低直至消失”与本句语境不符。分别比喻乐声的重浊和清脆。一说，形容声音的清脆圆润。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a038-o1",
+      "explanation": "分别比喻乐声的重浊和清脆。一说，形容声音的清脆圆润。",
+      "definition": "分别比喻乐声的重浊和清脆。一说，形容声音的清脆圆润。",
+      "sourceNoteTerm": "大珠小珠落玉盘",
+      "sourceNoteDefinition": "分别比喻乐声的重浊和清脆。一说，形容声音的清脆圆润。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "j",
+      "sourceHash": "671c7b54ecd9d6de0378c3022ecea8b157e24856a5dce4bb26aaba6d61637c8a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q039",
+      "revision": 1,
+      "annotationId": "pipa-xing-a039",
+      "noteId": "pipa-xing-p63-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "间关莺语花底滑，幽咽泉流冰下难。",
+      "target": {
+        "text": "间关",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a039-o4",
+          "text": "鼓声沉重",
+          "explanation": "“鼓声沉重”与本句语境不符。形容鸟鸣婉转。"
+        },
+        {
+          "id": "pipa-xing-a039-o1",
+          "text": "鸟鸣婉转",
+          "explanation": "形容鸟鸣婉转。"
+        },
+        {
+          "id": "pipa-xing-a039-o2",
+          "text": "泉水凝滞",
+          "explanation": "“泉水凝滞”与本句语境不符。形容鸟鸣婉转。"
+        },
+        {
+          "id": "pipa-xing-a039-o3",
+          "text": "风声急促",
+          "explanation": "“风声急促”与本句语境不符。形容鸟鸣婉转。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a039-o1",
+      "explanation": "形容鸟鸣婉转。",
+      "definition": "形容鸟鸣婉转。",
+      "sourceNoteTerm": "间关莺语花底滑",
+      "sourceNoteDefinition": "像黄莺在花下啼叫一样婉转流利。间关，形容鸟鸣婉转。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "k",
+      "sourceHash": "ae10231d8492dba66427e40fc29e94708661c47a514ae11bdba366dbf57f50f5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q040",
+      "revision": 1,
+      "annotationId": "pipa-xing-a040",
+      "noteId": "pipa-xing-p63-l",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "间关莺语花底滑，幽咽泉流冰下难。",
+      "target": {
+        "text": "幽咽",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a040-o1",
+          "text": "乐声梗塞不畅",
+          "explanation": "形容乐声梗塞不畅。"
+        },
+        {
+          "id": "pipa-xing-a040-o2",
+          "text": "乐声清脆圆润",
+          "explanation": "“乐声清脆圆润”与本句语境不符。形容乐声梗塞不畅。"
+        },
+        {
+          "id": "pipa-xing-a040-o3",
+          "text": "泉流奔涌激荡",
+          "explanation": "“泉流奔涌激荡”与本句语境不符。形容乐声梗塞不畅。"
+        },
+        {
+          "id": "pipa-xing-a040-o4",
+          "text": "鸟鸣清越悠长",
+          "explanation": "“鸟鸣清越悠长”与本句语境不符。形容乐声梗塞不畅。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a040-o1",
+      "explanation": "形容乐声梗塞不畅。",
+      "definition": "形容乐声梗塞不畅。",
+      "sourceNoteTerm": "幽咽泉流冰下难",
+      "sourceNoteDefinition": "像幽咽的泉水在冰下艰难流过。幽咽，形容乐声梗塞不畅。难，艰难，形容乐声滞塞难通。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "l",
+      "sourceHash": "edc16df335c7e7a5e0369fb285c161a2673d1333074f571816240f604b95ded0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q041",
+      "revision": 1,
+      "annotationId": "pipa-xing-a041",
+      "noteId": "pipa-xing-p63-l",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "间关莺语花底滑，幽咽泉流冰下难。",
+      "target": {
+        "text": "难",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a041-o2",
+          "text": "弹奏技艺难学",
+          "explanation": "“弹奏技艺难学”与本句语境不符。艰难，形容乐声滞塞难通。"
+        },
+        {
+          "id": "pipa-xing-a041-o3",
+          "text": "听者难懂曲意",
+          "explanation": "“听者难懂曲意”与本句语境不符。艰难，形容乐声滞塞难通。"
+        },
+        {
+          "id": "pipa-xing-a041-o4",
+          "text": "行路艰难受阻",
+          "explanation": "“行路艰难受阻”与本句语境不符。艰难，形容乐声滞塞难通。"
+        },
+        {
+          "id": "pipa-xing-a041-o1",
+          "text": "乐声滞塞难通",
+          "explanation": "艰难，形容乐声滞塞难通。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a041-o1",
+      "explanation": "艰难，形容乐声滞塞难通。",
+      "definition": "艰难，形容乐声滞塞难通。",
+      "sourceNoteTerm": "幽咽泉流冰下难",
+      "sourceNoteDefinition": "像幽咽的泉水在冰下艰难流过。幽咽，形容乐声梗塞不畅。难，艰难，形容乐声滞塞难通。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "l",
+      "sourceHash": "9a26e32688fc2acbb623f6ab4b6f73dbfd3b37700e820489b2a6b6475bbd9f64",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q042",
+      "revision": 1,
+      "annotationId": "pipa-xing-a042",
+      "noteId": "pipa-xing-p63-m",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "冰泉冷涩弦凝绝，凝绝不通声暂歇。",
+      "target": {
+        "text": "冰泉冷涩弦凝绝",
+        "start": 0,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a042-o3",
+          "text": "乐声清脆，珠玉相击",
+          "explanation": "“乐声清脆，珠玉相击”与本句语境不符。像冰下的泉水又冷又涩不能畅流，弦似乎凝结不动了。这是形容弦声愈来愈低沉，以至停顿。"
+        },
+        {
+          "id": "pipa-xing-a042-o4",
+          "text": "乐声高低交错，连绵不绝",
+          "explanation": "“乐声高低交错，连绵不绝”与本句语境不符。像冰下的泉水又冷又涩不能畅流，弦似乎凝结不动了。这是形容弦声愈来愈低沉，以至停顿。"
+        },
+        {
+          "id": "pipa-xing-a042-o1",
+          "text": "弦声越来越低沉，终于停顿",
+          "explanation": "像冰下的泉水又冷又涩不能畅流，弦似乎凝结不动了。这是形容弦声愈来愈低沉，以至停顿。"
+        },
+        {
+          "id": "pipa-xing-a042-o2",
+          "text": "弦声忽然爆发，激越雄壮",
+          "explanation": "“弦声忽然爆发，激越雄壮”与本句语境不符。像冰下的泉水又冷又涩不能畅流，弦似乎凝结不动了。这是形容弦声愈来愈低沉，以至停顿。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a042-o1",
+      "explanation": "像冰下的泉水又冷又涩不能畅流，弦似乎凝结不动了。这是形容弦声愈来愈低沉，以至停顿。",
+      "definition": "像冰下的泉水又冷又涩不能畅流，弦似乎凝结不动了。这是形容弦声愈来愈低沉，以至停顿。",
+      "sourceNoteTerm": "冰泉冷涩弦凝绝",
+      "sourceNoteDefinition": "像冰下的泉水又冷又涩不能畅流，弦似乎凝结不动了。这是形容弦声愈来愈低沉，以至停顿。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "m",
+      "sourceHash": "203d6add73bc934e7266537378c1544786a556f5eb38ea2d91a2fbec0da19b92",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q043",
+      "revision": 1,
+      "annotationId": "pipa-xing-a043",
+      "noteId": "pipa-xing-p63-n",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "银瓶乍破水浆迸，铁骑突出刀枪鸣。",
+      "target": {
+        "text": "银瓶乍破水浆迸，铁骑突出刀枪鸣",
+        "start": 0,
+        "end": 15
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "pipa-xing-a043-o4",
+          "text": "弦声梗塞难通逐渐停顿",
+          "explanation": "“弦声梗塞难通逐渐停顿”与本句语境不符。像银瓶突然破裂，水浆迸射一样；像铁骑突然冲出，刀枪齐鸣一般。这是形容琵琶声在沉咽、暂歇后，忽然又爆发出激越、雄壮的乐音。"
+        },
+        {
+          "id": "pipa-xing-a043-o1",
+          "text": "暂歇后乐声突然激越雄壮",
+          "explanation": "像银瓶突然破裂，水浆迸射一样；像铁骑突然冲出，刀枪齐鸣一般。这是形容琵琶声在沉咽、暂歇后，忽然又爆发出激越、雄壮的乐音。"
+        },
+        {
+          "id": "pipa-xing-a043-o2",
+          "text": "曲调由急转缓渐趋沉寂",
+          "explanation": "“曲调由急转缓渐趋沉寂”与本句语境不符。像银瓶突然破裂，水浆迸射一样；像铁骑突然冲出，刀枪齐鸣一般。这是形容琵琶声在沉咽、暂歇后，忽然又爆发出激越、雄壮的乐音。"
+        },
+        {
+          "id": "pipa-xing-a043-o3",
+          "text": "乐声细密轻柔如私语",
+          "explanation": "“乐声细密轻柔如私语”与本句语境不符。像银瓶突然破裂，水浆迸射一样；像铁骑突然冲出，刀枪齐鸣一般。这是形容琵琶声在沉咽、暂歇后，忽然又爆发出激越、雄壮的乐音。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a043-o1",
+      "explanation": "像银瓶突然破裂，水浆迸射一样；像铁骑突然冲出，刀枪齐鸣一般。这是形容琵琶声在沉咽、暂歇后，忽然又爆发出激越、雄壮的乐音。",
+      "definition": "像银瓶突然破裂，水浆迸射一样；像铁骑突然冲出，刀枪齐鸣一般。这是形容琵琶声在沉咽、暂歇后，忽然又爆发出激越、雄壮的乐音。",
+      "sourceNoteTerm": "银瓶乍破水浆迸，铁骑突出刀枪鸣",
+      "sourceNoteDefinition": "像银瓶突然破裂，水浆迸射一样；像铁骑突然冲出，刀枪齐鸣一般。这是形容琵琶声在沉咽、暂歇后，忽然又爆发出激越、雄壮的乐音。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "n",
+      "sourceHash": "cbecaafaa2b929f1654ddf8577c4573c689a8227043391039820e50541e6bcd6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q044",
+      "revision": 1,
+      "annotationId": "pipa-xing-a044",
+      "noteId": "pipa-xing-p63-o",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "曲终收拨当心画，四弦一声如裂帛。",
+      "target": {
+        "text": "拨",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a044-o1",
+          "text": "弹弦用的拨子",
+          "explanation": "拨子，弹奏弦乐的用具。"
+        },
+        {
+          "id": "pipa-xing-a044-o2",
+          "text": "调音用的弦轴",
+          "explanation": "“调音用的弦轴”与本句语境不符。拨子，弹奏弦乐的用具。"
+        },
+        {
+          "id": "pipa-xing-a044-o3",
+          "text": "琵琶上的粗弦",
+          "explanation": "“琵琶上的粗弦”与本句语境不符。拨子，弹奏弦乐的用具。"
+        },
+        {
+          "id": "pipa-xing-a044-o4",
+          "text": "定节拍的拍板",
+          "explanation": "“定节拍的拍板”与本句语境不符。拨子，弹奏弦乐的用具。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a044-o1",
+      "explanation": "拨子，弹奏弦乐的用具。",
+      "definition": "拨子，弹奏弦乐的用具。",
+      "sourceNoteTerm": "曲终收拨当心画",
+      "sourceNoteDefinition": "乐曲终了，用拨子在琵琶的中间部位划过四弦。这是弹奏琵琶到一曲结束时的常用手法。拨，拨子，弹奏弦乐的用具。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "o",
+      "sourceHash": "ae18443020e98c24077c1f11636db1f53ed1be406ce13284d468faf37e11d3d4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q045",
+      "revision": 1,
+      "annotationId": "pipa-xing-a045",
+      "noteId": "pipa-xing-p63-p",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "曲终收拨当心画，四弦一声如裂帛。",
+      "target": {
+        "text": "四弦一声",
+        "start": 8,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a045-o2",
+          "text": "四根弦依次发声",
+          "explanation": "“四根弦依次发声”与本句语境不符。四根弦同时发声。"
+        },
+        {
+          "id": "pipa-xing-a045-o3",
+          "text": "一根弦响了四次",
+          "explanation": "“一根弦响了四次”与本句语境不符。四根弦同时发声。"
+        },
+        {
+          "id": "pipa-xing-a045-o4",
+          "text": "四根弦只剩一根能响",
+          "explanation": "“四根弦只剩一根能响”与本句语境不符。四根弦同时发声。"
+        },
+        {
+          "id": "pipa-xing-a045-o1",
+          "text": "四根弦同时发声",
+          "explanation": "四根弦同时发声。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a045-o1",
+      "explanation": "四根弦同时发声。",
+      "definition": "四根弦同时发声。",
+      "sourceNoteTerm": "四弦一声",
+      "sourceNoteDefinition": "四根弦同时发声。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "p",
+      "sourceHash": "3dd9caf5152aaa208aa5c4f25367f23dbcc330f8c3e435df529659c9d1dab480",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q046",
+      "revision": 1,
+      "annotationId": "pipa-xing-a046",
+      "noteId": "pipa-xing-p63-q",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "沉吟放拨插弦中，整顿衣裳起敛容。",
+      "target": {
+        "text": "敛容",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a046-o3",
+          "text": "收起笑容离席",
+          "explanation": "“收起笑容离席”与本句语境不符。显出端庄的脸色。"
+        },
+        {
+          "id": "pipa-xing-a046-o4",
+          "text": "低头掩面",
+          "explanation": "“低头掩面”与本句语境不符。显出端庄的脸色。"
+        },
+        {
+          "id": "pipa-xing-a046-o1",
+          "text": "显出端庄的脸色",
+          "explanation": "显出端庄的脸色。"
+        },
+        {
+          "id": "pipa-xing-a046-o2",
+          "text": "面露愁容",
+          "explanation": "“面露愁容”与本句语境不符。显出端庄的脸色。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a046-o1",
+      "explanation": "显出端庄的脸色。",
+      "definition": "显出端庄的脸色。",
+      "sourceNoteTerm": "敛容",
+      "sourceNoteDefinition": "显出端庄的脸色。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "q",
+      "sourceHash": "d4747ea2dcc5abb5d5be349e0c67fe36452adece3be4ddf2d8dba9a976e40efd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q047",
+      "revision": 1,
+      "annotationId": "pipa-xing-a047",
+      "noteId": "pipa-xing-p63-s",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "十三学得琵琶成，名属教坊第一部。",
+      "target": {
+        "text": "教坊",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a047-o4",
+          "text": "举行科举的场所",
+          "explanation": "“举行科举的场所”与本句语境不符。古时管理宫廷音乐的官署。专管雅乐以外的音乐、舞蹈、百戏的教习、排练、演出等事务。"
+        },
+        {
+          "id": "pipa-xing-a047-o1",
+          "text": "管理宫廷音乐的官署",
+          "explanation": "古时管理宫廷音乐的官署。专管雅乐以外的音乐、舞蹈、百戏的教习、排练、演出等事务。"
+        },
+        {
+          "id": "pipa-xing-a047-o2",
+          "text": "教授经义的学堂",
+          "explanation": "“教授经义的学堂”与本句语境不符。古时管理宫廷音乐的官署。专管雅乐以外的音乐、舞蹈、百戏的教习、排练、演出等事务。"
+        },
+        {
+          "id": "pipa-xing-a047-o3",
+          "text": "接待客商的馆舍",
+          "explanation": "“接待客商的馆舍”与本句语境不符。古时管理宫廷音乐的官署。专管雅乐以外的音乐、舞蹈、百戏的教习、排练、演出等事务。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a047-o1",
+      "explanation": "古时管理宫廷音乐的官署。专管雅乐以外的音乐、舞蹈、百戏的教习、排练、演出等事务。",
+      "definition": "古时管理宫廷音乐的官署。专管雅乐以外的音乐、舞蹈、百戏的教习、排练、演出等事务。",
+      "sourceNoteTerm": "教坊",
+      "sourceNoteDefinition": "古时管理宫廷音乐的官署。专管雅乐以外的音乐、舞蹈、百戏的教习、排练、演出等事务。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "s",
+      "sourceHash": "688edb36bf763526769a6fca211fff9df0496989c6d7e3f7089a32d4edf7b688",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q048",
+      "revision": 1,
+      "annotationId": "pipa-xing-a048",
+      "noteId": "pipa-xing-p63-t",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "十三学得琵琶成，名属教坊第一部。",
+      "target": {
+        "text": "部",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a048-o1",
+          "text": "计量歌舞队、乐队",
+          "explanation": "量词，计量歌舞队、乐队。"
+        },
+        {
+          "id": "pipa-xing-a048-o2",
+          "text": "计量乐器",
+          "explanation": "“计量乐器”与本句语境不符。量词，计量歌舞队、乐队。"
+        },
+        {
+          "id": "pipa-xing-a048-o3",
+          "text": "计量曲目",
+          "explanation": "“计量曲目”与本句语境不符。量词，计量歌舞队、乐队。"
+        },
+        {
+          "id": "pipa-xing-a048-o4",
+          "text": "计量歌女",
+          "explanation": "“计量歌女”与本句语境不符。量词，计量歌舞队、乐队。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a048-o1",
+      "explanation": "量词，计量歌舞队、乐队。",
+      "definition": "量词，计量歌舞队、乐队。",
+      "sourceNoteTerm": "第一部",
+      "sourceNoteDefinition": "第一队，是教坊中最优秀的一队。部，量词，计量歌舞队、乐队。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "t",
+      "sourceHash": "3170ab255cb420c0a293feb5bfda97dba423f469b7d6012eb9fbfdfc22088bef",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q049",
+      "revision": 1,
+      "annotationId": "pipa-xing-a049",
+      "noteId": "pipa-xing-p63-w",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "五陵年少争缠头，一曲红绡不知数。",
+      "target": {
+        "text": "缠头",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a049-o2",
+          "text": "包裹头发的纱巾",
+          "explanation": "“包裹头发的纱巾”与本句语境不符。古代对歌伎舞女打赏用的锦帛。"
+        },
+        {
+          "id": "pipa-xing-a049-o3",
+          "text": "束在腰间的彩带",
+          "explanation": "“束在腰间的彩带”与本句语境不符。古代对歌伎舞女打赏用的锦帛。"
+        },
+        {
+          "id": "pipa-xing-a049-o4",
+          "text": "演奏前缴纳的钱财",
+          "explanation": "“演奏前缴纳的钱财”与本句语境不符。古代对歌伎舞女打赏用的锦帛。"
+        },
+        {
+          "id": "pipa-xing-a049-o1",
+          "text": "打赏歌舞者的锦帛",
+          "explanation": "古代对歌伎舞女打赏用的锦帛。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a049-o1",
+      "explanation": "古代对歌伎舞女打赏用的锦帛。",
+      "definition": "古代对歌伎舞女打赏用的锦帛。",
+      "sourceNoteTerm": "缠头",
+      "sourceNoteDefinition": "古代对歌伎舞女打赏用的锦帛。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "w",
+      "sourceHash": "9e3651a1816472efeeae96d0597104a8f40328eb10ac9af3d29fd44fe2a4b349",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q050",
+      "revision": 1,
+      "annotationId": "pipa-xing-a050",
+      "noteId": "pipa-xing-p63-@4",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "五陵年少争缠头，一曲红绡不知数。",
+      "target": {
+        "text": "绡",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a050-o3",
+          "text": "粗糙的麻织品",
+          "explanation": "“粗糙的麻织品”与本句语境不符。轻薄的生丝织品。泛指轻美的丝织品。"
+        },
+        {
+          "id": "pipa-xing-a050-o4",
+          "text": "绣花的皮帽",
+          "explanation": "“绣花的皮帽”与本句语境不符。轻薄的生丝织品。泛指轻美的丝织品。"
+        },
+        {
+          "id": "pipa-xing-a050-o1",
+          "text": "轻薄的丝织品",
+          "explanation": "轻薄的生丝织品。泛指轻美的丝织品。"
+        },
+        {
+          "id": "pipa-xing-a050-o2",
+          "text": "厚重的毛织品",
+          "explanation": "“厚重的毛织品”与本句语境不符。轻薄的生丝织品。泛指轻美的丝织品。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a050-o1",
+      "explanation": "轻薄的生丝织品。泛指轻美的丝织品。",
+      "definition": "轻薄的生丝织品。泛指轻美的丝织品。",
+      "sourceNoteTerm": "绡",
+      "sourceNoteDefinition": "轻薄的生丝织品。泛指轻美的丝织品。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "@4",
+      "sourceHash": "91d729a51101447f6ace17a9e982934613eb32b7fd60ce6fc2d48f55a76e9262",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q051",
+      "revision": 1,
+      "annotationId": "pipa-xing-a051",
+      "noteId": "pipa-xing-p63-@5",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "钿头银篦击节碎，血色罗裙翻酒污。",
+      "target": {
+        "text": "钿",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a051-o4",
+          "text": "乐器配件",
+          "explanation": "“乐器配件”与本句语境不符。用金银等制成的花形首饰。"
+        },
+        {
+          "id": "pipa-xing-a051-o1",
+          "text": "花形首饰",
+          "explanation": "用金银等制成的花形首饰。"
+        },
+        {
+          "id": "pipa-xing-a051-o2",
+          "text": "盛酒器具",
+          "explanation": "“盛酒器具”与本句语境不符。用金银等制成的花形首饰。"
+        },
+        {
+          "id": "pipa-xing-a051-o3",
+          "text": "梳妆台面",
+          "explanation": "“梳妆台面”与本句语境不符。用金银等制成的花形首饰。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a051-o1",
+      "explanation": "用金银等制成的花形首饰。",
+      "definition": "用金银等制成的花形首饰。",
+      "sourceNoteTerm": "钿头银篦",
+      "sourceNoteDefinition": "上端镶着花钿的银质发篦。钿，用金银等制成的花形首饰。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "@5",
+      "sourceHash": "7f2903ba9a8beb9ab04ad48b0827d58f561646c2ce8837c8bc72bfe231a9c391",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q052",
+      "revision": 1,
+      "annotationId": "pipa-xing-a052",
+      "noteId": "pipa-xing-p63-@6",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "钿头银篦击节碎，血色罗裙翻酒污。",
+      "target": {
+        "text": "节",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a052-o1",
+          "text": "节拍",
+          "explanation": "节拍。"
+        },
+        {
+          "id": "pipa-xing-a052-o2",
+          "text": "节日",
+          "explanation": "“节日”与本句语境不符。节拍。"
+        },
+        {
+          "id": "pipa-xing-a052-o3",
+          "text": "关节",
+          "explanation": "“关节”与本句语境不符。节拍。"
+        },
+        {
+          "id": "pipa-xing-a052-o4",
+          "text": "操守",
+          "explanation": "“操守”与本句语境不符。节拍。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a052-o1",
+      "explanation": "节拍。",
+      "definition": "节拍。",
+      "sourceNoteTerm": "击节碎",
+      "sourceNoteDefinition": "（随着音乐）打拍子时敲碎了。节，节拍。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "@6",
+      "sourceHash": "3fe3e2afc6359e562152b27a951163b669c1b2868fa645286b791eacefcbc48b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q053",
+      "revision": 1,
+      "annotationId": "pipa-xing-a053",
+      "noteId": "pipa-xing-p63-@7",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "钿头银篦击节碎，血色罗裙翻酒污。",
+      "target": {
+        "text": "翻酒污",
+        "start": 12,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a053-o2",
+          "text": "酒杯翻落沾满尘土",
+          "explanation": "“酒杯翻落沾满尘土”与本句语境不符。（因为）泼翻了酒被沾污。"
+        },
+        {
+          "id": "pipa-xing-a053-o3",
+          "text": "倒掉混浊的酒",
+          "explanation": "“倒掉混浊的酒”与本句语境不符。（因为）泼翻了酒被沾污。"
+        },
+        {
+          "id": "pipa-xing-a053-o4",
+          "text": "用酒洗去污迹",
+          "explanation": "“用酒洗去污迹”与本句语境不符。（因为）泼翻了酒被沾污。"
+        },
+        {
+          "id": "pipa-xing-a053-o1",
+          "text": "泼翻酒沾污衣裳",
+          "explanation": "（因为）泼翻了酒被沾污。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a053-o1",
+      "explanation": "（因为）泼翻了酒被沾污。",
+      "definition": "（因为）泼翻了酒被沾污。",
+      "sourceNoteTerm": "翻酒污",
+      "sourceNoteDefinition": "（因为）泼翻了酒被沾污。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "f1e86303ccce4f24e55c676682815d62c6f62aba00adf4b802d72664b5fb73bc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q054",
+      "revision": 1,
+      "annotationId": "pipa-xing-a054",
+      "noteId": "pipa-xing-p63-@8",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "今年欢笑复明年，秋月春风等闲度。",
+      "target": {
+        "text": "等闲",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a054-o3",
+          "text": "空闲",
+          "explanation": "“空闲”与本句语境不符。平常，随随便便。"
+        },
+        {
+          "id": "pipa-xing-a054-o4",
+          "text": "相等",
+          "explanation": "“相等”与本句语境不符。平常，随随便便。"
+        },
+        {
+          "id": "pipa-xing-a054-o1",
+          "text": "随随便便",
+          "explanation": "平常，随随便便。"
+        },
+        {
+          "id": "pipa-xing-a054-o2",
+          "text": "等待",
+          "explanation": "“等待”与本句语境不符。平常，随随便便。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a054-o1",
+      "explanation": "平常，随随便便。",
+      "definition": "平常，随随便便。",
+      "sourceNoteTerm": "等闲",
+      "sourceNoteDefinition": "平常，随随便便。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "@8",
+      "sourceHash": "e676dd2e140e879c5bff1fe4d82f02b335ef221b0788e510fb0beaea982a98ea",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q055",
+      "revision": 1,
+      "annotationId": "pipa-xing-a055",
+      "noteId": "pipa-xing-p63-@9",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "弟走从军阿姨死，暮去朝来颜色故。",
+      "target": {
+        "text": "故",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a055-o4",
+          "text": "故乡",
+          "explanation": "“故乡”与本句语境不符。旧、老。"
+        },
+        {
+          "id": "pipa-xing-a055-o1",
+          "text": "旧、老",
+          "explanation": "旧、老。"
+        },
+        {
+          "id": "pipa-xing-a055-o2",
+          "text": "因此",
+          "explanation": "“因此”与本句语境不符。旧、老。"
+        },
+        {
+          "id": "pipa-xing-a055-o3",
+          "text": "故意",
+          "explanation": "“故意”与本句语境不符。旧、老。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a055-o1",
+      "explanation": "旧、老。",
+      "definition": "旧、老。",
+      "sourceNoteTerm": "颜色故",
+      "sourceNoteDefinition": "容貌衰老。故，旧、老。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "@9",
+      "sourceHash": "08ed5bd1aa0f206ef82a95c3e60c432b5665f78ffc48ec44011ec91bb75f26e7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q056",
+      "revision": 1,
+      "annotationId": "pipa-xing-a056",
+      "noteId": "pipa-xing-p63-#0",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "门前冷落鞍马稀，老大嫁作商人妇。",
+      "target": {
+        "text": "老大",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a056-o1",
+          "text": "年纪大了",
+          "explanation": "年纪大了。"
+        },
+        {
+          "id": "pipa-xing-a056-o2",
+          "text": "年龄最大",
+          "explanation": "“年龄最大”与本句语境不符。年纪大了。"
+        },
+        {
+          "id": "pipa-xing-a056-o3",
+          "text": "排行第一",
+          "explanation": "“排行第一”与本句语境不符。年纪大了。"
+        },
+        {
+          "id": "pipa-xing-a056-o4",
+          "text": "身份尊贵",
+          "explanation": "“身份尊贵”与本句语境不符。年纪大了。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a056-o1",
+      "explanation": "年纪大了。",
+      "definition": "年纪大了。",
+      "sourceNoteTerm": "老大",
+      "sourceNoteDefinition": "年纪大了。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "#0",
+      "sourceHash": "89c0c490f16a4bb91c0cf7b6592f84a115118b09ffe205ce1c13f6b6411154e1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q057",
+      "revision": 1,
+      "annotationId": "pipa-xing-a057",
+      "noteId": "pipa-xing-p63-#2",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "去来江口守空船，绕船月明江水寒。",
+      "target": {
+        "text": "来",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a057-o2",
+          "text": "表示到来",
+          "explanation": "“表示到来”与本句语境不符。语气助词。"
+        },
+        {
+          "id": "pipa-xing-a057-o3",
+          "text": "表示将来",
+          "explanation": "“表示将来”与本句语境不符。语气助词。"
+        },
+        {
+          "id": "pipa-xing-a057-o4",
+          "text": "表示从前",
+          "explanation": "“表示从前”与本句语境不符。语气助词。"
+        },
+        {
+          "id": "pipa-xing-a057-o1",
+          "text": "语气助词",
+          "explanation": "语气助词。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a057-o1",
+      "explanation": "语气助词。",
+      "definition": "语气助词。",
+      "sourceNoteTerm": "去来",
+      "sourceNoteDefinition": "走了以后。来，语气助词。",
+      "textbookPage": 63,
+      "sourceNoteLabel": "#2",
+      "sourceHash": "b4c3784adf481599baadd783e62df88273029ea0ef43fb39fa3dda0bdbd5e08d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第63页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q058",
+      "revision": 1,
+      "annotationId": "pipa-xing-a058",
+      "noteId": "pipa-xing-p64-a",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "夜深忽梦少年事，梦啼妆泪红阑干。",
+      "target": {
+        "text": "妆",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a058-o3",
+          "text": "头上的首饰",
+          "explanation": "“头上的首饰”与本句语境不符。这里指脸上的胭脂粉。"
+        },
+        {
+          "id": "pipa-xing-a058-o4",
+          "text": "箱中的嫁妆",
+          "explanation": "“箱中的嫁妆”与本句语境不符。这里指脸上的胭脂粉。"
+        },
+        {
+          "id": "pipa-xing-a058-o1",
+          "text": "脸上的胭脂粉",
+          "explanation": "这里指脸上的胭脂粉。"
+        },
+        {
+          "id": "pipa-xing-a058-o2",
+          "text": "身上的衣裙",
+          "explanation": "“身上的衣裙”与本句语境不符。这里指脸上的胭脂粉。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a058-o1",
+      "explanation": "这里指脸上的胭脂粉。",
+      "definition": "这里指脸上的胭脂粉。",
+      "sourceNoteTerm": "梦啼妆泪红阑干",
+      "sourceNoteDefinition": "从梦中哭醒，搽了胭脂粉的脸上流满了一道道红色的泪痕。妆，这里指脸上的胭脂粉。",
+      "textbookPage": 64,
+      "sourceNoteLabel": "a",
+      "sourceHash": "80ae048ac60ddd7b200fb7f6532b6d4dd0f4c5bf4017b1386be2d2a8400f8af0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第64页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q059",
+      "revision": 1,
+      "annotationId": "pipa-xing-a059",
+      "noteId": "pipa-xing-p64-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "我闻琵琶已叹息，又闻此语重唧唧。",
+      "target": {
+        "text": "唧唧",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a059-o4",
+          "text": "低语",
+          "explanation": "“低语”与本句语境不符。叹息。"
+        },
+        {
+          "id": "pipa-xing-a059-o1",
+          "text": "叹息",
+          "explanation": "叹息。"
+        },
+        {
+          "id": "pipa-xing-a059-o2",
+          "text": "鸟叫",
+          "explanation": "“鸟叫”与本句语境不符。叹息。"
+        },
+        {
+          "id": "pipa-xing-a059-o3",
+          "text": "虫鸣",
+          "explanation": "“虫鸣”与本句语境不符。叹息。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a059-o1",
+      "explanation": "叹息。",
+      "definition": "叹息。",
+      "sourceNoteTerm": "唧唧",
+      "sourceNoteDefinition": "叹息。",
+      "textbookPage": 64,
+      "sourceNoteLabel": "b",
+      "sourceHash": "fd44607ccc8b1bfaf84758f70853a7d2bbccb5151cabc8103c8208b0ad215b74",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第64页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q060",
+      "revision": 1,
+      "annotationId": "pipa-xing-a060",
+      "noteId": "pipa-xing-p64-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "其间旦暮闻何物？杜鹃啼血猿哀鸣。",
+      "target": {
+        "text": "杜鹃啼血",
+        "start": 8,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a060-o1",
+          "text": "杜鹃啼声悲切",
+          "explanation": "传说杜鹃鸟啼叫时，嘴里会淌出血来。这是形容杜鹃啼声的悲切。"
+        },
+        {
+          "id": "pipa-xing-a060-o2",
+          "text": "杜鹃花色鲜红",
+          "explanation": "“杜鹃花色鲜红”与本句语境不符。传说杜鹃鸟啼叫时，嘴里会淌出血来。这是形容杜鹃啼声的悲切。"
+        },
+        {
+          "id": "pipa-xing-a060-o3",
+          "text": "杜鹃鸣声欢快",
+          "explanation": "“杜鹃鸣声欢快”与本句语境不符。传说杜鹃鸟啼叫时，嘴里会淌出血来。这是形容杜鹃啼声的悲切。"
+        },
+        {
+          "id": "pipa-xing-a060-o4",
+          "text": "杜鹃羽毛染红",
+          "explanation": "“杜鹃羽毛染红”与本句语境不符。传说杜鹃鸟啼叫时，嘴里会淌出血来。这是形容杜鹃啼声的悲切。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a060-o1",
+      "explanation": "传说杜鹃鸟啼叫时，嘴里会淌出血来。这是形容杜鹃啼声的悲切。",
+      "definition": "传说杜鹃鸟啼叫时，嘴里会淌出血来。这是形容杜鹃啼声的悲切。",
+      "sourceNoteTerm": "杜鹃啼血",
+      "sourceNoteDefinition": "传说杜鹃鸟啼叫时，嘴里会淌出血来。这是形容杜鹃啼声的悲切。",
+      "textbookPage": 64,
+      "sourceNoteLabel": "c",
+      "sourceHash": "8b5359be34951ea3a9ae3d4b10abcf3f5f865288185c9125dc2407d8feb4996d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第64页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q061",
+      "revision": 1,
+      "annotationId": "pipa-xing-a061",
+      "noteId": "pipa-xing-p64-d",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "春江花朝秋月夜，往往取酒还独倾。",
+      "target": {
+        "text": "独倾",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a061-o2",
+          "text": "独自倾诉",
+          "explanation": "“独自倾诉”与本句语境不符。独自饮酒。"
+        },
+        {
+          "id": "pipa-xing-a061-o3",
+          "text": "独自倒茶",
+          "explanation": "“独自倒茶”与本句语境不符。独自饮酒。"
+        },
+        {
+          "id": "pipa-xing-a061-o4",
+          "text": "独自侧身",
+          "explanation": "“独自侧身”与本句语境不符。独自饮酒。"
+        },
+        {
+          "id": "pipa-xing-a061-o1",
+          "text": "独自饮酒",
+          "explanation": "独自饮酒。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a061-o1",
+      "explanation": "独自饮酒。",
+      "definition": "独自饮酒。",
+      "sourceNoteTerm": "独倾",
+      "sourceNoteDefinition": "独自饮酒。",
+      "textbookPage": 64,
+      "sourceNoteLabel": "d",
+      "sourceHash": "8ceb6c3ce176909a2789ac186e32112836e3041d978f91e664f07e54fabd9617",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第64页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q062",
+      "revision": 1,
+      "annotationId": "pipa-xing-a062",
+      "noteId": "pipa-xing-p64-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "岂无山歌与村笛，呕哑嘲哳难为听。",
+      "target": {
+        "text": "呕哑嘲哳",
+        "start": 8,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a062-o3",
+          "text": "声音清脆悦耳",
+          "explanation": "“声音清脆悦耳”与本句语境不符。指声音嘈杂刺耳。"
+        },
+        {
+          "id": "pipa-xing-a062-o4",
+          "text": "声音低沉悠长",
+          "explanation": "“声音低沉悠长”与本句语境不符。指声音嘈杂刺耳。"
+        },
+        {
+          "id": "pipa-xing-a062-o1",
+          "text": "声音嘈杂刺耳",
+          "explanation": "指声音嘈杂刺耳。"
+        },
+        {
+          "id": "pipa-xing-a062-o2",
+          "text": "声音轻柔细密",
+          "explanation": "“声音轻柔细密”与本句语境不符。指声音嘈杂刺耳。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a062-o1",
+      "explanation": "指声音嘈杂刺耳。",
+      "definition": "指声音嘈杂刺耳。",
+      "sourceNoteTerm": "呕哑嘲哳",
+      "sourceNoteDefinition": "指声音嘈杂刺耳。",
+      "textbookPage": 64,
+      "sourceNoteLabel": "e",
+      "sourceHash": "853fff0ef6b6270e2d97892c1873cdc1467703517b6d591676e2899594874e8a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第64页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q063",
+      "revision": 1,
+      "annotationId": "pipa-xing-a063",
+      "noteId": "pipa-xing-p64-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "今夜闻君琵琶语，如听仙乐耳暂明。",
+      "target": {
+        "text": "暂",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a063-o4",
+          "text": "不久",
+          "explanation": "“不久”与本句语境不符。忽然，一下子。"
+        },
+        {
+          "id": "pipa-xing-a063-o1",
+          "text": "忽然，一下子",
+          "explanation": "忽然，一下子。"
+        },
+        {
+          "id": "pipa-xing-a063-o2",
+          "text": "暂时",
+          "explanation": "“暂时”与本句语境不符。忽然，一下子。"
+        },
+        {
+          "id": "pipa-xing-a063-o3",
+          "text": "慢慢",
+          "explanation": "“慢慢”与本句语境不符。忽然，一下子。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a063-o1",
+      "explanation": "忽然，一下子。",
+      "definition": "忽然，一下子。",
+      "sourceNoteTerm": "暂",
+      "sourceNoteDefinition": "忽然，一下子。",
+      "textbookPage": 64,
+      "sourceNoteLabel": "f",
+      "sourceHash": "13a9deb3829b3f38bd4f0579d73becd3103208853a9a1c8aa213ea49e4e7b4ed",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第64页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q064",
+      "revision": 1,
+      "annotationId": "pipa-xing-a064",
+      "noteId": "pipa-xing-p64-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "莫辞更坐弹一曲，为君翻作《琵琶行》。",
+      "target": {
+        "text": "更",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a064-o1",
+          "text": "再",
+          "explanation": "再。"
+        },
+        {
+          "id": "pipa-xing-a064-o2",
+          "text": "更加",
+          "explanation": "“更加”与本句语境不符。再。"
+        },
+        {
+          "id": "pipa-xing-a064-o3",
+          "text": "改变",
+          "explanation": "“改变”与本句语境不符。再。"
+        },
+        {
+          "id": "pipa-xing-a064-o4",
+          "text": "轮流",
+          "explanation": "“轮流”与本句语境不符。再。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a064-o1",
+      "explanation": "再。",
+      "definition": "再。",
+      "sourceNoteTerm": "更",
+      "sourceNoteDefinition": "再。",
+      "textbookPage": 64,
+      "sourceNoteLabel": "g",
+      "sourceHash": "1d76d3a964da6c1fa5f1fb15c91d6f97d6997ba54f749646e2d54f697ce1696e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第64页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q065",
+      "revision": 1,
+      "annotationId": "pipa-xing-a065",
+      "noteId": "pipa-xing-p64-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "莫辞更坐弹一曲，为君翻作《琵琶行》。",
+      "target": {
+        "text": "翻",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a065-o2",
+          "text": "翻阅旧曲谱",
+          "explanation": "“翻阅旧曲谱”与本句语境不符。按曲调写作歌词。"
+        },
+        {
+          "id": "pipa-xing-a065-o3",
+          "text": "重新弹奏一遍",
+          "explanation": "“重新弹奏一遍”与本句语境不符。按曲调写作歌词。"
+        },
+        {
+          "id": "pipa-xing-a065-o4",
+          "text": "把歌词译成别的语言",
+          "explanation": "“把歌词译成别的语言”与本句语境不符。按曲调写作歌词。"
+        },
+        {
+          "id": "pipa-xing-a065-o1",
+          "text": "按曲调写歌词",
+          "explanation": "按曲调写作歌词。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a065-o1",
+      "explanation": "按曲调写作歌词。",
+      "definition": "按曲调写作歌词。",
+      "sourceNoteTerm": "翻作",
+      "sourceNoteDefinition": "写作。翻，按曲调写作歌词。",
+      "textbookPage": 64,
+      "sourceNoteLabel": "h",
+      "sourceHash": "8d76d0e315dac0d9055aebf7332a420cd9ca025ad9c371c160dd571fac723117",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第64页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q066",
+      "revision": 1,
+      "annotationId": "pipa-xing-a066",
+      "noteId": "pipa-xing-p64-i",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "感我此言良久立，却坐促弦弦转急。",
+      "target": {
+        "text": "却",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a066-o3",
+          "text": "消除",
+          "explanation": "“消除”与本句语境不符。退回。"
+        },
+        {
+          "id": "pipa-xing-a066-o4",
+          "text": "然而",
+          "explanation": "“然而”与本句语境不符。退回。"
+        },
+        {
+          "id": "pipa-xing-a066-o1",
+          "text": "退回",
+          "explanation": "退回。"
+        },
+        {
+          "id": "pipa-xing-a066-o2",
+          "text": "拒绝",
+          "explanation": "“拒绝”与本句语境不符。退回。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a066-o1",
+      "explanation": "退回。",
+      "definition": "退回。",
+      "sourceNoteTerm": "却坐",
+      "sourceNoteDefinition": "回到（原处）坐下。却，退回。",
+      "textbookPage": 64,
+      "sourceNoteLabel": "i",
+      "sourceHash": "ae33af8cb03d2a8fda9c61fee47e966e9bd319192ee6440b1600fcb3efe40d32",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第64页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q067",
+      "revision": 1,
+      "annotationId": "pipa-xing-a067",
+      "noteId": "pipa-xing-p64-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "感我此言良久立，却坐促弦弦转急。",
+      "target": {
+        "text": "促",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a067-o4",
+          "text": "靠近",
+          "explanation": "“靠近”与本句语境不符。紧、迫。"
+        },
+        {
+          "id": "pipa-xing-a067-o1",
+          "text": "紧、迫",
+          "explanation": "紧、迫。"
+        },
+        {
+          "id": "pipa-xing-a067-o2",
+          "text": "催促",
+          "explanation": "“催促”与本句语境不符。紧、迫。"
+        },
+        {
+          "id": "pipa-xing-a067-o3",
+          "text": "短暂",
+          "explanation": "“短暂”与本句语境不符。紧、迫。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a067-o1",
+      "explanation": "紧、迫。",
+      "definition": "紧、迫。",
+      "sourceNoteTerm": "促弦",
+      "sourceNoteDefinition": "把琴弦拧紧。促，紧、迫。",
+      "textbookPage": 64,
+      "sourceNoteLabel": "j",
+      "sourceHash": "ae6e35af3535abfe488b67720c274457f6504daf7e89e302265c5308505b4319",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第64页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q068",
+      "revision": 1,
+      "annotationId": "pipa-xing-a068",
+      "noteId": "pipa-xing-p64-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "感我此言良久立，却坐促弦弦转急。",
+      "target": {
+        "text": "转",
+        "start": 13,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a068-o1",
+          "text": "更加，越发",
+          "explanation": "更加，越发。"
+        },
+        {
+          "id": "pipa-xing-a068-o2",
+          "text": "转而",
+          "explanation": "“转而”与本句语境不符。更加，越发。"
+        },
+        {
+          "id": "pipa-xing-a068-o3",
+          "text": "回转",
+          "explanation": "“回转”与本句语境不符。更加，越发。"
+        },
+        {
+          "id": "pipa-xing-a068-o4",
+          "text": "反复",
+          "explanation": "“反复”与本句语境不符。更加，越发。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a068-o1",
+      "explanation": "更加，越发。",
+      "definition": "更加，越发。",
+      "sourceNoteTerm": "转",
+      "sourceNoteDefinition": "更加，越发。",
+      "textbookPage": 64,
+      "sourceNoteLabel": "k",
+      "sourceHash": "e3c6859d9c41aba8a10605f7f9b490c3f41780944cbf126d1b224e836d570170",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第64页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q069",
+      "revision": 1,
+      "annotationId": "pipa-xing-a069",
+      "noteId": "pipa-xing-p64-l",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "凄凄不似向前声，满座重闻皆掩泣。",
+      "target": {
+        "text": "向前",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a069-o2",
+          "text": "朝前方",
+          "explanation": "“朝前方”与本句语境不符。以前。"
+        },
+        {
+          "id": "pipa-xing-a069-o3",
+          "text": "今后",
+          "explanation": "“今后”与本句语境不符。以前。"
+        },
+        {
+          "id": "pipa-xing-a069-o4",
+          "text": "眼前",
+          "explanation": "“眼前”与本句语境不符。以前。"
+        },
+        {
+          "id": "pipa-xing-a069-o1",
+          "text": "以前",
+          "explanation": "以前。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a069-o1",
+      "explanation": "以前。",
+      "definition": "以前。",
+      "sourceNoteTerm": "向前",
+      "sourceNoteDefinition": "以前。",
+      "textbookPage": 64,
+      "sourceNoteLabel": "l",
+      "sourceHash": "1f4ac7e2e4bf3a8e3cdc0a4d7821bef838e760ad7275279ae788bec2784bf498",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第64页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q070",
+      "revision": 1,
+      "annotationId": "pipa-xing-a070",
+      "noteId": "pipa-xing-p64-m",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "凄凄不似向前声，满座重闻皆掩泣。",
+      "target": {
+        "text": "掩泣",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a070-o3",
+          "text": "偷偷叹息",
+          "explanation": "“偷偷叹息”与本句语境不符。掩面哭泣。下面“泣下”的“泣”指眼泪。"
+        },
+        {
+          "id": "pipa-xing-a070-o4",
+          "text": "擦去泪痕",
+          "explanation": "“擦去泪痕”与本句语境不符。掩面哭泣。下面“泣下”的“泣”指眼泪。"
+        },
+        {
+          "id": "pipa-xing-a070-o1",
+          "text": "掩面哭泣",
+          "explanation": "掩面哭泣。下面“泣下”的“泣”指眼泪。"
+        },
+        {
+          "id": "pipa-xing-a070-o2",
+          "text": "忍住眼泪",
+          "explanation": "“忍住眼泪”与本句语境不符。掩面哭泣。下面“泣下”的“泣”指眼泪。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a070-o1",
+      "explanation": "掩面哭泣。下面“泣下”的“泣”指眼泪。",
+      "definition": "掩面哭泣。下面“泣下”的“泣”指眼泪。",
+      "sourceNoteTerm": "掩泣",
+      "sourceNoteDefinition": "掩面哭泣。下面“泣下”的“泣”指眼泪。",
+      "textbookPage": 64,
+      "sourceNoteLabel": "m",
+      "sourceHash": "4113e4d0983344b146f198700ea6da2f1b5d03e1c8db452d2402eb83d4b6f085",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第64页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "pipa-xing-q071",
+      "revision": 1,
+      "annotationId": "pipa-xing-a071",
+      "noteId": "pipa-xing-p64-n",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "pipa-xing",
+      "title": "琵琶行并序",
+      "sentence": "座中泣下谁最多？江州司马青衫湿。",
+      "target": {
+        "text": "青衫",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "pipa-xing-a071-o4",
+          "text": "高级官员的朝服",
+          "explanation": "“高级官员的朝服”与本句语境不符。青色单衣。唐代官职低的服色为青。"
+        },
+        {
+          "id": "pipa-xing-a071-o1",
+          "text": "青色单衣，低级官员的服色",
+          "explanation": "青色单衣。唐代官职低的服色为青。"
+        },
+        {
+          "id": "pipa-xing-a071-o2",
+          "text": "僧人的青色袈裟",
+          "explanation": "“僧人的青色袈裟”与本句语境不符。青色单衣。唐代官职低的服色为青。"
+        },
+        {
+          "id": "pipa-xing-a071-o3",
+          "text": "歌女的青色舞衣",
+          "explanation": "“歌女的青色舞衣”与本句语境不符。青色单衣。唐代官职低的服色为青。"
+        }
+      ],
+      "correctOptionId": "pipa-xing-a071-o1",
+      "explanation": "青色单衣。唐代官职低的服色为青。",
+      "definition": "青色单衣。唐代官职低的服色为青。",
+      "sourceNoteTerm": "青衫",
+      "sourceNoteDefinition": "青色单衣。唐代官职低的服色为青。",
+      "textbookPage": 64,
+      "sourceNoteLabel": "n",
+      "sourceHash": "ddee6f8a030a9f453522b200c3c0f3991ee57430aea084843213a2ba7c6df1c1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第64页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

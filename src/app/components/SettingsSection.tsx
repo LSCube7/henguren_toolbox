@@ -6,19 +6,22 @@ import { useI18n } from "../i18n/AppI18nProvider";
 export function SettingsSection({
   title,
   description,
+  nested = false,
   control
 }: {
   title: MessageKey;
   description?: MessageKey;
+  nested?: boolean;
   control: React.ReactNode;
 }) {
   const { t } = useI18n();
+  const Heading = nested ? "h3" : "h2";
   return (
     <section className="settings-group-section settings-row" aria-labelledby={`${title}-setting`}>
       <div className="stack">
-        <h2 className="section-title" id={`${title}-setting`}>
+        <Heading className={nested ? "card-title" : "section-title"} id={`${title}-setting`}>
           {t(title)}
-        </h2>
+        </Heading>
         {description ? <p className="helper-text">{t(description)}</p> : null}
       </div>
       <div>{control}</div>

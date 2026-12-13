@@ -1,0 +1,2239 @@
+{
+  "schemaVersion": 1,
+  "id": "zhuzhiwu",
+  "version": 3,
+  "bookId": "required-lower",
+  "book": "必修下",
+  "title": "烛之武退秦师",
+  "questions": [
+    {
+      "id": "zhuzhiwu-q001",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a001",
+      "noteId": "zhuzhiwu-p10-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "以其无礼于晋，且贰于楚也。",
+      "target": {
+        "text": "无礼于晋",
+        "start": 2,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a001-o2",
+          "text": "晋国拒绝接待郑国使者",
+          "explanation": "“晋国拒绝接待郑国使者”与本句语境不符。指晋文公早年出亡经过郑国时，郑国没有以应有的礼遇对待他。"
+        },
+        {
+          "id": "zhuzhiwu-a001-o3",
+          "text": "郑国不肯向晋国纳贡",
+          "explanation": "“郑国不肯向晋国纳贡”与本句语境不符。指晋文公早年出亡经过郑国时，郑国没有以应有的礼遇对待他。"
+        },
+        {
+          "id": "zhuzhiwu-a001-o4",
+          "text": "秦国没有以礼对待晋国",
+          "explanation": "“秦国没有以礼对待晋国”与本句语境不符。指晋文公早年出亡经过郑国时，郑国没有以应有的礼遇对待他。"
+        },
+        {
+          "id": "zhuzhiwu-a001-o1",
+          "text": "郑国未礼遇出亡的晋文公",
+          "explanation": "指晋文公早年出亡经过郑国时，郑国没有以应有的礼遇对待他。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a001-o1",
+      "explanation": "指晋文公早年出亡经过郑国时，郑国没有以应有的礼遇对待他。",
+      "definition": "指晋文公早年出亡经过郑国时，郑国没有以应有的礼遇对待他。",
+      "sourceNoteTerm": "无礼于晋",
+      "sourceNoteDefinition": "指晋文公早年出亡经过郑国时，郑国没有以应有的礼遇对待他。",
+      "textbookPage": 10,
+      "sourceNoteLabel": "c",
+      "sourceHash": "e6b5bba0325b0e85a81b2b5e34b7ce6dbba7d961537147a20deb24a26e13b482",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第10页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q002",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a002",
+      "noteId": "zhuzhiwu-p10-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "以其无礼于晋，且贰于楚也。",
+      "target": {
+        "text": "贰于楚",
+        "start": 8,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a002-o3",
+          "text": "晋国设第二位使者赴楚",
+          "explanation": "“晋国设第二位使者赴楚”不符合此处语境。两边并依是“贰”的关键。"
+        },
+        {
+          "id": "zhuzhiwu-a002-o4",
+          "text": "郑国只听命于楚",
+          "explanation": "“郑国只听命于楚”不符合此处语境。两边并依是“贰”的关键。"
+        },
+        {
+          "id": "zhuzhiwu-a002-o1",
+          "text": "郑国依附晋又亲附楚",
+          "explanation": "两边并依是“贰”的关键。"
+        },
+        {
+          "id": "zhuzhiwu-a002-o2",
+          "text": "郑国第一次和楚结盟",
+          "explanation": "“郑国第一次和楚结盟”不符合此处语境。两边并依是“贰”的关键。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a002-o1",
+      "explanation": "两边并依是“贰”的关键。",
+      "definition": "指郑国依附于晋的同时又亲附于楚。",
+      "sourceNoteTerm": "贰于楚",
+      "sourceNoteDefinition": "指郑国依附于晋的同时又亲附于楚。",
+      "textbookPage": 10,
+      "sourceNoteLabel": "d",
+      "sourceHash": "8b20528686cfd249b50cc3ccf13904504678f3da022bbe23fdc9500a02bbb309",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第10页（PDF第17页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q003",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a003",
+      "noteId": "zhuzhiwu-p10-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "晋军函陵，秦军氾南。",
+      "target": {
+        "text": "军",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a003-o4",
+          "text": "结盟",
+          "explanation": "“结盟”与本句语境不符。“晋军函陵”交代军队驻扎的地方。"
+        },
+        {
+          "id": "zhuzhiwu-a003-o1",
+          "text": "驻扎",
+          "explanation": "“晋军函陵”交代军队驻扎的地方。"
+        },
+        {
+          "id": "zhuzhiwu-a003-o2",
+          "text": "征调",
+          "explanation": "“征调”与本句语境不符。“晋军函陵”交代军队驻扎的地方。"
+        },
+        {
+          "id": "zhuzhiwu-a003-o3",
+          "text": "追击",
+          "explanation": "“追击”与本句语境不符。“晋军函陵”交代军队驻扎的地方。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a003-o1",
+      "explanation": "“晋军函陵”交代军队驻扎的地方。",
+      "definition": "驻扎。",
+      "sourceNoteTerm": "晋军函陵",
+      "sourceNoteDefinition": "晋军驻扎在函陵。军，驻扎。函陵，郑国地名，在今河南新郑北。",
+      "textbookPage": 10,
+      "sourceNoteLabel": "e",
+      "sourceHash": "aaacc52f2ee97c3795440b5522d4399f67d7e6a2ee3bb4b3b92be24e6bab62f4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第10页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q004",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a004",
+      "noteId": "zhuzhiwu-p10-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "晋军函陵，秦军氾南。",
+      "target": {
+        "text": "氾南",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a004-o1",
+          "text": "氾水以南",
+          "explanation": "氾水的南面，也属郑地。"
+        },
+        {
+          "id": "zhuzhiwu-a004-o2",
+          "text": "氾水以北",
+          "explanation": "“氾水以北”与本句语境不符。氾水的南面，也属郑地。"
+        },
+        {
+          "id": "zhuzhiwu-a004-o3",
+          "text": "黄河以南",
+          "explanation": "“黄河以南”与本句语境不符。氾水的南面，也属郑地。"
+        },
+        {
+          "id": "zhuzhiwu-a004-o4",
+          "text": "郑国的都城",
+          "explanation": "“郑国的都城”与本句语境不符。氾水的南面，也属郑地。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a004-o1",
+      "explanation": "氾水的南面，也属郑地。",
+      "definition": "氾水的南面，也属郑地。",
+      "sourceNoteTerm": "氾南",
+      "sourceNoteDefinition": "氾水的南面，也属郑地。",
+      "textbookPage": 10,
+      "sourceNoteLabel": "f",
+      "sourceHash": "6884ba1727007fddff64ed1bc681bc4f9f7f2e6f40abe62fe3a623bd85677213",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第10页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q005",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a005",
+      "noteId": "zhuzhiwu-p10-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "佚之狐言于郑伯曰：“国危矣",
+      "target": {
+        "text": "佚之狐",
+        "start": 0,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a005-o2",
+          "text": "秦国大夫",
+          "explanation": "“秦国大夫”与本句语境不符。郑国大夫。"
+        },
+        {
+          "id": "zhuzhiwu-a005-o3",
+          "text": "晋国大夫",
+          "explanation": "“晋国大夫”与本句语境不符。郑国大夫。"
+        },
+        {
+          "id": "zhuzhiwu-a005-o4",
+          "text": "郑国国君",
+          "explanation": "“郑国国君”与本句语境不符。郑国大夫。"
+        },
+        {
+          "id": "zhuzhiwu-a005-o1",
+          "text": "郑国大夫",
+          "explanation": "郑国大夫。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a005-o1",
+      "explanation": "郑国大夫。",
+      "definition": "郑国大夫。",
+      "sourceNoteTerm": "佚之狐",
+      "sourceNoteDefinition": "郑国大夫。",
+      "textbookPage": 10,
+      "sourceNoteLabel": "g",
+      "sourceHash": "ac281996caa5938b992e2856c5032ed6b54b98466d4c935300ab1bd7a6a24668",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第10页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q006",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a006",
+      "noteId": "zhuzhiwu-p10-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "辞曰：“臣之壮也，犹不如人",
+      "target": {
+        "text": "壮",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a006-o3",
+          "text": "健壮",
+          "explanation": "“健壮”不符合此处语境。烛之武对比自己壮年和如今已老。"
+        },
+        {
+          "id": "zhuzhiwu-a006-o4",
+          "text": "扩充军力",
+          "explanation": "“扩充军力”不符合此处语境。烛之武对比自己壮年和如今已老。"
+        },
+        {
+          "id": "zhuzhiwu-a006-o1",
+          "text": "壮年",
+          "explanation": "烛之武对比自己壮年和如今已老。"
+        },
+        {
+          "id": "zhuzhiwu-a006-o2",
+          "text": "勇武",
+          "explanation": "“勇武”不符合此处语境。烛之武对比自己壮年和如今已老。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a006-o1",
+      "explanation": "烛之武对比自己壮年和如今已老。",
+      "definition": "壮年。古时男子三十为“壮”。",
+      "sourceNoteTerm": "壮",
+      "sourceNoteDefinition": "壮年。古时男子三十为“壮”。",
+      "textbookPage": 10,
+      "sourceNoteLabel": "i",
+      "sourceHash": "9c21e032d3d623004d2cb520b64205fa5864ee6248bb4b6ce99247d3da555028",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第10页（PDF第17页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q007",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a007",
+      "noteId": "zhuzhiwu-p10-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "辞曰：“臣之壮也，犹不如人",
+      "target": {
+        "text": "犹",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a007-o4",
+          "text": "于是",
+          "explanation": "“于是”与本句语境不符。尚且。"
+        },
+        {
+          "id": "zhuzhiwu-a007-o1",
+          "text": "尚且",
+          "explanation": "尚且。"
+        },
+        {
+          "id": "zhuzhiwu-a007-o2",
+          "text": "如同",
+          "explanation": "“如同”与本句语境不符。尚且。"
+        },
+        {
+          "id": "zhuzhiwu-a007-o3",
+          "text": "仍然存在",
+          "explanation": "“仍然存在”与本句语境不符。尚且。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a007-o1",
+      "explanation": "尚且。",
+      "definition": "尚且。",
+      "sourceNoteTerm": "犹",
+      "sourceNoteDefinition": "尚且。",
+      "textbookPage": 10,
+      "sourceNoteLabel": "j",
+      "sourceHash": "b89577db73724c69cc052ec9f2f7b955ca65e51b6172aa2ef746b75a9930036d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第10页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q008",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a008",
+      "noteId": "zhuzhiwu-p10-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "今老矣，无能为也已。”",
+      "target": {
+        "text": "也已",
+        "start": 7,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a008-o1",
+          "text": "表示确定",
+          "explanation": "语气助词，表示确定。"
+        },
+        {
+          "id": "zhuzhiwu-a008-o2",
+          "text": "表示疑问",
+          "explanation": "“表示疑问”与本句语境不符。语气助词，表示确定。"
+        },
+        {
+          "id": "zhuzhiwu-a008-o3",
+          "text": "表示祈使",
+          "explanation": "“表示祈使”与本句语境不符。语气助词，表示确定。"
+        },
+        {
+          "id": "zhuzhiwu-a008-o4",
+          "text": "表示假设",
+          "explanation": "“表示假设”与本句语境不符。语气助词，表示确定。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a008-o1",
+      "explanation": "语气助词，表示确定。",
+      "definition": "语气助词，表示确定。",
+      "sourceNoteTerm": "无能为也已",
+      "sourceNoteDefinition": "不能干什么了。也已，语气助词，表示确定。",
+      "textbookPage": 10,
+      "sourceNoteLabel": "k",
+      "sourceHash": "991529eee74f7c7a1c72e1b0f25baab5a4549659153ae80130d38ce034973905",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第10页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q009",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a009",
+      "noteId": "zhuzhiwu-p10-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "公曰：“吾不能早用子，今急而求子，是寡人之过也。然郑亡，子亦有不利焉。”许之。",
+      "target": {
+        "text": "许",
+        "start": 36,
+        "end": 37
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a009-o2",
+          "text": "期望",
+          "explanation": "“期望”与本句语境不符。答应。"
+        },
+        {
+          "id": "zhuzhiwu-a009-o3",
+          "text": "赞许",
+          "explanation": "“赞许”与本句语境不符。答应。"
+        },
+        {
+          "id": "zhuzhiwu-a009-o4",
+          "text": "大约",
+          "explanation": "“大约”与本句语境不符。答应。"
+        },
+        {
+          "id": "zhuzhiwu-a009-o1",
+          "text": "答应",
+          "explanation": "答应。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a009-o1",
+      "explanation": "答应。",
+      "definition": "答应。",
+      "sourceNoteTerm": "许",
+      "sourceNoteDefinition": "答应。",
+      "textbookPage": 10,
+      "sourceNoteLabel": "l",
+      "sourceHash": "f42fc31998e42cb2e7d96417c63df461bd5fcf9a332acf785fb4ccc7cb8d7f04",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第10页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q010",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a010",
+      "noteId": "zhuzhiwu-p11-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "夜缒而出，见秦伯，曰：“秦、晋围郑",
+      "target": {
+        "text": "缒",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a010-o3",
+          "text": "缚住敌人手脚",
+          "explanation": "“缚住敌人手脚”不符合此处语境。烛之武夜里从城上被放下。"
+        },
+        {
+          "id": "zhuzhiwu-a010-o4",
+          "text": "用绳丈量城高",
+          "explanation": "“用绳丈量城高”不符合此处语境。烛之武夜里从城上被放下。"
+        },
+        {
+          "id": "zhuzhiwu-a010-o1",
+          "text": "用绳子从上往下送",
+          "explanation": "烛之武夜里从城上被放下。"
+        },
+        {
+          "id": "zhuzhiwu-a010-o2",
+          "text": "拉着绳子攀上城",
+          "explanation": "“拉着绳子攀上城”不符合此处语境。烛之武夜里从城上被放下。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a010-o1",
+      "explanation": "烛之武夜里从城上被放下。",
+      "definition": "用绳子拴着人（或物）从上往下送。",
+      "sourceNoteTerm": "缒",
+      "sourceNoteDefinition": "用绳子拴着人（或物）从上往下送。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "a",
+      "sourceHash": "b8c1b872cf8d8f119bc53e8366afc0449415550532554507d95b3d9657e5ba15",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页（PDF第18页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q011",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a011",
+      "noteId": "zhuzhiwu-p11-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "“秦、晋围郑，郑既知亡矣。",
+      "target": {
+        "text": "既",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a011-o4",
+          "text": "不久",
+          "explanation": "“不久”与本句语境不符。已经。"
+        },
+        {
+          "id": "zhuzhiwu-a011-o1",
+          "text": "已经",
+          "explanation": "已经。"
+        },
+        {
+          "id": "zhuzhiwu-a011-o2",
+          "text": "既然",
+          "explanation": "“既然”与本句语境不符。已经。"
+        },
+        {
+          "id": "zhuzhiwu-a011-o3",
+          "text": "尽",
+          "explanation": "“尽”与本句语境不符。已经。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a011-o1",
+      "explanation": "已经。",
+      "definition": "已经。",
+      "sourceNoteTerm": "既",
+      "sourceNoteDefinition": "已经。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "b",
+      "sourceHash": "e87c6c0536ca4fc3c49b3537b7bc4a1c847780cccaada7a2e613d93c5d2d3530",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q012",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a012",
+      "noteId": "zhuzhiwu-p11-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "若亡郑而有益于君，敢以烦执事。",
+      "target": {
+        "text": "敢",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a012-o1",
+          "text": "自言冒昧的谦辞",
+          "explanation": "自言冒昧的谦辞。"
+        },
+        {
+          "id": "zhuzhiwu-a012-o2",
+          "text": "勇敢无畏的赞语",
+          "explanation": "“勇敢无畏的赞语”与本句语境不符。自言冒昧的谦辞。"
+        },
+        {
+          "id": "zhuzhiwu-a012-o3",
+          "text": "表示允许的敬辞",
+          "explanation": "“表示允许的敬辞”与本句语境不符。自言冒昧的谦辞。"
+        },
+        {
+          "id": "zhuzhiwu-a012-o4",
+          "text": "表示怀疑的语气",
+          "explanation": "“表示怀疑的语气”与本句语境不符。自言冒昧的谦辞。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a012-o1",
+      "explanation": "自言冒昧的谦辞。",
+      "definition": "自言冒昧的谦辞。",
+      "sourceNoteTerm": "敢以烦执事",
+      "sourceNoteDefinition": "冒昧地用（亡郑这件事）麻烦您。敢，自言冒昧的谦辞。执事，办事的官员，代指对方（秦穆公），表示恭敬。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "c",
+      "sourceHash": "0129ac5813202b0df988780e6ca175474d8aff0317b473fc0b93e4652cb00ed2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q013",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a013",
+      "noteId": "zhuzhiwu-p11-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "若亡郑而有益于君，敢以烦执事。",
+      "target": {
+        "text": "执事",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a013-o2",
+          "text": "晋文公",
+          "explanation": "“晋文公”与本句语境不符。办事的官员，代指对方（秦穆公），表示恭敬。"
+        },
+        {
+          "id": "zhuzhiwu-a013-o3",
+          "text": "郑伯",
+          "explanation": "“郑伯”与本句语境不符。办事的官员，代指对方（秦穆公），表示恭敬。"
+        },
+        {
+          "id": "zhuzhiwu-a013-o4",
+          "text": "佚之狐",
+          "explanation": "“佚之狐”与本句语境不符。办事的官员，代指对方（秦穆公），表示恭敬。"
+        },
+        {
+          "id": "zhuzhiwu-a013-o1",
+          "text": "秦穆公",
+          "explanation": "办事的官员，代指对方（秦穆公），表示恭敬。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a013-o1",
+      "explanation": "办事的官员，代指对方（秦穆公），表示恭敬。",
+      "definition": "办事的官员，代指对方（秦穆公），表示恭敬。",
+      "sourceNoteTerm": "敢以烦执事",
+      "sourceNoteDefinition": "冒昧地用（亡郑这件事）麻烦您。敢，自言冒昧的谦辞。执事，办事的官员，代指对方（秦穆公），表示恭敬。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "c",
+      "sourceHash": "e63c51f3e81f7a8dbe302a3e4e293e0b373387015ecb081bbc208106c2aab04c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q014",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a014",
+      "noteId": "zhuzhiwu-p11-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "越国以鄙远，君知其难也",
+      "target": {
+        "text": "国",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a014-o3",
+          "text": "郑国",
+          "explanation": "“郑国”与本句语境不符。指晋国，地处秦、郑之间。"
+        },
+        {
+          "id": "zhuzhiwu-a014-o4",
+          "text": "齐国",
+          "explanation": "“齐国”与本句语境不符。指晋国，地处秦、郑之间。"
+        },
+        {
+          "id": "zhuzhiwu-a014-o1",
+          "text": "晋国",
+          "explanation": "指晋国，地处秦、郑之间。"
+        },
+        {
+          "id": "zhuzhiwu-a014-o2",
+          "text": "秦国",
+          "explanation": "“秦国”与本句语境不符。指晋国，地处秦、郑之间。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a014-o1",
+      "explanation": "指晋国，地处秦、郑之间。",
+      "definition": "指晋国，地处秦、郑之间。",
+      "sourceNoteTerm": "越国以鄙远",
+      "sourceNoteDefinition": "越过别国而把远地当作边邑。国，指晋国，地处秦、郑之间。鄙，边邑，这里用作动词。远，指郑国。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "d",
+      "sourceHash": "ae12fd91352861b232d6fa03cc1b031fa1c9064d90266f0a5b8aa38dbbded31a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q015",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a015",
+      "noteId": "zhuzhiwu-p11-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "越国以鄙远，君知其难也",
+      "target": {
+        "text": "鄙",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a015-o4",
+          "text": "觉得偏僻",
+          "explanation": "“觉得偏僻”与本句语境不符。边邑，这里用作动词。"
+        },
+        {
+          "id": "zhuzhiwu-a015-o1",
+          "text": "把……当作边邑",
+          "explanation": "边邑，这里用作动词。"
+        },
+        {
+          "id": "zhuzhiwu-a015-o2",
+          "text": "轻视",
+          "explanation": "“轻视”与本句语境不符。边邑，这里用作动词。"
+        },
+        {
+          "id": "zhuzhiwu-a015-o3",
+          "text": "自称鄙人",
+          "explanation": "“自称鄙人”与本句语境不符。边邑，这里用作动词。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a015-o1",
+      "explanation": "边邑，这里用作动词。",
+      "definition": "边邑，这里用作动词。",
+      "sourceNoteTerm": "越国以鄙远",
+      "sourceNoteDefinition": "越过别国而把远地当作边邑。国，指晋国，地处秦、郑之间。鄙，边邑，这里用作动词。远，指郑国。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "d",
+      "sourceHash": "c3e30634af68bc05d4e68c574fee68ed1bbdee43215c95efe8e73ecc73abfcf8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q016",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a016",
+      "noteId": "zhuzhiwu-p11-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "越国以鄙远，君知其难也",
+      "target": {
+        "text": "远",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a016-o1",
+          "text": "郑国",
+          "explanation": "指郑国。"
+        },
+        {
+          "id": "zhuzhiwu-a016-o2",
+          "text": "秦国",
+          "explanation": "“秦国”与本句语境不符。指郑国。"
+        },
+        {
+          "id": "zhuzhiwu-a016-o3",
+          "text": "晋国",
+          "explanation": "“晋国”与本句语境不符。指郑国。"
+        },
+        {
+          "id": "zhuzhiwu-a016-o4",
+          "text": "周王室",
+          "explanation": "“周王室”与本句语境不符。指郑国。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a016-o1",
+      "explanation": "指郑国。",
+      "definition": "指郑国。",
+      "sourceNoteTerm": "越国以鄙远",
+      "sourceNoteDefinition": "越过别国而把远地当作边邑。国，指晋国，地处秦、郑之间。鄙，边邑，这里用作动词。远，指郑国。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "d",
+      "sourceHash": "1baccbdc3a66aa609dab702d4ed1e888f46e55111d195efc0961b4c96944cb4a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q017",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a017",
+      "noteId": "zhuzhiwu-p11-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "君知其难也，焉用亡郑以陪邻？",
+      "target": {
+        "text": "邻",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a017-o2",
+          "text": "郑国",
+          "explanation": "“郑国”与本句语境不符。邻国，指晋国。"
+        },
+        {
+          "id": "zhuzhiwu-a017-o3",
+          "text": "秦国",
+          "explanation": "“秦国”与本句语境不符。邻国，指晋国。"
+        },
+        {
+          "id": "zhuzhiwu-a017-o4",
+          "text": "楚国",
+          "explanation": "“楚国”与本句语境不符。邻国，指晋国。"
+        },
+        {
+          "id": "zhuzhiwu-a017-o1",
+          "text": "晋国",
+          "explanation": "邻国，指晋国。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a017-o1",
+      "explanation": "邻国，指晋国。",
+      "definition": "邻国，指晋国。",
+      "sourceNoteTerm": "焉用亡郑以陪邻",
+      "sourceNoteDefinition": "哪里用得着灭掉郑国而给邻国增加土地呢？陪，增加。邻，邻国，指晋国。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "e",
+      "sourceHash": "066725f71d435288b39281f91ac14f72cb503a5f206acd1ef78bb08b456cd052",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q018",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a018",
+      "noteId": "zhuzhiwu-p11-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "邻之厚，君之薄也。",
+      "target": {
+        "text": "邻之厚，君之薄也",
+        "start": 0,
+        "end": 8
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "zhuzhiwu-a018-o3",
+          "text": "晋国衰弱，秦国增强",
+          "explanation": "“晋国衰弱，秦国增强”与本句语境不符。邻国的势力雄厚了，您秦国的势力（就）相对削弱了。"
+        },
+        {
+          "id": "zhuzhiwu-a018-o4",
+          "text": "晋国土地贫瘠，秦国土地肥沃",
+          "explanation": "“晋国土地贫瘠，秦国土地肥沃”与本句语境不符。邻国的势力雄厚了，您秦国的势力（就）相对削弱了。"
+        },
+        {
+          "id": "zhuzhiwu-a018-o1",
+          "text": "晋国增强，秦国相对削弱",
+          "explanation": "邻国的势力雄厚了，您秦国的势力（就）相对削弱了。"
+        },
+        {
+          "id": "zhuzhiwu-a018-o2",
+          "text": "两国同时强大",
+          "explanation": "“两国同时强大”与本句语境不符。邻国的势力雄厚了，您秦国的势力（就）相对削弱了。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a018-o1",
+      "explanation": "邻国的势力雄厚了，您秦国的势力（就）相对削弱了。",
+      "definition": "邻国的势力雄厚了，您秦国的势力（就）相对削弱了。",
+      "sourceNoteTerm": "邻之厚，君之薄也",
+      "sourceNoteDefinition": "邻国的势力雄厚了，您秦国的势力（就）相对削弱了。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "f",
+      "sourceHash": "ba12cc327ab79eec18a5d54ef78edf764bb063a76da75ce2a982ce05e6984b69",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q019",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a019",
+      "noteId": "zhuzhiwu-p11-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "若舍郑以为东道主，行李之往来",
+      "target": {
+        "text": "若舍郑以为东道主",
+        "start": 0,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a019-o4",
+          "text": "割让郑国土地给东方的诸侯",
+          "explanation": "“割让郑国土地给东方的诸侯”与本句语境不符。如果（您）放弃（围攻）郑国而把它作为东方道路上（招待过客）的主人。"
+        },
+        {
+          "id": "zhuzhiwu-a019-o1",
+          "text": "放弃围郑，让郑国接待东方过客",
+          "explanation": "如果（您）放弃（围攻）郑国而把它作为东方道路上（招待过客）的主人。"
+        },
+        {
+          "id": "zhuzhiwu-a019-o2",
+          "text": "占领郑国，让秦国主持盟会",
+          "explanation": "“占领郑国，让秦国主持盟会”与本句语境不符。如果（您）放弃（围攻）郑国而把它作为东方道路上（招待过客）的主人。"
+        },
+        {
+          "id": "zhuzhiwu-a019-o3",
+          "text": "让郑国迁往东方另建都城",
+          "explanation": "“让郑国迁往东方另建都城”与本句语境不符。如果（您）放弃（围攻）郑国而把它作为东方道路上（招待过客）的主人。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a019-o1",
+      "explanation": "如果（您）放弃（围攻）郑国而把它作为东方道路上（招待过客）的主人。",
+      "definition": "如果（您）放弃（围攻）郑国而把它作为东方道路上（招待过客）的主人。",
+      "sourceNoteTerm": "若舍郑以为东道主",
+      "sourceNoteDefinition": "如果（您）放弃（围攻）郑国而把它作为东方道路上（招待过客）的主人。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "g",
+      "sourceHash": "0ef62776f5948df753bd1569a890e7f0dcf3875c4f3639936f98fc70549dd0cd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q020",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a020",
+      "noteId": "zhuzhiwu-p11-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "行李之往来，共其乏困",
+      "target": {
+        "text": "行李",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a020-o1",
+          "text": "外交使者",
+          "explanation": "外交使者。"
+        },
+        {
+          "id": "zhuzhiwu-a020-o2",
+          "text": "随身物品",
+          "explanation": "“随身物品”与本句语境不符。外交使者。"
+        },
+        {
+          "id": "zhuzhiwu-a020-o3",
+          "text": "出征的军队",
+          "explanation": "“出征的军队”与本句语境不符。外交使者。"
+        },
+        {
+          "id": "zhuzhiwu-a020-o4",
+          "text": "过往的商人",
+          "explanation": "“过往的商人”与本句语境不符。外交使者。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a020-o1",
+      "explanation": "外交使者。",
+      "definition": "外交使者。",
+      "sourceNoteTerm": "行李",
+      "sourceNoteDefinition": "外交使者。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "h",
+      "sourceHash": "5af7169267896607fcbf5b6f85a0cb6be8af725c84278157e872529780f9562b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q021",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a021",
+      "noteId": "zhuzhiwu-p11-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "共其乏困，君亦无所害。",
+      "target": {
+        "text": "共",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a021-o2",
+          "text": "共同",
+          "explanation": "“共同”与本句语境不符。同“供”，供给。"
+        },
+        {
+          "id": "zhuzhiwu-a021-o3",
+          "text": "恭敬",
+          "explanation": "“恭敬”与本句语境不符。同“供”，供给。"
+        },
+        {
+          "id": "zhuzhiwu-a021-o4",
+          "text": "总共",
+          "explanation": "“总共”与本句语境不符。同“供”，供给。"
+        },
+        {
+          "id": "zhuzhiwu-a021-o1",
+          "text": "供给",
+          "explanation": "同“供”，供给。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a021-o1",
+      "explanation": "同“供”，供给。",
+      "definition": "同“供”，供给。",
+      "sourceNoteTerm": "共其乏困",
+      "sourceNoteDefinition": "供给他们缺少的资粮。共，同“供”，供给。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "i",
+      "sourceHash": "cff3825d3e41e497ec64000b4f67b420278e15a3a30e19b2730e1353ef525040",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q022",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a022",
+      "noteId": "zhuzhiwu-p11-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "且君尝为晋君赐矣，许君焦、瑕",
+      "target": {
+        "text": "为",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a022-o3",
+          "text": "成为",
+          "explanation": "“成为”与本句语境不符。给予。"
+        },
+        {
+          "id": "zhuzhiwu-a022-o4",
+          "text": "治理",
+          "explanation": "“治理”与本句语境不符。给予。"
+        },
+        {
+          "id": "zhuzhiwu-a022-o1",
+          "text": "给予",
+          "explanation": "给予。"
+        },
+        {
+          "id": "zhuzhiwu-a022-o2",
+          "text": "为了",
+          "explanation": "“为了”与本句语境不符。给予。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a022-o1",
+      "explanation": "给予。",
+      "definition": "给予。",
+      "sourceNoteTerm": "尝为晋君赐矣",
+      "sourceNoteDefinition": "曾经给予晋君恩惠。为，给予。赐，恩惠。这里指秦穆公曾派兵护送晋惠公回国的事。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "j",
+      "sourceHash": "a34c5285b6c8561951fd1a9392d7b66164c698bc3ae3faa057aaa47afb93803d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q023",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a023",
+      "noteId": "zhuzhiwu-p11-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "且君尝为晋君赐矣，许君焦、瑕",
+      "target": {
+        "text": "赐",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a023-o4",
+          "text": "损失",
+          "explanation": "“损失”与本句语境不符。恩惠。"
+        },
+        {
+          "id": "zhuzhiwu-a023-o1",
+          "text": "恩惠",
+          "explanation": "恩惠。"
+        },
+        {
+          "id": "zhuzhiwu-a023-o2",
+          "text": "赏赐的命令",
+          "explanation": "“赏赐的命令”与本句语境不符。恩惠。"
+        },
+        {
+          "id": "zhuzhiwu-a023-o3",
+          "text": "请求",
+          "explanation": "“请求”与本句语境不符。恩惠。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a023-o1",
+      "explanation": "恩惠。",
+      "definition": "恩惠。",
+      "sourceNoteTerm": "尝为晋君赐矣",
+      "sourceNoteDefinition": "曾经给予晋君恩惠。为，给予。赐，恩惠。这里指秦穆公曾派兵护送晋惠公回国的事。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "j",
+      "sourceHash": "68c8e274866fc1fbf10965b65c34b44bd78e8873c096c102836cc3ae76206ce4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q024",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a024",
+      "noteId": "zhuzhiwu-p11-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "许君焦、瑕，朝济而夕设版焉",
+      "target": {
+        "text": "济",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a024-o1",
+          "text": "渡河",
+          "explanation": "渡河。"
+        },
+        {
+          "id": "zhuzhiwu-a024-o2",
+          "text": "救济",
+          "explanation": "“救济”与本句语境不符。渡河。"
+        },
+        {
+          "id": "zhuzhiwu-a024-o3",
+          "text": "成功",
+          "explanation": "“成功”与本句语境不符。渡河。"
+        },
+        {
+          "id": "zhuzhiwu-a024-o4",
+          "text": "帮助",
+          "explanation": "“帮助”与本句语境不符。渡河。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a024-o1",
+      "explanation": "渡河。",
+      "definition": "渡河。",
+      "sourceNoteTerm": "朝济而夕设版焉",
+      "sourceNoteDefinition": "指晋惠公早上渡过黄河回国，晚上就修筑防御工事。济，渡河。设版，修筑防御工事。版，指版筑的工事。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "l",
+      "sourceHash": "43a975ff1e1f3096652e08895752b60a94c372bb0da04903c7b02358fd6bb603",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q025",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a025",
+      "noteId": "zhuzhiwu-p11-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "许君焦、瑕，朝济而夕设版焉",
+      "target": {
+        "text": "版",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a025-o2",
+          "text": "登记户口的册子",
+          "explanation": "“登记户口的册子”与本句语境不符。指版筑的工事。"
+        },
+        {
+          "id": "zhuzhiwu-a025-o3",
+          "text": "渡河的木筏",
+          "explanation": "“渡河的木筏”与本句语境不符。指版筑的工事。"
+        },
+        {
+          "id": "zhuzhiwu-a025-o4",
+          "text": "书写的木板",
+          "explanation": "“书写的木板”与本句语境不符。指版筑的工事。"
+        },
+        {
+          "id": "zhuzhiwu-a025-o1",
+          "text": "版筑的防御工事",
+          "explanation": "指版筑的工事。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a025-o1",
+      "explanation": "指版筑的工事。",
+      "definition": "指版筑的工事。",
+      "sourceNoteTerm": "朝济而夕设版焉",
+      "sourceNoteDefinition": "指晋惠公早上渡过黄河回国，晚上就修筑防御工事。济，渡河。设版，修筑防御工事。版，指版筑的工事。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "l",
+      "sourceHash": "dc13588c5c9dd9e85255b69a3aa543e1b731111c0d7a16e1674a9456f690f7b7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q026",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a026",
+      "noteId": "zhuzhiwu-p11-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "既东封郑，又欲肆其西封",
+      "target": {
+        "text": "封",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a026-o3",
+          "text": "封闭城门",
+          "explanation": "“封闭城门”与本句语境不符。疆界，这里用作动词。"
+        },
+        {
+          "id": "zhuzhiwu-a026-o4",
+          "text": "加封爵位",
+          "explanation": "“加封爵位”与本句语境不符。疆界，这里用作动词。"
+        },
+        {
+          "id": "zhuzhiwu-a026-o1",
+          "text": "把……作为疆界",
+          "explanation": "疆界，这里用作动词。"
+        },
+        {
+          "id": "zhuzhiwu-a026-o2",
+          "text": "封赏臣子",
+          "explanation": "“封赏臣子”与本句语境不符。疆界，这里用作动词。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a026-o1",
+      "explanation": "疆界，这里用作动词。",
+      "definition": "疆界，这里用作动词。",
+      "sourceNoteTerm": "既东封郑",
+      "sourceNoteDefinition": "在东边使郑国成为它的边境之后。封，疆界，这里用作动词。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "m",
+      "sourceHash": "0fc1e5951557fb069ecdaf5cd0d723508e91079665f6338e492104315416b4fc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q027",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a027",
+      "noteId": "zhuzhiwu-p11-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "又欲肆其西封，若不阙秦",
+      "target": {
+        "text": "肆",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a027-o4",
+          "text": "陈列",
+          "explanation": "“陈列”与本句语境不符。延伸、扩张。"
+        },
+        {
+          "id": "zhuzhiwu-a027-o1",
+          "text": "延伸、扩张",
+          "explanation": "延伸、扩张。"
+        },
+        {
+          "id": "zhuzhiwu-a027-o2",
+          "text": "随意放纵",
+          "explanation": "“随意放纵”与本句语境不符。延伸、扩张。"
+        },
+        {
+          "id": "zhuzhiwu-a027-o3",
+          "text": "店铺",
+          "explanation": "“店铺”与本句语境不符。延伸、扩张。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a027-o1",
+      "explanation": "延伸、扩张。",
+      "definition": "延伸、扩张。",
+      "sourceNoteTerm": "肆其西封",
+      "sourceNoteDefinition": "扩张它西边的疆界。意思是，晋国灭了郑国以后，必将进攻秦国。肆，延伸、扩张。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "n",
+      "sourceHash": "d4cdf913fba3fed1b1b6110ab73dea6fcb441d07bfbf4feb20e3dfbee1fa81dd",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q028",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a028",
+      "noteId": "zhuzhiwu-p11-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "又欲肆其西封，若不阙秦",
+      "target": {
+        "text": "阙",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a028-o1",
+          "text": "侵损、削减",
+          "explanation": "侵损、削减。"
+        },
+        {
+          "id": "zhuzhiwu-a028-o2",
+          "text": "宫门",
+          "explanation": "“宫门”与本句语境不符。侵损、削减。"
+        },
+        {
+          "id": "zhuzhiwu-a028-o3",
+          "text": "空缺",
+          "explanation": "“空缺”与本句语境不符。侵损、削减。"
+        },
+        {
+          "id": "zhuzhiwu-a028-o4",
+          "text": "增加",
+          "explanation": "“增加”与本句语境不符。侵损、削减。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a028-o1",
+      "explanation": "侵损、削减。",
+      "definition": "侵损、削减。",
+      "sourceNoteTerm": "阙秦",
+      "sourceNoteDefinition": "使秦国土地减少。阙，侵损、削减。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "o",
+      "sourceHash": "f2fd861e43c4c314b2335a0da8c28e3dc0281ae17756d316d37b40d181cbe2a1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q029",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a029",
+      "noteId": "zhuzhiwu-p11-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "又欲肆其西封，若不阙秦，将焉取之？",
+      "target": {
+        "text": "将焉取之",
+        "start": 12,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a029-o2",
+          "text": "将怎样守住土地",
+          "explanation": "“将怎样守住土地”与本句语境不符。将从哪里取得它所贪求的土地呢？焉，从哪里。"
+        },
+        {
+          "id": "zhuzhiwu-a029-o3",
+          "text": "将把土地交给谁",
+          "explanation": "“将把土地交给谁”与本句语境不符。将从哪里取得它所贪求的土地呢？焉，从哪里。"
+        },
+        {
+          "id": "zhuzhiwu-a029-o4",
+          "text": "将何时占领土地",
+          "explanation": "“将何时占领土地”与本句语境不符。将从哪里取得它所贪求的土地呢？焉，从哪里。"
+        },
+        {
+          "id": "zhuzhiwu-a029-o1",
+          "text": "将从哪里取得土地",
+          "explanation": "将从哪里取得它所贪求的土地呢？焉，从哪里。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a029-o1",
+      "explanation": "将从哪里取得它所贪求的土地呢？焉，从哪里。",
+      "definition": "将从哪里取得它所贪求的土地呢？焉，从哪里。",
+      "sourceNoteTerm": "将焉取之",
+      "sourceNoteDefinition": "将从哪里取得它所贪求的土地呢？焉，从哪里。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "p",
+      "sourceHash": "597d63acbbe2a4771f0fedc82ecdd7dcff347c449b3e7468b4df294cc926f2be",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q030",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a030",
+      "noteId": "zhuzhiwu-p11-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "阙秦以利晋，唯君图之。”",
+      "target": {
+        "text": "唯",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a030-o3",
+          "text": "表示肯定",
+          "explanation": "“表示肯定”与本句语境不符。表示希望、祈请。"
+        },
+        {
+          "id": "zhuzhiwu-a030-o4",
+          "text": "表示转折",
+          "explanation": "“表示转折”与本句语境不符。表示希望、祈请。"
+        },
+        {
+          "id": "zhuzhiwu-a030-o1",
+          "text": "表示希望",
+          "explanation": "表示希望、祈请。"
+        },
+        {
+          "id": "zhuzhiwu-a030-o2",
+          "text": "表示限制",
+          "explanation": "“表示限制”与本句语境不符。表示希望、祈请。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a030-o1",
+      "explanation": "表示希望、祈请。",
+      "definition": "表示希望、祈请。",
+      "sourceNoteTerm": "唯君图之",
+      "sourceNoteDefinition": "希望您考虑这件事。唯，表示希望、祈请。之，指“阙秦以利晋”这件事。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "q",
+      "sourceHash": "9aee6ee618983891627ebe102723beb33417d795113d184301160c924d91a5be",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q031",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a031",
+      "noteId": "zhuzhiwu-p11-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "阙秦以利晋，唯君图之。”",
+      "target": {
+        "text": "之",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a031-o4",
+          "text": "秦国增派守军",
+          "explanation": "“秦国增派守军”与本句语境不符。指“阙秦以利晋”这件事。"
+        },
+        {
+          "id": "zhuzhiwu-a031-o1",
+          "text": "损秦利晋这件事",
+          "explanation": "指“阙秦以利晋”这件事。"
+        },
+        {
+          "id": "zhuzhiwu-a031-o2",
+          "text": "秦郑缔结盟约",
+          "explanation": "“秦郑缔结盟约”与本句语境不符。指“阙秦以利晋”这件事。"
+        },
+        {
+          "id": "zhuzhiwu-a031-o3",
+          "text": "晋军撤回国内",
+          "explanation": "“晋军撤回国内”与本句语境不符。指“阙秦以利晋”这件事。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a031-o1",
+      "explanation": "指“阙秦以利晋”这件事。",
+      "definition": "指“阙秦以利晋”这件事。",
+      "sourceNoteTerm": "唯君图之",
+      "sourceNoteDefinition": "希望您考虑这件事。唯，表示希望、祈请。之，指“阙秦以利晋”这件事。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "q",
+      "sourceHash": "0c50d4a3709b6ff1ed6e03ab40ef9d7975ec9b0bf18237bbc977c48151f9ff6b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q032",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a032",
+      "noteId": "zhuzhiwu-p11-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "使杞子、逢孙、杨孙戍之",
+      "target": {
+        "text": "杞子、逢孙、杨孙",
+        "start": 1,
+        "end": 9
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "zhuzhiwu-a032-o1",
+          "text": "秦国大夫",
+          "explanation": "三人都是秦国的大夫。"
+        },
+        {
+          "id": "zhuzhiwu-a032-o2",
+          "text": "晋国大夫",
+          "explanation": "“晋国大夫”与本句语境不符。三人都是秦国的大夫。"
+        },
+        {
+          "id": "zhuzhiwu-a032-o3",
+          "text": "郑国大夫",
+          "explanation": "“郑国大夫”与本句语境不符。三人都是秦国的大夫。"
+        },
+        {
+          "id": "zhuzhiwu-a032-o4",
+          "text": "楚国大夫",
+          "explanation": "“楚国大夫”与本句语境不符。三人都是秦国的大夫。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a032-o1",
+      "explanation": "三人都是秦国的大夫。",
+      "definition": "三人都是秦国的大夫。",
+      "sourceNoteTerm": "杞子、逢孙、杨孙",
+      "sourceNoteDefinition": "三人都是秦国的大夫。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "r",
+      "sourceHash": "cbbebcfaca7dc19247512af466ed8702d0363c1c7070a541fa5a0ee09f73580c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q033",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a033",
+      "noteId": "zhuzhiwu-p11-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "秦伯说，与郑人盟。使杞子、逢孙、杨孙戍之，乃还。子犯请击之。",
+      "target": {
+        "text": "子犯",
+        "start": 24,
+        "end": 26
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a033-o2",
+          "text": "郑国大夫佚之狐",
+          "explanation": "“郑国大夫佚之狐”与本句语境不符。晋国大夫狐偃（晋文公的舅舅），字子犯。"
+        },
+        {
+          "id": "zhuzhiwu-a033-o3",
+          "text": "秦国大夫杞子",
+          "explanation": "“秦国大夫杞子”与本句语境不符。晋国大夫狐偃（晋文公的舅舅），字子犯。"
+        },
+        {
+          "id": "zhuzhiwu-a033-o4",
+          "text": "郑国国君",
+          "explanation": "“郑国国君”与本句语境不符。晋国大夫狐偃（晋文公的舅舅），字子犯。"
+        },
+        {
+          "id": "zhuzhiwu-a033-o1",
+          "text": "晋文公的舅舅狐偃",
+          "explanation": "晋国大夫狐偃（晋文公的舅舅），字子犯。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a033-o1",
+      "explanation": "晋国大夫狐偃（晋文公的舅舅），字子犯。",
+      "definition": "晋国大夫狐偃（晋文公的舅舅），字子犯。",
+      "sourceNoteTerm": "子犯",
+      "sourceNoteDefinition": "晋国大夫狐偃（晋文公的舅舅），字子犯。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "s",
+      "sourceHash": "94bb19df4dc8170c5ede34146daf4b82e420f7389a64c310b3ae1b0106191077",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q034",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a034",
+      "noteId": "zhuzhiwu-p11-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "子犯请击之。公曰：“不可。”",
+      "target": {
+        "text": "公",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a034-o3",
+          "text": "郑文公",
+          "explanation": "“郑文公”与本句语境不符。指晋文公。"
+        },
+        {
+          "id": "zhuzhiwu-a034-o4",
+          "text": "周天子",
+          "explanation": "“周天子”与本句语境不符。指晋文公。"
+        },
+        {
+          "id": "zhuzhiwu-a034-o1",
+          "text": "晋文公",
+          "explanation": "指晋文公。"
+        },
+        {
+          "id": "zhuzhiwu-a034-o2",
+          "text": "秦穆公",
+          "explanation": "“秦穆公”与本句语境不符。指晋文公。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a034-o1",
+      "explanation": "指晋文公。",
+      "definition": "指晋文公。",
+      "sourceNoteTerm": "公",
+      "sourceNoteDefinition": "指晋文公。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "t",
+      "sourceHash": "4e1c8ec95273e02ef350682182a50057293bb8a5907e9691997ffdaa9c63b14d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q035",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a035",
+      "noteId": "zhuzhiwu-p11-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "微夫人之力不及此。",
+      "target": {
+        "text": "微",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a035-o4",
+          "text": "卑微",
+          "explanation": "“卑微”与本句语境不符。没有。"
+        },
+        {
+          "id": "zhuzhiwu-a035-o1",
+          "text": "没有",
+          "explanation": "没有。"
+        },
+        {
+          "id": "zhuzhiwu-a035-o2",
+          "text": "微小",
+          "explanation": "“微小”与本句语境不符。没有。"
+        },
+        {
+          "id": "zhuzhiwu-a035-o3",
+          "text": "暗中",
+          "explanation": "“暗中”与本句语境不符。没有。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a035-o1",
+      "explanation": "没有。",
+      "definition": "没有。",
+      "sourceNoteTerm": "微夫人之力不及此",
+      "sourceNoteDefinition": "没有那个人的力量，我是到不了这个地位的。晋文公曾在外流亡十九年，得到秦穆公的帮助才回到晋国做了国君。微，没有。夫人，那个人，指秦穆公。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "u",
+      "sourceHash": "dbbc3208717bf27325cfd392fe662858754e2af139425e49099fe442df65833f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q036",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a036",
+      "noteId": "zhuzhiwu-p11-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "微夫人之力不及此。",
+      "target": {
+        "text": "夫人",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a036-o1",
+          "text": "秦穆公",
+          "explanation": "那个人，指秦穆公。"
+        },
+        {
+          "id": "zhuzhiwu-a036-o2",
+          "text": "国君的妻子",
+          "explanation": "“国君的妻子”与本句语境不符。那个人，指秦穆公。"
+        },
+        {
+          "id": "zhuzhiwu-a036-o3",
+          "text": "晋文公",
+          "explanation": "“晋文公”与本句语境不符。那个人，指秦穆公。"
+        },
+        {
+          "id": "zhuzhiwu-a036-o4",
+          "text": "烛之武",
+          "explanation": "“烛之武”与本句语境不符。那个人，指秦穆公。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a036-o1",
+      "explanation": "那个人，指秦穆公。",
+      "definition": "那个人，指秦穆公。",
+      "sourceNoteTerm": "微夫人之力不及此",
+      "sourceNoteDefinition": "没有那个人的力量，我是到不了这个地位的。晋文公曾在外流亡十九年，得到秦穆公的帮助才回到晋国做了国君。微，没有。夫人，那个人，指秦穆公。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "u",
+      "sourceHash": "65349e0b01592964a7b08b94fc613f90801b37c0509f9314fae6143f1da46d50",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q037",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a037",
+      "noteId": "zhuzhiwu-p11-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "因人之力而敝之，不仁；失其所与，不知；以乱易整，不武。吾其还也。”",
+      "target": {
+        "text": "因",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a037-o2",
+          "text": "因为",
+          "explanation": "“因为”与本句语境不符。依靠。"
+        },
+        {
+          "id": "zhuzhiwu-a037-o3",
+          "text": "于是",
+          "explanation": "“于是”与本句语境不符。依靠。"
+        },
+        {
+          "id": "zhuzhiwu-a037-o4",
+          "text": "趁机",
+          "explanation": "“趁机”与本句语境不符。依靠。"
+        },
+        {
+          "id": "zhuzhiwu-a037-o1",
+          "text": "依靠",
+          "explanation": "依靠。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a037-o1",
+      "explanation": "依靠。",
+      "definition": "依靠。",
+      "sourceNoteTerm": "因人之力而敝之，不仁",
+      "sourceNoteDefinition": "依靠别人的力量，又反过来损害他，这是不仁义的。因，依靠。敝，损害。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "v",
+      "sourceHash": "da8c4897edcdf9d55283c10ec8c1331ed5af2af53fd97ee34cf4f82a3383b49a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q038",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a038",
+      "noteId": "zhuzhiwu-p11-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "因人之力而敝之，不仁；失其所与，不知；以乱易整，不武。吾其还也。”",
+      "target": {
+        "text": "敝",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a038-o3",
+          "text": "疲惫",
+          "explanation": "“疲惫”与本句语境不符。损害。"
+        },
+        {
+          "id": "zhuzhiwu-a038-o4",
+          "text": "遮盖",
+          "explanation": "“遮盖”与本句语境不符。损害。"
+        },
+        {
+          "id": "zhuzhiwu-a038-o1",
+          "text": "损害",
+          "explanation": "损害。"
+        },
+        {
+          "id": "zhuzhiwu-a038-o2",
+          "text": "破旧",
+          "explanation": "“破旧”与本句语境不符。损害。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a038-o1",
+      "explanation": "损害。",
+      "definition": "损害。",
+      "sourceNoteTerm": "因人之力而敝之，不仁",
+      "sourceNoteDefinition": "依靠别人的力量，又反过来损害他，这是不仁义的。因，依靠。敝，损害。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "v",
+      "sourceHash": "08d6d1b235f7b5d5659c167c33e358b9cfae218dd4b8032969be749561d2acd0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q039",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a039",
+      "noteId": "zhuzhiwu-p11-w",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "因人之力而敝之，不仁；失其所与，不知；以乱易整，不武。吾其还也。”",
+      "target": {
+        "text": "与",
+        "start": 14,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a039-o4",
+          "text": "赞许",
+          "explanation": "“赞许”与本句语境不符。结交、同盟。"
+        },
+        {
+          "id": "zhuzhiwu-a039-o1",
+          "text": "结交、同盟",
+          "explanation": "结交、同盟。"
+        },
+        {
+          "id": "zhuzhiwu-a039-o2",
+          "text": "给予",
+          "explanation": "“给予”与本句语境不符。结交、同盟。"
+        },
+        {
+          "id": "zhuzhiwu-a039-o3",
+          "text": "参与",
+          "explanation": "“参与”与本句语境不符。结交、同盟。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a039-o1",
+      "explanation": "结交、同盟。",
+      "definition": "结交、同盟。",
+      "sourceNoteTerm": "失其所与，不知",
+      "sourceNoteDefinition": "失掉自己的同盟者，这是不明智的。与，结交、同盟。知，同“智”。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "w",
+      "sourceHash": "3407afa142b7bba3f89cdcd981181a7ac5d481a3c31de2e46b0933aae29aba9a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q040",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a040",
+      "noteId": "zhuzhiwu-p11-w",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "因人之力而敝之，不仁；失其所与，不知；以乱易整，不武。吾其还也。”",
+      "target": {
+        "text": "知",
+        "start": 17,
+        "end": 18
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "zhuzhiwu-a040-o1",
+          "text": "智",
+          "explanation": "同“智”。"
+        },
+        {
+          "id": "zhuzhiwu-a040-o2",
+          "text": "志",
+          "explanation": "“志”与本句语境不符。同“智”。"
+        },
+        {
+          "id": "zhuzhiwu-a040-o3",
+          "text": "识",
+          "explanation": "“识”与本句语境不符。同“智”。"
+        },
+        {
+          "id": "zhuzhiwu-a040-o4",
+          "text": "治",
+          "explanation": "“治”与本句语境不符。同“智”。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a040-o1",
+      "explanation": "同“智”。",
+      "definition": "同“智”。",
+      "sourceNoteTerm": "失其所与，不知",
+      "sourceNoteDefinition": "失掉自己的同盟者，这是不明智的。与，结交、同盟。知，同“智”。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "w",
+      "sourceHash": "2bf3a9c4b3da7ffdb8c7d0dab5e9ef1b3d3497da36d6fe43774c1847822c4d4a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q041",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a041",
+      "noteId": "zhuzhiwu-p11-x",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "因人之力而敝之，不仁；失其所与，不知；以乱易整，不武。吾其还也。”",
+      "target": {
+        "text": "武",
+        "start": 25,
+        "end": 26
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a041-o2",
+          "text": "武器装备",
+          "explanation": "“武器装备”与本句语境不符。指使用武力时所应遵守的道义准则。"
+        },
+        {
+          "id": "zhuzhiwu-a041-o3",
+          "text": "作战的勇力",
+          "explanation": "“作战的勇力”与本句语境不符。指使用武力时所应遵守的道义准则。"
+        },
+        {
+          "id": "zhuzhiwu-a041-o4",
+          "text": "军队的规模",
+          "explanation": "“军队的规模”与本句语境不符。指使用武力时所应遵守的道义准则。"
+        },
+        {
+          "id": "zhuzhiwu-a041-o1",
+          "text": "用武时应遵守的道义",
+          "explanation": "指使用武力时所应遵守的道义准则。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a041-o1",
+      "explanation": "指使用武力时所应遵守的道义准则。",
+      "definition": "指使用武力时所应遵守的道义准则。",
+      "sourceNoteTerm": "以乱易整，不武",
+      "sourceNoteDefinition": "用混乱相攻取代和谐一致，这是不符合武德的。武，指使用武力时所应遵守的道义准则。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "x",
+      "sourceHash": "9e638051d336d3c3c287701ab39f16f2573f7d4b6b39c496638627c49ec02434",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zhuzhiwu-q042",
+      "revision": 1,
+      "annotationId": "zhuzhiwu-a042",
+      "noteId": "zhuzhiwu-p11-y",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zhuzhiwu",
+      "title": "烛之武退秦师",
+      "sentence": "因人之力而敝之，不仁；失其所与，不知；以乱易整，不武。吾其还也。”",
+      "target": {
+        "text": "其",
+        "start": 28,
+        "end": 29
+      },
+      "options": [
+        {
+          "id": "zhuzhiwu-a042-o3",
+          "text": "表示转折",
+          "explanation": "“表示转折”与本句语境不符。“吾其还也”是秦伯提出回去的决定，“其”有祈使语气。"
+        },
+        {
+          "id": "zhuzhiwu-a042-o4",
+          "text": "表示让步",
+          "explanation": "“表示让步”与本句语境不符。“吾其还也”是秦伯提出回去的决定，“其”有祈使语气。"
+        },
+        {
+          "id": "zhuzhiwu-a042-o1",
+          "text": "表示祈使",
+          "explanation": "“吾其还也”是秦伯提出回去的决定，“其”有祈使语气。"
+        },
+        {
+          "id": "zhuzhiwu-a042-o2",
+          "text": "表示疑问",
+          "explanation": "“表示疑问”与本句语境不符。“吾其还也”是秦伯提出回去的决定，“其”有祈使语气。"
+        }
+      ],
+      "correctOptionId": "zhuzhiwu-a042-o1",
+      "explanation": "“吾其还也”是秦伯提出回去的决定，“其”有祈使语气。",
+      "definition": "表示祈使。",
+      "sourceNoteTerm": "吾其还也",
+      "sourceNoteDefinition": "我们还是回去吧。其，表示祈使。",
+      "textbookPage": 11,
+      "sourceNoteLabel": "y",
+      "sourceHash": "ae5c84338bec79a18646366430768a562c3b360f0b39b4308353564eab588bda",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第11页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

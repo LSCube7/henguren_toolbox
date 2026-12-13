@@ -9,7 +9,7 @@ import type { UserSession } from "@/lib/types";
 import { useSnackbar } from "./Snackbar";
 import { MaterialIcon } from "./MaterialIcon";
 import { LearningAutoSyncControls } from "./LearningAutoSyncControls";
-import { mergeUploadWrongBook, overwriteCloudWrongBook, pullAndMergeWrongBook, readWrongBookSyncSummary, type WrongBookSyncSummary } from "@/lib/client-sync";
+import { syncLearningHistory, overwriteCloudWrongBook, readWrongBookSyncSummary, type WrongBookSyncSummary } from "@/lib/client-sync";
 import { useLearningSync } from "@/lib/client-auto-sync";
 import { developerSyncSourceIdentity, readDeveloperSyncSource } from "@/lib/developer-sync-config";
 import { isOnline } from "@/lib/offline-cache";
@@ -36,6 +36,11 @@ function syncErrorCode(error: unknown) {
 
 function syncErrorMessageKey(error: unknown): MessageKey {
   switch (syncErrorCode(error)) {
+    case "ENGLISH_CONFLICT":
+    case "INVALID_ENGLISH": return "sync.panel.englishConflict";
+    case "INVALID_NOTES":
+    case "NOTES_CONFLICT": return "sync.panel.notesConflict";
+    case "SNAPSHOT_TOO_LARGE": return "sync.panel.tooLarge";
     case "LOCAL_APPLY_FAILED": return "user.wrongbookSync.localApplyFailed";
     case "BACKUP_FAILED": return "user.wrongbookSync.backupFailed";
     case "SYNC_CONFLICT": return "user.wrongbookSync.conflict";
@@ -118,15 +123,14 @@ export function LearningSyncPanel() {
     setSyncAction(action);
     clearSnackbar(); setActionError(null);
     try {
-      if (action === "pull") {
-        await pullAndMergeWrongBook();
-        showSnackbar(t("user.wrongbookSync.pullSuccess"));
-      } else if (action === "overwrite") {
+      if (action === "overwrite") {
         await overwriteCloudWrongBook(expectedTarget, expectedVersion);
         showSnackbar(t("user.wrongbookSync.overwriteSuccess"));
       } else {
-        await mergeUploadWrongBook();
-        showSnackbar(t("user.wrongbookSync.mergeSuccess"));
+        const target = getOverwriteTarget(syncSummary, user);
+        if (!target) { setActionError(t("user.wrongbookSync.targetChanged")); return; }
+        await syncLearningHistory(action, target.identity);
+        showSnackbar(t(action === "pull" ? "sync.panel.pulled" : "sync.panel.merged"));
       }
     } catch (error) {
       setActionError(t(syncErrorMessageKey(error), { code: syncErrorCode(error) }));
@@ -204,6 +208,7 @@ export function LearningSyncPanel() {
     }}>{t("user.login")}</M3eButton> : <>
       {syncSummary?.source !== "custom" && (!offline || sync.enabled) ? <LearningAutoSyncControls compact showStatus={false} /> : null}
       {!offline ? <>
+        <p className="helper-text">{t("sync.panel.notesHint")}</p>
         <M3eButton variant="filled" disabled={syncUnavailable} onClick={() => void runSync("merge")}>{t("sync.panel.syncNow")}</M3eButton>
         <details className="sync-panel-help"><summary>{t("sync.panel.more")}</summary><div className="stack">
           <div className="sync-panel-actions">
@@ -212,8 +217,8 @@ export function LearningSyncPanel() {
             <M3eButton variant="text" disabled={syncing || refreshing} onClick={() => void refresh()}>{t("common.refresh")}</M3eButton>
           </div>
           <dl className="sync-panel-counts" aria-label={t("sync.panel.counts")}>
-            <div><dt>{t("sync.panel.local")}</dt><dd>{t("sync.panel.recordCounts", { words: syncSummary?.localCount ?? 0, mastery: syncSummary?.localMasteryCount ?? 0 })}</dd></div>
-            <div><dt>{t("sync.panel.cloud")}</dt><dd>{syncSummary?.cloudCount === undefined ? t("sync.panel.unknown") : t("sync.panel.recordCounts", { words: syncSummary.cloudCount, mastery: syncSummary.cloudMasteryCount ?? 0 })}</dd></div>
+            <div><dt>{t("sync.panel.local")}</dt><dd>{t("sync.panel.recordCounts", { words: syncSummary?.localCount ?? 0, mastery: syncSummary?.localMasteryCount ?? 0, english: syncSummary?.localEnglishCount ?? 0, notes: syncSummary?.localNotesCount ?? 0 })}</dd></div>
+            <div><dt>{t("sync.panel.cloud")}</dt><dd>{syncSummary?.cloudCount === undefined ? t("sync.panel.unknown") : t("sync.panel.recordCounts", { words: syncSummary.cloudCount, mastery: syncSummary.cloudMasteryCount ?? 0, english: syncSummary.cloudEnglishCount ?? 0, notes: syncSummary.cloudNotesCount ?? 0 })}</dd></div>
           </dl>
           {syncSummary?.source !== "custom" ? <p className="helper-text">{t("sync.auto.description")}</p> : null}
           <p className="helper-text">{t("user.wrongbookSync.masteryMergeNote")}</p>

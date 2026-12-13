@@ -1,0 +1,1759 @@
+{
+  "schemaVersion": 1,
+  "id": "yange-xing",
+  "version": 3,
+  "bookId": "selective-middle",
+  "book": "选必中",
+  "title": "燕歌行并序",
+  "questions": [
+    {
+      "id": "yange-xing-q001",
+      "revision": 1,
+      "annotationId": "yange-xing-a001",
+      "noteId": "yange-xing-p126-d",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "开元二十六年，客有从元戎出塞而还者，作《燕歌行》以示，适感征戍之事，因而和焉。",
+      "target": {
+        "text": "和",
+        "start": 36,
+        "end": 37
+      },
+      "options": [
+        {
+          "id": "yange-xing-a001-o2",
+          "text": "共同吟唱",
+          "explanation": "“共同吟唱”与本句语境不符。按照别人诗词的题材和体裁作诗词，作为酬答。"
+        },
+        {
+          "id": "yange-xing-a001-o3",
+          "text": "劝人和解",
+          "explanation": "“劝人和解”与本句语境不符。按照别人诗词的题材和体裁作诗词，作为酬答。"
+        },
+        {
+          "id": "yange-xing-a001-o4",
+          "text": "把诗谱成乐曲",
+          "explanation": "“把诗谱成乐曲”与本句语境不符。按照别人诗词的题材和体裁作诗词，作为酬答。"
+        },
+        {
+          "id": "yange-xing-a001-o1",
+          "text": "依照他人诗作写诗酬答",
+          "explanation": "按照别人诗词的题材和体裁作诗词，作为酬答。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a001-o1",
+      "explanation": "按照别人诗词的题材和体裁作诗词，作为酬答。",
+      "definition": "按照别人诗词的题材和体裁作诗词，作为酬答。",
+      "sourceNoteTerm": "和",
+      "sourceNoteDefinition": "按照别人诗词的题材和体裁作诗词，作为酬答。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "d",
+      "sourceHash": "6a022d67a4e2660fb6a4f63374ccb567f3617b9793a6b42b7e408dc6eb522a2b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q002",
+      "revision": 1,
+      "annotationId": "yange-xing-a002",
+      "noteId": "yange-xing-p126-f",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "汉家烟尘在东北，汉将辞家破残贼。",
+      "target": {
+        "text": "烟尘",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "yange-xing-a002-o3",
+          "text": "沙尘天气",
+          "explanation": "“沙尘天气”不符合此处语境。将士因东北边地发生战乱而出征。"
+        },
+        {
+          "id": "yange-xing-a002-o4",
+          "text": "民家熏香",
+          "explanation": "“民家熏香”不符合此处语境。将士因东北边地发生战乱而出征。"
+        },
+        {
+          "id": "yange-xing-a002-o1",
+          "text": "战乱",
+          "explanation": "将士因东北边地发生战乱而出征。"
+        },
+        {
+          "id": "yange-xing-a002-o2",
+          "text": "日常炊烟",
+          "explanation": "“日常炊烟”不符合此处语境。将士因东北边地发生战乱而出征。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a002-o1",
+      "explanation": "将士因东北边地发生战乱而出征。",
+      "definition": "烽烟和尘土，指战乱。",
+      "sourceNoteTerm": "烟尘",
+      "sourceNoteDefinition": "烽烟和尘土，指战乱。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "f",
+      "sourceHash": "7aa3f32dae3885754490aadf22e91ab65a08608688f84cc70c22b6184bcdb509",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页（PDF第131页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q003",
+      "revision": 1,
+      "annotationId": "yange-xing-a003",
+      "noteId": "yange-xing-p126-g",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "汉家烟尘在东北，汉将辞家破残贼。",
+      "target": {
+        "text": "残贼",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "yange-xing-a003-o4",
+          "text": "军中的叛徒",
+          "explanation": "“军中的叛徒”与本句语境不符。指残忍暴虐的敌寇。"
+        },
+        {
+          "id": "yange-xing-a003-o1",
+          "text": "残暴的敌寇",
+          "explanation": "指残忍暴虐的敌寇。"
+        },
+        {
+          "id": "yange-xing-a003-o2",
+          "text": "败退的残兵",
+          "explanation": "“败退的残兵”与本句语境不符。指残忍暴虐的敌寇。"
+        },
+        {
+          "id": "yange-xing-a003-o3",
+          "text": "受伤的战士",
+          "explanation": "“受伤的战士”与本句语境不符。指残忍暴虐的敌寇。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a003-o1",
+      "explanation": "指残忍暴虐的敌寇。",
+      "definition": "指残忍暴虐的敌寇。",
+      "sourceNoteTerm": "残贼",
+      "sourceNoteDefinition": "指残忍暴虐的敌寇。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "g",
+      "sourceHash": "34ebf64bbfdee7aa7202cac1a2b8efbff0b9172b892057be017694746e28cd4c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q004",
+      "revision": 1,
+      "annotationId": "yange-xing-a004",
+      "noteId": "yange-xing-p126-h",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "男儿本自重横行，天子非常赐颜色。",
+      "target": {
+        "text": "男儿本自重横行",
+        "start": 0,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "yange-xing-a004-o1",
+          "text": "男子汉看重在战场纵横驰骋",
+          "explanation": "男子汉本来就重视在战场上纵横驰骋。"
+        },
+        {
+          "id": "yange-xing-a004-o2",
+          "text": "男子汉喜欢在乡里横行霸道",
+          "explanation": "“男子汉喜欢在乡里横行霸道”与本句语境不符。男子汉本来就重视在战场上纵横驰骋。"
+        },
+        {
+          "id": "yange-xing-a004-o3",
+          "text": "男子汉以远离战场为重",
+          "explanation": "“男子汉以远离战场为重”与本句语境不符。男子汉本来就重视在战场上纵横驰骋。"
+        },
+        {
+          "id": "yange-xing-a004-o4",
+          "text": "男子汉应当重视横队行进",
+          "explanation": "“男子汉应当重视横队行进”与本句语境不符。男子汉本来就重视在战场上纵横驰骋。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a004-o1",
+      "explanation": "男子汉本来就重视在战场上纵横驰骋。",
+      "definition": "男子汉本来就重视在战场上纵横驰骋。",
+      "sourceNoteTerm": "男儿本自重横行",
+      "sourceNoteDefinition": "男子汉本来就重视在战场上纵横驰骋。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "h",
+      "sourceHash": "b1489b9c2bce386db13d7d9e82b905ac91c0c715999772d662b158440016665e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q005",
+      "revision": 1,
+      "annotationId": "yange-xing-a005",
+      "noteId": "yange-xing-p126-i",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "男儿本自重横行，天子非常赐颜色。",
+      "target": {
+        "text": "赐颜色",
+        "start": 12,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "yange-xing-a005-o2",
+          "text": "赏赐华美衣料",
+          "explanation": "“赏赐华美衣料”不符合此处语境。天子对出征将士施以奖宠。"
+        },
+        {
+          "id": "yange-xing-a005-o3",
+          "text": "使臣子难堪",
+          "explanation": "“使臣子难堪”不符合此处语境。天子对出征将士施以奖宠。"
+        },
+        {
+          "id": "yange-xing-a005-o4",
+          "text": "展示严厉的脸色",
+          "explanation": "“展示严厉的脸色”不符合此处语境。天子对出征将士施以奖宠。"
+        },
+        {
+          "id": "yange-xing-a005-o1",
+          "text": "给予褒奖恩宠",
+          "explanation": "天子对出征将士施以奖宠。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a005-o1",
+      "explanation": "天子对出征将士施以奖宠。",
+      "definition": "指给予褒奖恩宠。",
+      "sourceNoteTerm": "赐颜色",
+      "sourceNoteDefinition": "指给予褒奖恩宠。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "i",
+      "sourceHash": "6e1e1f031c345181595c04c5ab701dbdafc73e4cbae29ccfb80957fa401c53d2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页（PDF第131页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q006",
+      "revision": 1,
+      "annotationId": "yange-xing-a006",
+      "noteId": "yange-xing-p126-j",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "摐金伐鼓下榆关，旌旆逶迤碣石间。",
+      "target": {
+        "text": "摐",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "yange-xing-a006-o3",
+          "text": "吹奏",
+          "explanation": "“吹奏”与本句语境不符。撞击。"
+        },
+        {
+          "id": "yange-xing-a006-o4",
+          "text": "挥舞",
+          "explanation": "“挥舞”与本句语境不符。撞击。"
+        },
+        {
+          "id": "yange-xing-a006-o1",
+          "text": "撞击",
+          "explanation": "撞击。"
+        },
+        {
+          "id": "yange-xing-a006-o2",
+          "text": "举起",
+          "explanation": "“举起”与本句语境不符。撞击。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a006-o1",
+      "explanation": "撞击。",
+      "definition": "撞击。",
+      "sourceNoteTerm": "摐金伐鼓",
+      "sourceNoteDefinition": "指击打钲、铙之类的金属乐器和鼓，作为行军指挥信号。摐，撞击。金，指军中作信号用的钲、铙等金属乐器。伐，敲击。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "j",
+      "sourceHash": "a168ffc4110d450a5e7c54353bef6d9fff69a9836838eb1b31d8ed0c7b72a316",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q007",
+      "revision": 1,
+      "annotationId": "yange-xing-a007",
+      "noteId": "yange-xing-p126-j",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "摐金伐鼓下榆关，旌旆逶迤碣石间。",
+      "target": {
+        "text": "金",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "yange-xing-a007-o4",
+          "text": "出征前发给士兵的赏钱",
+          "explanation": "“出征前发给士兵的赏钱”与本句语境不符。“摐金”与“伐鼓”并列，这里的“金”指钲、铙之类的乐器。"
+        },
+        {
+          "id": "yange-xing-a007-o1",
+          "text": "军中发信号的金属乐器",
+          "explanation": "“摐金”与“伐鼓”并列，这里的“金”指钲、铙之类的乐器。"
+        },
+        {
+          "id": "yange-xing-a007-o2",
+          "text": "战场上用的金属盔甲",
+          "explanation": "“战场上用的金属盔甲”与本句语境不符。“摐金”与“伐鼓”并列，这里的“金”指钲、铙之类的乐器。"
+        },
+        {
+          "id": "yange-xing-a007-o3",
+          "text": "士兵携带的金属兵器",
+          "explanation": "“士兵携带的金属兵器”与本句语境不符。“摐金”与“伐鼓”并列，这里的“金”指钲、铙之类的乐器。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a007-o1",
+      "explanation": "“摐金”与“伐鼓”并列，这里的“金”指钲、铙之类的乐器。",
+      "definition": "指军中作信号用的钲、铙等金属乐器。",
+      "sourceNoteTerm": "摐金伐鼓",
+      "sourceNoteDefinition": "指击打钲、铙之类的金属乐器和鼓，作为行军指挥信号。摐，撞击。金，指军中作信号用的钲、铙等金属乐器。伐，敲击。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "j",
+      "sourceHash": "1fd733214c1a1d60d706bccb83855a117f657c35d20057daf20232bd93263184",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q008",
+      "revision": 1,
+      "annotationId": "yange-xing-a008",
+      "noteId": "yange-xing-p126-j",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "摐金伐鼓下榆关，旌旆逶迤碣石间。",
+      "target": {
+        "text": "伐",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "yange-xing-a008-o1",
+          "text": "敲击",
+          "explanation": "敲击。"
+        },
+        {
+          "id": "yange-xing-a008-o2",
+          "text": "攻打",
+          "explanation": "“攻打”与本句语境不符。敲击。"
+        },
+        {
+          "id": "yange-xing-a008-o3",
+          "text": "砍伐",
+          "explanation": "“砍伐”与本句语境不符。敲击。"
+        },
+        {
+          "id": "yange-xing-a008-o4",
+          "text": "夸耀",
+          "explanation": "“夸耀”与本句语境不符。敲击。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a008-o1",
+      "explanation": "敲击。",
+      "definition": "敲击。",
+      "sourceNoteTerm": "摐金伐鼓",
+      "sourceNoteDefinition": "指击打钲、铙之类的金属乐器和鼓，作为行军指挥信号。摐，撞击。金，指军中作信号用的钲、铙等金属乐器。伐，敲击。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "j",
+      "sourceHash": "0db8ed218b8d0fc4934d6b013638c852ea1512f3bdda68d1692178327a8a6230",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q009",
+      "revision": 1,
+      "annotationId": "yange-xing-a009",
+      "noteId": "yange-xing-p126-l",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "摐金伐鼓下榆关，旌旆逶迤碣石间。",
+      "target": {
+        "text": "旌旆",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "yange-xing-a009-o2",
+          "text": "车马",
+          "explanation": "“车马”与本句语境不符。旗帜。"
+        },
+        {
+          "id": "yange-xing-a009-o3",
+          "text": "鼓角",
+          "explanation": "“鼓角”与本句语境不符。旗帜。"
+        },
+        {
+          "id": "yange-xing-a009-o4",
+          "text": "军帐",
+          "explanation": "“军帐”与本句语境不符。旗帜。"
+        },
+        {
+          "id": "yange-xing-a009-o1",
+          "text": "旗帜",
+          "explanation": "旗帜。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a009-o1",
+      "explanation": "旗帜。",
+      "definition": "旗帜。",
+      "sourceNoteTerm": "旌旆",
+      "sourceNoteDefinition": "旗帜。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "l",
+      "sourceHash": "1aa4629dd4d012dbf7bbc07d2463759224fb2733c85efb7be7c109cc25d694d8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页。教材对应页目视核对脚注与原句，确认 PDF 文字提取漏字或断开。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q010",
+      "revision": 1,
+      "annotationId": "yange-xing-a010",
+      "noteId": "yange-xing-p126-m",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "摐金伐鼓下榆关，旌旆逶迤碣石间。",
+      "target": {
+        "text": "逶迤",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "yange-xing-a010-o3",
+          "text": "凋零的样子",
+          "explanation": "“凋零的样子”不符合此处语境。诗中写旌旗随军行进而舒展。"
+        },
+        {
+          "id": "yange-xing-a010-o4",
+          "text": "缩成一团的样子",
+          "explanation": "“缩成一团的样子”不符合此处语境。诗中写旌旗随军行进而舒展。"
+        },
+        {
+          "id": "yange-xing-a010-o1",
+          "text": "舒展的样子",
+          "explanation": "诗中写旌旗随军行进而舒展。"
+        },
+        {
+          "id": "yange-xing-a010-o2",
+          "text": "垂落的样子",
+          "explanation": "“垂落的样子”不符合此处语境。诗中写旌旗随军行进而舒展。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a010-o1",
+      "explanation": "诗中写旌旗随军行进而舒展。",
+      "definition": "舒展的样子。",
+      "sourceNoteTerm": "逶迤",
+      "sourceNoteDefinition": "舒展的样子。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "m",
+      "sourceHash": "5b5d4140491726c9eebb9af7f0c5936f3f366682f01d771bfbd1652eb65ae95b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页（PDF第131页）。印刷第126页版面可见“摐”，文本提取漏出该字；已看版面核对原句。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q011",
+      "revision": 1,
+      "annotationId": "yange-xing-a011",
+      "noteId": "yange-xing-p126-p",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "校尉羽书飞瀚海，单于猎火照狼山。",
+      "target": {
+        "text": "羽书",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "yange-xing-a011-o4",
+          "text": "出征时颁布的诏书",
+          "explanation": "“出征时颁布的诏书”与本句语境不符。即羽檄，古代军事文书，插鸟羽以示紧急，必须迅速传递。"
+        },
+        {
+          "id": "yange-xing-a011-o1",
+          "text": "插羽示急的军事文书",
+          "explanation": "即羽檄，古代军事文书，插鸟羽以示紧急，必须迅速传递。"
+        },
+        {
+          "id": "yange-xing-a011-o2",
+          "text": "记载战功的史书",
+          "explanation": "“记载战功的史书”与本句语境不符。即羽檄，古代军事文书，插鸟羽以示紧急，必须迅速传递。"
+        },
+        {
+          "id": "yange-xing-a011-o3",
+          "text": "用羽毛写成的家书",
+          "explanation": "“用羽毛写成的家书”与本句语境不符。即羽檄，古代军事文书，插鸟羽以示紧急，必须迅速传递。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a011-o1",
+      "explanation": "即羽檄，古代军事文书，插鸟羽以示紧急，必须迅速传递。",
+      "definition": "即羽檄，古代军事文书，插鸟羽以示紧急，必须迅速传递。",
+      "sourceNoteTerm": "羽书",
+      "sourceNoteDefinition": "即羽檄，古代军事文书，插鸟羽以示紧急，必须迅速传递。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "p",
+      "sourceHash": "7f674e539702a17451886403ee4f7b7d8ba97f20940aaf4465903c416dd64303",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q012",
+      "revision": 1,
+      "annotationId": "yange-xing-a012",
+      "noteId": "yange-xing-p126-r",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "校尉羽书飞瀚海，单于猎火照狼山。",
+      "target": {
+        "text": "猎火",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "yange-xing-a012-o1",
+          "text": "借指游牧民族兴兵的战火",
+          "explanation": "打猎时焚山驱兽之火，借指游牧民族兴兵打仗的战火。"
+        },
+        {
+          "id": "yange-xing-a012-o2",
+          "text": "军营夜间取暖的火",
+          "explanation": "“军营夜间取暖的火”与本句语境不符。打猎时焚山驱兽之火，借指游牧民族兴兵打仗的战火。"
+        },
+        {
+          "id": "yange-xing-a012-o3",
+          "text": "庆祝丰收的篝火",
+          "explanation": "“庆祝丰收的篝火”与本句语境不符。打猎时焚山驱兽之火，借指游牧民族兴兵打仗的战火。"
+        },
+        {
+          "id": "yange-xing-a012-o4",
+          "text": "传递军令的灯光",
+          "explanation": "“传递军令的灯光”与本句语境不符。打猎时焚山驱兽之火，借指游牧民族兴兵打仗的战火。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a012-o1",
+      "explanation": "打猎时焚山驱兽之火，借指游牧民族兴兵打仗的战火。",
+      "definition": "打猎时焚山驱兽之火，借指游牧民族兴兵打仗的战火。",
+      "sourceNoteTerm": "猎火",
+      "sourceNoteDefinition": "打猎时焚山驱兽之火，借指游牧民族兴兵打仗的战火。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "r",
+      "sourceHash": "150d103a50a0ae0d05d8b7311c9f1c3c029a57c1f5d730eb561b08544242323c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q013",
+      "revision": 1,
+      "annotationId": "yange-xing-a013",
+      "noteId": "yange-xing-p126-s",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "校尉羽书飞瀚海，单于猎火照狼山。",
+      "target": {
+        "text": "狼山",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "yange-xing-a013-o2",
+          "text": "长安附近的山",
+          "explanation": "“长安附近的山”与本句语境不符。古代称狼山者不止一处，这里借指边地交战区域的山。"
+        },
+        {
+          "id": "yange-xing-a013-o3",
+          "text": "狼群出没的山洞",
+          "explanation": "“狼群出没的山洞”与本句语境不符。古代称狼山者不止一处，这里借指边地交战区域的山。"
+        },
+        {
+          "id": "yange-xing-a013-o4",
+          "text": "帝王围猎的山林",
+          "explanation": "“帝王围猎的山林”与本句语境不符。古代称狼山者不止一处，这里借指边地交战区域的山。"
+        },
+        {
+          "id": "yange-xing-a013-o1",
+          "text": "边地交战区域的山",
+          "explanation": "古代称狼山者不止一处，这里借指边地交战区域的山。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a013-o1",
+      "explanation": "古代称狼山者不止一处，这里借指边地交战区域的山。",
+      "definition": "古代称狼山者不止一处，这里借指边地交战区域的山。",
+      "sourceNoteTerm": "狼山",
+      "sourceNoteDefinition": "古代称狼山者不止一处，这里借指边地交战区域的山。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "s",
+      "sourceHash": "f954a5942df76715045a90e645c884872a3d3f99ba19aa80927b10ef5b51165d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q014",
+      "revision": 1,
+      "annotationId": "yange-xing-a014",
+      "noteId": "yange-xing-p126-t",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "山川萧条极边土，胡骑凭陵杂风雨。",
+      "target": {
+        "text": "边土",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "yange-xing-a014-o3",
+          "text": "敌军营帐",
+          "explanation": "“敌军营帐”与本句语境不符。即边地，靠近边境的地域。"
+        },
+        {
+          "id": "yange-xing-a014-o4",
+          "text": "城墙土石",
+          "explanation": "“城墙土石”与本句语境不符。即边地，靠近边境的地域。"
+        },
+        {
+          "id": "yange-xing-a014-o1",
+          "text": "边境地区",
+          "explanation": "即边地，靠近边境的地域。"
+        },
+        {
+          "id": "yange-xing-a014-o2",
+          "text": "故乡土地",
+          "explanation": "“故乡土地”与本句语境不符。即边地，靠近边境的地域。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a014-o1",
+      "explanation": "即边地，靠近边境的地域。",
+      "definition": "即边地，靠近边境的地域。",
+      "sourceNoteTerm": "边土",
+      "sourceNoteDefinition": "即边地，靠近边境的地域。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "t",
+      "sourceHash": "d71aa22e014f2a135c8ed002e78f89177cd7b12377ea6461b9bd6911f27d58ed",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q015",
+      "revision": 1,
+      "annotationId": "yange-xing-a015",
+      "noteId": "yange-xing-p126-u",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "山川萧条极边土，胡骑凭陵杂风雨。",
+      "target": {
+        "text": "胡骑",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "yange-xing-a015-o4",
+          "text": "中原支援的骑兵",
+          "explanation": "“中原支援的骑兵”与本句语境不符。这里指契丹人、奚人的军队。"
+        },
+        {
+          "id": "yange-xing-a015-o1",
+          "text": "契丹、奚人的军队",
+          "explanation": "这里指契丹人、奚人的军队。"
+        },
+        {
+          "id": "yange-xing-a015-o2",
+          "text": "唐朝守城的将士",
+          "explanation": "“唐朝守城的将士”与本句语境不符。这里指契丹人、奚人的军队。"
+        },
+        {
+          "id": "yange-xing-a015-o3",
+          "text": "汉朝出使的使团",
+          "explanation": "“汉朝出使的使团”与本句语境不符。这里指契丹人、奚人的军队。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a015-o1",
+      "explanation": "这里指契丹人、奚人的军队。",
+      "definition": "这里指契丹人、奚人的军队。",
+      "sourceNoteTerm": "胡骑凭陵杂风雨",
+      "sourceNoteDefinition": "指敌人侵犯，来势凶猛如同风雨交加。胡骑，这里指契丹人、奚人的军队。凭陵，逼压。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "u",
+      "sourceHash": "deb6c05c594b57455836fe9c518facc850b326d64ecf877c565355bb6bf58956",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q016",
+      "revision": 1,
+      "annotationId": "yange-xing-a016",
+      "noteId": "yange-xing-p126-u",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "山川萧条极边土，胡骑凭陵杂风雨。",
+      "target": {
+        "text": "凭陵",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "yange-xing-a016-o1",
+          "text": "逼压",
+          "explanation": "逼压。"
+        },
+        {
+          "id": "yange-xing-a016-o2",
+          "text": "凭借",
+          "explanation": "“凭借”与本句语境不符。逼压。"
+        },
+        {
+          "id": "yange-xing-a016-o3",
+          "text": "登临",
+          "explanation": "“登临”与本句语境不符。逼压。"
+        },
+        {
+          "id": "yange-xing-a016-o4",
+          "text": "守卫",
+          "explanation": "“守卫”与本句语境不符。逼压。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a016-o1",
+      "explanation": "逼压。",
+      "definition": "逼压。",
+      "sourceNoteTerm": "胡骑凭陵杂风雨",
+      "sourceNoteDefinition": "指敌人侵犯，来势凶猛如同风雨交加。胡骑，这里指契丹人、奚人的军队。凭陵，逼压。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "u",
+      "sourceHash": "d34d5600e76bc0d97e1ff2f180966984096a37a563e21c75675c5fce02ab23b4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q017",
+      "revision": 1,
+      "annotationId": "yange-xing-a017",
+      "noteId": "yange-xing-p126-v",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "战士军前半死生，美人帐下犹歌舞。",
+      "target": {
+        "text": "军前",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "yange-xing-a017-o2",
+          "text": "军队前方的道路",
+          "explanation": "“军队前方的道路”与本句语境不符。战场。"
+        },
+        {
+          "id": "yange-xing-a017-o3",
+          "text": "军营正门",
+          "explanation": "“军营正门”与本句语境不符。战场。"
+        },
+        {
+          "id": "yange-xing-a017-o4",
+          "text": "从军以前",
+          "explanation": "“从军以前”与本句语境不符。战场。"
+        },
+        {
+          "id": "yange-xing-a017-o1",
+          "text": "战场",
+          "explanation": "战场。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a017-o1",
+      "explanation": "战场。",
+      "definition": "战场。",
+      "sourceNoteTerm": "军前",
+      "sourceNoteDefinition": "战场。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "v",
+      "sourceHash": "6311ebb20ef877c23eb89feaa54074e1bd702bf3bdc05f9f9bf4ef932bedd9a3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q018",
+      "revision": 1,
+      "annotationId": "yange-xing-a018",
+      "noteId": "yange-xing-p126-w",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "战士军前半死生，美人帐下犹歌舞。",
+      "target": {
+        "text": "半死生",
+        "start": 4,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "yange-xing-a018-o3",
+          "text": "半生在外",
+          "explanation": "“半生在外”与本句语境不符。死生各半，指伤亡惨重。"
+        },
+        {
+          "id": "yange-xing-a018-o4",
+          "text": "生死未卜",
+          "explanation": "“生死未卜”与本句语境不符。死生各半，指伤亡惨重。"
+        },
+        {
+          "id": "yange-xing-a018-o1",
+          "text": "伤亡惨重",
+          "explanation": "死生各半，指伤亡惨重。"
+        },
+        {
+          "id": "yange-xing-a018-o2",
+          "text": "死而复生",
+          "explanation": "“死而复生”与本句语境不符。死生各半，指伤亡惨重。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a018-o1",
+      "explanation": "死生各半，指伤亡惨重。",
+      "definition": "死生各半，指伤亡惨重。",
+      "sourceNoteTerm": "半死生",
+      "sourceNoteDefinition": "死生各半，指伤亡惨重。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "w",
+      "sourceHash": "ab80c3113d423bb633bd3ac61deaa44a616f90f0dbfa7379f34dd707e43b27e9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q019",
+      "revision": 1,
+      "annotationId": "yange-xing-a019",
+      "noteId": "yange-xing-p126-x",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "战士军前半死生，美人帐下犹歌舞。",
+      "target": {
+        "text": "帐下",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "yange-xing-a019-o4",
+          "text": "幕府的属官",
+          "explanation": "“幕府的属官”与本句语境不符。指统帅的营帐中。"
+        },
+        {
+          "id": "yange-xing-a019-o1",
+          "text": "统帅的营帐中",
+          "explanation": "指统帅的营帐中。"
+        },
+        {
+          "id": "yange-xing-a019-o2",
+          "text": "士兵的驻地外",
+          "explanation": "“士兵的驻地外”与本句语境不符。指统帅的营帐中。"
+        },
+        {
+          "id": "yange-xing-a019-o3",
+          "text": "军旗的下方",
+          "explanation": "“军旗的下方”与本句语境不符。指统帅的营帐中。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a019-o1",
+      "explanation": "指统帅的营帐中。",
+      "definition": "指统帅的营帐中。",
+      "sourceNoteTerm": "帐下",
+      "sourceNoteDefinition": "指统帅的营帐中。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "x",
+      "sourceHash": "d4315af622c2d511bc95587ecdffda2648e363ce8d8de342315a2bf86096c569",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q020",
+      "revision": 1,
+      "annotationId": "yange-xing-a020",
+      "noteId": "yange-xing-p126-y",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "大漠穷秋塞草腓，孤城落日斗兵稀。",
+      "target": {
+        "text": "穷秋",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "yange-xing-a020-o1",
+          "text": "晚秋，深秋",
+          "explanation": "晚秋，深秋。"
+        },
+        {
+          "id": "yange-xing-a020-o2",
+          "text": "初秋",
+          "explanation": "“初秋”与本句语境不符。晚秋，深秋。"
+        },
+        {
+          "id": "yange-xing-a020-o3",
+          "text": "荒年",
+          "explanation": "“荒年”与本句语境不符。晚秋，深秋。"
+        },
+        {
+          "id": "yange-xing-a020-o4",
+          "text": "秋末的穷困",
+          "explanation": "“秋末的穷困”与本句语境不符。晚秋，深秋。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a020-o1",
+      "explanation": "晚秋，深秋。",
+      "definition": "晚秋，深秋。",
+      "sourceNoteTerm": "穷秋",
+      "sourceNoteDefinition": "晚秋，深秋。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "y",
+      "sourceHash": "b79024e04f4251d99ea63637d80ad836879d5fc33a1fb61820e1d4c7a2a1f719",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q021",
+      "revision": 1,
+      "annotationId": "yange-xing-a021",
+      "noteId": "yange-xing-p126-z",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "大漠穷秋塞草腓，孤城落日斗兵稀。",
+      "target": {
+        "text": "腓",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "yange-xing-a021-o2",
+          "text": "发芽",
+          "explanation": "“发芽”与本句语境不符。枯萎。"
+        },
+        {
+          "id": "yange-xing-a021-o3",
+          "text": "茂盛",
+          "explanation": "“茂盛”与本句语境不符。枯萎。"
+        },
+        {
+          "id": "yange-xing-a021-o4",
+          "text": "飘动",
+          "explanation": "“飘动”与本句语境不符。枯萎。"
+        },
+        {
+          "id": "yange-xing-a021-o1",
+          "text": "枯萎",
+          "explanation": "枯萎。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a021-o1",
+      "explanation": "枯萎。",
+      "definition": "枯萎。",
+      "sourceNoteTerm": "腓",
+      "sourceNoteDefinition": "枯萎。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "z",
+      "sourceHash": "d61ae70e9332844211c5cd84cbe715f8cf7dad6cf9d40c9bdf4227b809e9db8b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q022",
+      "revision": 1,
+      "annotationId": "yange-xing-a022",
+      "noteId": "yange-xing-p126-@7",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "身当恩遇常轻敌，力尽关山未解围。",
+      "target": {
+        "text": "当",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "yange-xing-a022-o3",
+          "text": "正值",
+          "explanation": "“正值”与本句语境不符。承受。"
+        },
+        {
+          "id": "yange-xing-a022-o4",
+          "text": "掌管",
+          "explanation": "“掌管”与本句语境不符。承受。"
+        },
+        {
+          "id": "yange-xing-a022-o1",
+          "text": "承受",
+          "explanation": "承受。"
+        },
+        {
+          "id": "yange-xing-a022-o2",
+          "text": "应当",
+          "explanation": "“应当”与本句语境不符。承受。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a022-o1",
+      "explanation": "承受。",
+      "definition": "承受。",
+      "sourceNoteTerm": "当",
+      "sourceNoteDefinition": "承受。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "@7",
+      "sourceHash": "92cfdf9129015f5e5fc78bad49655479750ded81c9f6ead895978cafad61fc47",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q023",
+      "revision": 1,
+      "annotationId": "yange-xing-a023",
+      "noteId": "yange-xing-p126-@8",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "身当恩遇常轻敌，力尽关山未解围。",
+      "target": {
+        "text": "恩遇",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "yange-xing-a023-o4",
+          "text": "家人殷切嘱托",
+          "explanation": "“家人殷切嘱托”与本句语境不符。天子的知遇之恩。"
+        },
+        {
+          "id": "yange-xing-a023-o1",
+          "text": "天子知遇之恩",
+          "explanation": "天子的知遇之恩。"
+        },
+        {
+          "id": "yange-xing-a023-o2",
+          "text": "同袍救命之恩",
+          "explanation": "“同袍救命之恩”与本句语境不符。天子的知遇之恩。"
+        },
+        {
+          "id": "yange-xing-a023-o3",
+          "text": "故人意外相逢",
+          "explanation": "“故人意外相逢”与本句语境不符。天子的知遇之恩。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a023-o1",
+      "explanation": "天子的知遇之恩。",
+      "definition": "天子的知遇之恩。",
+      "sourceNoteTerm": "恩遇",
+      "sourceNoteDefinition": "天子的知遇之恩。",
+      "textbookPage": 126,
+      "sourceNoteLabel": "@8",
+      "sourceHash": "bb7bd7a8dfa8f1581483b38eaabff27d6faefdbd9f347d4645367afd7e9fe320",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第126页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q024",
+      "revision": 1,
+      "annotationId": "yange-xing-a024",
+      "noteId": "yange-xing-p127-a",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "铁衣远戍辛勤久，玉箸应啼别离后。",
+      "target": {
+        "text": "铁衣",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "yange-xing-a024-o1",
+          "text": "借指战士",
+          "explanation": "用铁片制作的战衣，借指战士。"
+        },
+        {
+          "id": "yange-xing-a024-o2",
+          "text": "铁制的帐篷",
+          "explanation": "“铁制的帐篷”与本句语境不符。用铁片制作的战衣，借指战士。"
+        },
+        {
+          "id": "yange-xing-a024-o3",
+          "text": "防寒的衣物",
+          "explanation": "“防寒的衣物”与本句语境不符。用铁片制作的战衣，借指战士。"
+        },
+        {
+          "id": "yange-xing-a024-o4",
+          "text": "精锐的战马",
+          "explanation": "“精锐的战马”与本句语境不符。用铁片制作的战衣，借指战士。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a024-o1",
+      "explanation": "用铁片制作的战衣，借指战士。",
+      "definition": "用铁片制作的战衣，借指战士。",
+      "sourceNoteTerm": "铁衣",
+      "sourceNoteDefinition": "用铁片制作的战衣，借指战士。",
+      "textbookPage": 127,
+      "sourceNoteLabel": "a",
+      "sourceHash": "dc28006447fcd03399fa94eaa62a951d9f1cebbab19d0409efeb320a94ae7ca1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第127页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q025",
+      "revision": 1,
+      "annotationId": "yange-xing-a025",
+      "noteId": "yange-xing-p127-b",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "铁衣远戍辛勤久，玉箸应啼别离后。",
+      "target": {
+        "text": "玉箸",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "yange-xing-a025-o2",
+          "text": "比喻洁白的月光",
+          "explanation": "“比喻洁白的月光”与本句语境不符。玉制筷子，比喻思妇的眼泪。"
+        },
+        {
+          "id": "yange-xing-a025-o3",
+          "text": "指军中的餐具",
+          "explanation": "“指军中的餐具”与本句语境不符。玉制筷子，比喻思妇的眼泪。"
+        },
+        {
+          "id": "yange-xing-a025-o4",
+          "text": "比喻战士的兵器",
+          "explanation": "“比喻战士的兵器”与本句语境不符。玉制筷子，比喻思妇的眼泪。"
+        },
+        {
+          "id": "yange-xing-a025-o1",
+          "text": "比喻思妇的眼泪",
+          "explanation": "玉制筷子，比喻思妇的眼泪。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a025-o1",
+      "explanation": "玉制筷子，比喻思妇的眼泪。",
+      "definition": "玉制筷子，比喻思妇的眼泪。",
+      "sourceNoteTerm": "玉箸",
+      "sourceNoteDefinition": "玉制筷子，比喻思妇的眼泪。",
+      "textbookPage": 127,
+      "sourceNoteLabel": "b",
+      "sourceHash": "53c3929ea7edb35534454121f0c264fe844069101f8abcddf111d4ba2a49a005",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第127页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q026",
+      "revision": 1,
+      "annotationId": "yange-xing-a026",
+      "noteId": "yange-xing-p127-d",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "边庭飘飖那可度，绝域苍茫无所有。",
+      "target": {
+        "text": "飘飖",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "yange-xing-a026-o3",
+          "text": "悠闲自在",
+          "explanation": "“悠闲自在”与本句语境不符。随风飘动，形容动荡不安。"
+        },
+        {
+          "id": "yange-xing-a026-o4",
+          "text": "旌旗整齐",
+          "explanation": "“旌旗整齐”与本句语境不符。随风飘动，形容动荡不安。"
+        },
+        {
+          "id": "yange-xing-a026-o1",
+          "text": "动荡不安",
+          "explanation": "随风飘动，形容动荡不安。"
+        },
+        {
+          "id": "yange-xing-a026-o2",
+          "text": "步履轻盈",
+          "explanation": "“步履轻盈”与本句语境不符。随风飘动，形容动荡不安。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a026-o1",
+      "explanation": "随风飘动，形容动荡不安。",
+      "definition": "随风飘动，形容动荡不安。",
+      "sourceNoteTerm": "边庭飘飖那可度",
+      "sourceNoteDefinition": "边地动荡不安，难以越过。飘飖，随风飘动，形容动荡不安。那可，即“哪可”。",
+      "textbookPage": 127,
+      "sourceNoteLabel": "d",
+      "sourceHash": "70be984658b1596266449cd041845fe3b73a0e62993c3c7a6fe1421ab8e7f038",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第127页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q027",
+      "revision": 1,
+      "annotationId": "yange-xing-a027",
+      "noteId": "yange-xing-p127-d",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "边庭飘飖那可度，绝域苍茫无所有。",
+      "target": {
+        "text": "那可",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "yange-xing-a027-o4",
+          "text": "什么时候可以",
+          "explanation": "“什么时候可以”与本句语境不符。即“哪可”。"
+        },
+        {
+          "id": "yange-xing-a027-o1",
+          "text": "即“哪可”",
+          "explanation": "即“哪可”。"
+        },
+        {
+          "id": "yange-xing-a027-o2",
+          "text": "那就可以",
+          "explanation": "“那就可以”与本句语境不符。即“哪可”。"
+        },
+        {
+          "id": "yange-xing-a027-o3",
+          "text": "一定可以",
+          "explanation": "“一定可以”与本句语境不符。即“哪可”。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a027-o1",
+      "explanation": "即“哪可”。",
+      "definition": "即“哪可”。",
+      "sourceNoteTerm": "边庭飘飖那可度",
+      "sourceNoteDefinition": "边地动荡不安，难以越过。飘飖，随风飘动，形容动荡不安。那可，即“哪可”。",
+      "textbookPage": 127,
+      "sourceNoteLabel": "d",
+      "sourceHash": "a43ecb8db4b241bc9f16f6d5a6c5185297d088c9949e5e0fe68bd66993905ba5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第127页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q028",
+      "revision": 1,
+      "annotationId": "yange-xing-a028",
+      "noteId": "yange-xing-p127-e",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "边庭飘飖那可度，绝域苍茫无所有。",
+      "target": {
+        "text": "绝域",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "yange-xing-a028-o1",
+          "text": "极远的地方",
+          "explanation": "极远的地方。"
+        },
+        {
+          "id": "yange-xing-a028-o2",
+          "text": "与世隔绝的家乡",
+          "explanation": "“与世隔绝的家乡”与本句语境不符。极远的地方。"
+        },
+        {
+          "id": "yange-xing-a028-o3",
+          "text": "敌军的领地",
+          "explanation": "“敌军的领地”与本句语境不符。极远的地方。"
+        },
+        {
+          "id": "yange-xing-a028-o4",
+          "text": "没有道路的地方",
+          "explanation": "“没有道路的地方”与本句语境不符。极远的地方。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a028-o1",
+      "explanation": "极远的地方。",
+      "definition": "极远的地方。",
+      "sourceNoteTerm": "绝域",
+      "sourceNoteDefinition": "极远的地方。",
+      "textbookPage": 127,
+      "sourceNoteLabel": "e",
+      "sourceHash": "055f3f202a84f05005c511f39fc1200de5ba8c0933533247e21a1fbc191df746",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第127页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q029",
+      "revision": 1,
+      "annotationId": "yange-xing-a029",
+      "noteId": "yange-xing-p127-f",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "杀气三时作阵云，寒声一夜传刁斗。",
+      "target": {
+        "text": "三时",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "yange-xing-a029-o2",
+          "text": "春夏秋",
+          "explanation": "“春夏秋”与本句语境不符。早、午、晚。"
+        },
+        {
+          "id": "yange-xing-a029-o3",
+          "text": "三个时辰",
+          "explanation": "“三个时辰”与本句语境不符。早、午、晚。"
+        },
+        {
+          "id": "yange-xing-a029-o4",
+          "text": "过去现在将来",
+          "explanation": "“过去现在将来”与本句语境不符。早、午、晚。"
+        },
+        {
+          "id": "yange-xing-a029-o1",
+          "text": "早、午、晚",
+          "explanation": "早、午、晚。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a029-o1",
+      "explanation": "早、午、晚。",
+      "definition": "早、午、晚。",
+      "sourceNoteTerm": "三时",
+      "sourceNoteDefinition": "早、午、晚。",
+      "textbookPage": 127,
+      "sourceNoteLabel": "f",
+      "sourceHash": "0683880cd56b95ba6d85aeb2afdc5cef5417c0376fbfdfbf569033a15067bdcc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第127页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q030",
+      "revision": 1,
+      "annotationId": "yange-xing-a030",
+      "noteId": "yange-xing-p127-g",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "杀气三时作阵云，寒声一夜传刁斗。",
+      "target": {
+        "text": "阵云",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "yange-xing-a030-o3",
+          "text": "布阵时的号令",
+          "explanation": "“布阵时的号令”与本句语境不符。浓重堆积似战阵的云层。"
+        },
+        {
+          "id": "yange-xing-a030-o4",
+          "text": "战火升起的浓烟",
+          "explanation": "“战火升起的浓烟”与本句语境不符。浓重堆积似战阵的云层。"
+        },
+        {
+          "id": "yange-xing-a030-o1",
+          "text": "堆积如战阵的云层",
+          "explanation": "浓重堆积似战阵的云层。"
+        },
+        {
+          "id": "yange-xing-a030-o2",
+          "text": "军队扬起的尘土",
+          "explanation": "“军队扬起的尘土”与本句语境不符。浓重堆积似战阵的云层。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a030-o1",
+      "explanation": "浓重堆积似战阵的云层。",
+      "definition": "浓重堆积似战阵的云层。",
+      "sourceNoteTerm": "阵云",
+      "sourceNoteDefinition": "浓重堆积似战阵的云层。",
+      "textbookPage": 127,
+      "sourceNoteLabel": "g",
+      "sourceHash": "6ffb3b2e8ed9a617d2c748287797f2adcdca133fb5763ef9d0b18a87a9b41493",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第127页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q031",
+      "revision": 1,
+      "annotationId": "yange-xing-a031",
+      "noteId": "yange-xing-p127-h",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "杀气三时作阵云，寒声一夜传刁斗。",
+      "target": {
+        "text": "寒声",
+        "start": 8,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "yange-xing-a031-o4",
+          "text": "欢快的声音",
+          "explanation": "“欢快的声音”与本句语境不符。凄凉的声音。"
+        },
+        {
+          "id": "yange-xing-a031-o1",
+          "text": "凄凉的声音",
+          "explanation": "凄凉的声音。"
+        },
+        {
+          "id": "yange-xing-a031-o2",
+          "text": "冰裂的声音",
+          "explanation": "“冰裂的声音”与本句语境不符。凄凉的声音。"
+        },
+        {
+          "id": "yange-xing-a031-o3",
+          "text": "沉默无声",
+          "explanation": "“沉默无声”与本句语境不符。凄凉的声音。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a031-o1",
+      "explanation": "凄凉的声音。",
+      "definition": "凄凉的声音。",
+      "sourceNoteTerm": "寒声",
+      "sourceNoteDefinition": "凄凉的声音。",
+      "textbookPage": 127,
+      "sourceNoteLabel": "h",
+      "sourceHash": "8ece13d43c38c4fa211fc6a7876c7aa18f5ce9488fdceb0e633c8699dff517cc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第127页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q032",
+      "revision": 1,
+      "annotationId": "yange-xing-a032",
+      "noteId": "yange-xing-p127-i",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "杀气三时作阵云，寒声一夜传刁斗。",
+      "target": {
+        "text": "刁斗",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "yange-xing-a032-o1",
+          "text": "军中炊煮和巡更用的铜器",
+          "explanation": "三足长柄的锅，古代军中兼用于炊煮和巡更敲击的铜制用具。"
+        },
+        {
+          "id": "yange-xing-a032-o2",
+          "text": "盛酒用的木勺",
+          "explanation": "“盛酒用的木勺”与本句语境不符。三足长柄的锅，古代军中兼用于炊煮和巡更敲击的铜制用具。"
+        },
+        {
+          "id": "yange-xing-a032-o3",
+          "text": "行军记路的木牌",
+          "explanation": "“行军记路的木牌”与本句语境不符。三足长柄的锅，古代军中兼用于炊煮和巡更敲击的铜制用具。"
+        },
+        {
+          "id": "yange-xing-a032-o4",
+          "text": "传递军令的旗帜",
+          "explanation": "“传递军令的旗帜”与本句语境不符。三足长柄的锅，古代军中兼用于炊煮和巡更敲击的铜制用具。"
+        }
+      ],
+      "correctOptionId": "yange-xing-a032-o1",
+      "explanation": "三足长柄的锅，古代军中兼用于炊煮和巡更敲击的铜制用具。",
+      "definition": "三足长柄的锅，古代军中兼用于炊煮和巡更敲击的铜制用具。",
+      "sourceNoteTerm": "刁斗",
+      "sourceNoteDefinition": "三足长柄的锅，古代军中兼用于炊煮和巡更敲击的铜制用具。",
+      "textbookPage": 127,
+      "sourceNoteLabel": "i",
+      "sourceHash": "a49292bc7f2bfb58826810c3b17a3eac0e0caf5dc8cc0876605ae29553eba06d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第127页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "yange-xing-q033",
+      "revision": 1,
+      "annotationId": "yange-xing-a033",
+      "noteId": "yange-xing-p127-j",
+      "bookId": "selective-middle",
+      "book": "选必中",
+      "workId": "yange-xing",
+      "title": "燕歌行并序",
+      "sentence": "相看白刃血纷纷，死节从来岂顾勋！",
+      "target": {
+        "text": "死节从来岂顾勋",
+        "start": 8,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "yange-xing-a033-o2",
+          "text": "为建立个人功勋何必死守节操",
+          "explanation": "“为建立个人功勋何必死守节操”与本句语境不符。意思是，历来志士为（保卫国家的）气节献身，难道是为了个人的功勋！"
+        },
+        {
+          "id": "yange-xing-a033-o3",
+          "text": "战士向来不顾国家只图战功",
+          "explanation": "“战士向来不顾国家只图战功”与本句语境不符。意思是，历来志士为（保卫国家的）气节献身，难道是为了个人的功勋！"
+        },
+        {
+          "id": "yange-xing-a033-o4",
+          "text": "有功之人何必以身殉国",
+          "explanation": "“有功之人何必以身殉国”与本句语境不符。意思是，历来志士为（保卫国家的）气节献身，难道是为了个人的功勋！"
+        },
+        {
+          "id": "yange-xing-a033-o1",
+          "text": "为国守节献身岂为个人功勋",
+          "explanation": "意思是，历来志士为（保卫国家的）气节献身，难道是为了个人的功勋！"
+        }
+      ],
+      "correctOptionId": "yange-xing-a033-o1",
+      "explanation": "意思是，历来志士为（保卫国家的）气节献身，难道是为了个人的功勋！",
+      "definition": "意思是，历来志士为（保卫国家的）气节献身，难道是为了个人的功勋！",
+      "sourceNoteTerm": "死节从来岂顾勋",
+      "sourceNoteDefinition": "意思是，历来志士为（保卫国家的）气节献身，难道是为了个人的功勋！",
+      "textbookPage": 127,
+      "sourceNoteLabel": "j",
+      "sourceHash": "99b292177a66172d55441474044adcf0bd4fe7d5b49827d6613516abc2505523",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必中印刷第127页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

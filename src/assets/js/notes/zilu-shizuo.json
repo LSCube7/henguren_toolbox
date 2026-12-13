@@ -1,0 +1,2611 @@
+{
+  "schemaVersion": 1,
+  "id": "zilu-shizuo",
+  "version": 3,
+  "bookId": "required-lower",
+  "book": "必修下",
+  "title": "子路、曾皙、冉有、公西华侍坐",
+  "questions": [
+    {
+      "id": "zilu-shizuo-q001",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a001",
+      "noteId": "zilu-shizuo-p2-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "子路、曾皙、冉有、公西华侍坐。",
+      "target": {
+        "text": "侍坐",
+        "start": 12,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a001-o2",
+          "text": "在下属面前端坐",
+          "explanation": "“在下属面前端坐”与本句语境不符。在尊长近旁陪坐。"
+        },
+        {
+          "id": "zilu-shizuo-a001-o3",
+          "text": "独坐在正位",
+          "explanation": "“独坐在正位”与本句语境不符。在尊长近旁陪坐。"
+        },
+        {
+          "id": "zilu-shizuo-a001-o4",
+          "text": "侍立在门外",
+          "explanation": "“侍立在门外”与本句语境不符。在尊长近旁陪坐。"
+        },
+        {
+          "id": "zilu-shizuo-a001-o1",
+          "text": "在尊长近旁陪坐",
+          "explanation": "在尊长近旁陪坐。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a001-o1",
+      "explanation": "在尊长近旁陪坐。",
+      "definition": "在尊长近旁陪坐。",
+      "sourceNoteTerm": "侍坐",
+      "sourceNoteDefinition": "选自《论语·先进》（《论语译注》，中华书局1980年版）。题目是编者加的。子路（前542—前480），即仲由，字子路。曾皙（生卒年不详），名点，字子皙，曾参的父亲。冉有（前522—？），即冉求，字子有。公西华（前509— ？），复姓公西，名赤，字子华。四人都是孔子的弟子。侍坐，在尊长近旁陪坐。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "a",
+      "sourceHash": "cc3a406fcc11c2431c9081b16a0c54f1912bf2c8a8501cf165239cbc75d559a9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q002",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a002",
+      "noteId": "zilu-shizuo-p2-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "以吾一日长乎尔，毋吾以也。",
+      "target": {
+        "text": "以",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a002-o3",
+          "text": "凭借",
+          "explanation": "“凭借”与本句语境不符。这里的“以”引出“吾一日长乎尔”这个原因。"
+        },
+        {
+          "id": "zilu-shizuo-a002-o4",
+          "text": "认为",
+          "explanation": "“认为”与本句语境不符。这里的“以”引出“吾一日长乎尔”这个原因。"
+        },
+        {
+          "id": "zilu-shizuo-a002-o1",
+          "text": "因为",
+          "explanation": "这里的“以”引出“吾一日长乎尔”这个原因。"
+        },
+        {
+          "id": "zilu-shizuo-a002-o2",
+          "text": "用来",
+          "explanation": "“用来”与本句语境不符。这里的“以”引出“吾一日长乎尔”这个原因。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a002-o1",
+      "explanation": "这里的“以”引出“吾一日长乎尔”这个原因。",
+      "definition": "因为。",
+      "sourceNoteTerm": "以吾一日长乎尔，毋吾以也",
+      "sourceNoteDefinition": "意思是，因为我年纪比你们大一点，（你们）不要因我（年长）就不敢说话了。以，因为。后一个“以”同“已”，是“止”的意思。毋，不要。一说本句的意思是，因为我年纪比你们大一点，（老了，）没有人用我了。这里后一个“以”是“用”的意思。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "b",
+      "sourceHash": "8911ab2d2ba3a83b20faffdffab038f24077e01d060a3d0784662300709ef076",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q003",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a003",
+      "noteId": "zilu-shizuo-p2-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "以吾一日长乎尔，毋吾以也。",
+      "target": {
+        "text": "毋",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a003-o4",
+          "text": "不能",
+          "explanation": "“不能”与本句语境不符。不要。"
+        },
+        {
+          "id": "zilu-shizuo-a003-o1",
+          "text": "不要",
+          "explanation": "不要。"
+        },
+        {
+          "id": "zilu-shizuo-a003-o2",
+          "text": "没有",
+          "explanation": "“没有”与本句语境不符。不要。"
+        },
+        {
+          "id": "zilu-shizuo-a003-o3",
+          "text": "不曾",
+          "explanation": "“不曾”与本句语境不符。不要。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a003-o1",
+      "explanation": "不要。",
+      "definition": "不要。",
+      "sourceNoteTerm": "以吾一日长乎尔，毋吾以也",
+      "sourceNoteDefinition": "意思是，因为我年纪比你们大一点，（你们）不要因我（年长）就不敢说话了。以，因为。后一个“以”同“已”，是“止”的意思。毋，不要。一说本句的意思是，因为我年纪比你们大一点，（老了，）没有人用我了。这里后一个“以”是“用”的意思。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "b",
+      "sourceHash": "6abcb34c9bae235298c18abd849b9738d01a31cde82bb4bf46348e207b7bee11",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q004",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a004",
+      "noteId": "zilu-shizuo-p2-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "居则曰：‘不吾知也！’",
+      "target": {
+        "text": "居",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a004-o1",
+          "text": "平日、平时",
+          "explanation": "孔子引弟子平常所说的话。"
+        },
+        {
+          "id": "zilu-shizuo-a004-o2",
+          "text": "住在",
+          "explanation": "“住在”不符合此处语境。孔子引弟子平常所说的话。"
+        },
+        {
+          "id": "zilu-shizuo-a004-o3",
+          "text": "坐下",
+          "explanation": "“坐下”不符合此处语境。孔子引弟子平常所说的话。"
+        },
+        {
+          "id": "zilu-shizuo-a004-o4",
+          "text": "停留片刻",
+          "explanation": "“停留片刻”不符合此处语境。孔子引弟子平常所说的话。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a004-o1",
+      "explanation": "孔子引弟子平常所说的话。",
+      "definition": "平日、平时。",
+      "sourceNoteTerm": "居则曰",
+      "sourceNoteDefinition": "（你们）平日说。居，平日、平时。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "c",
+      "sourceHash": "779e39035b984d8319831ea07ab35dfe6b26fe9c4562284fd481de8a907fe705",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页（PDF第9页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q005",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a005",
+      "noteId": "zilu-shizuo-p2-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "居则曰：‘不吾知也！’",
+      "target": {
+        "text": "不吾知",
+        "start": 5,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a005-o2",
+          "text": "我不认识你",
+          "explanation": "“我不认识你”不符合此处语境。“不吾知”是宾语“吾”前置，即“不知吾”。"
+        },
+        {
+          "id": "zilu-shizuo-a005-o3",
+          "text": "我无法学会",
+          "explanation": "“我无法学会”不符合此处语境。“不吾知”是宾语“吾”前置，即“不知吾”。"
+        },
+        {
+          "id": "zilu-shizuo-a005-o4",
+          "text": "你不该告诉我",
+          "explanation": "“你不该告诉我”不符合此处语境。“不吾知”是宾语“吾”前置，即“不知吾”。"
+        },
+        {
+          "id": "zilu-shizuo-a005-o1",
+          "text": "不了解我",
+          "explanation": "“不吾知”是宾语“吾”前置，即“不知吾”。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a005-o1",
+      "explanation": "“不吾知”是宾语“吾”前置，即“不知吾”。",
+      "definition": "即“不知吾”，不了解我。",
+      "sourceNoteTerm": "不吾知",
+      "sourceNoteDefinition": "即“不知吾”，不了解我。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "d",
+      "sourceHash": "4e671822c05d88d28725ca3ad21b051216720c38bb805b67b6e608bff6347482",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页（PDF第9页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q006",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a006",
+      "noteId": "zilu-shizuo-p2-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "如或知尔，则何以哉？",
+      "target": {
+        "text": "则何以哉",
+        "start": 5,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a006-o3",
+          "text": "那么凭什么相信",
+          "explanation": "“那么凭什么相信”与本句语境不符。那么（你们）打算怎么做呢？"
+        },
+        {
+          "id": "zilu-shizuo-a006-o4",
+          "text": "那么是谁说的",
+          "explanation": "“那么是谁说的”与本句语境不符。那么（你们）打算怎么做呢？"
+        },
+        {
+          "id": "zilu-shizuo-a006-o1",
+          "text": "那么打算怎么做",
+          "explanation": "那么（你们）打算怎么做呢？"
+        },
+        {
+          "id": "zilu-shizuo-a006-o2",
+          "text": "那么为何离开",
+          "explanation": "“那么为何离开”与本句语境不符。那么（你们）打算怎么做呢？"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a006-o1",
+      "explanation": "那么（你们）打算怎么做呢？",
+      "definition": "那么（你们）打算怎么做呢？",
+      "sourceNoteTerm": "则何以哉",
+      "sourceNoteDefinition": "那么（你们）打算怎么做呢？",
+      "textbookPage": 2,
+      "sourceNoteLabel": "e",
+      "sourceHash": "fee9c97d5a8a842c0a04fef3d9a0a2634fc0f77ea45ae53e651760cbff909140",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q007",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a007",
+      "noteId": "zilu-shizuo-p2-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "子路率尔而对曰：“千乘之国",
+      "target": {
+        "text": "尔",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a007-o4",
+          "text": "那时",
+          "explanation": "“那时”与本句语境不符。相当于“然”。"
+        },
+        {
+          "id": "zilu-shizuo-a007-o1",
+          "text": "相当于“然”",
+          "explanation": "相当于“然”。"
+        },
+        {
+          "id": "zilu-shizuo-a007-o2",
+          "text": "你们",
+          "explanation": "“你们”与本句语境不符。相当于“然”。"
+        },
+        {
+          "id": "zilu-shizuo-a007-o3",
+          "text": "如此而已",
+          "explanation": "“如此而已”与本句语境不符。相当于“然”。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a007-o1",
+      "explanation": "相当于“然”。",
+      "definition": "相当于“然”。",
+      "sourceNoteTerm": "率尔",
+      "sourceNoteDefinition": "急遽而不加考虑的样子。尔，相当于“然”。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "f",
+      "sourceHash": "58794bd6335d3d8aeb84896220c2b4908f950f865bc5acf1b1d549af628ad826",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q008",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a008",
+      "noteId": "zilu-shizuo-p2-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "“千乘之国，摄乎大国之间",
+      "target": {
+        "text": "乘",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a008-o1",
+          "text": "一车四马",
+          "explanation": "古时一车四马为一乘。"
+        },
+        {
+          "id": "zilu-shizuo-a008-o2",
+          "text": "一车两马",
+          "explanation": "“一车两马”与本句语境不符。古时一车四马为一乘。"
+        },
+        {
+          "id": "zilu-shizuo-a008-o3",
+          "text": "四车一马",
+          "explanation": "“四车一马”与本句语境不符。古时一车四马为一乘。"
+        },
+        {
+          "id": "zilu-shizuo-a008-o4",
+          "text": "四匹战马",
+          "explanation": "“四匹战马”与本句语境不符。古时一车四马为一乘。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a008-o1",
+      "explanation": "古时一车四马为一乘。",
+      "definition": "古时一车四马为一乘。",
+      "sourceNoteTerm": "千乘之国",
+      "sourceNoteDefinition": "有一千辆兵车的诸侯国。在春秋后期，千乘之国是中等国家。乘，古时一车四马为一乘。春秋时，一辆兵车，配甲士三人，步卒七十二人。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "g",
+      "sourceHash": "99bf68e35f8d38ea53e1a6cb4e6380ca7aa52c844644c654089e0eb6e6691372",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q009",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a009",
+      "noteId": "zilu-shizuo-p2-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "“千乘之国，摄乎大国之间",
+      "target": {
+        "text": "摄",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a009-o2",
+          "text": "统领",
+          "explanation": "“统领”与本句语境不符。夹处。"
+        },
+        {
+          "id": "zilu-shizuo-a009-o3",
+          "text": "代理",
+          "explanation": "“代理”与本句语境不符。夹处。"
+        },
+        {
+          "id": "zilu-shizuo-a009-o4",
+          "text": "威慑",
+          "explanation": "“威慑”与本句语境不符。夹处。"
+        },
+        {
+          "id": "zilu-shizuo-a009-o1",
+          "text": "夹处",
+          "explanation": "夹处。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a009-o1",
+      "explanation": "夹处。",
+      "definition": "夹处。",
+      "sourceNoteTerm": "摄乎大国之间",
+      "sourceNoteDefinition": "夹在（几个）大国的中间。摄，夹处。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "h",
+      "sourceHash": "a6df501962db2c9b9b840e91481afb749c49c6cf17ab008b7d6c79740f0177e5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q010",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a010",
+      "noteId": "zilu-shizuo-p2-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "加之以师旅，因之以饥馑",
+      "target": {
+        "text": "师旅",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a010-o3",
+          "text": "旅人",
+          "explanation": "“旅人”与本句语境不符。指军队。"
+        },
+        {
+          "id": "zilu-shizuo-a010-o4",
+          "text": "宾客",
+          "explanation": "“宾客”与本句语境不符。指军队。"
+        },
+        {
+          "id": "zilu-shizuo-a010-o1",
+          "text": "军队",
+          "explanation": "指军队。"
+        },
+        {
+          "id": "zilu-shizuo-a010-o2",
+          "text": "老师",
+          "explanation": "“老师”与本句语境不符。指军队。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a010-o1",
+      "explanation": "指军队。",
+      "definition": "指军队。",
+      "sourceNoteTerm": "加之以师旅",
+      "sourceNoteDefinition": "有军队来攻打它。师旅，指军队。古时两千五百人为一师，五百人为一旅。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "i",
+      "sourceHash": "3284b85b9b77e242964a1c0624210f614717c9c79bf187a85c3ad60b748fd049",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q011",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a011",
+      "noteId": "zilu-shizuo-p2-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "加之以师旅，因之以饥馑",
+      "target": {
+        "text": "因",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a011-o4",
+          "text": "缘由",
+          "explanation": "“缘由”与本句语境不符。接续。"
+        },
+        {
+          "id": "zilu-shizuo-a011-o1",
+          "text": "接续",
+          "explanation": "接续。"
+        },
+        {
+          "id": "zilu-shizuo-a011-o2",
+          "text": "因为",
+          "explanation": "“因为”与本句语境不符。接续。"
+        },
+        {
+          "id": "zilu-shizuo-a011-o3",
+          "text": "凭借",
+          "explanation": "“凭借”与本句语境不符。接续。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a011-o1",
+      "explanation": "接续。",
+      "definition": "接续。",
+      "sourceNoteTerm": "因之以饥馑",
+      "sourceNoteDefinition": "接下来又有饥荒。因，接续。饥馑，泛指饥荒。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "j",
+      "sourceHash": "b1a93eda008ae7dbeaa3659c930c28bf51c30e5c9a15fb99eaabdeeaf1692572",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q012",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a012",
+      "noteId": "zilu-shizuo-p2-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "加之以师旅，因之以饥馑",
+      "target": {
+        "text": "饥馑",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a012-o1",
+          "text": "饥荒",
+          "explanation": "泛指饥荒。"
+        },
+        {
+          "id": "zilu-shizuo-a012-o2",
+          "text": "战争",
+          "explanation": "“战争”与本句语境不符。泛指饥荒。"
+        },
+        {
+          "id": "zilu-shizuo-a012-o3",
+          "text": "疫病",
+          "explanation": "“疫病”与本句语境不符。泛指饥荒。"
+        },
+        {
+          "id": "zilu-shizuo-a012-o4",
+          "text": "劳役",
+          "explanation": "“劳役”与本句语境不符。泛指饥荒。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a012-o1",
+      "explanation": "泛指饥荒。",
+      "definition": "泛指饥荒。",
+      "sourceNoteTerm": "因之以饥馑",
+      "sourceNoteDefinition": "接下来又有饥荒。因，接续。饥馑，泛指饥荒。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "j",
+      "sourceHash": "d78de92a4a07218935384455cfb4143a3646aba69e3f0aba41a9de3c54eb3d01",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q013",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a013",
+      "noteId": "zilu-shizuo-p2-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "由也为之，比及三年，可使有勇",
+      "target": {
+        "text": "为",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a013-o2",
+          "text": "担任",
+          "explanation": "“担任”与本句语境不符。治。"
+        },
+        {
+          "id": "zilu-shizuo-a013-o3",
+          "text": "为了",
+          "explanation": "“为了”与本句语境不符。治。"
+        },
+        {
+          "id": "zilu-shizuo-a013-o4",
+          "text": "认为",
+          "explanation": "“认为”与本句语境不符。治。"
+        },
+        {
+          "id": "zilu-shizuo-a013-o1",
+          "text": "治",
+          "explanation": "治。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a013-o1",
+      "explanation": "治。",
+      "definition": "治。",
+      "sourceNoteTerm": "为之",
+      "sourceNoteDefinition": "治理这个国家。为，治。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "k",
+      "sourceHash": "ac0c42f0b6f75071d01792cb550dd3d2a760c5bb8ff1509ec033a0ae0a1ecc5a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q014",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a014",
+      "noteId": "zilu-shizuo-p2-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "比及三年，可使有勇，且知方也。”",
+      "target": {
+        "text": "比及",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a014-o3",
+          "text": "接连",
+          "explanation": "“接连”与本句语境不符。等到。"
+        },
+        {
+          "id": "zilu-shizuo-a014-o4",
+          "text": "靠近",
+          "explanation": "“靠近”与本句语境不符。等到。"
+        },
+        {
+          "id": "zilu-shizuo-a014-o1",
+          "text": "等到",
+          "explanation": "等到。"
+        },
+        {
+          "id": "zilu-shizuo-a014-o2",
+          "text": "相比",
+          "explanation": "“相比”与本句语境不符。等到。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a014-o1",
+      "explanation": "等到。",
+      "definition": "等到。",
+      "sourceNoteTerm": "比及",
+      "sourceNoteDefinition": "等到。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "l",
+      "sourceHash": "7877b8565090310c223f5f0b3adcbf97f0e4a5b198bdccf3ce8ed19a62dba0c1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q015",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a015",
+      "noteId": "zilu-shizuo-p2-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "比及三年，可使有勇，且知方也。”",
+      "target": {
+        "text": "方",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a015-o4",
+          "text": "行政区域",
+          "explanation": "“行政区域”不符合此处语境。子路说治理后百姓有勇且懂礼义。"
+        },
+        {
+          "id": "zilu-shizuo-a015-o1",
+          "text": "合乎礼义的行事准则",
+          "explanation": "子路说治理后百姓有勇且懂礼义。"
+        },
+        {
+          "id": "zilu-shizuo-a015-o2",
+          "text": "军事方略",
+          "explanation": "“军事方略”不符合此处语境。子路说治理后百姓有勇且懂礼义。"
+        },
+        {
+          "id": "zilu-shizuo-a015-o3",
+          "text": "地理方位",
+          "explanation": "“地理方位”不符合此处语境。子路说治理后百姓有勇且懂礼义。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a015-o1",
+      "explanation": "子路说治理后百姓有勇且懂礼义。",
+      "definition": "合乎礼义的行事准则。",
+      "sourceNoteTerm": "方",
+      "sourceNoteDefinition": "合乎礼义的行事准则。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "m",
+      "sourceHash": "284a48c7c72af3d27f601182f577ff52913af07cfdf28fa94ccf5e52b94b4a7e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页（PDF第9页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q016",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a016",
+      "noteId": "zilu-shizuo-p2-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "“比及三年，可使有勇，且知方也。”夫子哂之。",
+      "target": {
+        "text": "哂",
+        "start": 19,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a016-o1",
+          "text": "微笑",
+          "explanation": "微笑。"
+        },
+        {
+          "id": "zilu-shizuo-a016-o2",
+          "text": "责骂",
+          "explanation": "“责骂”与本句语境不符。微笑。"
+        },
+        {
+          "id": "zilu-shizuo-a016-o3",
+          "text": "大笑",
+          "explanation": "“大笑”与本句语境不符。微笑。"
+        },
+        {
+          "id": "zilu-shizuo-a016-o4",
+          "text": "叹息",
+          "explanation": "“叹息”与本句语境不符。微笑。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a016-o1",
+      "explanation": "微笑。",
+      "definition": "微笑。",
+      "sourceNoteTerm": "哂",
+      "sourceNoteDefinition": "微笑。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "n",
+      "sourceHash": "a5c46201f3ae3f01794a8162f2b4f09964c4a4f986e3b5967a1d3dff755e1073",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q017",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a017",
+      "noteId": "zilu-shizuo-p2-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "“方六七十，如五六十",
+      "target": {
+        "text": "方",
+        "start": 1,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a017-o2",
+          "text": "指方位朝向",
+          "explanation": "“指方位朝向”与本句语境不符。计量面积用语，多用以计量土地，后加表示长度的数词或数量词，表示纵横若干长度的意思。"
+        },
+        {
+          "id": "zilu-shizuo-a017-o3",
+          "text": "指计量人口的单位",
+          "explanation": "“指计量人口的单位”与本句语境不符。计量面积用语，多用以计量土地，后加表示长度的数词或数量词，表示纵横若干长度的意思。"
+        },
+        {
+          "id": "zilu-shizuo-a017-o4",
+          "text": "指治理国家的办法",
+          "explanation": "“指治理国家的办法”与本句语境不符。计量面积用语，多用以计量土地，后加表示长度的数词或数量词，表示纵横若干长度的意思。"
+        },
+        {
+          "id": "zilu-shizuo-a017-o1",
+          "text": "指土地纵横的长度",
+          "explanation": "计量面积用语，多用以计量土地，后加表示长度的数词或数量词，表示纵横若干长度的意思。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a017-o1",
+      "explanation": "计量面积用语，多用以计量土地，后加表示长度的数词或数量词，表示纵横若干长度的意思。",
+      "definition": "计量面积用语，多用以计量土地，后加表示长度的数词或数量词，表示纵横若干长度的意思。",
+      "sourceNoteTerm": "方六七十，如五六十",
+      "sourceNoteDefinition": "纵横六七十里或五六十里（的小国）。方，计量面积用语，多用以计量土地，后加表示长度的数词或数量词，表示纵横若干长度的意思。如，或者。下文“如会同”的“如”同。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "o",
+      "sourceHash": "fe1b065b58c65109060fafe33bee2dd6bbe0f177bacf65954de93f4ebc348606",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q018",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a018",
+      "noteId": "zilu-shizuo-p2-o",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "“方六七十，如五六十",
+      "target": {
+        "text": "如",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a018-o3",
+          "text": "至于",
+          "explanation": "“至于”与本句语境不符。或者。"
+        },
+        {
+          "id": "zilu-shizuo-a018-o4",
+          "text": "如同",
+          "explanation": "“如同”与本句语境不符。或者。"
+        },
+        {
+          "id": "zilu-shizuo-a018-o1",
+          "text": "或者",
+          "explanation": "或者。"
+        },
+        {
+          "id": "zilu-shizuo-a018-o2",
+          "text": "如果",
+          "explanation": "“如果”与本句语境不符。或者。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a018-o1",
+      "explanation": "或者。",
+      "definition": "或者。",
+      "sourceNoteTerm": "方六七十，如五六十",
+      "sourceNoteDefinition": "纵横六七十里或五六十里（的小国）。方，计量面积用语，多用以计量土地，后加表示长度的数词或数量词，表示纵横若干长度的意思。如，或者。下文“如会同”的“如”同。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "o",
+      "sourceHash": "2e286b220cbaea82e6d6319201d1d924745e10cd5d39f0ac49735e0d3e3c2a5e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q019",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a019",
+      "noteId": "zilu-shizuo-p2-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "求也为之，比及三年，可使足民。",
+      "target": {
+        "text": "可使足民",
+        "start": 10,
+        "end": 14
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a019-o4",
+          "text": "使军队强大",
+          "explanation": "“使军队强大”与本句语境不符。可以使人民富足。"
+        },
+        {
+          "id": "zilu-shizuo-a019-o1",
+          "text": "使人民富足",
+          "explanation": "可以使人民富足。"
+        },
+        {
+          "id": "zilu-shizuo-a019-o2",
+          "text": "使人口增多",
+          "explanation": "“使人口增多”与本句语境不符。可以使人民富足。"
+        },
+        {
+          "id": "zilu-shizuo-a019-o3",
+          "text": "使百姓安静",
+          "explanation": "“使百姓安静”与本句语境不符。可以使人民富足。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a019-o1",
+      "explanation": "可以使人民富足。",
+      "definition": "可以使人民富足。",
+      "sourceNoteTerm": "可使足民",
+      "sourceNoteDefinition": "可以使人民富足。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "p",
+      "sourceHash": "785392b857577f62024085ba4dd1d7a888e1b7b9621e323ab1496a1cbb3655b3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q020",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a020",
+      "noteId": "zilu-shizuo-p2-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "如其礼乐，以俟君子。”",
+      "target": {
+        "text": "如",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a020-o1",
+          "text": "至于",
+          "explanation": "至于。"
+        },
+        {
+          "id": "zilu-shizuo-a020-o2",
+          "text": "或者",
+          "explanation": "“或者”与本句语境不符。至于。"
+        },
+        {
+          "id": "zilu-shizuo-a020-o3",
+          "text": "假如",
+          "explanation": "“假如”与本句语境不符。至于。"
+        },
+        {
+          "id": "zilu-shizuo-a020-o4",
+          "text": "比得上",
+          "explanation": "“比得上”与本句语境不符。至于。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a020-o1",
+      "explanation": "至于。",
+      "definition": "至于。",
+      "sourceNoteTerm": "如其礼乐，以俟君子",
+      "sourceNoteDefinition": "至于礼乐教化，（自己的能力是不够的，）那就得等待君子（来推行了）。这是冉有的谦辞。如，至于。俟，等待。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "q",
+      "sourceHash": "a931d90cc69b6bfd96b286171e85bf3747858e5cbf0a1cfc81797cdff903cb4c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q021",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a021",
+      "noteId": "zilu-shizuo-p2-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "如其礼乐，以俟君子。”",
+      "target": {
+        "text": "俟",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a021-o2",
+          "text": "辞让",
+          "explanation": "“辞让”与本句语境不符。等待。"
+        },
+        {
+          "id": "zilu-shizuo-a021-o3",
+          "text": "邀请",
+          "explanation": "“邀请”与本句语境不符。等待。"
+        },
+        {
+          "id": "zilu-shizuo-a021-o4",
+          "text": "依靠",
+          "explanation": "“依靠”与本句语境不符。等待。"
+        },
+        {
+          "id": "zilu-shizuo-a021-o1",
+          "text": "等待",
+          "explanation": "等待。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a021-o1",
+      "explanation": "等待。",
+      "definition": "等待。",
+      "sourceNoteTerm": "如其礼乐，以俟君子",
+      "sourceNoteDefinition": "至于礼乐教化，（自己的能力是不够的，）那就得等待君子（来推行了）。这是冉有的谦辞。如，至于。俟，等待。",
+      "textbookPage": 2,
+      "sourceNoteLabel": "q",
+      "sourceHash": "cf34a8e99650dce6fe2a08cf55aed5cbaabb37ba5592ec449e06773380690a1c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第2页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q022",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a022",
+      "noteId": "zilu-shizuo-p3-a",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "对曰：“非曰能之，愿学焉。”",
+      "target": {
+        "text": "能",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a022-o3",
+          "text": "自称贤能",
+          "explanation": "“自称贤能”与本句语境不符。胜任、能做到。"
+        },
+        {
+          "id": "zilu-shizuo-a022-o4",
+          "text": "愿意尝试",
+          "explanation": "“愿意尝试”与本句语境不符。胜任、能做到。"
+        },
+        {
+          "id": "zilu-shizuo-a022-o1",
+          "text": "胜任、能做到",
+          "explanation": "胜任、能做到。"
+        },
+        {
+          "id": "zilu-shizuo-a022-o2",
+          "text": "擅长表演",
+          "explanation": "“擅长表演”与本句语境不符。胜任、能做到。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a022-o1",
+      "explanation": "胜任、能做到。",
+      "definition": "胜任、能做到。",
+      "sourceNoteTerm": "非曰能之，愿学焉",
+      "sourceNoteDefinition": "不敢说我能胜任，但是愿意在这方面学习。这是公西华的谦辞。能，胜任、能做到。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "a",
+      "sourceHash": "4803c2f0e86c616c51581ec796132c1057c4b76b9df920351addb38a5576deb2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q023",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a023",
+      "noteId": "zilu-shizuo-p3-b",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "宗庙之事，如会同，端章甫",
+      "target": {
+        "text": "宗庙",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a023-o4",
+          "text": "天子讲学的学校",
+          "explanation": "“天子讲学的学校”与本句语境不符。天子、诸侯供奉祖宗牌位的处所。"
+        },
+        {
+          "id": "zilu-shizuo-a023-o1",
+          "text": "供奉祖先牌位的处所",
+          "explanation": "天子、诸侯供奉祖宗牌位的处所。"
+        },
+        {
+          "id": "zilu-shizuo-a023-o2",
+          "text": "祭祀山川的处所",
+          "explanation": "“祭祀山川的处所”与本句语境不符。天子、诸侯供奉祖宗牌位的处所。"
+        },
+        {
+          "id": "zilu-shizuo-a023-o3",
+          "text": "诸侯议事的宫殿",
+          "explanation": "“诸侯议事的宫殿”与本句语境不符。天子、诸侯供奉祖宗牌位的处所。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a023-o1",
+      "explanation": "天子、诸侯供奉祖宗牌位的处所。",
+      "definition": "天子、诸侯供奉祖宗牌位的处所。",
+      "sourceNoteTerm": "宗庙之事",
+      "sourceNoteDefinition": "指诸侯祭祀祖先的事。在古代是国家重要的政事。宗庙，天子、诸侯供奉祖宗牌位的处所。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "b",
+      "sourceHash": "40c87eddf65d8bf7b9d679302b7417071a380d773f43e682ab7816b90b272d90",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q024",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a024",
+      "noteId": "zilu-shizuo-p3-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "宗庙之事，如会同，端章甫",
+      "target": {
+        "text": "会",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a024-o1",
+          "text": "诸侯非定期朝见天子",
+          "explanation": "诸侯在非规定时间朝见天子。"
+        },
+        {
+          "id": "zilu-shizuo-a024-o2",
+          "text": "诸侯一同朝见天子",
+          "explanation": "“诸侯一同朝见天子”与本句语境不符。诸侯在非规定时间朝见天子。"
+        },
+        {
+          "id": "zilu-shizuo-a024-o3",
+          "text": "天子出行巡视各国",
+          "explanation": "“天子出行巡视各国”与本句语境不符。诸侯在非规定时间朝见天子。"
+        },
+        {
+          "id": "zilu-shizuo-a024-o4",
+          "text": "诸侯定期互派使者",
+          "explanation": "“诸侯定期互派使者”与本句语境不符。诸侯在非规定时间朝见天子。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a024-o1",
+      "explanation": "诸侯在非规定时间朝见天子。",
+      "definition": "诸侯在非规定时间朝见天子。",
+      "sourceNoteTerm": "会同",
+      "sourceNoteDefinition": "古代诸侯朝见天子的通称。会，诸侯在非规定时间朝见天子。同，诸侯一起朝见天子。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "c",
+      "sourceHash": "9b0494626591d34081136b48e9af164c52b08b624e4563781075926d9b004b3c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q025",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a025",
+      "noteId": "zilu-shizuo-p3-c",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "宗庙之事，如会同，端章甫",
+      "target": {
+        "text": "同",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a025-o2",
+          "text": "天子独自祭祀祖先",
+          "explanation": "“天子独自祭祀祖先”与本句语境不符。诸侯一起朝见天子。"
+        },
+        {
+          "id": "zilu-shizuo-a025-o3",
+          "text": "诸侯私下订立盟约",
+          "explanation": "“诸侯私下订立盟约”与本句语境不符。诸侯一起朝见天子。"
+        },
+        {
+          "id": "zilu-shizuo-a025-o4",
+          "text": "诸侯非定期朝见天子",
+          "explanation": "“诸侯非定期朝见天子”与本句语境不符。诸侯一起朝见天子。"
+        },
+        {
+          "id": "zilu-shizuo-a025-o1",
+          "text": "诸侯一同朝见天子",
+          "explanation": "诸侯一起朝见天子。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a025-o1",
+      "explanation": "诸侯一起朝见天子。",
+      "definition": "诸侯一起朝见天子。",
+      "sourceNoteTerm": "会同",
+      "sourceNoteDefinition": "古代诸侯朝见天子的通称。会，诸侯在非规定时间朝见天子。同，诸侯一起朝见天子。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "c",
+      "sourceHash": "d0253cb32929db07f1f261a27b7cf688788169e60e5e83c32671cc487e85666a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q026",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a026",
+      "noteId": "zilu-shizuo-p3-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "如会同，端章甫，愿为小相焉。",
+      "target": {
+        "text": "端",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a026-o3",
+          "text": "礼器",
+          "explanation": "“礼器”与本句语境不符。古代的一种礼服。"
+        },
+        {
+          "id": "zilu-shizuo-a026-o4",
+          "text": "仪态",
+          "explanation": "“仪态”与本句语境不符。古代的一种礼服。"
+        },
+        {
+          "id": "zilu-shizuo-a026-o1",
+          "text": "礼服",
+          "explanation": "古代的一种礼服。"
+        },
+        {
+          "id": "zilu-shizuo-a026-o2",
+          "text": "礼帽",
+          "explanation": "“礼帽”与本句语境不符。古代的一种礼服。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a026-o1",
+      "explanation": "古代的一种礼服。",
+      "definition": "古代的一种礼服。",
+      "sourceNoteTerm": "端章甫",
+      "sourceNoteDefinition": "穿着礼服，戴着礼帽。这是做小相（xiàng）时的穿戴。端，古代的一种礼服。章甫，古代的一种礼帽。端和章甫在这里都用作动词。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "d",
+      "sourceHash": "e6e48a33ace2db72817edd80990e098cc286e8450345b283ae2acb4f68efe3a6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q027",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a027",
+      "noteId": "zilu-shizuo-p3-d",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "如会同，端章甫，愿为小相焉。",
+      "target": {
+        "text": "章甫",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a027-o4",
+          "text": "佩玉",
+          "explanation": "“佩玉”与本句语境不符。古代的一种礼帽。"
+        },
+        {
+          "id": "zilu-shizuo-a027-o1",
+          "text": "礼帽",
+          "explanation": "古代的一种礼帽。"
+        },
+        {
+          "id": "zilu-shizuo-a027-o2",
+          "text": "礼服",
+          "explanation": "“礼服”与本句语境不符。古代的一种礼帽。"
+        },
+        {
+          "id": "zilu-shizuo-a027-o3",
+          "text": "腰带",
+          "explanation": "“腰带”与本句语境不符。古代的一种礼帽。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a027-o1",
+      "explanation": "古代的一种礼帽。",
+      "definition": "古代的一种礼帽。",
+      "sourceNoteTerm": "端章甫",
+      "sourceNoteDefinition": "穿着礼服，戴着礼帽。这是做小相（xiàng）时的穿戴。端，古代的一种礼服。章甫，古代的一种礼帽。端和章甫在这里都用作动词。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "d",
+      "sourceHash": "908a12cba461a8bc9ec3459828b170c52bfc7d46a75eeceb118ea47ba65ce749",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q028",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a028",
+      "noteId": "zilu-shizuo-p3-e",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "如会同，端章甫，愿为小相焉。”",
+      "target": {
+        "text": "相",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a028-o1",
+          "text": "主持赞礼的司仪官",
+          "explanation": "诸侯祭祀、会盟或朝见天子时，主持赞礼的司仪官。所谓“小相”，也是公西华的谦辞。"
+        },
+        {
+          "id": "zilu-shizuo-a028-o2",
+          "text": "掌管军政的长官",
+          "explanation": "“掌管军政的长官”与本句语境不符。诸侯祭祀、会盟或朝见天子时，主持赞礼的司仪官。所谓“小相”，也是公西华的谦辞。"
+        },
+        {
+          "id": "zilu-shizuo-a028-o3",
+          "text": "负责祭品的厨官",
+          "explanation": "“负责祭品的厨官”与本句语境不符。诸侯祭祀、会盟或朝见天子时，主持赞礼的司仪官。所谓“小相”，也是公西华的谦辞。"
+        },
+        {
+          "id": "zilu-shizuo-a028-o4",
+          "text": "记录言行的史官",
+          "explanation": "“记录言行的史官”与本句语境不符。诸侯祭祀、会盟或朝见天子时，主持赞礼的司仪官。所谓“小相”，也是公西华的谦辞。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a028-o1",
+      "explanation": "诸侯祭祀、会盟或朝见天子时，主持赞礼的司仪官。所谓“小相”，也是公西华的谦辞。",
+      "definition": "诸侯祭祀、会盟或朝见天子时，主持赞礼的司仪官。所谓“小相”，也是公西华的谦辞。",
+      "sourceNoteTerm": "相",
+      "sourceNoteDefinition": "诸侯祭祀、会盟或朝见天子时，主持赞礼的司仪官。所谓“小相”，也是公西华的谦辞。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "e",
+      "sourceHash": "2432fb68c73fb47815b0ac21df423a25c6303730f18468521b2d5cf5cc1ddbf5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q029",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a029",
+      "noteId": "zilu-shizuo-p3-f",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "鼓瑟希，铿尔，舍瑟而作",
+      "target": {
+        "text": "希",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a029-o2",
+          "text": "希望",
+          "explanation": "“希望”与本句语境不符。同“稀”，稀疏。"
+        },
+        {
+          "id": "zilu-shizuo-a029-o3",
+          "text": "罕见",
+          "explanation": "“罕见”与本句语境不符。同“稀”，稀疏。"
+        },
+        {
+          "id": "zilu-shizuo-a029-o4",
+          "text": "停止",
+          "explanation": "“停止”与本句语境不符。同“稀”，稀疏。"
+        },
+        {
+          "id": "zilu-shizuo-a029-o1",
+          "text": "稀疏",
+          "explanation": "同“稀”，稀疏。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a029-o1",
+      "explanation": "同“稀”，稀疏。",
+      "definition": "同“稀”，稀疏。",
+      "sourceNoteTerm": "鼓瑟希",
+      "sourceNoteDefinition": "弹奏瑟的声音（渐渐）稀疏，指接近尾声。希，同“稀”，稀疏。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "f",
+      "sourceHash": "f98842ff63093531ac369019042f5f31b0931c77a3681d6dff4791300ed3fbef",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q030",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a030",
+      "noteId": "zilu-shizuo-p3-g",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "鼓瑟希，铿尔，舍瑟而作",
+      "target": {
+        "text": "铿尔",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a030-o3",
+          "text": "拔剑出鞘的声音",
+          "explanation": "“拔剑出鞘的声音”与本句语境不符。铿的一声，指止瑟声。"
+        },
+        {
+          "id": "zilu-shizuo-a030-o4",
+          "text": "大声回答的声音",
+          "explanation": "“大声回答的声音”与本句语境不符。铿的一声，指止瑟声。"
+        },
+        {
+          "id": "zilu-shizuo-a030-o1",
+          "text": "停止弹瑟的声音",
+          "explanation": "铿的一声，指止瑟声。"
+        },
+        {
+          "id": "zilu-shizuo-a030-o2",
+          "text": "敲击钟磬的声音",
+          "explanation": "“敲击钟磬的声音”与本句语境不符。铿的一声，指止瑟声。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a030-o1",
+      "explanation": "铿的一声，指止瑟声。",
+      "definition": "铿的一声，指止瑟声。",
+      "sourceNoteTerm": "铿尔",
+      "sourceNoteDefinition": "铿的一声，指止瑟声。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "g",
+      "sourceHash": "658c854ad2b8e745fd5c1826c4bad1d4b9fe4f9df46500d5d352bf7a29e86632",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q031",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a031",
+      "noteId": "zilu-shizuo-p3-h",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "舍瑟而作，对曰：“异乎三子者之撰。”",
+      "target": {
+        "text": "作",
+        "start": 3,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a031-o4",
+          "text": "兴起",
+          "explanation": "“兴起”与本句语境不符。起身、站起来。"
+        },
+        {
+          "id": "zilu-shizuo-a031-o1",
+          "text": "起身、站起来",
+          "explanation": "起身、站起来。"
+        },
+        {
+          "id": "zilu-shizuo-a031-o2",
+          "text": "写作",
+          "explanation": "“写作”与本句语境不符。起身、站起来。"
+        },
+        {
+          "id": "zilu-shizuo-a031-o3",
+          "text": "创作",
+          "explanation": "“创作”与本句语境不符。起身、站起来。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a031-o1",
+      "explanation": "起身、站起来。",
+      "definition": "起身、站起来。",
+      "sourceNoteTerm": "舍瑟而作",
+      "sourceNoteDefinition": "把瑟放下，站起来。作，起身、站起来。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "h",
+      "sourceHash": "a3d63a04d7e9ee002c5ef71dc06c51f56bae8b47bbd20b916c8b3ddae5ea9245",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q032",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a032",
+      "noteId": "zilu-shizuo-p3-i",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "对曰：“异乎三子者之撰。”",
+      "target": {
+        "text": "撰",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a032-o1",
+          "text": "为政的才能",
+          "explanation": "才能。这里指为政的才能。一说，讲述、解说。"
+        },
+        {
+          "id": "zilu-shizuo-a032-o2",
+          "text": "写成的文章",
+          "explanation": "“写成的文章”与本句语境不符。才能。这里指为政的才能。一说，讲述、解说。"
+        },
+        {
+          "id": "zilu-shizuo-a032-o3",
+          "text": "所用的礼器",
+          "explanation": "“所用的礼器”与本句语境不符。才能。这里指为政的才能。一说，讲述、解说。"
+        },
+        {
+          "id": "zilu-shizuo-a032-o4",
+          "text": "个人的年龄",
+          "explanation": "“个人的年龄”与本句语境不符。才能。这里指为政的才能。一说，讲述、解说。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a032-o1",
+      "explanation": "才能。这里指为政的才能。一说，讲述、解说。",
+      "definition": "才能。这里指为政的才能。一说，讲述、解说。",
+      "sourceNoteTerm": "撰",
+      "sourceNoteDefinition": "才能。这里指为政的才能。一说，讲述、解说。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "i",
+      "sourceHash": "8033f08ad0cc87c66125dbd558b292d9ca2cc91ed559ffe43491408b177d73f4",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q033",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a033",
+      "noteId": "zilu-shizuo-p3-j",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "子曰：“何伤乎？亦各言其志也！”",
+      "target": {
+        "text": "何伤",
+        "start": 4,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a033-o2",
+          "text": "受了什么伤",
+          "explanation": "“受了什么伤”与本句语境不符。何妨。意思是有什么关系呢。"
+        },
+        {
+          "id": "zilu-shizuo-a033-o3",
+          "text": "谁在伤心",
+          "explanation": "“谁在伤心”与本句语境不符。何妨。意思是有什么关系呢。"
+        },
+        {
+          "id": "zilu-shizuo-a033-o4",
+          "text": "何必伤害",
+          "explanation": "“何必伤害”与本句语境不符。何妨。意思是有什么关系呢。"
+        },
+        {
+          "id": "zilu-shizuo-a033-o1",
+          "text": "有什么关系",
+          "explanation": "何妨。意思是有什么关系呢。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a033-o1",
+      "explanation": "何妨。意思是有什么关系呢。",
+      "definition": "何妨。意思是有什么关系呢。",
+      "sourceNoteTerm": "何伤",
+      "sourceNoteDefinition": "何妨。意思是有什么关系呢。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "j",
+      "sourceHash": "bddfd416a4a423f757dc8314da00ce5a4f93468c9fd531f896dfed865e210d0b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q034",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a034",
+      "noteId": "zilu-shizuo-p3-k",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "“莫春者，春服既成，冠者五六人",
+      "target": {
+        "text": "莫",
+        "start": 1,
+        "end": 2
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "zilu-shizuo-a034-o3",
+          "text": "慕",
+          "explanation": "“慕”与本句语境不符。同“暮”。"
+        },
+        {
+          "id": "zilu-shizuo-a034-o4",
+          "text": "墓",
+          "explanation": "“墓”与本句语境不符。同“暮”。"
+        },
+        {
+          "id": "zilu-shizuo-a034-o1",
+          "text": "暮",
+          "explanation": "同“暮”。"
+        },
+        {
+          "id": "zilu-shizuo-a034-o2",
+          "text": "幕",
+          "explanation": "“幕”与本句语境不符。同“暮”。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a034-o1",
+      "explanation": "同“暮”。",
+      "definition": "同“暮”。",
+      "sourceNoteTerm": "莫春",
+      "sourceNoteDefinition": "即暮春，农历三月。莫，同“暮”。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "k",
+      "sourceHash": "36a49d5e2251b6baac5ab6cbe6c94974647af384da9f46a4143abef32d21e10e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q035",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a035",
+      "noteId": "zilu-shizuo-p3-l",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "春服既成，冠者五六人",
+      "target": {
+        "text": "春服既成",
+        "start": 0,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a035-o4",
+          "text": "已经脱下春衣",
+          "explanation": "“已经脱下春衣”与本句语境不符。春天的衣服已经穿定了。意思是天气渐暖，不必频繁换衣。"
+        },
+        {
+          "id": "zilu-shizuo-a035-o1",
+          "text": "已经穿定春衣",
+          "explanation": "春天的衣服已经穿定了。意思是天气渐暖，不必频繁换衣。"
+        },
+        {
+          "id": "zilu-shizuo-a035-o2",
+          "text": "刚开始缝春衣",
+          "explanation": "“刚开始缝春衣”与本句语境不符。春天的衣服已经穿定了。意思是天气渐暖，不必频繁换衣。"
+        },
+        {
+          "id": "zilu-shizuo-a035-o3",
+          "text": "正在准备夏装",
+          "explanation": "“正在准备夏装”与本句语境不符。春天的衣服已经穿定了。意思是天气渐暖，不必频繁换衣。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a035-o1",
+      "explanation": "春天的衣服已经穿定了。意思是天气渐暖，不必频繁换衣。",
+      "definition": "春天的衣服已经穿定了。意思是天气渐暖，不必频繁换衣。",
+      "sourceNoteTerm": "春服既成",
+      "sourceNoteDefinition": "春天的衣服已经穿定了。意思是天气渐暖，不必频繁换衣。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "l",
+      "sourceHash": "78bfcee0c22a081fc73845f4ca5f15536fa365276bdfa8d4786a5c7c3863cab8",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q036",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a036",
+      "noteId": "zilu-shizuo-p3-m",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "春服既成，冠者五六人",
+      "target": {
+        "text": "冠者",
+        "start": 5,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a036-o1",
+          "text": "成年男子",
+          "explanation": "成年人。古代男子在二十岁时行加冠礼，表示成年。"
+        },
+        {
+          "id": "zilu-shizuo-a036-o2",
+          "text": "戴礼帽的官员",
+          "explanation": "“戴礼帽的官员”与本句语境不符。成年人。古代男子在二十岁时行加冠礼，表示成年。"
+        },
+        {
+          "id": "zilu-shizuo-a036-o3",
+          "text": "年幼的学生",
+          "explanation": "“年幼的学生”与本句语境不符。成年人。古代男子在二十岁时行加冠礼，表示成年。"
+        },
+        {
+          "id": "zilu-shizuo-a036-o4",
+          "text": "白发的老人",
+          "explanation": "“白发的老人”与本句语境不符。成年人。古代男子在二十岁时行加冠礼，表示成年。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a036-o1",
+      "explanation": "成年人。古代男子在二十岁时行加冠礼，表示成年。",
+      "definition": "成年人。古代男子在二十岁时行加冠礼，表示成年。",
+      "sourceNoteTerm": "冠者",
+      "sourceNoteDefinition": "成年人。古代男子在二十岁时行加冠礼，表示成年。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "m",
+      "sourceHash": "711ea07566012af6f4af3a9c76a2f4a9fa12a1afb396291e409318a99cad7ba3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q037",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a037",
+      "noteId": "zilu-shizuo-p3-n",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "冠者五六人，童子六七人",
+      "target": {
+        "text": "童子",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a037-o2",
+          "text": "成年男子",
+          "explanation": "“成年男子”与本句语境不符。少年，未成年的男子。"
+        },
+        {
+          "id": "zilu-shizuo-a037-o3",
+          "text": "家中仆役",
+          "explanation": "“家中仆役”与本句语境不符。少年，未成年的男子。"
+        },
+        {
+          "id": "zilu-shizuo-a037-o4",
+          "text": "诸侯子弟",
+          "explanation": "“诸侯子弟”与本句语境不符。少年，未成年的男子。"
+        },
+        {
+          "id": "zilu-shizuo-a037-o1",
+          "text": "未成年的男子",
+          "explanation": "少年，未成年的男子。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a037-o1",
+      "explanation": "少年，未成年的男子。",
+      "definition": "少年，未成年的男子。",
+      "sourceNoteTerm": "童子",
+      "sourceNoteDefinition": "少年，未成年的男子。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "n",
+      "sourceHash": "df6f456eac56ac925c56261b5150d9b69e6103e8629362479b2458d063370da7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q038",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a038",
+      "noteId": "zilu-shizuo-p3-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "浴乎沂，风乎舞雩，咏而归。”",
+      "target": {
+        "text": "风",
+        "start": 4,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a038-o3",
+          "text": "教化",
+          "explanation": "“教化”与本句语境不符。吹风。"
+        },
+        {
+          "id": "zilu-shizuo-a038-o4",
+          "text": "唱歌",
+          "explanation": "“唱歌”与本句语境不符。吹风。"
+        },
+        {
+          "id": "zilu-shizuo-a038-o1",
+          "text": "吹风",
+          "explanation": "吹风。"
+        },
+        {
+          "id": "zilu-shizuo-a038-o2",
+          "text": "风俗",
+          "explanation": "“风俗”与本句语境不符。吹风。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a038-o1",
+      "explanation": "吹风。",
+      "definition": "吹风。",
+      "sourceNoteTerm": "风乎舞雩",
+      "sourceNoteDefinition": "在舞雩台上吹吹风。风，吹风。舞雩，台名，是鲁国求雨的坛，在今曲阜南。雩，求雨的祭祀仪式，伴以乐舞，故称“舞雩”。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "p",
+      "sourceHash": "65d95c0ec577e6308495188465932ff36d1b801c54f4b80493806aa415930696",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q039",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a039",
+      "noteId": "zilu-shizuo-p3-p",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "浴乎沂，风乎舞雩，咏而归。”",
+      "target": {
+        "text": "雩",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a039-o4",
+          "text": "庆丰收的仪式",
+          "explanation": "“庆丰收的仪式”与本句语境不符。求雨的祭祀仪式，伴以乐舞，故称“舞雩”。"
+        },
+        {
+          "id": "zilu-shizuo-a039-o1",
+          "text": "求雨的祭祀",
+          "explanation": "求雨的祭祀仪式，伴以乐舞，故称“舞雩”。"
+        },
+        {
+          "id": "zilu-shizuo-a039-o2",
+          "text": "祭祖的典礼",
+          "explanation": "“祭祖的典礼”与本句语境不符。求雨的祭祀仪式，伴以乐舞，故称“舞雩”。"
+        },
+        {
+          "id": "zilu-shizuo-a039-o3",
+          "text": "迎宾的乐舞",
+          "explanation": "“迎宾的乐舞”与本句语境不符。求雨的祭祀仪式，伴以乐舞，故称“舞雩”。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a039-o1",
+      "explanation": "求雨的祭祀仪式，伴以乐舞，故称“舞雩”。",
+      "definition": "求雨的祭祀仪式，伴以乐舞，故称“舞雩”。",
+      "sourceNoteTerm": "风乎舞雩",
+      "sourceNoteDefinition": "在舞雩台上吹吹风。风，吹风。舞雩，台名，是鲁国求雨的坛，在今曲阜南。雩，求雨的祭祀仪式，伴以乐舞，故称“舞雩”。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "p",
+      "sourceHash": "2a3b57f40d0da4c39daff38fd28df6a15662ad319c882d542c403095dd7e3932",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q040",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a040",
+      "noteId": "zilu-shizuo-p3-q",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "浴乎沂，风乎舞雩，咏而归。”",
+      "target": {
+        "text": "咏",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a040-o1",
+          "text": "唱歌",
+          "explanation": "唱歌。"
+        },
+        {
+          "id": "zilu-shizuo-a040-o2",
+          "text": "赞叹",
+          "explanation": "“赞叹”与本句语境不符。唱歌。"
+        },
+        {
+          "id": "zilu-shizuo-a040-o3",
+          "text": "游泳",
+          "explanation": "“游泳”与本句语境不符。唱歌。"
+        },
+        {
+          "id": "zilu-shizuo-a040-o4",
+          "text": "谈论",
+          "explanation": "“谈论”与本句语境不符。唱歌。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a040-o1",
+      "explanation": "唱歌。",
+      "definition": "唱歌。",
+      "sourceNoteTerm": "咏",
+      "sourceNoteDefinition": "唱歌。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "q",
+      "sourceHash": "1f9a3600d54693fb19db61bd811abb5bea2254b899d7d069d3d0fafbc474299c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q041",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a041",
+      "noteId": "zilu-shizuo-p3-r",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "夫子喟然叹曰：“吾与点也！”",
+      "target": {
+        "text": "喟",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a041-o2",
+          "text": "呼喊",
+          "explanation": "“呼喊”与本句语境不符。叹息。"
+        },
+        {
+          "id": "zilu-shizuo-a041-o3",
+          "text": "欢笑",
+          "explanation": "“欢笑”与本句语境不符。叹息。"
+        },
+        {
+          "id": "zilu-shizuo-a041-o4",
+          "text": "答应",
+          "explanation": "“答应”与本句语境不符。叹息。"
+        },
+        {
+          "id": "zilu-shizuo-a041-o1",
+          "text": "叹息",
+          "explanation": "叹息。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a041-o1",
+      "explanation": "叹息。",
+      "definition": "叹息。",
+      "sourceNoteTerm": "喟然",
+      "sourceNoteDefinition": "叹息的样子。喟，叹息。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "r",
+      "sourceHash": "26b35c50e94bc971a3e1cfcbfa29e1e92765824407fc04053f998b82e9ce805b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q042",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a042",
+      "noteId": "zilu-shizuo-p3-s",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "夫子喟然叹曰：“吾与点也！”",
+      "target": {
+        "text": "与",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a042-o3",
+          "text": "参与",
+          "explanation": "“参与”与本句语境不符。赞成。"
+        },
+        {
+          "id": "zilu-shizuo-a042-o4",
+          "text": "陪伴",
+          "explanation": "“陪伴”与本句语境不符。赞成。"
+        },
+        {
+          "id": "zilu-shizuo-a042-o1",
+          "text": "赞成",
+          "explanation": "赞成。"
+        },
+        {
+          "id": "zilu-shizuo-a042-o2",
+          "text": "给予",
+          "explanation": "“给予”与本句语境不符。赞成。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a042-o1",
+      "explanation": "赞成。",
+      "definition": "赞成。",
+      "sourceNoteTerm": "与",
+      "sourceNoteDefinition": "赞成。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "s",
+      "sourceHash": "6bfac9837a0311c562300d71e902d6867919a6f8aee88bea0cc896513175b1d9",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q043",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a043",
+      "noteId": "zilu-shizuo-p3-t",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "子曰：“亦各言其志也已矣。”",
+      "target": {
+        "text": "也已矣",
+        "start": 9,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a043-o4",
+          "text": "难道吗",
+          "explanation": "“难道吗”与本句语境不符。语气助词连用，相当于“罢了”。"
+        },
+        {
+          "id": "zilu-shizuo-a043-o1",
+          "text": "罢了",
+          "explanation": "语气助词连用，相当于“罢了”。"
+        },
+        {
+          "id": "zilu-shizuo-a043-o2",
+          "text": "一定如此",
+          "explanation": "“一定如此”与本句语境不符。语气助词连用，相当于“罢了”。"
+        },
+        {
+          "id": "zilu-shizuo-a043-o3",
+          "text": "或许吧",
+          "explanation": "“或许吧”与本句语境不符。语气助词连用，相当于“罢了”。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a043-o1",
+      "explanation": "语气助词连用，相当于“罢了”。",
+      "definition": "语气助词连用，相当于“罢了”。",
+      "sourceNoteTerm": "也已矣",
+      "sourceNoteDefinition": "语气助词连用，相当于“罢了”。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "t",
+      "sourceHash": "d3ff3f5d5c555e74f26880f18c2bbb3821c0f8f553929d0cf59c914d436a951f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q044",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a044",
+      "noteId": "zilu-shizuo-p3-u",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "曰：“为国以礼，其言不让，是故哂之。”",
+      "target": {
+        "text": "为国以礼，其言不让",
+        "start": 3,
+        "end": 12
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "zilu-shizuo-a044-o1",
+          "text": "治国要用礼，他说话却不谦让",
+          "explanation": "治国要用礼，（可是）他（仲由）的话毫不谦逊。"
+        },
+        {
+          "id": "zilu-shizuo-a044-o2",
+          "text": "治国要有法，他却不肯执法",
+          "explanation": "“治国要有法，他却不肯执法”与本句语境不符。治国要用礼，（可是）他（仲由）的话毫不谦逊。"
+        },
+        {
+          "id": "zilu-shizuo-a044-o3",
+          "text": "他主张以礼治国而不肯退位",
+          "explanation": "“他主张以礼治国而不肯退位”与本句语境不符。治国要用礼，（可是）他（仲由）的话毫不谦逊。"
+        },
+        {
+          "id": "zilu-shizuo-a044-o4",
+          "text": "他谈治国礼仪时十分谦让",
+          "explanation": "“他谈治国礼仪时十分谦让”与本句语境不符。治国要用礼，（可是）他（仲由）的话毫不谦逊。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a044-o1",
+      "explanation": "治国要用礼，（可是）他（仲由）的话毫不谦逊。",
+      "definition": "治国要用礼，（可是）他（仲由）的话毫不谦逊。",
+      "sourceNoteTerm": "为国以礼，其言不让",
+      "sourceNoteDefinition": "治国要用礼，（可是）他（仲由）的话毫不谦逊。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "u",
+      "sourceHash": "4ac0a0f9e8fb7277f764e2a0fc6c4aaf1da366a2ece9dcdc4207929a9fbdd190",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q045",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a045",
+      "noteId": "zilu-shizuo-p3-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "“唯求则非邦也与？”",
+      "target": {
+        "text": "邦",
+        "start": 5,
+        "end": 6
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a045-o2",
+          "text": "城市",
+          "explanation": "“城市”与本句语境不符。国。"
+        },
+        {
+          "id": "zilu-shizuo-a045-o3",
+          "text": "乡村",
+          "explanation": "“乡村”与本句语境不符。国。"
+        },
+        {
+          "id": "zilu-shizuo-a045-o4",
+          "text": "边境",
+          "explanation": "“边境”与本句语境不符。国。"
+        },
+        {
+          "id": "zilu-shizuo-a045-o1",
+          "text": "国",
+          "explanation": "国。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a045-o1",
+      "explanation": "国。",
+      "definition": "国。",
+      "sourceNoteTerm": "唯求则非邦也与",
+      "sourceNoteDefinition": "难道冉求讲的不是国家的事吗？唯，语气助词，用于句首，无实义。邦，国。也与，语气助词，表示疑问。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "v",
+      "sourceHash": "0b546169709dc4c7726928b17951a2dd4cb2dca56e72cb6e874804cd2f8932e2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q046",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a046",
+      "noteId": "zilu-shizuo-p3-v",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "“唯求则非邦也与？”",
+      "target": {
+        "text": "也与",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a046-o3",
+          "text": "表示肯定",
+          "explanation": "“表示肯定”与本句语境不符。语气助词，表示疑问。"
+        },
+        {
+          "id": "zilu-shizuo-a046-o4",
+          "text": "表示转折",
+          "explanation": "“表示转折”与本句语境不符。语气助词，表示疑问。"
+        },
+        {
+          "id": "zilu-shizuo-a046-o1",
+          "text": "表示疑问",
+          "explanation": "语气助词，表示疑问。"
+        },
+        {
+          "id": "zilu-shizuo-a046-o2",
+          "text": "表示命令",
+          "explanation": "“表示命令”与本句语境不符。语气助词，表示疑问。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a046-o1",
+      "explanation": "语气助词，表示疑问。",
+      "definition": "语气助词，表示疑问。",
+      "sourceNoteTerm": "唯求则非邦也与",
+      "sourceNoteDefinition": "难道冉求讲的不是国家的事吗？唯，语气助词，用于句首，无实义。邦，国。也与，语气助词，表示疑问。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "v",
+      "sourceHash": "6c8d264fcc01c9394c1ca727871f04b0b0d2b6e29408e3974b30af6159725e69",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q047",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a047",
+      "noteId": "zilu-shizuo-p3-w",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "“安见方六七十如五六十而非邦也者？”",
+      "target": {
+        "text": "安见",
+        "start": 1,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "zilu-shizuo-a047-o4",
+          "text": "如何接见",
+          "explanation": "“如何接见”与本句语境不符。怎见得。"
+        },
+        {
+          "id": "zilu-shizuo-a047-o1",
+          "text": "怎见得",
+          "explanation": "怎见得。"
+        },
+        {
+          "id": "zilu-shizuo-a047-o2",
+          "text": "何时见面",
+          "explanation": "“何时见面”与本句语境不符。怎见得。"
+        },
+        {
+          "id": "zilu-shizuo-a047-o3",
+          "text": "在哪里见",
+          "explanation": "“在哪里见”与本句语境不符。怎见得。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a047-o1",
+      "explanation": "怎见得。",
+      "definition": "怎见得。",
+      "sourceNoteTerm": "安见",
+      "sourceNoteDefinition": "怎见得。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "w",
+      "sourceHash": "334c82ab0b2f5c6592ae28454ae0679401f0fe8463d299c27a54d1bf01632b93",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q048",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a048",
+      "noteId": "zilu-shizuo-p3-x",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "“宗庙会同，非诸侯而何？",
+      "target": {
+        "text": "宗庙会同，非诸侯而何",
+        "start": 1,
+        "end": 11
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "zilu-shizuo-a048-o1",
+          "text": "宗庙祭祀和朝见天子都是诸侯国的大事",
+          "explanation": "宗庙祭祀、朝见天子，不是诸侯国的事又是什么呢？意思是，公西赤说的也是国家大事，不过讲得谦虚罢了。"
+        },
+        {
+          "id": "zilu-shizuo-a048-o2",
+          "text": "诸侯只需主持祭祀而无须朝见",
+          "explanation": "“诸侯只需主持祭祀而无须朝见”与本句语境不符。宗庙祭祀、朝见天子，不是诸侯国的事又是什么呢？意思是，公西赤说的也是国家大事，不过讲得谦虚罢了。"
+        },
+        {
+          "id": "zilu-shizuo-a048-o3",
+          "text": "宗庙会同只能由天子亲自参加",
+          "explanation": "“宗庙会同只能由天子亲自参加”与本句语境不符。宗庙祭祀、朝见天子，不是诸侯国的事又是什么呢？意思是，公西赤说的也是国家大事，不过讲得谦虚罢了。"
+        },
+        {
+          "id": "zilu-shizuo-a048-o4",
+          "text": "诸侯为何不愿主持祭祀和朝会",
+          "explanation": "“诸侯为何不愿主持祭祀和朝会”与本句语境不符。宗庙祭祀、朝见天子，不是诸侯国的事又是什么呢？意思是，公西赤说的也是国家大事，不过讲得谦虚罢了。"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a048-o1",
+      "explanation": "宗庙祭祀、朝见天子，不是诸侯国的事又是什么呢？意思是，公西赤说的也是国家大事，不过讲得谦虚罢了。",
+      "definition": "宗庙祭祀、朝见天子，不是诸侯国的事又是什么呢？意思是，公西赤说的也是国家大事，不过讲得谦虚罢了。",
+      "sourceNoteTerm": "宗庙会同，非诸侯而何",
+      "sourceNoteDefinition": "宗庙祭祀、朝见天子，不是诸侯国的事又是什么呢？意思是，公西赤说的也是国家大事，不过讲得谦虚罢了。",
+      "textbookPage": 3,
+      "sourceNoteLabel": "x",
+      "sourceHash": "e3d30cca9e7e8eb02bb1e26054a1f2f4bff2ce469556ba9be8008576fda6cd23",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "zilu-shizuo-q049",
+      "revision": 1,
+      "annotationId": "zilu-shizuo-a049",
+      "noteId": "zilu-shizuo-p3-y",
+      "bookId": "required-lower",
+      "book": "必修下",
+      "workId": "zilu-shizuo",
+      "title": "子路、曾皙、冉有、公西华侍坐",
+      "sentence": "赤也为之小，孰能为之大？”",
+      "target": {
+        "text": "赤也为之小，孰能为之大",
+        "start": 0,
+        "end": 11
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "zilu-shizuo-a049-o2",
+          "text": "公西赤年纪小，谁能让他长大",
+          "explanation": "“公西赤年纪小，谁能让他长大”与本句语境不符。如果公西赤只能给诸侯做一个小相，那么谁能做大相呢？"
+        },
+        {
+          "id": "zilu-shizuo-a049-o3",
+          "text": "公西赤若做大相，谁能做小相",
+          "explanation": "“公西赤若做大相，谁能做小相”与本句语境不符。如果公西赤只能给诸侯做一个小相，那么谁能做大相呢？"
+        },
+        {
+          "id": "zilu-shizuo-a049-o4",
+          "text": "公西赤只做小事，谁肯做大事",
+          "explanation": "“公西赤只做小事，谁肯做大事”与本句语境不符。如果公西赤只能给诸侯做一个小相，那么谁能做大相呢？"
+        },
+        {
+          "id": "zilu-shizuo-a049-o1",
+          "text": "公西赤若只能做小相，谁能做大相",
+          "explanation": "如果公西赤只能给诸侯做一个小相，那么谁能做大相呢？"
+        }
+      ],
+      "correctOptionId": "zilu-shizuo-a049-o1",
+      "explanation": "如果公西赤只能给诸侯做一个小相，那么谁能做大相呢？",
+      "definition": "如果公西赤只能给诸侯做一个小相，那么谁能做大相呢？",
+      "sourceNoteTerm": "赤也为之小，孰能为之大",
+      "sourceNoteDefinition": "如果公西赤只能给诸侯做一个小相，那么谁能做大相呢？",
+      "textbookPage": 3,
+      "sourceNoteLabel": "y",
+      "sourceHash": "a2f08cdb6abece880590b61dd42ff2f5169a1bcbedf7e136fcca0c85f78a3f57",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修下印刷第3页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

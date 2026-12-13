@@ -1,0 +1,541 @@
+{
+  "schemaVersion": 1,
+  "id": "niannujiao-chibi",
+  "version": 3,
+  "bookId": "required-upper",
+  "book": "必修上",
+  "title": "念奴娇·赤壁怀古",
+  "questions": [
+    {
+      "id": "niannujiao-chibi-q001",
+      "revision": 1,
+      "annotationId": "niannujiao-chibi-a001",
+      "noteId": "niannujiao-chibi-p65-b",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "niannujiao-chibi",
+      "title": "念奴娇·赤壁怀古",
+      "sentence": "大江东去，浪淘尽，千古风流人物。",
+      "target": {
+        "text": "大江",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "niannujiao-chibi-a001-o2",
+          "text": "黄河",
+          "explanation": "“黄河”与本句语境不符。指长江。"
+        },
+        {
+          "id": "niannujiao-chibi-a001-o3",
+          "text": "淮河",
+          "explanation": "“淮河”与本句语境不符。指长江。"
+        },
+        {
+          "id": "niannujiao-chibi-a001-o4",
+          "text": "汉江",
+          "explanation": "“汉江”与本句语境不符。指长江。"
+        },
+        {
+          "id": "niannujiao-chibi-a001-o1",
+          "text": "长江",
+          "explanation": "指长江。"
+        }
+      ],
+      "correctOptionId": "niannujiao-chibi-a001-o1",
+      "explanation": "指长江。",
+      "definition": "指长江。",
+      "sourceNoteTerm": "大江",
+      "sourceNoteDefinition": "指长江。",
+      "textbookPage": 65,
+      "sourceNoteLabel": "b",
+      "sourceHash": "c9653d76c96d1cc12a5a7d3bf48ed2810d220445a80f8a075d856a153fc41ec2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第65页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "niannujiao-chibi-q002",
+      "revision": 1,
+      "annotationId": "niannujiao-chibi-a002",
+      "noteId": "niannujiao-chibi-p65-c",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "niannujiao-chibi",
+      "title": "念奴娇·赤壁怀古",
+      "sentence": "故垒西边，人道是，三国周郎赤壁。",
+      "target": {
+        "text": "故垒",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "niannujiao-chibi-a002-o3",
+          "text": "民间村落的界碑",
+          "explanation": "“民间村落的界碑”不符合此处语境。据“故”和三国旧事，可知是昔日营垒。"
+        },
+        {
+          "id": "niannujiao-chibi-a002-o4",
+          "text": "停船用的码头",
+          "explanation": "“停船用的码头”不符合此处语境。据“故”和三国旧事，可知是昔日营垒。"
+        },
+        {
+          "id": "niannujiao-chibi-a002-o1",
+          "text": "旧时军队营垒的遗迹",
+          "explanation": "据“故”和三国旧事，可知是昔日营垒。"
+        },
+        {
+          "id": "niannujiao-chibi-a002-o2",
+          "text": "刚修建的城门",
+          "explanation": "“刚修建的城门”不符合此处语境。据“故”和三国旧事，可知是昔日营垒。"
+        }
+      ],
+      "correctOptionId": "niannujiao-chibi-a002-o1",
+      "explanation": "据“故”和三国旧事，可知是昔日营垒。",
+      "definition": "旧时军队营垒的遗迹。",
+      "sourceNoteTerm": "故垒",
+      "sourceNoteDefinition": "旧时军队营垒的遗迹。",
+      "textbookPage": 65,
+      "sourceNoteLabel": "c",
+      "sourceHash": "ce3f5b6594910385851932e7275e2ff7892d4f745f0d557ad27573e720d136d2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第65页（PDF第72页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "niannujiao-chibi-q003",
+      "revision": 1,
+      "annotationId": "niannujiao-chibi-a003",
+      "noteId": "niannujiao-chibi-p65-e",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "niannujiao-chibi",
+      "title": "念奴娇·赤壁怀古",
+      "sentence": "遥想公瑾当年，小乔初嫁了，雄姿英发。",
+      "target": {
+        "text": "雄姿英发",
+        "start": 13,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "niannujiao-chibi-a003-o4",
+          "text": "言辞激愤，声色俱厉",
+          "explanation": "“言辞激愤，声色俱厉”不符合此处语境。这句追想周瑜当年的风貌。"
+        },
+        {
+          "id": "niannujiao-chibi-a003-o1",
+          "text": "姿容雄伟，英气勃发",
+          "explanation": "这句追想周瑜当年的风貌。"
+        },
+        {
+          "id": "niannujiao-chibi-a003-o2",
+          "text": "仪容苍老，神态疲倦",
+          "explanation": "“仪容苍老，神态疲倦”不符合此处语境。这句追想周瑜当年的风貌。"
+        },
+        {
+          "id": "niannujiao-chibi-a003-o3",
+          "text": "衣着朴素，举止拘谨",
+          "explanation": "“衣着朴素，举止拘谨”不符合此处语境。这句追想周瑜当年的风貌。"
+        }
+      ],
+      "correctOptionId": "niannujiao-chibi-a003-o1",
+      "explanation": "这句追想周瑜当年的风貌。",
+      "definition": "姿容雄伟，英气勃发。",
+      "sourceNoteTerm": "雄姿英发",
+      "sourceNoteDefinition": "姿容雄伟，英气勃发。",
+      "textbookPage": 65,
+      "sourceNoteLabel": "e",
+      "sourceHash": "cf606599c0429626426ca2d19efbb43989a54f2501c7b4ca9ea4eb498e077674",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第65页（PDF第72页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "niannujiao-chibi-q004",
+      "revision": 1,
+      "annotationId": "niannujiao-chibi-a004",
+      "noteId": "niannujiao-chibi-p65-f",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "niannujiao-chibi",
+      "title": "念奴娇·赤壁怀古",
+      "sentence": "羽扇纶巾，谈笑间，樯橹灰飞烟灭。",
+      "target": {
+        "text": "纶巾",
+        "start": 2,
+        "end": 4
+      },
+      "options": [
+        {
+          "id": "niannujiao-chibi-a004-o1",
+          "text": "青丝带头巾",
+          "explanation": "配有青丝带的头巾。"
+        },
+        {
+          "id": "niannujiao-chibi-a004-o2",
+          "text": "白色羽扇",
+          "explanation": "“白色羽扇”与本句语境不符。配有青丝带的头巾。"
+        },
+        {
+          "id": "niannujiao-chibi-a004-o3",
+          "text": "青色战袍",
+          "explanation": "“青色战袍”与本句语境不符。配有青丝带的头巾。"
+        },
+        {
+          "id": "niannujiao-chibi-a004-o4",
+          "text": "丝织腰带",
+          "explanation": "“丝织腰带”与本句语境不符。配有青丝带的头巾。"
+        }
+      ],
+      "correctOptionId": "niannujiao-chibi-a004-o1",
+      "explanation": "配有青丝带的头巾。",
+      "definition": "配有青丝带的头巾。",
+      "sourceNoteTerm": "羽扇纶巾",
+      "sourceNoteDefinition": "（手持）羽扇，（头戴）纶巾。这是儒者的装束，形容周瑜有儒将风度。纶巾，配有青丝带的头巾。",
+      "textbookPage": 65,
+      "sourceNoteLabel": "f",
+      "sourceHash": "8db5fafea840ef8f1d5c04e4606925dac0cafe23350e3a968431defccfeac187",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第65页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "niannujiao-chibi-q005",
+      "revision": 1,
+      "annotationId": "niannujiao-chibi-a005",
+      "noteId": "niannujiao-chibi-p65-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "niannujiao-chibi",
+      "title": "念奴娇·赤壁怀古",
+      "sentence": "羽扇纶巾，谈笑间，樯橹灰飞烟灭。",
+      "target": {
+        "text": "樯",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "niannujiao-chibi-a005-o2",
+          "text": "摇船的桨",
+          "explanation": "“摇船的桨”与本句语境不符。挂帆的桅杆。"
+        },
+        {
+          "id": "niannujiao-chibi-a005-o3",
+          "text": "系船的绳",
+          "explanation": "“系船的绳”与本句语境不符。挂帆的桅杆。"
+        },
+        {
+          "id": "niannujiao-chibi-a005-o4",
+          "text": "撑船的篙",
+          "explanation": "“撑船的篙”与本句语境不符。挂帆的桅杆。"
+        },
+        {
+          "id": "niannujiao-chibi-a005-o1",
+          "text": "挂帆的桅杆",
+          "explanation": "挂帆的桅杆。"
+        }
+      ],
+      "correctOptionId": "niannujiao-chibi-a005-o1",
+      "explanation": "挂帆的桅杆。",
+      "definition": "挂帆的桅杆。",
+      "sourceNoteTerm": "樯橹",
+      "sourceNoteDefinition": "代指曹操的战船。樯，挂帆的桅杆。橹，一种摇船的桨。",
+      "textbookPage": 65,
+      "sourceNoteLabel": "g",
+      "sourceHash": "cf55337b88d92a93f4de844b1419de9c4a423a2816f26d8f27d0dfade21992f7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第65页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "niannujiao-chibi-q006",
+      "revision": 1,
+      "annotationId": "niannujiao-chibi-a006",
+      "noteId": "niannujiao-chibi-p65-g",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "niannujiao-chibi",
+      "title": "念奴娇·赤壁怀古",
+      "sentence": "羽扇纶巾，谈笑间，樯橹灰飞烟灭。",
+      "target": {
+        "text": "橹",
+        "start": 10,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "niannujiao-chibi-a006-o3",
+          "text": "船上的篷盖",
+          "explanation": "“船上的篷盖”与本句语境不符。一种摇船的桨。"
+        },
+        {
+          "id": "niannujiao-chibi-a006-o4",
+          "text": "系船的铁锚",
+          "explanation": "“系船的铁锚”与本句语境不符。一种摇船的桨。"
+        },
+        {
+          "id": "niannujiao-chibi-a006-o1",
+          "text": "一种摇船的桨",
+          "explanation": "一种摇船的桨。"
+        },
+        {
+          "id": "niannujiao-chibi-a006-o2",
+          "text": "挂帆的桅杆",
+          "explanation": "“挂帆的桅杆”与本句语境不符。一种摇船的桨。"
+        }
+      ],
+      "correctOptionId": "niannujiao-chibi-a006-o1",
+      "explanation": "一种摇船的桨。",
+      "definition": "一种摇船的桨。",
+      "sourceNoteTerm": "樯橹",
+      "sourceNoteDefinition": "代指曹操的战船。樯，挂帆的桅杆。橹，一种摇船的桨。",
+      "textbookPage": 65,
+      "sourceNoteLabel": "g",
+      "sourceHash": "78e9c8515a0e6a4aea9b751678d3a39cd8dd3563040cd9ec1f84d6292b61e6e1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第65页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "niannujiao-chibi-q007",
+      "revision": 1,
+      "annotationId": "niannujiao-chibi-a007",
+      "noteId": "niannujiao-chibi-p65-h",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "niannujiao-chibi",
+      "title": "念奴娇·赤壁怀古",
+      "sentence": "故国神游，多情应笑我，早生华发。",
+      "target": {
+        "text": "故国",
+        "start": 0,
+        "end": 2
+      },
+      "options": [
+        {
+          "id": "niannujiao-chibi-a007-o4",
+          "text": "北宋都城",
+          "explanation": "“北宋都城”与本句语境不符。指赤壁古战场。"
+        },
+        {
+          "id": "niannujiao-chibi-a007-o1",
+          "text": "赤壁古战场",
+          "explanation": "指赤壁古战场。"
+        },
+        {
+          "id": "niannujiao-chibi-a007-o2",
+          "text": "词人的故乡",
+          "explanation": "“词人的故乡”与本句语境不符。指赤壁古战场。"
+        },
+        {
+          "id": "niannujiao-chibi-a007-o3",
+          "text": "东吴都城",
+          "explanation": "“东吴都城”与本句语境不符。指赤壁古战场。"
+        }
+      ],
+      "correctOptionId": "niannujiao-chibi-a007-o1",
+      "explanation": "指赤壁古战场。",
+      "definition": "指赤壁古战场。",
+      "sourceNoteTerm": "故国",
+      "sourceNoteDefinition": "指赤壁古战场。",
+      "textbookPage": 65,
+      "sourceNoteLabel": "h",
+      "sourceHash": "e04bcc952f9e26b19faec7d413fd696121e2424dd526d0b316bb0d0acb3a16a1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第65页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "niannujiao-chibi-q008",
+      "revision": 1,
+      "annotationId": "niannujiao-chibi-a008",
+      "noteId": "niannujiao-chibi-p65-i",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "niannujiao-chibi",
+      "title": "念奴娇·赤壁怀古",
+      "sentence": "故国神游，多情应笑我，早生华发。",
+      "target": {
+        "text": "多情应笑我，早生华发",
+        "start": 5,
+        "end": 15
+      },
+      "promptKind": "sentence",
+      "options": [
+        {
+          "id": "niannujiao-chibi-a008-o1",
+          "text": "应笑我多愁善感，过早生出白发",
+          "explanation": "应笑我多愁善感，过早地长出花白的头发。"
+        },
+        {
+          "id": "niannujiao-chibi-a008-o2",
+          "text": "应笑周瑜多情，年少时已有白发",
+          "explanation": "“应笑周瑜多情，年少时已有白发”与本句语境不符。应笑我多愁善感，过早地长出花白的头发。"
+        },
+        {
+          "id": "niannujiao-chibi-a008-o3",
+          "text": "我笑世人多情，都为往事白头",
+          "explanation": "“我笑世人多情，都为往事白头”与本句语境不符。应笑我多愁善感，过早地长出花白的头发。"
+        },
+        {
+          "id": "niannujiao-chibi-a008-o4",
+          "text": "我因别人嘲笑，愁得满头白发",
+          "explanation": "“我因别人嘲笑，愁得满头白发”与本句语境不符。应笑我多愁善感，过早地长出花白的头发。"
+        }
+      ],
+      "correctOptionId": "niannujiao-chibi-a008-o1",
+      "explanation": "应笑我多愁善感，过早地长出花白的头发。",
+      "definition": "应笑我多愁善感，过早地长出花白的头发。",
+      "sourceNoteTerm": "多情应笑我，早生华发",
+      "sourceNoteDefinition": "应笑我多愁善感，过早地长出花白的头发。",
+      "textbookPage": 65,
+      "sourceNoteLabel": "i",
+      "sourceHash": "0e7fd1cb990855c37e100904584d0bfd44fd4cb20f869799cdfee67de36bb21b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第65页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "niannujiao-chibi-q009",
+      "revision": 1,
+      "annotationId": "niannujiao-chibi-a009",
+      "noteId": "niannujiao-chibi-p65-j",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "niannujiao-chibi",
+      "title": "念奴娇·赤壁怀古",
+      "sentence": "人生如梦，一尊还酹江月。",
+      "target": {
+        "text": "尊",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "niannujiao-chibi-a009-o2",
+          "text": "尊长",
+          "explanation": "“尊长”与本句语境不符。同“樽”，一种盛酒器。这里指酒杯。"
+        },
+        {
+          "id": "niannujiao-chibi-a009-o3",
+          "text": "尊重",
+          "explanation": "“尊重”与本句语境不符。同“樽”，一种盛酒器。这里指酒杯。"
+        },
+        {
+          "id": "niannujiao-chibi-a009-o4",
+          "text": "座位",
+          "explanation": "“座位”与本句语境不符。同“樽”，一种盛酒器。这里指酒杯。"
+        },
+        {
+          "id": "niannujiao-chibi-a009-o1",
+          "text": "酒杯",
+          "explanation": "同“樽”，一种盛酒器。这里指酒杯。"
+        }
+      ],
+      "correctOptionId": "niannujiao-chibi-a009-o1",
+      "explanation": "同“樽”，一种盛酒器。这里指酒杯。",
+      "definition": "同“樽”，一种盛酒器。这里指酒杯。",
+      "sourceNoteTerm": "尊",
+      "sourceNoteDefinition": "同“樽”，一种盛酒器。这里指酒杯。",
+      "textbookPage": 65,
+      "sourceNoteLabel": "j",
+      "sourceHash": "5c5641a2a998d265c77d67cc60ed98a47cf0ffdf0228e3034415a10e987d28f5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第65页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "niannujiao-chibi-q010",
+      "revision": 1,
+      "annotationId": "niannujiao-chibi-a010",
+      "noteId": "niannujiao-chibi-p65-k",
+      "bookId": "required-upper",
+      "book": "必修上",
+      "workId": "niannujiao-chibi",
+      "title": "念奴娇·赤壁怀古",
+      "sentence": "人生如梦，一尊还酹江月。",
+      "target": {
+        "text": "酹",
+        "start": 8,
+        "end": 9
+      },
+      "options": [
+        {
+          "id": "niannujiao-chibi-a010-o3",
+          "text": "端酒请客人先饮",
+          "explanation": "“端酒请客人先饮”不符合此处语境。面对江月洒酒，寄托吊古之情。"
+        },
+        {
+          "id": "niannujiao-chibi-a010-o4",
+          "text": "以酒洗净杯盏",
+          "explanation": "“以酒洗净杯盏”不符合此处语境。面对江月洒酒，寄托吊古之情。"
+        },
+        {
+          "id": "niannujiao-chibi-a010-o1",
+          "text": "将酒洒在地上以示凭吊",
+          "explanation": "面对江月洒酒，寄托吊古之情。"
+        },
+        {
+          "id": "niannujiao-chibi-a010-o2",
+          "text": "将酒饮尽表示庆贺",
+          "explanation": "“将酒饮尽表示庆贺”不符合此处语境。面对江月洒酒，寄托吊古之情。"
+        }
+      ],
+      "correctOptionId": "niannujiao-chibi-a010-o1",
+      "explanation": "面对江月洒酒，寄托吊古之情。",
+      "definition": "将酒洒在地上，表示凭吊。",
+      "sourceNoteTerm": "酹",
+      "sourceNoteDefinition": "将酒洒在地上，表示凭吊。",
+      "textbookPage": 65,
+      "sourceNoteLabel": "k",
+      "sourceHash": "98c63e3380ecdaca0e03b9426079196f4a55b4155e9da57e0e588f87550c279e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "必修上印刷第65页（PDF第72页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    }
+  ]
+}

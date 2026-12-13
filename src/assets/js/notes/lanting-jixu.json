@@ -1,0 +1,2396 @@
+{
+  "schemaVersion": 1,
+  "id": "lanting-jixu",
+  "version": 3,
+  "bookId": "selective-lower",
+  "book": "选必下",
+  "title": "兰亭集序",
+  "questions": [
+    {
+      "id": "lanting-jixu-q001",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a001",
+      "noteId": "lanting-jixu-p77-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "永和九年，岁在癸丑，暮春之初，会于会稽山阴之兰亭，修禊事也。",
+      "target": {
+        "text": "修禊",
+        "start": 25,
+        "end": 27
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a001-o2",
+          "text": "秋天登高祭祖",
+          "explanation": "“秋天登高祭祖”与本句语境不符。古代民俗，于农历三月上旬的巳日（三国魏以后始固定为三月初三）到水边嬉戏，以祓除不祥，称为“修禊”。"
+        },
+        {
+          "id": "lanting-jixu-a001-o3",
+          "text": "春天到郊外耕种",
+          "explanation": "“春天到郊外耕种”与本句语境不符。古代民俗，于农历三月上旬的巳日（三国魏以后始固定为三月初三）到水边嬉戏，以祓除不祥，称为“修禊”。"
+        },
+        {
+          "id": "lanting-jixu-a001-o4",
+          "text": "新年祭祀山川",
+          "explanation": "“新年祭祀山川”与本句语境不符。古代民俗，于农历三月上旬的巳日（三国魏以后始固定为三月初三）到水边嬉戏，以祓除不祥，称为“修禊”。"
+        },
+        {
+          "id": "lanting-jixu-a001-o1",
+          "text": "三月到水边祓除不祥",
+          "explanation": "古代民俗，于农历三月上旬的巳日（三国魏以后始固定为三月初三）到水边嬉戏，以祓除不祥，称为“修禊”。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a001-o1",
+      "explanation": "古代民俗，于农历三月上旬的巳日（三国魏以后始固定为三月初三）到水边嬉戏，以祓除不祥，称为“修禊”。",
+      "definition": "古代民俗，于农历三月上旬的巳日（三国魏以后始固定为三月初三）到水边嬉戏，以祓除不祥，称为“修禊”。",
+      "sourceNoteTerm": "修禊",
+      "sourceNoteDefinition": "古代民俗，于农历三月上旬的巳日（三国魏以后始固定为三月初三）到水边嬉戏，以祓除不祥，称为“修禊”。",
+      "textbookPage": 77,
+      "sourceNoteLabel": "c",
+      "sourceHash": "995b44ba03cbf17cd1612355c689974ed6b64a0a385050e788690d7f465ac571",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第77页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q002",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a002",
+      "noteId": "lanting-jixu-p77-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "群贤毕至，少长咸集。",
+      "target": {
+        "text": "毕",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a002-o3",
+          "text": "毕竟",
+          "explanation": "“毕竟”与本句语境不符。全，都。"
+        },
+        {
+          "id": "lanting-jixu-a002-o4",
+          "text": "完成",
+          "explanation": "“完成”与本句语境不符。全，都。"
+        },
+        {
+          "id": "lanting-jixu-a002-o1",
+          "text": "全，都",
+          "explanation": "全，都。"
+        },
+        {
+          "id": "lanting-jixu-a002-o2",
+          "text": "结束",
+          "explanation": "“结束”与本句语境不符。全，都。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a002-o1",
+      "explanation": "全，都。",
+      "definition": "全，都。",
+      "sourceNoteTerm": "毕",
+      "sourceNoteDefinition": "全，都。",
+      "textbookPage": 77,
+      "sourceNoteLabel": "d",
+      "sourceHash": "e81ab96b33a01fe7e68627457ed176b3232e3e62e45fdf69dc534e4d6c003e60",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第77页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q003",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a003",
+      "noteId": "lanting-jixu-p77-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "群贤毕至，少长咸集。",
+      "target": {
+        "text": "咸",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a003-o4",
+          "text": "平和",
+          "explanation": "“平和”与本句语境不符。全，都。"
+        },
+        {
+          "id": "lanting-jixu-a003-o1",
+          "text": "全，都",
+          "explanation": "全，都。"
+        },
+        {
+          "id": "lanting-jixu-a003-o2",
+          "text": "共同商议",
+          "explanation": "“共同商议”与本句语境不符。全，都。"
+        },
+        {
+          "id": "lanting-jixu-a003-o3",
+          "text": "咸味",
+          "explanation": "“咸味”与本句语境不符。全，都。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a003-o1",
+      "explanation": "全，都。",
+      "definition": "全，都。",
+      "sourceNoteTerm": "咸",
+      "sourceNoteDefinition": "全，都。",
+      "textbookPage": 77,
+      "sourceNoteLabel": "e",
+      "sourceHash": "d0eb5935f57b9dd9e1974b9e45a050196980ab3a9ca6029c6a02b8e5972fda2c",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第77页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q004",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a004",
+      "noteId": "lanting-jixu-p77-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "此地有崇山峻岭，茂林修竹，又有清流激湍，映带左右，引以为流觞曲水，列坐其次。",
+      "target": {
+        "text": "修竹",
+        "start": 10,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a004-o1",
+          "text": "高高的竹子",
+          "explanation": "“茂林修竹”并列写繁茂林木与高竹。"
+        },
+        {
+          "id": "lanting-jixu-a004-o2",
+          "text": "修剪整齐的竹子",
+          "explanation": "“修剪整齐的竹子”不符合此处语境。“茂林修竹”并列写繁茂林木与高竹。"
+        },
+        {
+          "id": "lanting-jixu-a004-o3",
+          "text": "用来建屋的竹材",
+          "explanation": "“用来建屋的竹材”不符合此处语境。“茂林修竹”并列写繁茂林木与高竹。"
+        },
+        {
+          "id": "lanting-jixu-a004-o4",
+          "text": "刚破土的竹笋",
+          "explanation": "“刚破土的竹笋”不符合此处语境。“茂林修竹”并列写繁茂林木与高竹。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a004-o1",
+      "explanation": "“茂林修竹”并列写繁茂林木与高竹。",
+      "definition": "高高的竹子。",
+      "sourceNoteTerm": "修竹",
+      "sourceNoteDefinition": "高高的竹子。",
+      "textbookPage": 77,
+      "sourceNoteLabel": "f",
+      "sourceHash": "793a528f6d416faf4a76d4c4d7ecf74bd67001310e1edf3dd72e8586e930ab50",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第77页（PDF第82页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q005",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a005",
+      "noteId": "lanting-jixu-p77-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "此地有崇山峻岭，茂林修竹，又有清流激湍，映带左右，引以为流觞曲水，列坐其次。",
+      "target": {
+        "text": "映带",
+        "start": 20,
+        "end": 22
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a005-o2",
+          "text": "水流环绕",
+          "explanation": "“水流环绕”与本句语境不符。景物互相衬托。"
+        },
+        {
+          "id": "lanting-jixu-a005-o3",
+          "text": "日光照射",
+          "explanation": "“日光照射”与本句语境不符。景物互相衬托。"
+        },
+        {
+          "id": "lanting-jixu-a005-o4",
+          "text": "映出倒影",
+          "explanation": "“映出倒影”与本句语境不符。景物互相衬托。"
+        },
+        {
+          "id": "lanting-jixu-a005-o1",
+          "text": "景物互相衬托",
+          "explanation": "景物互相衬托。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a005-o1",
+      "explanation": "景物互相衬托。",
+      "definition": "景物互相衬托。",
+      "sourceNoteTerm": "映带",
+      "sourceNoteDefinition": "景物互相衬托。",
+      "textbookPage": 77,
+      "sourceNoteLabel": "g",
+      "sourceHash": "ba87e245f339a2b20c9544ab447c83cf5ba73cf94c9921a6b0206e94172e1d5e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第77页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q006",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a006",
+      "noteId": "lanting-jixu-p77-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "此地有崇山峻岭，茂林修竹，又有清流激湍，映带左右，引以为流觞曲水，列坐其次。",
+      "target": {
+        "text": "觞",
+        "start": 29,
+        "end": 30
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a006-o3",
+          "text": "酒令",
+          "explanation": "“酒令”与本句语境不符。酒杯。"
+        },
+        {
+          "id": "lanting-jixu-a006-o4",
+          "text": "酒宴",
+          "explanation": "“酒宴”与本句语境不符。酒杯。"
+        },
+        {
+          "id": "lanting-jixu-a006-o1",
+          "text": "酒杯",
+          "explanation": "酒杯。"
+        },
+        {
+          "id": "lanting-jixu-a006-o2",
+          "text": "酒水",
+          "explanation": "“酒水”与本句语境不符。酒杯。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a006-o1",
+      "explanation": "酒杯。",
+      "definition": "酒杯。",
+      "sourceNoteTerm": "引以为流觞曲水",
+      "sourceNoteDefinition": "引（清流激湍）来作为流觞的曲水。流觞，把盛酒的杯浮在水面从上游放出，循曲水而下，流到谁的面前，谁就取来饮用。觞，酒杯。",
+      "textbookPage": 77,
+      "sourceNoteLabel": "h",
+      "sourceHash": "29e559528533f8e63aa53abf3d5d796dc180aac1616ef01fe5f125a15a2bef82",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第77页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q007",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a007",
+      "noteId": "lanting-jixu-p77-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "此地有崇山峻岭，茂林修竹，又有清流激湍，映带左右，引以为流觞曲水，列坐其次。",
+      "target": {
+        "text": "次",
+        "start": 36,
+        "end": 37
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a007-o4",
+          "text": "驻扎",
+          "explanation": "“驻扎”与本句语境不符。旁边。"
+        },
+        {
+          "id": "lanting-jixu-a007-o1",
+          "text": "旁边",
+          "explanation": "旁边。"
+        },
+        {
+          "id": "lanting-jixu-a007-o2",
+          "text": "次序",
+          "explanation": "“次序”与本句语境不符。旁边。"
+        },
+        {
+          "id": "lanting-jixu-a007-o3",
+          "text": "第二",
+          "explanation": "“第二”与本句语境不符。旁边。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a007-o1",
+      "explanation": "旁边。",
+      "definition": "旁边。",
+      "sourceNoteTerm": "次",
+      "sourceNoteDefinition": "旁边。",
+      "textbookPage": 77,
+      "sourceNoteLabel": "i",
+      "sourceHash": "a6689317463589f507380a684f12a7470f5d60caec6de0891594f6d352259979",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第77页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q008",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a008",
+      "noteId": "lanting-jixu-p77-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "虽无丝竹管弦之盛，一觞一咏，亦足以畅叙幽情。",
+      "target": {
+        "text": "幽情",
+        "start": 19,
+        "end": 21
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a008-o1",
+          "text": "深远高雅的情思",
+          "explanation": "饮酒赋诗足以舒展高雅情思。"
+        },
+        {
+          "id": "lanting-jixu-a008-o2",
+          "text": "独居时的惧意",
+          "explanation": "“独居时的惧意”不符合此处语境。饮酒赋诗足以舒展高雅情思。"
+        },
+        {
+          "id": "lanting-jixu-a008-o3",
+          "text": "不能赴会的歉意",
+          "explanation": "“不能赴会的歉意”不符合此处语境。饮酒赋诗足以舒展高雅情思。"
+        },
+        {
+          "id": "lanting-jixu-a008-o4",
+          "text": "想要报官的怨愤",
+          "explanation": "“想要报官的怨愤”不符合此处语境。饮酒赋诗足以舒展高雅情思。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a008-o1",
+      "explanation": "饮酒赋诗足以舒展高雅情思。",
+      "definition": "深远高雅的情思。",
+      "sourceNoteTerm": "幽情",
+      "sourceNoteDefinition": "深远高雅的情思。",
+      "textbookPage": 77,
+      "sourceNoteLabel": "j",
+      "sourceHash": "d0f2bc17961bd1a29de538fac67037abe08b351aef7edec1f44a5a961bbb85b5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第77页（PDF第82页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q009",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a009",
+      "noteId": "lanting-jixu-p77-k",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "是日也，天朗气清，惠风和畅。",
+      "target": {
+        "text": "惠风",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a009-o2",
+          "text": "暖阳",
+          "explanation": "“暖阳”与本句语境不符。和风。"
+        },
+        {
+          "id": "lanting-jixu-a009-o3",
+          "text": "微雨",
+          "explanation": "“微雨”与本句语境不符。和风。"
+        },
+        {
+          "id": "lanting-jixu-a009-o4",
+          "text": "清香",
+          "explanation": "“清香”与本句语境不符。和风。"
+        },
+        {
+          "id": "lanting-jixu-a009-o1",
+          "text": "和风",
+          "explanation": "和风。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a009-o1",
+      "explanation": "和风。",
+      "definition": "和风。",
+      "sourceNoteTerm": "惠风",
+      "sourceNoteDefinition": "和风。",
+      "textbookPage": 77,
+      "sourceNoteLabel": "k",
+      "sourceHash": "838c6db41410db34a143679d2ac81ea9cb817cbf27d865b6e70842494b80825b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第77页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q010",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a010",
+      "noteId": "lanting-jixu-p77-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "仰观宇宙之大，俯察品类之盛，所以游目骋怀，足以极视听之娱，信可乐也。",
+      "target": {
+        "text": "品类",
+        "start": 9,
+        "end": 11
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a010-o3",
+          "text": "乐曲的种类",
+          "explanation": "“乐曲的种类”不符合此处语境。仰观宇宙、俯察万物，是拓展所见。"
+        },
+        {
+          "id": "lanting-jixu-a010-o4",
+          "text": "赴会人物的身份",
+          "explanation": "“赴会人物的身份”不符合此处语境。仰观宇宙、俯察万物，是拓展所见。"
+        },
+        {
+          "id": "lanting-jixu-a010-o1",
+          "text": "自然界的万物",
+          "explanation": "仰观宇宙、俯察万物，是拓展所见。"
+        },
+        {
+          "id": "lanting-jixu-a010-o2",
+          "text": "书籍的门类",
+          "explanation": "“书籍的门类”不符合此处语境。仰观宇宙、俯察万物，是拓展所见。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a010-o1",
+      "explanation": "仰观宇宙、俯察万物，是拓展所见。",
+      "definition": "自然界的万物。",
+      "sourceNoteTerm": "品类",
+      "sourceNoteDefinition": "自然界的万物。",
+      "textbookPage": 77,
+      "sourceNoteLabel": "l",
+      "sourceHash": "7a2e22be4d5d00453782b1404e18828e77430141eab308adfbef157d8f41dd02",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第77页（PDF第82页）。教材对应页的原句和完整脚注文字核对通过。答案及干扰项逐题编写；待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q011",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a011",
+      "noteId": "lanting-jixu-p77-m",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "仰观宇宙之大，俯察品类之盛，所以游目骋怀，足以极视听之娱，信可乐也。",
+      "target": {
+        "text": "骋",
+        "start": 18,
+        "end": 19
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a011-o4",
+          "text": "夸耀",
+          "explanation": "“夸耀”与本句语境不符。开畅、舒展。"
+        },
+        {
+          "id": "lanting-jixu-a011-o1",
+          "text": "开畅、舒展",
+          "explanation": "开畅、舒展。"
+        },
+        {
+          "id": "lanting-jixu-a011-o2",
+          "text": "驾马疾驰",
+          "explanation": "“驾马疾驰”与本句语境不符。开畅、舒展。"
+        },
+        {
+          "id": "lanting-jixu-a011-o3",
+          "text": "放纵",
+          "explanation": "“放纵”与本句语境不符。开畅、舒展。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a011-o1",
+      "explanation": "开畅、舒展。",
+      "definition": "开畅、舒展。",
+      "sourceNoteTerm": "所以游目骋怀",
+      "sourceNoteDefinition": "借以纵目观赏，开畅胸怀。骋，开畅、舒展。",
+      "textbookPage": 77,
+      "sourceNoteLabel": "m",
+      "sourceHash": "bcbe1ade8d227efb974c8c0cc92b49f460f6201b5c61ab20953a948b896ac3e1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第77页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q012",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a012",
+      "noteId": "lanting-jixu-p77-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "夫人之相与，俯仰一世。",
+      "target": {
+        "text": "相与",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a012-o1",
+          "text": "互相交往",
+          "explanation": "互相交往。"
+        },
+        {
+          "id": "lanting-jixu-a012-o2",
+          "text": "一同给予",
+          "explanation": "“一同给予”与本句语境不符。互相交往。"
+        },
+        {
+          "id": "lanting-jixu-a012-o3",
+          "text": "互相帮助",
+          "explanation": "“互相帮助”与本句语境不符。互相交往。"
+        },
+        {
+          "id": "lanting-jixu-a012-o4",
+          "text": "彼此赞许",
+          "explanation": "“彼此赞许”与本句语境不符。互相交往。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a012-o1",
+      "explanation": "互相交往。",
+      "definition": "互相交往。",
+      "sourceNoteTerm": "夫人之相与，俯仰一世",
+      "sourceNoteDefinition": "人与人交往，很快便度过一生。相与，互相交往。俯仰，一俯一仰之间，比喻时间短暂。",
+      "textbookPage": 77,
+      "sourceNoteLabel": "n",
+      "sourceHash": "65e875a1a7a2ff2979bbd3e987680348011d0d8a94eaf29bb421407dc735e731",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第77页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q013",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a013",
+      "noteId": "lanting-jixu-p77-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "夫人之相与，俯仰一世。",
+      "target": {
+        "text": "俯仰",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a013-o2",
+          "text": "比喻举止进退",
+          "explanation": "“比喻举止进退”与本句语境不符。一俯一仰之间，比喻时间短暂。"
+        },
+        {
+          "id": "lanting-jixu-a013-o3",
+          "text": "指依赖他人",
+          "explanation": "“指依赖他人”与本句语境不符。一俯一仰之间，比喻时间短暂。"
+        },
+        {
+          "id": "lanting-jixu-a013-o4",
+          "text": "指低头抬头看风景",
+          "explanation": "“指低头抬头看风景”与本句语境不符。一俯一仰之间，比喻时间短暂。"
+        },
+        {
+          "id": "lanting-jixu-a013-o1",
+          "text": "比喻时间短暂",
+          "explanation": "一俯一仰之间，比喻时间短暂。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a013-o1",
+      "explanation": "一俯一仰之间，比喻时间短暂。",
+      "definition": "一俯一仰之间，比喻时间短暂。",
+      "sourceNoteTerm": "夫人之相与，俯仰一世",
+      "sourceNoteDefinition": "人与人交往，很快便度过一生。相与，互相交往。俯仰，一俯一仰之间，比喻时间短暂。",
+      "textbookPage": 77,
+      "sourceNoteLabel": "n",
+      "sourceHash": "55a296a69a15388afe8ac411fd2dc0aad031708810eef7402b2f9199c980838e",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第77页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q014",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a014",
+      "noteId": "lanting-jixu-p77-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "或取诸怀抱，悟言一室之内；或因寄所托，放浪形骸之外。",
+      "target": {
+        "text": "诸",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a014-o3",
+          "text": "之乎",
+          "explanation": "“之乎”与本句语境不符。相当于“之于”。"
+        },
+        {
+          "id": "lanting-jixu-a014-o4",
+          "text": "那些",
+          "explanation": "“那些”与本句语境不符。相当于“之于”。"
+        },
+        {
+          "id": "lanting-jixu-a014-o1",
+          "text": "之于",
+          "explanation": "相当于“之于”。"
+        },
+        {
+          "id": "lanting-jixu-a014-o2",
+          "text": "众多",
+          "explanation": "“众多”与本句语境不符。相当于“之于”。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a014-o1",
+      "explanation": "相当于“之于”。",
+      "definition": "相当于“之于”。",
+      "sourceNoteTerm": "取诸怀抱，悟言一室之内",
+      "sourceNoteDefinition": "意思是，（有的人）在室中晤谈，互相倾吐心里话。诸，相当于“之于”。怀抱，心怀。悟言，晤谈、对谈。悟，同“晤”，面对。",
+      "textbookPage": 77,
+      "sourceNoteLabel": "o",
+      "sourceHash": "04253c7323f43fe4701d6a9f0e3aa1ccb1f82fc58b4b49e371a0bdc56899a782",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第77页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q015",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a015",
+      "noteId": "lanting-jixu-p77-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "或取诸怀抱，悟言一室之内；或因寄所托，放浪形骸之外。",
+      "target": {
+        "text": "怀抱",
+        "start": 3,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a015-o4",
+          "text": "志向",
+          "explanation": "“志向”与本句语境不符。心怀。"
+        },
+        {
+          "id": "lanting-jixu-a015-o1",
+          "text": "心怀",
+          "explanation": "心怀。"
+        },
+        {
+          "id": "lanting-jixu-a015-o2",
+          "text": "怀中之物",
+          "explanation": "“怀中之物”与本句语境不符。心怀。"
+        },
+        {
+          "id": "lanting-jixu-a015-o3",
+          "text": "拥抱",
+          "explanation": "“拥抱”与本句语境不符。心怀。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a015-o1",
+      "explanation": "心怀。",
+      "definition": "心怀。",
+      "sourceNoteTerm": "取诸怀抱，悟言一室之内",
+      "sourceNoteDefinition": "意思是，（有的人）在室中晤谈，互相倾吐心里话。诸，相当于“之于”。怀抱，心怀。悟言，晤谈、对谈。悟，同“晤”，面对。",
+      "textbookPage": 77,
+      "sourceNoteLabel": "o",
+      "sourceHash": "dd2f5cb941b898d46154090cfc762ee948ed10397ef01eb9430aaa05ab2d55dc",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第77页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q016",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a016",
+      "noteId": "lanting-jixu-p77-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "或取诸怀抱，悟言一室之内；或因寄所托，放浪形骸之外。",
+      "target": {
+        "text": "悟",
+        "start": 6,
+        "end": 7
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a016-o1",
+          "text": "面对面",
+          "explanation": "同“晤”，面对。"
+        },
+        {
+          "id": "lanting-jixu-a016-o2",
+          "text": "领悟",
+          "explanation": "“领悟”与本句语境不符。同“晤”，面对。"
+        },
+        {
+          "id": "lanting-jixu-a016-o3",
+          "text": "启发",
+          "explanation": "“启发”与本句语境不符。同“晤”，面对。"
+        },
+        {
+          "id": "lanting-jixu-a016-o4",
+          "text": "误解",
+          "explanation": "“误解”与本句语境不符。同“晤”，面对。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a016-o1",
+      "explanation": "同“晤”，面对。",
+      "definition": "同“晤”，面对。",
+      "sourceNoteTerm": "取诸怀抱，悟言一室之内",
+      "sourceNoteDefinition": "意思是，（有的人）在室中晤谈，互相倾吐心里话。诸，相当于“之于”。怀抱，心怀。悟言，晤谈、对谈。悟，同“晤”，面对。",
+      "textbookPage": 77,
+      "sourceNoteLabel": "o",
+      "sourceHash": "45bd8ae8899aa8d4c24d8a0a01b36c936a8a4aca33aeb182ed13a377e18405a0",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第77页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q017",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a017",
+      "noteId": "lanting-jixu-p77-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "或取诸怀抱，悟言一室之内；或因寄所托，放浪形骸之外。",
+      "target": {
+        "text": "形骸",
+        "start": 21,
+        "end": 23
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a017-o2",
+          "text": "外在礼节",
+          "explanation": "“外在礼节”与本句语境不符。人的躯体。"
+        },
+        {
+          "id": "lanting-jixu-a017-o3",
+          "text": "精神情感",
+          "explanation": "“精神情感”与本句语境不符。人的躯体。"
+        },
+        {
+          "id": "lanting-jixu-a017-o4",
+          "text": "世俗规矩",
+          "explanation": "“世俗规矩”与本句语境不符。人的躯体。"
+        },
+        {
+          "id": "lanting-jixu-a017-o1",
+          "text": "人的躯体",
+          "explanation": "人的躯体。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a017-o1",
+      "explanation": "人的躯体。",
+      "definition": "人的躯体。",
+      "sourceNoteTerm": "因寄所托，放浪形骸之外",
+      "sourceNoteDefinition": "意思是，（有的人）把情怀寄托在所爱好的事物上，言行不受拘束，狂放不羁。放浪形骸，放纵、不受拘束。形骸，人的躯体。",
+      "textbookPage": 77,
+      "sourceNoteLabel": "p",
+      "sourceHash": "571b29e91f7e804b263c7310ce0c67dc1f3868d3541c614e21da31f2e591281d",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第77页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q018",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a018",
+      "noteId": "lanting-jixu-p77-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "虽趣舍万殊，静躁不同，当其欣于所遇，暂得于己，快然自足，不知老之将至；及其所之既倦，情随事迁，感慨系之矣。",
+      "target": {
+        "text": "趣",
+        "start": 1,
+        "end": 2
+      },
+      "promptKind": "character",
+      "options": [
+        {
+          "id": "lanting-jixu-a018-o3",
+          "text": "促",
+          "explanation": "“促”与本句语境不符。同“取”。"
+        },
+        {
+          "id": "lanting-jixu-a018-o4",
+          "text": "屈",
+          "explanation": "“屈”与本句语境不符。同“取”。"
+        },
+        {
+          "id": "lanting-jixu-a018-o1",
+          "text": "取",
+          "explanation": "同“取”。"
+        },
+        {
+          "id": "lanting-jixu-a018-o2",
+          "text": "趋",
+          "explanation": "“趋”与本句语境不符。同“取”。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a018-o1",
+      "explanation": "同“取”。",
+      "definition": "同“取”。",
+      "sourceNoteTerm": "趣舍万殊",
+      "sourceNoteDefinition": "意思是，各有各的爱好，取舍各不相同。趣，同“取”。",
+      "textbookPage": 77,
+      "sourceNoteLabel": "q",
+      "sourceHash": "fd6fe59f8e2f53819ca937f733500b4fdfca26fc534e9005cbf45f02848cb512",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第77页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q019",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a019",
+      "noteId": "lanting-jixu-p77-r",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "虽趣舍万殊，静躁不同，当其欣于所遇，暂得于己，快然自足，不知老之将至；及其所之既倦，情随事迁，感慨系之矣。",
+      "target": {
+        "text": "躁",
+        "start": 7,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a019-o4",
+          "text": "安静",
+          "explanation": "“安静”与本句语境不符。动。"
+        },
+        {
+          "id": "lanting-jixu-a019-o1",
+          "text": "动",
+          "explanation": "动。"
+        },
+        {
+          "id": "lanting-jixu-a019-o2",
+          "text": "急躁",
+          "explanation": "“急躁”与本句语境不符。动。"
+        },
+        {
+          "id": "lanting-jixu-a019-o3",
+          "text": "干燥",
+          "explanation": "“干燥”与本句语境不符。动。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a019-o1",
+      "explanation": "动。",
+      "definition": "动。",
+      "sourceNoteTerm": "静躁",
+      "sourceNoteDefinition": "静与动。躁，动。",
+      "textbookPage": 77,
+      "sourceNoteLabel": "r",
+      "sourceHash": "637d39c4d8573ff11a420bf91fc461894dae367fd34e593c6e6a3ae318d4149a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第77页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q020",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a020",
+      "noteId": "lanting-jixu-p77-s",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "虽趣舍万殊，静躁不同，当其欣于所遇，暂得于己，快然自足，不知老之将至；及其所之既倦，情随事迁，感慨系之矣。",
+      "target": {
+        "text": "欣于所遇",
+        "start": 13,
+        "end": 17
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a020-o1",
+          "text": "对所接触的感到欣喜",
+          "explanation": "对所接触的感到欣喜。"
+        },
+        {
+          "id": "lanting-jixu-a020-o2",
+          "text": "和朋友偶然相遇",
+          "explanation": "“和朋友偶然相遇”与本句语境不符。对所接触的感到欣喜。"
+        },
+        {
+          "id": "lanting-jixu-a020-o3",
+          "text": "对自己的仕途很满意",
+          "explanation": "“对自己的仕途很满意”与本句语境不符。对所接触的感到欣喜。"
+        },
+        {
+          "id": "lanting-jixu-a020-o4",
+          "text": "因再次相聚而欣喜",
+          "explanation": "“因再次相聚而欣喜”与本句语境不符。对所接触的感到欣喜。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a020-o1",
+      "explanation": "对所接触的感到欣喜。",
+      "definition": "对所接触的感到欣喜。",
+      "sourceNoteTerm": "欣于所遇",
+      "sourceNoteDefinition": "对所接触的感到欣喜。",
+      "textbookPage": 77,
+      "sourceNoteLabel": "s",
+      "sourceHash": "e4baefe75e1543ec6f243e0ec98f5ed9c460070469afd25dc5b612359cb3d50a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第77页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q021",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a021",
+      "noteId": "lanting-jixu-p78-a",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "虽趣舍万殊，静躁不同，当其欣于所遇，暂得于己，快然自足，不知老之将至；及其所之既倦，情随事迁，感慨系之矣。",
+      "target": {
+        "text": "暂得于己",
+        "start": 18,
+        "end": 22
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a021-o2",
+          "text": "暂时获得所要的东西",
+          "explanation": "“暂时获得所要的东西”与本句语境不符。一时感到自得。"
+        },
+        {
+          "id": "lanting-jixu-a021-o3",
+          "text": "一时能独立生活",
+          "explanation": "“一时能独立生活”与本句语境不符。一时感到自得。"
+        },
+        {
+          "id": "lanting-jixu-a021-o4",
+          "text": "暂时不受别人约束",
+          "explanation": "“暂时不受别人约束”与本句语境不符。一时感到自得。"
+        },
+        {
+          "id": "lanting-jixu-a021-o1",
+          "text": "一时感到自得",
+          "explanation": "一时感到自得。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a021-o1",
+      "explanation": "一时感到自得。",
+      "definition": "一时感到自得。",
+      "sourceNoteTerm": "暂得于己",
+      "sourceNoteDefinition": "一时感到自得。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "a",
+      "sourceHash": "ba2147e22b7610b902cf1932694006d1f1c6328a250b741c235c19ceb254ba89",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q022",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a022",
+      "noteId": "lanting-jixu-p78-b",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "虽趣舍万殊，静躁不同，当其欣于所遇，暂得于己，快然自足，不知老之将至；及其所之既倦，情随事迁，感慨系之矣。",
+      "target": {
+        "text": "快然自足",
+        "start": 23,
+        "end": 27
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a022-o3",
+          "text": "走路轻快",
+          "explanation": "“走路轻快”与本句语境不符。（感到）高兴和满足。"
+        },
+        {
+          "id": "lanting-jixu-a022-o4",
+          "text": "因自负而高兴",
+          "explanation": "“因自负而高兴”与本句语境不符。（感到）高兴和满足。"
+        },
+        {
+          "id": "lanting-jixu-a022-o1",
+          "text": "高兴而满足",
+          "explanation": "（感到）高兴和满足。"
+        },
+        {
+          "id": "lanting-jixu-a022-o2",
+          "text": "很快自力更生",
+          "explanation": "“很快自力更生”与本句语境不符。（感到）高兴和满足。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a022-o1",
+      "explanation": "（感到）高兴和满足。",
+      "definition": "（感到）高兴和满足。",
+      "sourceNoteTerm": "快然自足",
+      "sourceNoteDefinition": "（感到）高兴和满足。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "b",
+      "sourceHash": "713a6b5ba140910be2813f4d879cd0006c66840ab4e2d7e7d9a84d87f46303c1",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q023",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a023",
+      "noteId": "lanting-jixu-p78-c",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "虽趣舍万殊，静躁不同，当其欣于所遇，暂得于己，快然自足，不知老之将至；及其所之既倦，情随事迁，感慨系之矣。",
+      "target": {
+        "text": "不知老之将至",
+        "start": 28,
+        "end": 34
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a023-o4",
+          "text": "不知道年长者的去向",
+          "explanation": "“不知道年长者的去向”与本句语境不符。不知道老年将要到来。语出《论语·述而》。"
+        },
+        {
+          "id": "lanting-jixu-a023-o1",
+          "text": "不知老年将要到来",
+          "explanation": "不知道老年将要到来。语出《论语·述而》。"
+        },
+        {
+          "id": "lanting-jixu-a023-o2",
+          "text": "不知老人即将到来",
+          "explanation": "“不知老人即将到来”与本句语境不符。不知道老年将要到来。语出《论语·述而》。"
+        },
+        {
+          "id": "lanting-jixu-a023-o3",
+          "text": "不愿承认自己衰老",
+          "explanation": "“不愿承认自己衰老”与本句语境不符。不知道老年将要到来。语出《论语·述而》。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a023-o1",
+      "explanation": "不知道老年将要到来。语出《论语·述而》。",
+      "definition": "不知道老年将要到来。语出《论语·述而》。",
+      "sourceNoteTerm": "不知老之将至",
+      "sourceNoteDefinition": "不知道老年将要到来。语出《论语·述而》。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "c",
+      "sourceHash": "197f2d3a9c0a5ea9844e6fcccfb6e0731a11cc910bba5a7aff7bbe9ff30fb226",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q024",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a024",
+      "noteId": "lanting-jixu-p78-d",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "虽趣舍万殊，静躁不同，当其欣于所遇，暂得于己，快然自足，不知老之将至；及其所之既倦，情随事迁，感慨系之矣。",
+      "target": {
+        "text": "之",
+        "start": 38,
+        "end": 39
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a024-o1",
+          "text": "求得",
+          "explanation": "求得。"
+        },
+        {
+          "id": "lanting-jixu-a024-o2",
+          "text": "往，到",
+          "explanation": "“往，到”与本句语境不符。求得。"
+        },
+        {
+          "id": "lanting-jixu-a024-o3",
+          "text": "指代感情",
+          "explanation": "“指代感情”与本句语境不符。求得。"
+        },
+        {
+          "id": "lanting-jixu-a024-o4",
+          "text": "的",
+          "explanation": "“的”与本句语境不符。求得。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a024-o1",
+      "explanation": "求得。",
+      "definition": "求得。",
+      "sourceNoteTerm": "所之既倦",
+      "sourceNoteDefinition": "（对于）所喜爱或得到的已经厌倦。之，求得。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "d",
+      "sourceHash": "36924249f1f114ff450fa7d9abcc9859456d3c68c598884bfa3e42129c02f333",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q025",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a025",
+      "noteId": "lanting-jixu-p78-e",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "虽趣舍万殊，静躁不同，当其欣于所遇，暂得于己，快然自足，不知老之将至；及其所之既倦，情随事迁，感慨系之矣。",
+      "target": {
+        "text": "情随事迁",
+        "start": 42,
+        "end": 46
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a025-o2",
+          "text": "心情使外界发生改变",
+          "explanation": "“心情使外界发生改变”与本句语境不符。感情随着情况的变化而变化。"
+        },
+        {
+          "id": "lanting-jixu-a025-o3",
+          "text": "发生变故才有感情",
+          "explanation": "“发生变故才有感情”与本句语境不符。感情随着情况的变化而变化。"
+        },
+        {
+          "id": "lanting-jixu-a025-o4",
+          "text": "外物改变而感情不变",
+          "explanation": "“外物改变而感情不变”与本句语境不符。感情随着情况的变化而变化。"
+        },
+        {
+          "id": "lanting-jixu-a025-o1",
+          "text": "感情随情况变化而变化",
+          "explanation": "感情随着情况的变化而变化。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a025-o1",
+      "explanation": "感情随着情况的变化而变化。",
+      "definition": "感情随着情况的变化而变化。",
+      "sourceNoteTerm": "情随事迁",
+      "sourceNoteDefinition": "感情随着情况的变化而变化。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "e",
+      "sourceHash": "471ddc443d59c5fde79f0f32d8e49203937b1ac933267253fa43aba393e81238",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q026",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a026",
+      "noteId": "lanting-jixu-p78-f",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "虽趣舍万殊，静躁不同，当其欣于所遇，暂得于己，快然自足，不知老之将至；及其所之既倦，情随事迁，感慨系之矣。",
+      "target": {
+        "text": "系",
+        "start": 49,
+        "end": 50
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a026-o3",
+          "text": "归属",
+          "explanation": "“归属”与本句语境不符。连接。"
+        },
+        {
+          "id": "lanting-jixu-a026-o4",
+          "text": "关系",
+          "explanation": "“关系”与本句语境不符。连接。"
+        },
+        {
+          "id": "lanting-jixu-a026-o1",
+          "text": "连接",
+          "explanation": "连接。"
+        },
+        {
+          "id": "lanting-jixu-a026-o2",
+          "text": "拴住",
+          "explanation": "“拴住”与本句语境不符。连接。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a026-o1",
+      "explanation": "连接。",
+      "definition": "连接。",
+      "sourceNoteTerm": "感慨系之",
+      "sourceNoteDefinition": "感慨随着这种变化而有所不同。系，连接。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "f",
+      "sourceHash": "33b21226d4890b718a896471a0abbd568fd15de962961fb7afdefc446d04fa28",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对教材对应页及相邻页，题面保留脚注所指的语境。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q027",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a027",
+      "noteId": "lanting-jixu-p78-g",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "向之所欣，俯仰之间，已为陈迹，犹不能不以之兴怀，况修短随化，终期于尽！",
+      "target": {
+        "text": "犹",
+        "start": 15,
+        "end": 16
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a027-o4",
+          "text": "犹豫",
+          "explanation": "“犹豫”与本句语境不符。尚且。"
+        },
+        {
+          "id": "lanting-jixu-a027-o1",
+          "text": "尚且",
+          "explanation": "尚且。"
+        },
+        {
+          "id": "lanting-jixu-a027-o2",
+          "text": "如同",
+          "explanation": "“如同”与本句语境不符。尚且。"
+        },
+        {
+          "id": "lanting-jixu-a027-o3",
+          "text": "仍旧",
+          "explanation": "“仍旧”与本句语境不符。尚且。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a027-o1",
+      "explanation": "尚且。",
+      "definition": "尚且。",
+      "sourceNoteTerm": "犹",
+      "sourceNoteDefinition": "尚且。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "g",
+      "sourceHash": "df4cb7d53a7e6898267420c29cd719d4d213ee2ece094e645b2e0143ca825b01",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q028",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a028",
+      "noteId": "lanting-jixu-p78-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "向之所欣，俯仰之间，已为陈迹，犹不能不以之兴怀，况修短随化，终期于尽！",
+      "target": {
+        "text": "以",
+        "start": 19,
+        "end": 20
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a028-o1",
+          "text": "因",
+          "explanation": "因。"
+        },
+        {
+          "id": "lanting-jixu-a028-o2",
+          "text": "用",
+          "explanation": "“用”与本句语境不符。因。"
+        },
+        {
+          "id": "lanting-jixu-a028-o3",
+          "text": "来",
+          "explanation": "“来”与本句语境不符。因。"
+        },
+        {
+          "id": "lanting-jixu-a028-o4",
+          "text": "凭借",
+          "explanation": "“凭借”与本句语境不符。因。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a028-o1",
+      "explanation": "因。",
+      "definition": "因。",
+      "sourceNoteTerm": "以之兴怀",
+      "sourceNoteDefinition": "因它而引起心中的感触。以，因。之，指“向之所欣……已为陈迹”。兴，发生、引起。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "h",
+      "sourceHash": "a118d43bab8135bf8c7c35aeaeb5f8e7ed1b7d7e012333177b87f4aace19f992",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q029",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a029",
+      "noteId": "lanting-jixu-p78-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "向之所欣，俯仰之间，已为陈迹，犹不能不以之兴怀，况修短随化，终期于尽！",
+      "target": {
+        "text": "之",
+        "start": 20,
+        "end": 21
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a029-o2",
+          "text": "指将要举行的宴会",
+          "explanation": "“指将要举行的宴会”与本句语境不符。指“向之所欣……已为陈迹”。"
+        },
+        {
+          "id": "lanting-jixu-a029-o3",
+          "text": "指古人的文章",
+          "explanation": "“指古人的文章”与本句语境不符。指“向之所欣……已为陈迹”。"
+        },
+        {
+          "id": "lanting-jixu-a029-o4",
+          "text": "指眼前的山水",
+          "explanation": "“指眼前的山水”与本句语境不符。指“向之所欣……已为陈迹”。"
+        },
+        {
+          "id": "lanting-jixu-a029-o1",
+          "text": "指过去的乐事已成陈迹",
+          "explanation": "指“向之所欣……已为陈迹”。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a029-o1",
+      "explanation": "指“向之所欣……已为陈迹”。",
+      "definition": "指“向之所欣……已为陈迹”。",
+      "sourceNoteTerm": "以之兴怀",
+      "sourceNoteDefinition": "因它而引起心中的感触。以，因。之，指“向之所欣……已为陈迹”。兴，发生、引起。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "h",
+      "sourceHash": "fa8cdf96c70d1c5ddfb56fe32f47a7498b80f4849048bf0d90ffa40927575d4b",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。按教材脚注所指位置定位同一句中的重复词。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q030",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a030",
+      "noteId": "lanting-jixu-p78-h",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "向之所欣，俯仰之间，已为陈迹，犹不能不以之兴怀，况修短随化，终期于尽！",
+      "target": {
+        "text": "兴",
+        "start": 21,
+        "end": 22
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a030-o3",
+          "text": "起身",
+          "explanation": "“起身”与本句语境不符。发生、引起。"
+        },
+        {
+          "id": "lanting-jixu-a030-o4",
+          "text": "兴致",
+          "explanation": "“兴致”与本句语境不符。发生、引起。"
+        },
+        {
+          "id": "lanting-jixu-a030-o1",
+          "text": "发生、引起",
+          "explanation": "发生、引起。"
+        },
+        {
+          "id": "lanting-jixu-a030-o2",
+          "text": "兴盛",
+          "explanation": "“兴盛”与本句语境不符。发生、引起。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a030-o1",
+      "explanation": "发生、引起。",
+      "definition": "发生、引起。",
+      "sourceNoteTerm": "以之兴怀",
+      "sourceNoteDefinition": "因它而引起心中的感触。以，因。之，指“向之所欣……已为陈迹”。兴，发生、引起。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "h",
+      "sourceHash": "af4f9ebf37e8be3527c769987e2d57d46e64031b3fcb89871b5693efe1fcef58",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q031",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a031",
+      "noteId": "lanting-jixu-p78-i",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "向之所欣，俯仰之间，已为陈迹，犹不能不以之兴怀，况修短随化，终期于尽！",
+      "target": {
+        "text": "化",
+        "start": 28,
+        "end": 29
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a031-o4",
+          "text": "造化之功",
+          "explanation": "“造化之功”与本句语境不符。指自然。"
+        },
+        {
+          "id": "lanting-jixu-a031-o1",
+          "text": "指自然",
+          "explanation": "指自然。"
+        },
+        {
+          "id": "lanting-jixu-a031-o2",
+          "text": "教化",
+          "explanation": "“教化”与本句语境不符。指自然。"
+        },
+        {
+          "id": "lanting-jixu-a031-o3",
+          "text": "变化的事物",
+          "explanation": "“变化的事物”与本句语境不符。指自然。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a031-o1",
+      "explanation": "指自然。",
+      "definition": "指自然。",
+      "sourceNoteTerm": "修短随化",
+      "sourceNoteDefinition": "寿命长短，听凭造化。化，指自然。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "i",
+      "sourceHash": "fb3390228f61fdc4a929a410de76c5563f0fcdbdcb66339c1e4242f0d030cbe7",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q032",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a032",
+      "noteId": "lanting-jixu-p78-j",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "向之所欣，俯仰之间，已为陈迹，犹不能不以之兴怀，况修短随化，终期于尽！",
+      "target": {
+        "text": "终期于尽",
+        "start": 30,
+        "end": 34
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a032-o1",
+          "text": "终究归于消灭",
+          "explanation": "终究归结于消灭。"
+        },
+        {
+          "id": "lanting-jixu-a032-o2",
+          "text": "最终期待圆满",
+          "explanation": "“最终期待圆满”与本句语境不符。终究归结于消灭。"
+        },
+        {
+          "id": "lanting-jixu-a032-o3",
+          "text": "到了约定的时间",
+          "explanation": "“到了约定的时间”与本句语境不符。终究归结于消灭。"
+        },
+        {
+          "id": "lanting-jixu-a032-o4",
+          "text": "终于穷尽道理",
+          "explanation": "“终于穷尽道理”与本句语境不符。终究归结于消灭。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a032-o1",
+      "explanation": "终究归结于消灭。",
+      "definition": "终究归结于消灭。",
+      "sourceNoteTerm": "终期于尽",
+      "sourceNoteDefinition": "终究归结于消灭。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "j",
+      "sourceHash": "9d5dde4cb14d4c6cda300fea108550a2352d936867a4f933e46fddd7f8ddcf71",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q033",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a033",
+      "noteId": "lanting-jixu-p78-k",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "古人云：“死生亦大矣。”",
+      "target": {
+        "text": "死生亦大矣",
+        "start": 5,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a033-o2",
+          "text": "生与死没有区别",
+          "explanation": "“生与死没有区别”与本句语境不符。死生是一件大事。语出《庄子·德充符》。"
+        },
+        {
+          "id": "lanting-jixu-a033-o3",
+          "text": "死比生更重要",
+          "explanation": "“死比生更重要”与本句语境不符。死生是一件大事。语出《庄子·德充符》。"
+        },
+        {
+          "id": "lanting-jixu-a033-o4",
+          "text": "人生贵在长寿",
+          "explanation": "“人生贵在长寿”与本句语境不符。死生是一件大事。语出《庄子·德充符》。"
+        },
+        {
+          "id": "lanting-jixu-a033-o1",
+          "text": "死生是件大事",
+          "explanation": "死生是一件大事。语出《庄子·德充符》。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a033-o1",
+      "explanation": "死生是一件大事。语出《庄子·德充符》。",
+      "definition": "死生是一件大事。语出《庄子·德充符》。",
+      "sourceNoteTerm": "死生亦大矣",
+      "sourceNoteDefinition": "死生是一件大事。语出《庄子·德充符》。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "k",
+      "sourceHash": "50244d6dcbfe5c011f15cc9c96fcbd5e890f9906260e778eb00507a840adde3a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q034",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a034",
+      "noteId": "lanting-jixu-p78-l",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "每览昔人兴感之由，若合一契，未尝不临文嗟悼，不能喻之于怀。",
+      "target": {
+        "text": "每览昔人兴感之由",
+        "start": 0,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a034-o3",
+          "text": "每当读到古人的生平",
+          "explanation": "“每当读到古人的生平”与本句语境不符。每当看到古人（对死生）发生感慨的原因。"
+        },
+        {
+          "id": "lanting-jixu-a034-o4",
+          "text": "每当探究前人写作的技法",
+          "explanation": "“每当探究前人写作的技法”与本句语境不符。每当看到古人（对死生）发生感慨的原因。"
+        },
+        {
+          "id": "lanting-jixu-a034-o1",
+          "text": "每当看到古人感慨的缘由",
+          "explanation": "每当看到古人（对死生）发生感慨的原因。"
+        },
+        {
+          "id": "lanting-jixu-a034-o2",
+          "text": "每当游览古人感怀的地方",
+          "explanation": "“每当游览古人感怀的地方”与本句语境不符。每当看到古人（对死生）发生感慨的原因。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a034-o1",
+      "explanation": "每当看到古人（对死生）发生感慨的原因。",
+      "definition": "每当看到古人（对死生）发生感慨的原因。",
+      "sourceNoteTerm": "每览昔人兴感之由",
+      "sourceNoteDefinition": "每当看到古人（对死生）发生感慨的原因。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "l",
+      "sourceHash": "eb33db8a39716596dc56b3af6599426fb07e4d2b26975713c88c9451a920e795",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q035",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a035",
+      "noteId": "lanting-jixu-p78-m",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "每览昔人兴感之由，若合一契，未尝不临文嗟悼，不能喻之于怀。",
+      "target": {
+        "text": "契",
+        "start": 12,
+        "end": 13
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a035-o4",
+          "text": "刻有官名的印章",
+          "explanation": "“刻有官名的印章”与本句语境不符。即符契，古代符信的一种，以金玉竹木等制成，上刻文字，分成两半，合在一起可为凭验。"
+        },
+        {
+          "id": "lanting-jixu-a035-o1",
+          "text": "分作两半可合验的符信",
+          "explanation": "即符契，古代符信的一种，以金玉竹木等制成，上刻文字，分成两半，合在一起可为凭验。"
+        },
+        {
+          "id": "lanting-jixu-a035-o2",
+          "text": "记录宴会的竹简",
+          "explanation": "“记录宴会的竹简”与本句语境不符。即符契，古代符信的一种，以金玉竹木等制成，上刻文字，分成两半，合在一起可为凭验。"
+        },
+        {
+          "id": "lanting-jixu-a035-o3",
+          "text": "约定日期的书信",
+          "explanation": "“约定日期的书信”与本句语境不符。即符契，古代符信的一种，以金玉竹木等制成，上刻文字，分成两半，合在一起可为凭验。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a035-o1",
+      "explanation": "即符契，古代符信的一种，以金玉竹木等制成，上刻文字，分成两半，合在一起可为凭验。",
+      "definition": "即符契，古代符信的一种，以金玉竹木等制成，上刻文字，分成两半，合在一起可为凭验。",
+      "sourceNoteTerm": "若合一契",
+      "sourceNoteDefinition": "像符契那样相合（意思是发生感触的原因相同）。契，即符契，古代符信的一种，以金玉竹木等制成，上刻文字，分成两半，合在一起可为凭验。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "m",
+      "sourceHash": "dfc0fb6a9753e84a4fe58d653ba2c9fa403b040cadf458821e27177632a1772a",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q036",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a036",
+      "noteId": "lanting-jixu-p78-n",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "每览昔人兴感之由，若合一契，未尝不临文嗟悼，不能喻之于怀。",
+      "target": {
+        "text": "悼",
+        "start": 20,
+        "end": 21
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a036-o1",
+          "text": "悲伤",
+          "explanation": "悲伤。"
+        },
+        {
+          "id": "lanting-jixu-a036-o2",
+          "text": "祭奠",
+          "explanation": "“祭奠”与本句语境不符。悲伤。"
+        },
+        {
+          "id": "lanting-jixu-a036-o3",
+          "text": "害怕",
+          "explanation": "“害怕”与本句语境不符。悲伤。"
+        },
+        {
+          "id": "lanting-jixu-a036-o4",
+          "text": "叹服",
+          "explanation": "“叹服”与本句语境不符。悲伤。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a036-o1",
+      "explanation": "悲伤。",
+      "definition": "悲伤。",
+      "sourceNoteTerm": "嗟悼",
+      "sourceNoteDefinition": "叹息哀伤。悼，悲伤。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "n",
+      "sourceHash": "ca335436ccc542099f1b1ab17e29b410bc7eabe2b60d7b605ea8d35c19a34fd3",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q037",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a037",
+      "noteId": "lanting-jixu-p78-o",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "每览昔人兴感之由，若合一契，未尝不临文嗟悼，不能喻之于怀。",
+      "target": {
+        "text": "喻",
+        "start": 24,
+        "end": 25
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a037-o2",
+          "text": "告知",
+          "explanation": "“告知”与本句语境不符。明白。"
+        },
+        {
+          "id": "lanting-jixu-a037-o3",
+          "text": "比喻",
+          "explanation": "“比喻”与本句语境不符。明白。"
+        },
+        {
+          "id": "lanting-jixu-a037-o4",
+          "text": "劝说",
+          "explanation": "“劝说”与本句语境不符。明白。"
+        },
+        {
+          "id": "lanting-jixu-a037-o1",
+          "text": "明白",
+          "explanation": "明白。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a037-o1",
+      "explanation": "明白。",
+      "definition": "明白。",
+      "sourceNoteTerm": "不能喻之于怀",
+      "sourceNoteDefinition": "不能明白于心。意思是，看到古人对死生发生感慨的文章，就为此悲伤感叹，也说不出是什么原因。喻，明白。一说是消解、释怀的意思。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "o",
+      "sourceHash": "dbaed621c2a3681dae60cb57dabd5b3425707ab07b1085b4dbccf7ec68e7f6c5",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q038",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a038",
+      "noteId": "lanting-jixu-p78-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "固知一死生为虚诞，齐彭殇为妄作。",
+      "target": {
+        "text": "固",
+        "start": 0,
+        "end": 1
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a038-o3",
+          "text": "坚持",
+          "explanation": "“坚持”与本句语境不符。乃、因而，一说本来。"
+        },
+        {
+          "id": "lanting-jixu-a038-o4",
+          "text": "必定",
+          "explanation": "“必定”与本句语境不符。乃、因而，一说本来。"
+        },
+        {
+          "id": "lanting-jixu-a038-o1",
+          "text": "因而",
+          "explanation": "乃、因而，一说本来。"
+        },
+        {
+          "id": "lanting-jixu-a038-o2",
+          "text": "坚固",
+          "explanation": "“坚固”与本句语境不符。乃、因而，一说本来。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a038-o1",
+      "explanation": "乃、因而，一说本来。",
+      "definition": "乃、因而，一说本来。",
+      "sourceNoteTerm": "固知一死生为虚诞，齐彭殇为妄作",
+      "sourceNoteDefinition": "就知道把死和生等同起来的说法是不真实的，把长寿和短命等同起来的说法是虚妄之谈。固，乃、因而，一说本来。一，把……看作一样。齐，把……看作相等。虚诞，虚妄荒诞。彭，即彭祖，传说他曾活到八百岁。殇，未成年而死去的人。妄作，虚妄之谈。一死生、齐彭殇，都是《庄子·齐物论》中的看法。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "p",
+      "sourceHash": "5c2950fad940fc45a9b1c6d49797eea31dde3d7ed32a46a36e89489d169a456f",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q039",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a039",
+      "noteId": "lanting-jixu-p78-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "固知一死生为虚诞，齐彭殇为妄作。",
+      "target": {
+        "text": "一",
+        "start": 2,
+        "end": 3
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a039-o4",
+          "text": "全部",
+          "explanation": "“全部”与本句语境不符。把……看作一样。"
+        },
+        {
+          "id": "lanting-jixu-a039-o1",
+          "text": "视为一样",
+          "explanation": "把……看作一样。"
+        },
+        {
+          "id": "lanting-jixu-a039-o2",
+          "text": "专一",
+          "explanation": "“专一”与本句语境不符。把……看作一样。"
+        },
+        {
+          "id": "lanting-jixu-a039-o3",
+          "text": "一旦",
+          "explanation": "“一旦”与本句语境不符。把……看作一样。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a039-o1",
+      "explanation": "把……看作一样。",
+      "definition": "把……看作一样。",
+      "sourceNoteTerm": "固知一死生为虚诞，齐彭殇为妄作",
+      "sourceNoteDefinition": "就知道把死和生等同起来的说法是不真实的，把长寿和短命等同起来的说法是虚妄之谈。固，乃、因而，一说本来。一，把……看作一样。齐，把……看作相等。虚诞，虚妄荒诞。彭，即彭祖，传说他曾活到八百岁。殇，未成年而死去的人。妄作，虚妄之谈。一死生、齐彭殇，都是《庄子·齐物论》中的看法。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "p",
+      "sourceHash": "ddec19bf5870ca0e1695cf5f3dca076f1d490cbe768aecff0d1c1952f87aa7f2",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q040",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a040",
+      "noteId": "lanting-jixu-p78-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "固知一死生为虚诞，齐彭殇为妄作。",
+      "target": {
+        "text": "齐",
+        "start": 9,
+        "end": 10
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a040-o1",
+          "text": "视为相等",
+          "explanation": "把……看作相等。"
+        },
+        {
+          "id": "lanting-jixu-a040-o2",
+          "text": "并排",
+          "explanation": "“并排”与本句语境不符。把……看作相等。"
+        },
+        {
+          "id": "lanting-jixu-a040-o3",
+          "text": "整齐",
+          "explanation": "“整齐”与本句语境不符。把……看作相等。"
+        },
+        {
+          "id": "lanting-jixu-a040-o4",
+          "text": "齐备",
+          "explanation": "“齐备”与本句语境不符。把……看作相等。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a040-o1",
+      "explanation": "把……看作相等。",
+      "definition": "把……看作相等。",
+      "sourceNoteTerm": "固知一死生为虚诞，齐彭殇为妄作",
+      "sourceNoteDefinition": "就知道把死和生等同起来的说法是不真实的，把长寿和短命等同起来的说法是虚妄之谈。固，乃、因而，一说本来。一，把……看作一样。齐，把……看作相等。虚诞，虚妄荒诞。彭，即彭祖，传说他曾活到八百岁。殇，未成年而死去的人。妄作，虚妄之谈。一死生、齐彭殇，都是《庄子·齐物论》中的看法。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "p",
+      "sourceHash": "b25232675d4ac9f9c9abef79fae17c85919bec963cc8075a375809ab31f1c9ea",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q041",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a041",
+      "noteId": "lanting-jixu-p78-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "固知一死生为虚诞，齐彭殇为妄作。",
+      "target": {
+        "text": "虚诞",
+        "start": 6,
+        "end": 8
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a041-o2",
+          "text": "空旷寂静",
+          "explanation": "“空旷寂静”与本句语境不符。虚妄荒诞。"
+        },
+        {
+          "id": "lanting-jixu-a041-o3",
+          "text": "言词夸张",
+          "explanation": "“言词夸张”与本句语境不符。虚妄荒诞。"
+        },
+        {
+          "id": "lanting-jixu-a041-o4",
+          "text": "虚心谦让",
+          "explanation": "“虚心谦让”与本句语境不符。虚妄荒诞。"
+        },
+        {
+          "id": "lanting-jixu-a041-o1",
+          "text": "虚妄荒诞",
+          "explanation": "虚妄荒诞。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a041-o1",
+      "explanation": "虚妄荒诞。",
+      "definition": "虚妄荒诞。",
+      "sourceNoteTerm": "固知一死生为虚诞，齐彭殇为妄作",
+      "sourceNoteDefinition": "就知道把死和生等同起来的说法是不真实的，把长寿和短命等同起来的说法是虚妄之谈。固，乃、因而，一说本来。一，把……看作一样。齐，把……看作相等。虚诞，虚妄荒诞。彭，即彭祖，传说他曾活到八百岁。殇，未成年而死去的人。妄作，虚妄之谈。一死生、齐彭殇，都是《庄子·齐物论》中的看法。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "p",
+      "sourceHash": "c2710517b108ed4cb3afc13fd52e3db3b704c44faf694328386d5057da5b2e01",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q042",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a042",
+      "noteId": "lanting-jixu-p78-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "固知一死生为虚诞，齐彭殇为妄作。",
+      "target": {
+        "text": "殇",
+        "start": 11,
+        "end": 12
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a042-o3",
+          "text": "战死的士卒",
+          "explanation": "“战死的士卒”与本句语境不符。未成年而死去的人。"
+        },
+        {
+          "id": "lanting-jixu-a042-o4",
+          "text": "在外漂泊的人",
+          "explanation": "“在外漂泊的人”与本句语境不符。未成年而死去的人。"
+        },
+        {
+          "id": "lanting-jixu-a042-o1",
+          "text": "未成年而死去的人",
+          "explanation": "未成年而死去的人。"
+        },
+        {
+          "id": "lanting-jixu-a042-o2",
+          "text": "年老而死的人",
+          "explanation": "“年老而死的人”与本句语境不符。未成年而死去的人。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a042-o1",
+      "explanation": "未成年而死去的人。",
+      "definition": "未成年而死去的人。",
+      "sourceNoteTerm": "固知一死生为虚诞，齐彭殇为妄作",
+      "sourceNoteDefinition": "就知道把死和生等同起来的说法是不真实的，把长寿和短命等同起来的说法是虚妄之谈。固，乃、因而，一说本来。一，把……看作一样。齐，把……看作相等。虚诞，虚妄荒诞。彭，即彭祖，传说他曾活到八百岁。殇，未成年而死去的人。妄作，虚妄之谈。一死生、齐彭殇，都是《庄子·齐物论》中的看法。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "p",
+      "sourceHash": "77d1b52a828c260c2158bd439ed371870108b73010d713bc563a773970575aba",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q043",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a043",
+      "noteId": "lanting-jixu-p78-p",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "固知一死生为虚诞，齐彭殇为妄作。",
+      "target": {
+        "text": "妄作",
+        "start": 13,
+        "end": 15
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a043-o4",
+          "text": "荒废学业",
+          "explanation": "“荒废学业”与本句语境不符。虚妄之谈。"
+        },
+        {
+          "id": "lanting-jixu-a043-o1",
+          "text": "虚妄之谈",
+          "explanation": "虚妄之谈。"
+        },
+        {
+          "id": "lanting-jixu-a043-o2",
+          "text": "任性而为",
+          "explanation": "“任性而为”与本句语境不符。虚妄之谈。"
+        },
+        {
+          "id": "lanting-jixu-a043-o3",
+          "text": "无名的作品",
+          "explanation": "“无名的作品”与本句语境不符。虚妄之谈。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a043-o1",
+      "explanation": "虚妄之谈。",
+      "definition": "虚妄之谈。",
+      "sourceNoteTerm": "固知一死生为虚诞，齐彭殇为妄作",
+      "sourceNoteDefinition": "就知道把死和生等同起来的说法是不真实的，把长寿和短命等同起来的说法是虚妄之谈。固，乃、因而，一说本来。一，把……看作一样。齐，把……看作相等。虚诞，虚妄荒诞。彭，即彭祖，传说他曾活到八百岁。殇，未成年而死去的人。妄作，虚妄之谈。一死生、齐彭殇，都是《庄子·齐物论》中的看法。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "p",
+      "sourceHash": "d97f5d3ec63c0fb4e8c08b6a25af825e3bf27955e164e0d3c85e38735a3b2f48",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q044",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a044",
+      "noteId": "lanting-jixu-p78-q",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "故列叙时人，录其所述，虽世殊事异，所以兴怀，其致一也。",
+      "target": {
+        "text": "列叙时人",
+        "start": 1,
+        "end": 5
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a044-o1",
+          "text": "逐一记下当时与会者",
+          "explanation": "一个一个记下当时与会的人。"
+        },
+        {
+          "id": "lanting-jixu-a044-o2",
+          "text": "依次叙述当时的风俗",
+          "explanation": "“依次叙述当时的风俗”与本句语境不符。一个一个记下当时与会的人。"
+        },
+        {
+          "id": "lanting-jixu-a044-o3",
+          "text": "列出古代贤人",
+          "explanation": "“列出古代贤人”与本句语境不符。一个一个记下当时与会的人。"
+        },
+        {
+          "id": "lanting-jixu-a044-o4",
+          "text": "按时序记录所见景物",
+          "explanation": "“按时序记录所见景物”与本句语境不符。一个一个记下当时与会的人。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a044-o1",
+      "explanation": "一个一个记下当时与会的人。",
+      "definition": "一个一个记下当时与会的人。",
+      "sourceNoteTerm": "列叙时人",
+      "sourceNoteDefinition": "一个一个记下当时与会的人。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "q",
+      "sourceHash": "0eb2ed6fb0ca8f8b56c48a7ada95be277abf6b2c6fa578b09d5138554c9297e6",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    },
+    {
+      "id": "lanting-jixu-q045",
+      "revision": 1,
+      "annotationId": "lanting-jixu-a045",
+      "noteId": "lanting-jixu-p78-r",
+      "bookId": "selective-lower",
+      "book": "选必下",
+      "workId": "lanting-jixu",
+      "title": "兰亭集序",
+      "sentence": "故列叙时人，录其所述，虽世殊事异，所以兴怀，其致一也。",
+      "target": {
+        "text": "致",
+        "start": 23,
+        "end": 24
+      },
+      "options": [
+        {
+          "id": "lanting-jixu-a045-o2",
+          "text": "到达",
+          "explanation": "“到达”与本句语境不符。意态，情趣。"
+        },
+        {
+          "id": "lanting-jixu-a045-o3",
+          "text": "招致",
+          "explanation": "“招致”与本句语境不符。意态，情趣。"
+        },
+        {
+          "id": "lanting-jixu-a045-o4",
+          "text": "表达",
+          "explanation": "“表达”与本句语境不符。意态，情趣。"
+        },
+        {
+          "id": "lanting-jixu-a045-o1",
+          "text": "意态，情趣",
+          "explanation": "意态，情趣。"
+        }
+      ],
+      "correctOptionId": "lanting-jixu-a045-o1",
+      "explanation": "意态，情趣。",
+      "definition": "意态，情趣。",
+      "sourceNoteTerm": "致",
+      "sourceNoteDefinition": "意态，情趣。",
+      "textbookPage": 78,
+      "sourceNoteLabel": "r",
+      "sourceHash": "c72de647810aa854ade1f1e92db867df2c96f5fff0d2b2adeb83204a76a383ca",
+      "needsReview": false,
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex",
+        "reviewedAt": "2026-12-12",
+        "basis": "选必下印刷第78页。核对来源 JSON 的原句、目标词和完整脚注。答案及干扰项逐题编写。待所有者验收。"
+      }
+    }
+  ]
+}

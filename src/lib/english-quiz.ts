@@ -94,7 +94,7 @@ export function filterItems(ids: string[], mode: Mode, scope: Scope, rounds: Rou
   });
 }
 
-function shuffled<T>(input: T[]) {
+export function shuffled<T>(input: T[]) {
   const output = [...input];
   for (let i = output.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));

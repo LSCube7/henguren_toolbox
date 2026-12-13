@@ -106,7 +106,7 @@ export function NotesQuestionCard({ question, mode, attempt, busy, onSubmit, onR
   return (
     <section aria-labelledby={promptId}>
       <M3eCard variant="filled">
-        <div slot="content" className="notes-card-content notes-question">
+        <div slot="content" key={questionId} className="notes-card-content notes-question notes-content-enter">
           <h2 ref={heading} tabIndex={-1} id={promptId} className="notes-question-title">
             {t(question.promptKind === "sentence" ? "notes.sentencePrompt"
               : question.promptKind === "character" ? "notes.characterPrompt"
@@ -160,7 +160,7 @@ export function NotesQuestionCard({ question, mode, attempt, busy, onSubmit, onR
               <p id={optionsId}>{t("notes.rateHint")}</p>
               <div className="notes-ratings" role="group" aria-labelledby={optionsId}>
                 {recallRatings.map((rating) => (
-                  <M3eButton variant="tonal" key={rating} disabled={busy} onClick={() => onRecall(rating)}>
+                  <M3eButton variant="tonal" size="small" key={rating} disabled={busy} onClick={() => onRecall(rating)}>
                     {t(`notes.rating.${rating}`)}
                   </M3eButton>
                 ))}

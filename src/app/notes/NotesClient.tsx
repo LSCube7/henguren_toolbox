@@ -480,7 +480,7 @@ export function NotesClient() {
                 </SelectField>
               </div>
               {practiceMode === "choice" && totalInScope < recallInScope ? (
-                <p className="helper-text">{t("notes.choiceCoverageHint")}</p>
+                <p className="helper-text notes-content-enter">{t("notes.choiceCoverageHint")}</p>
               ) : null}
               <M3eDivider />
               <div className="notes-setup-summary">
@@ -488,7 +488,7 @@ export function NotesClient() {
                   {selectedEntries.length ? (
                     <>
                       {stored && !error ? (
-                        <p className="notes-progress-position">{roundSize
+                        <p key={`${practiceMode}-${mode}-${count}`} className="notes-progress-position notes-content-enter">{roundSize
                           ? t("notes.roundSize", { count: roundSize })
                           : t(mode === "wrong" ? "notes.noWrong" : "notes.empty")}</p>
                       ) : null}
@@ -500,7 +500,7 @@ export function NotesClient() {
                     </>
                   ) : <p className="helper-text">{t("notes.chooseWorks")}</p>}
                 </div>
-                <M3eButton size="medium" variant={unfinished ? "tonal" : "filled"} disabled={busy || !stored || !available} onClick={requestStart}>
+                <M3eButton variant={unfinished ? "tonal" : "filled"} disabled={busy || !stored || !available} onClick={requestStart}>
                   {t(unfinished ? "notes.startNew" : "notes.start")}
                 </M3eButton>
                 {loading === "start" ? <DownloadStatus progress={download} /> : null}

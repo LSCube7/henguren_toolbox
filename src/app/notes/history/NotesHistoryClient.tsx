@@ -371,7 +371,7 @@ export function NotesHistoryClient() {
               ) : null}
             </section>
             {selectedEntry && selectedAttempt ? (
-              <section className="notes-history-detail-panel" aria-labelledby="notes-history-detail-title">
+              <section key={selectedEntry.key} className="notes-history-detail-panel notes-content-enter" aria-labelledby="notes-history-detail-title">
                 <M3eCard variant="filled">
                   <div slot="content" className="notes-card-content stack">
                     <p className="notes-label">

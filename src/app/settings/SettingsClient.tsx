@@ -98,13 +98,13 @@ export function SettingsClient() {
           <SettingsSection
             title="settings.learningStage.title"
             description="settings.learningStage.description"
-            control={<NotesModeGroup<Edition> size="medium" label="settings.learningStage.title" value={edition}
+            control={<NotesModeGroup<Edition> label="settings.learningStage.title" value={edition}
               options={[["junior", "edition.junior"], ["senior", "edition.senior"]]} onChange={writeEdition} />}
           />
           <SettingsSection
             title="language.setting.title"
             description="language.setting.description"
-            control={<NotesModeGroup<AppLocale> size="medium" label="language.setting.title" value={locale}
+            control={<NotesModeGroup<AppLocale> label="language.setting.title" value={locale}
               options={[["zh-CN", "language.zh-CN"], ["en-US", "language.en-US"]]} onChange={(locale) => update({ locale })} />}
           />
           <SettingsSection title="settings.appearance.title" description="settings.appearance.description" control={<ThemePicker settings={settings} onChange={update} />} />

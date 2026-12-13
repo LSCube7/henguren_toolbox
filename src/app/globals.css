@@ -463,15 +463,20 @@ m3e-dialog {
   gap: 4px;
   flex: 1 1 22rem;
 }
-.settings-page .settings-group-content .card-title { font: var(--md-sys-typescale-title-medium-font); }
-.settings-page .offline-metric-content { min-width: 0; overflow-wrap: anywhere; }
-@container (max-width: 32rem) {
-  .settings-page .offline-metric-content { padding: 12px; min-height: 96px; }
-  .settings-page .offline-metric-content .metric-value { font: var(--md-sys-typescale-title-large-font, 500 1.375rem/1.25 system-ui); }
+.settings-page .settings-row .section-title,
+.settings-page .settings-group-content .card-title,
+.vocab-results .card-title,
+.vocab-wrongbook .card-title,
+.notes-history-list-title .card-title {
+  font: var(--md-sys-typescale-title-medium-font, 500 1rem/1.5rem system-ui);
 }
-.settings-page .settings-row .notes-mode-group { inline-size: 100%; }
-.settings-page .settings-row .notes-mode-group > m3e-button { flex: 1 1 0; }
-.settings-page .settings-row m3e-form-field { width: min(100%, 14rem); }
+.settings-page .offline-metric-content { min-width: 0; overflow-wrap: anywhere; }
+.settings-page .offline-metric-content .metric-value,
+.vocab-results .vocab-result-metric .metric-value {
+  font: var(--md-sys-typescale-title-large-font, 400 1.375rem/1.75rem system-ui);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: normal;
+}
 
 @container (max-width: 61rem) {
   .settings-page .settings-row:has(.theme-settings) { grid-template-columns: minmax(0, 1fr); }
@@ -479,9 +484,7 @@ m3e-dialog {
 @container (max-width: 43rem) {
   .settings-page .settings-row:not(:has(m3e-switch)) { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .settings-page .settings-row > div:last-child { justify-content: flex-start; }
-  .settings-page .settings-row m3e-form-field { width: 100%; }
   .settings-page .theme-mode-row { grid-template-columns: minmax(0, 1fr); }
-  .settings-page .settings-row .notes-mode-group > m3e-button { white-space: normal; }
 }
 
 .app-footer {
@@ -1107,7 +1110,6 @@ m3e-dialog {
 .theme-preset-popover:not([hidden]) {
   display: grid;
   min-width: 0;
-  animation: card-enter var(--md-sys-motion-spring-fast-spatial) backwards;
 }
 
 .theme-preset-panel-title {
@@ -1546,7 +1548,9 @@ m3e-dialog {
 }
 
 .vocab-wrongbook p, .print-config p { margin: 0; }
-.vocab-wrongbook .helper-text, .print-config .helper-text { font: var(--md-sys-typescale-body-medium-font); }
+:is(.vocab-setup, .vocab-wrongbook, .vocab-results, .print-config) .helper-text {
+  font: var(--md-sys-typescale-body-medium-font, 400 0.875rem/1.5 system-ui);
+}
 .vocab-results .md-card--flat, .vocab-wrongbook .md-card--flat {
   border-top: 1px solid var(--md-sys-color-outline-variant);
   border-radius: 0;
@@ -1570,11 +1574,9 @@ m3e-dialog {
   flex: 1 1 25rem;
   min-width: 0;
 }
-.wrongbook-filters .notes-mode-group.button-group { inline-size: 100%; }
 .wrongbook-filters .button-group > m3e-button { min-width: max-content; }
 @media (max-width: 599px) {
   .vocab-wrongbook > .md-card, .vocab-print-page .print-config { padding: 16px; }
-  .vocab-wrongbook .vocab-selection-actions > m3e-button { width: 100%; }
   .wrongbook-filters .button-group {
     --m3e-button-small-leading-space: 8px;
     --m3e-button-small-trailing-space: 8px;
@@ -1647,7 +1649,6 @@ m3e-dialog {
 
 .vocab-setup > section { container-type: inline-size; min-width: 0; }
 .vocab-setup p, .vocab-practice :is(h1, h2, p) { margin: 0; }
-.vocab-setup .helper-text { font: var(--md-sys-typescale-body-medium-font, 400 0.875rem/1.5 system-ui); }
 .vocab-intro, .vocab-language { display: grid; gap: 6px; }
 
 .vocab-book {
@@ -1661,7 +1662,12 @@ m3e-dialog {
 
 .vocab-book > m3e-button { justify-self: end; }
 .vocab-setup .card-title { font: var(--md-sys-typescale-title-medium-font, 500 1rem/1.5 system-ui); }
-.vocab-book .unit-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.vocab-book .unit-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  max-inline-size: 24rem;
+}
 .vocab-book m3e-filter-chip { justify-content: center; min-width: 0; }
 .vocab-custom.stack { padding-top: 8px; gap: 8px; }
 .vocab-custom .unit-grid:empty { display: none; }
@@ -1670,8 +1676,8 @@ m3e-dialog {
   .vocab-book { grid-template-columns: minmax(0, 1fr) auto; gap: 4px; padding-block: 4px 12px; }
   .vocab-book .unit-row { grid-column: 1 / -1; grid-row: 2; }
 }
-@container (max-width: 21rem) {
-  .vocab-book .unit-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@container (max-width: 23rem) {
+  .vocab-book .unit-row { grid-template-columns: repeat(2, minmax(0, 1fr)); max-inline-size: 14rem; }
 }
 
 .quiz-settings-grid {
@@ -1680,19 +1686,12 @@ m3e-dialog {
   grid-template-columns: minmax(0, 1fr);
 }
 .quiz-settings-grid > m3e-form-field { width: 100%; min-width: 0; }
-.vocab-language .notes-mode-group.button-group { inline-size: 100%; }
-.vocab-language .notes-mode-group > m3e-button {
-  flex: 1 1 0;
-  white-space: normal;
-  --m3e-button-medium-leading-space: 8px;
-  --m3e-button-medium-trailing-space: 8px;
-}
 .vocab-switches { display: grid; gap: 4px 16px; }
 .vocab-switches .switch-field {
   min-height: 48px;
   padding: 0;
   justify-content: space-between;
-  font: var(--md-sys-typescale-body-large-font);
+  font: var(--md-sys-typescale-label-large-font, 500 0.875rem/1.25rem system-ui);
 }
 @container (min-width: 23rem) {
   .vocab-switches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1707,25 +1706,24 @@ m3e-dialog {
   padding-top: 16px;
   font-variant-numeric: tabular-nums;
 }
-.vocab-practice { max-inline-size: 48rem; margin-inline: auto; overflow-wrap: anywhere; }
-.vocab-definition { font: var(--md-sys-typescale-title-large-font, 400 1.375rem/1.5 system-ui); line-height: 1.5; }
+.vocab-summary .helper-text { flex: 1 1 12rem; }
+.vocab-summary > m3e-button { margin-inline-start: auto; }
+.vocab-practice { overflow-wrap: anywhere; }
+.vocab-definition { font: var(--md-sys-typescale-body-large-font, 400 1rem/1.5rem system-ui); }
 .vocab-results p { margin-block: 0; }
 .vocab-results .md-card--flat > div { display: grid; gap: 6px; }
-.vocab-results .vocab-result-metric .metric-value { font: var(--md-sys-typescale-headline-medium-font, 500 1.75rem/1.25 system-ui); }
 .vocab-results .vocab-result-metric:first-child { color: var(--md-sys-color-on-primary-container); background: var(--md-sys-color-primary-container); }
 .vocab-results .vocab-result-metric:first-child p { color: inherit; }
-.vocab-practice .vocab-answer { align-items: start; }
+.vocab-practice .vocab-answer { align-items: start; justify-content: flex-end; }
 .vocab-practice .vocab-answer m3e-button { margin-top: 8px; }
 .vocab-metrics.md-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 599px) {
   .vocab-setup .md-card, .vocab-practice .md-card { padding: 16px; }
-  .vocab-practice .vocab-answer m3e-button { width: 100%; margin-top: 0; }
+  .vocab-practice .vocab-answer m3e-button { margin-top: 0; }
   .vocab-metrics.md-grid { gap: 8px; }
   .vocab-metrics .vocab-result-metric { min-height: 96px; padding: 8px; }
-  .vocab-results .vocab-result-metric .metric-value { font: var(--md-sys-typescale-title-large-font, 500 1.375rem/1.25 system-ui); }
   .vocab-results .vocab-result-metric p { font-size: 0.875rem; overflow-wrap: anywhere; }
   .vocab-results > .md-card { padding: 16px; }
-  .vocab-results .cluster > m3e-button { flex: 1 1 100%; }
 }
 
 .cloze-sentence {
@@ -1883,32 +1881,19 @@ m3e-form-field.cloze-blank {
 }
 
 .print-option-grid {
-  display: grid;
-  gap: var(--md-sys-spacing-space200);
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  align-items: start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--md-sys-spacing-space300);
+  align-items: end;
 }
 
-.print-option-grid { min-width: 0; }
 .print-option-grid > .stack { min-width: 0; gap: 8px; }
-.print-option-grid .notes-mode-group.button-group { inline-size: 100%; }
-.print-option-grid .notes-mode-group > m3e-button { flex: 1 1 0; white-space: normal; }
-.print-option-grid .card-title { font: var(--md-sys-typescale-title-medium-font); }
+.print-option-grid .button-group { inline-size: fit-content; }
+.print-option-grid .card-title { font: var(--md-sys-typescale-title-medium-font, 500 1rem/1.5rem system-ui); }
 .print-option-grid .print-switch-field {
-  font: var(--md-sys-typescale-body-large-font);
-  justify-content: space-between;
+  font: var(--md-sys-typescale-label-large-font, 500 0.875rem/1.25rem system-ui);
   min-height: 48px;
-  align-self: end;
-  margin-bottom: 8px;
 }
-@media (max-width: 599px) {
-  .print-option-grid .button-group {
-    --m3e-button-medium-leading-space: 8px;
-    --m3e-button-medium-trailing-space: 8px;
-  }
-}
-.print-option-grid > .stack:first-child { grid-column: 1 / -1; }
-.print-option-grid > .stack:first-child .button-group { max-width: min(100%, 48rem); }
 
 .print-switch-field { padding: 0; }
 
@@ -2370,10 +2355,6 @@ m3e-form-field.cloze-blank {
     transform: rotate(45deg);
   }
 
-  .print-option-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
   .print-sheet {
     padding: var(--md-sys-spacing-space200);
     border-radius: 18px;
@@ -2735,15 +2716,15 @@ button.rail-action { border: 0; cursor: pointer; }
 .settings-group-section + .settings-group-section,
 .settings-group__header + .settings-group-section { border-top: 1px solid var(--md-sys-color-outline-variant); }
 .settings-inline-panel { padding-top: 16px; border-top: 1px solid var(--md-sys-color-outline-variant); }
-.offline-metric-content { border-inline-start: 1px solid var(--md-sys-color-outline-variant); display: grid; align-content: center; gap: 8px; min-height: 136px; padding: 20px; }
+.offline-metric-content { border-inline-start: 1px solid var(--md-sys-color-outline-variant); display: grid; align-content: center; gap: 8px; min-height: 96px; padding: 12px; }
 .offline-metric-content:first-child { border-inline-start: 0; }
 .offline-metric-content p { margin: 0; }
 .vocab-selection-actions { flex: 1; justify-content: flex-end; }
 .vocab-selection-loading-slot { display: inline-grid; width: 40px; min-width: 40px; height: 40px; margin-inline-start: auto; place-items: center; }
 .vocab-selection-loading-slot m3e-loading-indicator { width: 40px; height: 40px; }
-.vocab-answer-field { flex: 1 1 260px; max-width: 32rem; min-width: 0; }
+.vocab-answer-field { flex: 1 1 260px; min-width: 0; }
 .field-prefix { padding: 2px 6px; margin-inline-end: 8px; border-radius: 8px; color: var(--md-sys-color-on-secondary-container); background: var(--md-sys-color-secondary-container); font-weight: 700; }
-.vocab-result-metric { display: grid; place-content: center; gap: 8px; min-height: 156px; text-align: center; }
+.vocab-result-metric { display: grid; place-content: center; gap: 4px; min-height: 104px; text-align: center; }
 .vocab-result-metric p { margin: 0; }
 .sync-settings-popover {
   position: fixed;
@@ -2826,7 +2807,6 @@ button.rail-action { border: 0; cursor: pointer; }
 .sync-settings-popover:focus-visible { outline: 2px solid var(--md-sys-color-primary); outline-offset: 4px; border-radius: var(--md-sys-shape-corner-large); }
 @media (max-width: 599px) {
   .settings-group-content { padding: 16px; }
-  .offline-metric-content { min-height: 120px; padding: 16px; }
 }
 
 .theme-preset-actions m3e-icon-button, .theme-preset-panel-title m3e-icon-button { --m3e-icon-button-container-height: 48px; }
@@ -3012,8 +2992,9 @@ button.rail-action { border: 0; cursor: pointer; }
 }
 .onboarding-panel > m3e-button:first-child { justify-self: end; }
 
-/* Notes animate their own views so the app shell does not also animate them. */
-.app-content:has(> .notes-page, > .notes-focus) {
+/* Animate the changing view once, without a second animation on its shell or cards. */
+.app-content:has(> .notes-page, > .notes-focus, > .notes-panel-enter, > .settings-page),
+.notes-panel-enter .md-card {
   animation: none;
 }
 
@@ -3029,7 +3010,9 @@ button.rail-action { border: 0; cursor: pointer; }
       fade-in-page var(--md-sys-motion-spring-default-effects) backwards;
   }
 
-  .notes-content-enter {
+  .notes-content-enter,
+  .theme-preset-popover:not([hidden]),
+  .settings-inline-panel {
     animation: fade-in-page var(--md-sys-motion-spring-fast-effects) backwards;
   }
 
@@ -3113,20 +3096,32 @@ button.rail-action { border: 0; cursor: pointer; }
   text-underline-offset: 0.2em;
 }
 
-.notes-practice { max-inline-size: 48rem; margin-inline: auto; }
-.notes-practice .notes-sentence { font: var(--md-sys-typescale-title-large-font, 400 1.375rem/1.5 system-ui); line-height: 1.65; }
 .notes-practice .notes-options { inline-size: 100%; gap: 8px; }
 .notes-practice .notes-question > .notes-actions { justify-content: flex-end; }
-.notes-ratings { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-.notes-ratings m3e-button { min-width: 0; }
+.notes-ratings {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1.2fr;
+  align-self: flex-end;
+  inline-size: min(100%, 25rem);
+  gap: 8px;
+}
+.notes-ratings m3e-button { min-inline-size: 0; }
+@media (max-width: 32rem) {
+  .notes-ratings {
+    --m3e-button-small-leading-space: 8px;
+    --m3e-button-small-trailing-space: 8px;
+    gap: 4px;
+  }
+}
+@media (max-width: 22rem) {
+  .notes-ratings { grid-template-columns: 1fr; inline-size: fit-content; gap: 8px; }
+}
 @media (max-width: 599px) {
   .notes-practice.notes-focus m3e-card, .notes-history-page m3e-card { --m3e-card-padding: 16px; }
-  .notes-practice .notes-question > .notes-actions > m3e-button { inline-size: 100%; }
-  .notes-ratings { grid-template-columns: minmax(0, 1fr); }
 }
 .notes-question {
   display: grid;
-  gap: clamp(1rem, 2.5vw, 1.5rem);
+  gap: 1rem;
 }
 
 .notes-card-title,
@@ -3185,12 +3180,11 @@ button.rail-action { border: 0; cursor: pointer; }
 .notes-selection-controls m3e-form-field, .notes-setup-options m3e-form-field { inline-size: 100%; min-inline-size: 0; }
 
 .notes-setup-options {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 14rem);
+  grid-template-columns: fit-content(45%) fit-content(45%) minmax(8rem, 14rem);
   align-items: end;
 }
 .notes-setup-options .stack { min-inline-size: 0; gap: 4px; }
-.notes-setup-options .notes-mode-group.button-group { inline-size: 100%; margin-block-end: 4px; }
-.notes-setup-options .notes-mode-group > m3e-button { flex: 1 1 0; white-space: normal; }
+.notes-setup-options .notes-mode-group.button-group { margin-block-end: 4px; }
 .notes-page .notes-setup-stats { display: grid; gap: 4px; }
 .notes-page .helper-text { font: var(--md-sys-typescale-body-medium-font, 400 0.875rem/1.5 system-ui); }
 .notes-page .notes-setup-summary > .notes-download { flex-basis: 100%; }
@@ -3203,11 +3197,11 @@ button.rail-action { border: 0; cursor: pointer; }
   .notes-page .notes-focus m3e-card { --m3e-card-padding: 16px; }
   .notes-setup-options { grid-template-columns: minmax(0, 1fr); }
   .notes-setup-options m3e-form-field { max-inline-size: none; }
-  .notes-page :is(.notes-setup-summary, .notes-resume) > m3e-button { inline-size: 100%; }
+  .notes-page :is(.notes-setup-summary, .notes-resume) > m3e-button { margin-inline-start: auto; }
 }
 
 .notes-mode-group.button-group {
-  inline-size: min(100%, 21rem);
+  inline-size: fit-content;
 }
 
 .notes-mode-group > m3e-button {
@@ -3221,8 +3215,6 @@ button.rail-action { border: 0; cursor: pointer; }
 }
 @media (max-width: 480px) {
   :is(.settings-page, .vocab-setup, .print-config, .notes-page) .notes-mode-group {
-    --m3e-button-medium-leading-space: 8px;
-    --m3e-button-medium-trailing-space: 8px;
     --m3e-button-small-leading-space: 8px;
     --m3e-button-small-trailing-space: 8px;
   }
@@ -3383,8 +3375,7 @@ button.rail-action { border: 0; cursor: pointer; }
 .notes-history-result-link { display: none; }
 .notes-history-layout[data-empty="true"] { grid-template-columns: minmax(0, 1fr); }
 .notes-history-layout[data-empty="true"] .notes-history-list-panel { max-width: 42rem; }
-.notes-history-filters .notes-mode-group.button-group { inline-size: 100%; max-width: 100%; }
-.notes-history-filters .notes-mode-group > m3e-button { flex: 1 1 0; white-space: normal; }
+.notes-history-list-panel > m3e-button { align-self: flex-end; }
 .notes-history-placeholder {
   padding: 24px;
   text-align: center;
@@ -3691,6 +3682,8 @@ button.rail-action { border: 0; cursor: pointer; }
   overflow-wrap: anywhere;
 }
 .english-primary { justify-content: flex-end; }
+.vocab-practice,
+.notes-practice,
 .english-practice {
   inline-size: min(100%, 54rem);
   margin-inline: auto;

@@ -722,7 +722,7 @@ export function VocabClient() {
 
   if (screen === "testing") {
     return (
-      <div className="vocab-practice stack">
+      <div className="vocab-practice stack notes-panel-enter">
         <div className="notes-progress stack">
           <div className="notes-progress-line">
             <div>
@@ -737,7 +737,7 @@ export function VocabClient() {
             value={currentIndex + Number(Boolean(answerOutcome))} finished={Boolean(answerOutcome) && currentIndex + 1 === testWords.length} />
         </div>
         <section className="md-card stack-lg" aria-label={t("vocab.questionAria")}>
-          <div className="stack">
+          <div key={currentIndex} className="stack notes-content-enter">
             {visibleDefinitionLanguages.includes("en") ? (
               <div>
                 <h2 className="notes-label">{t("vocab.definition.en")}</h2>
@@ -805,7 +805,7 @@ export function VocabClient() {
           </div>
           {answerFeedback ? (
             <div
-              className="notes-feedback" data-needs-review={answerOutcome === "wrong" || pendingSlip ? "true" : undefined}
+              className="notes-feedback notes-content-enter" data-needs-review={answerOutcome === "wrong" || pendingSlip ? "true" : undefined}
               role={answerOutcome === "wrong" ? "alert" : "status"}
               aria-live={answerOutcome === "wrong" ? "assertive" : "polite"}
               aria-atomic="true"
@@ -828,7 +828,7 @@ export function VocabClient() {
     const total = correctWords.length + incorrectWords.length;
     const rate = total === 0 ? 0 : Math.round((correctWords.length / total) * 100);
     return (
-      <div className="stack vocab-results">
+      <div className="stack vocab-results notes-panel-enter">
         <h1 className="notes-card-title" tabIndex={-1} ref={screenHeading}>{t("vocab.resultsAria")}</h1>
         <section className="md-grid vocab-metrics" aria-label={t("vocab.resultsAria")}>
           {[
@@ -883,7 +883,7 @@ export function VocabClient() {
 
   if (screen === "wrongbook") {
     return (
-      <div className="stack vocab-wrongbook">
+      <div className="stack vocab-wrongbook notes-panel-enter">
         <section className="stack" aria-label={t("vocab.wrongbookInfoAria")}>
           <div className="spread">
             <h1 className="notes-card-title" tabIndex={-1} ref={screenHeading}>{t("vocab.wrongbook")}</h1>
@@ -903,7 +903,7 @@ export function VocabClient() {
           <NotesModeGroup<WrongBookView> label="vocab.view" value={wrongBookView} onChange={setWrongBookView}
             options={[["words", "vocab.view.words"], ["batches", "vocab.view.batches"]]} />
           {wrongBookView === "words" ? (
-            <div className="wrongbook-filters">
+            <div className="wrongbook-filters notes-content-enter">
               <div className="wrongbook-filter-row">
                 <TextField hideSubscript type="search" label={t("vocab.search")} value={wrongBookSearch} onInput={(event) => setWrongBookSearch(valueFrom(event))} />
                 <SelectField hideSubscript variant="outlined" label={t("vocab.source")} value={wrongBookSource} onInput={(event) => setWrongBookSource(valueFrom(event))}>
@@ -934,7 +934,7 @@ export function VocabClient() {
           {!wrongBookLength && wrongBook ? <p role="status" className="helper-text">
             {t(wrongBookView === "batches" ? "vocab.noBatches" : wrongRecords.length ? "vocab.noMatch" : "vocab.emptyWrongbook")}
           </p> : null}
-          <div className="stack">
+          <div key={`${wrongBookView}-${pageIndex}`} className="stack notes-content-enter">
             {wrongBookView === "words"
               ? filteredWrongRecords.slice(pageStart, pageStart + pagination.pageSize).map((record) => (
                   <article className="md-card md-card--flat spread" key={record.id}>
@@ -984,7 +984,7 @@ export function VocabClient() {
       <PageHeader current="nav.vocab" title="nav.vocab" description="page.vocab.description" action={
         <M3eButton variant="tonal" disabled={selectionBusy} onClick={() => setScreen("wrongbook")}>{t("vocab.openWrongbook")}</M3eButton>
       } />
-      <div className="vocab-setup">
+      <div className="vocab-setup notes-panel-enter">
         <section className="md-card stack" aria-label={t("vocab.selectionAria")}>
           <div className="vocab-intro">
             <h2 className="notes-card-title" tabIndex={-1} ref={screenHeading}>{t("vocab.selectionTitle")}</h2>
@@ -1070,7 +1070,7 @@ export function VocabClient() {
               <M3eOption value="custom">{t("vocab.mode.custom")}</M3eOption>
             </SelectField>
             {testMode === "custom" ? (
-              <TextField className="vocab-count" type="number" label={t("vocab.testCount")} value={testCount} min={1}
+              <TextField className="vocab-count notes-content-enter" type="number" label={t("vocab.testCount")} value={testCount} min={1}
                 error={invalidCount} supportingText={invalidCount ? t("vocab.countInvalid") : undefined}
                 hideSubscript={!invalidCount} onInput={(event) => {
                   const { value, valueAsNumber } = event.currentTarget;
@@ -1083,7 +1083,7 @@ export function VocabClient() {
             <TextField className="vocab-batch" hideSubscript label={t("vocab.batchName")} value={batchName} onInput={(event) => setBatchName(valueFrom(event))} />
             <div className="vocab-language">
               <span className="notes-label">{t("vocab.definitionLanguage")}</span>
-              <NotesModeGroup<DefinitionLanguageMode> size="medium" label="vocab.definitionLanguageAria"
+              <NotesModeGroup<DefinitionLanguageMode> label="vocab.definitionLanguageAria"
                 value={definitionLanguageMode} onChange={selectDefinitionLanguageMode}
                 options={[["all", "vocab.filter.all"], ["zh", "vocab.language.zhOnly"], ["en", "vocab.language.enOnly"]]} />
             </div>
@@ -1106,14 +1106,14 @@ export function VocabClient() {
               </label>
             </div>
           </div>
-          <div className="vocab-summary stack">
+          <div className="vocab-summary spread">
             <div className="helper-text" role="status" aria-atomic="true">
               {!hasSelection ? t("vocab.selectionCacheHint") : null}
               {selectedMetas.length ? <p>{t("vocab.selectionSummary", { selected: selectedMetas.length, cached: cachedUnitCount, missing: missingUnitCount })}</p> : null}
               {selectedCustomLists.length ? <p>{t("vocab.customSummary", { count: selectedCustomLists.length })}</p> : null}
             </div>
             {selectionBusy ? selectionActionStatus : null}
-            <M3eButton size="medium" variant="filled" disabled={selectionBusy || !hasSelection || invalidCount} onClick={() => void startTest()}>
+            <M3eButton variant="filled" disabled={selectionBusy || !hasSelection || invalidCount} onClick={() => void startTest()}>
               {t("vocab.start")}
             </M3eButton>
           </div>

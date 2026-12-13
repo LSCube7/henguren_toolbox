@@ -119,14 +119,14 @@ export function VocabPrintClient() {
         <div className="print-option-grid">
           <div className="stack">
             <h3 className="card-title">{t("print.displayTitle")}</h3>
-            <NotesModeGroup<DisplayMode> size="medium" label="print.displayAria" value={displayMode}
+            <NotesModeGroup<DisplayMode> label="print.displayAria" value={displayMode}
               options={[["definition", "print.definitionPrompt"], ["word", "print.wordPrompt"]]} onChange={setDisplayMode} />
           </div>
 
           <div className="stack">
             <h3 className="card-title">{t("print.languageTitle")}</h3>
-            <M3eButtonGroup size="medium" className="button-group" variant="connected" multi role="group" aria-label={t("print.languageAria")}>
-              <M3eButton size="medium"
+            <M3eButtonGroup size="small" className="button-group" variant="connected" multi role="group" aria-label={t("print.languageAria")}>
+              <M3eButton size="small"
                 type="button"
                 variant="tonal"
                 shape="square"
@@ -138,7 +138,7 @@ export function VocabPrintClient() {
               >
                 {t("language.chinese")}
               </M3eButton>
-              <M3eButton size="medium"
+              <M3eButton size="small"
                 type="button"
                 variant="tonal"
                 shape="square"
@@ -155,7 +155,7 @@ export function VocabPrintClient() {
           </div>
 
           {displayMode === "definition" ? (
-            <label className="switch-field print-switch-field">
+            <label className="switch-field print-switch-field notes-content-enter">
               <span>{t("print.hint")}</span>
               <M3eSwitch aria-label={t("print.hint")} checked={showHint} onInput={(event) => {
                 const control = event.currentTarget;

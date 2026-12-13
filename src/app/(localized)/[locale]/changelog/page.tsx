@@ -10,6 +10,15 @@ const entries: Array<{
   groups: Array<{ title: MessageKey; items: MessageKey[] }>;
 }> = [
   {
+    title: "v3.3.0",
+    label: "changelog.release330Label",
+    groups: [
+      { title: "changelog.learning", items: ["changelog.item.38", "changelog.item.39"] },
+      { title: "changelog.sync", items: ["changelog.item.40"] },
+      { title: "changelog.experience", items: ["changelog.item.41"] }
+    ]
+  },
+  {
     title: "v3.2.2",
     label: "changelog.release322Label",
     groups: [
@@ -69,7 +78,7 @@ export default function ChangelogPage() {
                 <p className="helper-text">{t(entry.label)}</p>
                 <h2 className="section-title">{entry.title}</h2>
               </div>
-              <span className="badge">{t(entry.title === "v3.2.2" ? "changelog.current" : "changelog.note")}</span>
+              <span className="badge">{t(entry === entries[0] ? "changelog.current" : "changelog.note")}</span>
             </div>
             {entry.groups.map((group) => (
               <section className="stack" key={group.title}>

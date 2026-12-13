@@ -222,7 +222,8 @@ export function NotesHistoryClient() {
     if (!window.matchMedia(compactHistory).matches || previous === activeEntryKey) return;
     if (activeEntryKey) {
       window.scrollTo({ top: 0, behavior: "instant" });
-      detailHeadingRef.current?.focus({ preventScroll: true });
+      const frame = requestAnimationFrame(() => detailHeadingRef.current?.focus({ preventScroll: true }));
+      return () => cancelAnimationFrame(frame);
     } else {
       const previousRow = listRef.current?.options.find((option) => option.value === previous);
       (previousRow ?? listHeadingRef.current)?.focus();
@@ -265,7 +266,10 @@ export function NotesHistoryClient() {
 
   return (
     <div className="notes-page notes-history-screen" data-detail-open={selectedEntry ? "true" : "false"}>
-      <PageHeader current="nav.notes" title="notes.history" description="notes.historyHint" />
+      <PageHeader current="nav.notes" title="notes.history" description="notes.historyHint" action={
+        resultId ? <NotesNavButton path={notesResultsPath(resultId)}>{t("notes.historyReturnResults")}</NotesNavButton>
+          : <NotesNavButton path="/notes">{t("notes.historyReturnPractice")}</NotesNavButton>
+      } />
       {selectedEntry ? (
         <M3eAppBar className="notes-history-app-bar" size="small">
           <M3eIconButton slot="leading" aria-label={t("notes.historyBack")} title={t("notes.historyBack")} onClick={returnToList}>
@@ -275,13 +279,11 @@ export function NotesHistoryClient() {
         </M3eAppBar>
       ) : null}
       <div className="stack notes-history-page">
-        <div className="notes-history-controls" data-return-to-results={resultId ? "" : undefined}>
-          {resultId ? (
+        {resultId && selectedEntry ? (
+          <div className="notes-history-result-link">
             <NotesNavButton path={notesResultsPath(resultId)}>{t("notes.historyReturnResults")}</NotesNavButton>
-          ) : (
-            <NotesNavButton path="/notes">{t("notes.historyReturnPractice")}</NotesNavButton>
-          )}
-        </div>
+          </div>
+        ) : null}
         {error ? (
           <div className="notes-error" role="alert">
             <p>{t("notes.storageError")}</p>
@@ -305,7 +307,7 @@ export function NotesHistoryClient() {
           </div>
         ) : null}
         {progress ? (
-          <div className="notes-history-layout">
+          <div className="notes-history-layout" data-empty={!visibleEntries.length}>
             <section className="notes-history-list-panel stack" aria-labelledby="notes-history-list-title">
               <div className="notes-history-list-title">
                 <h2 ref={listHeadingRef} tabIndex={-1} id="notes-history-list-title" className="card-title">{t("notes.historyListAria")}</h2>

@@ -159,7 +159,6 @@ export function DataManagement({ fallbackSettings }: { fallbackSettings: Toolbox
       <M3eCard variant="filled">
         <div className="settings-group-content stack">
           <div className="settings-group__header">
-            <p className="breadcrumb">{t("nav.settings")}</p>
             <h2 className="section-title" id="data-management-title">{t("data.title")}</h2>
             <p className="helper-text">{t("data.description")}</p>
           </div>
@@ -172,7 +171,7 @@ export function DataManagement({ fallbackSettings }: { fallbackSettings: Toolbox
                 </div>
                 <div className="cluster">
                   <M3eButton variant="outlined" disabled={Boolean(busy)} onClick={() => void exportBackup()}>{t(busy === "export" ? "data.backup.exporting" : "data.backup.export")}</M3eButton>
-                  <M3eButton variant="filled" disabled={Boolean(busy)} onClick={() => importRef.current?.click()}>{t("data.backup.select")}</M3eButton>
+                  <M3eButton variant="tonal" disabled={Boolean(busy)} onClick={() => importRef.current?.click()}>{t("data.backup.select")}</M3eButton>
                   <input ref={importRef} className="hidden-input" type="file" accept=".json,application/json" onChange={(event) => void selectBackup(event)} />
                 </div>
               </div>
@@ -207,7 +206,7 @@ export function DataManagement({ fallbackSettings }: { fallbackSettings: Toolbox
                 </div>
                 <div className="cluster">
                   <M3eButton variant="outlined" disabled={Boolean(busy)} onClick={() => void refreshOfflineSummary()}>{t("data.offline.refresh")}</M3eButton>
-                  <M3eButton variant="filled" disabled={Boolean(busy)} onClick={() => void cacheAllLearningData()}>{t(busy === "cache" ? "data.offline.caching" : "data.offline.cacheAll")}</M3eButton>
+                  <M3eButton variant="tonal" disabled={Boolean(busy)} onClick={() => void cacheAllLearningData()}>{t(busy === "cache" ? "data.offline.caching" : "data.offline.cacheAll")}</M3eButton>
                   <M3eButton variant="outlined" disabled={Boolean(busy)} onClick={() => setClearDialogOpen(true)}>{t(busy === "clear" ? "data.offline.clearing" : "data.offline.clear")}</M3eButton>
                 </div>
               </div>

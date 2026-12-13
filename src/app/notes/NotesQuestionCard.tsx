@@ -92,12 +92,15 @@ export function NotesQuestionCard({ question, mode, attempt, busy, onSubmit, onR
   const savedAttemptId = attempt?.id;
 
   useEffect(() => {
-    if (showAnswer) {
-      feedback.current?.focus();
-    } else {
-      window.scrollTo({ top: 0, behavior: "instant" });
-      heading.current?.focus({ preventScroll: true });
-    }
+    const frame = requestAnimationFrame(() => {
+      if (showAnswer) {
+        feedback.current?.focus();
+      } else {
+        window.scrollTo({ top: 0, behavior: "instant" });
+        heading.current?.focus({ preventScroll: true });
+      }
+    });
+    return () => cancelAnimationFrame(frame);
   }, [questionId, showAnswer, savedAttemptId]);
 
   return (
@@ -155,7 +158,7 @@ export function NotesQuestionCard({ question, mode, attempt, busy, onSubmit, onR
           ) : (
             <div className="stack notes-content-enter">
               <p id={optionsId}>{t("notes.rateHint")}</p>
-              <div className="notes-actions" role="group" aria-labelledby={optionsId}>
+              <div className="notes-ratings" role="group" aria-labelledby={optionsId}>
                 {recallRatings.map((rating) => (
                   <M3eButton variant="tonal" key={rating} disabled={busy} onClick={() => onRecall(rating)}>
                     {t(`notes.rating.${rating}`)}

@@ -6,8 +6,9 @@ import { moveButtonGroupSelection } from "@/app/components/button-group-keyboard
 import type { MessageKey } from "@/i18n/config";
 import { useI18n } from "@/app/i18n/AppI18nProvider";
 
-export function NotesModeGroup<Value extends string>({ label, value, options, onChange }: {
+export function NotesModeGroup<Value extends string>({ label, value, options, onChange, size = "small" }: {
   label: MessageKey;
+  size?: "small" | "medium";
   value: Value;
   options: ReadonlyArray<readonly [Value, MessageKey]>;
   onChange: (value: Value) => void;
@@ -17,7 +18,7 @@ export function NotesModeGroup<Value extends string>({ label, value, options, on
     <M3eButtonGroup
       className="button-group notes-mode-group"
       variant="connected"
-      size="small"
+      size={size}
       role="radiogroup"
       aria-label={t(label)}
       onKeyDown={moveButtonGroupSelection}
@@ -29,7 +30,7 @@ export function NotesModeGroup<Value extends string>({ label, value, options, on
             key={option}
             variant="tonal"
             shape="square"
-            size="small"
+            size={size}
             role="radio"
             toggle
             selected={selected}
@@ -38,7 +39,7 @@ export function NotesModeGroup<Value extends string>({ label, value, options, on
             onBeforeInput={(event) => { if (selected) event.preventDefault(); }}
             onClick={() => onChange(option)}
           >
-            {t(text)}
+            <span>{t(text)}</span>
           </M3eButton>
         );
       })}

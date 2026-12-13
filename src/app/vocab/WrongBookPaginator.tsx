@@ -30,7 +30,7 @@ export function WrongBookPaginator({ length, pageIndex, pageSize, onPage }: {
   return (
     <div className="wrongbook-pagination">
       {compact && (
-        <SelectField className="wrongbook-page-size" label={t("vocab.pagination.size")} aria-label={t("vocab.pagination.size")} value={String(pageSize)} onInput={(event) => {
+        <SelectField hideSubscript variant="outlined" className="wrongbook-page-size" label={t("vocab.pagination.size")} aria-label={t("vocab.pagination.size")} value={String(pageSize)} onInput={(event) => {
           const nextSize = Number((event.currentTarget as HTMLElement & { value: string }).value);
           onPage(0, nextSize);
         }}>

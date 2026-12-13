@@ -24,7 +24,7 @@ export function TextField({ label, error, prefix, supportingText, hideSubscript,
 }
 
 export function TextAreaField({ label, error, variant = "outlined", className, id, ...props }:
-  FieldProps & TextareaHTMLAttributes<HTMLTextAreaElement>) {
+  FieldProps & TextareaHTMLAttributes<HTMLTextAreaElement> & { ref?: Ref<HTMLTextAreaElement> }) {
   const generatedId = useId();
   const controlId = id ?? generatedId;
   return <M3eFormField className={className} variant={variant} error={Boolean(error)}>

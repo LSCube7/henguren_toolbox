@@ -1,4 +1,6 @@
 "use client";
+import { englishCount } from "@/lib/english-sync";
+import { cacheEnglishPacks, currentPacks } from "@/lib/client-english-packs";
 import { notesCount } from "@/lib/notes-sync";
 import { Dialog } from "../components/Dialog";
 import { M3eButton } from "@m3e/react/button";
@@ -100,6 +102,7 @@ export function DataManagement({ fallbackSettings }: { fallbackSettings: Toolbox
       showSnackbar(t("data.backup.importSuccess", {
         wrongbookCount: result.wrongbookCount,
         masteryCount: result.masteryCount,
+        englishCount: pendingBackup.schemaVersion === 3 ? englishCount(pendingBackup.english) : 0,
         notesCount: notesCount(pendingBackup.notes)
       }));
       if (result.locale !== locale) {
@@ -120,15 +123,15 @@ export function DataManagement({ fallbackSettings }: { fallbackSettings: Toolbox
     }
     setBusy("cache");
     try {
-      const [vocab, text, notes] = await Promise.all([
+      const [vocab, text, notes, english] = await Promise.all([
         cacheVocabLists(vocabLists as VocabListMeta[]),
         cacheTextLists(textLists.map((item) => item.name)),
-        cacheNotesPacks(notesManifest)
+        cacheNotesPacks(notesManifest), cacheEnglishPacks()
       ]);
       await refreshOfflineSummary();
-      const failed = vocab.failed + text.failed + notes.failed;
+      const failed = vocab.failed + text.failed + notes.failed + english.failed;
       showSnackbar(
-        t(failed > 0 ? "data.offline.cachePartial" : "data.offline.cacheSuccess", { vocabCount: vocab.cached, textCount: text.cached, notesCount: notes.cached, failedCount: failed }),
+        t(failed > 0 ? "data.offline.cachePartial" : "data.offline.cacheSuccess", { vocabCount: vocab.cached, textCount: text.cached, notesCount: notes.cached, englishCount: english.cached, failedCount: failed }),
         failed > 0 ? "error" : "info"
       );
     } finally {
@@ -180,6 +183,7 @@ export function DataManagement({ fallbackSettings }: { fallbackSettings: Toolbox
                   <div className="cluster">
                     <span className="info-chip">{t("data.backup.wrongbookCount", { count: pendingBackup.wrongbook.records.length })}</span>
                     <span className="info-chip">{t("data.backup.masteryCount", { count: pendingBackup.masteryRecords.length })}</span>
+                    {pendingBackup.schemaVersion === 3 && <span className="info-chip">{t("data.backup.englishCount", { count: englishCount(pendingBackup.english) })}</span>}
                     {pendingBackup.notes ? <span className="info-chip">{t("data.backup.notesCount", { count: notesCount(pendingBackup.notes) })}</span> : null}
                     <span className="info-chip">{t(pendingBackup.edition === "senior" ? "edition.senior" : "edition.junior")}</span>
                   </div>
@@ -196,7 +200,7 @@ export function DataManagement({ fallbackSettings }: { fallbackSettings: Toolbox
               <div className="spread">
                 <div>
                   <h3 className="card-title">{t("data.offline.title")}</h3>
-                  <p className="helper-text">{t("data.offline.description", { vocabCount: vocabLists.length, textCount: textLists.length, notesCount: notesManifest.length })}</p>
+                  <p className="helper-text">{t("data.offline.description", { vocabCount: vocabLists.length, textCount: textLists.length, notesCount: notesManifest.length, englishCount: currentPacks.length })}</p>
                 </div>
                 <div className="cluster">
                   <M3eButton variant="outlined" disabled={Boolean(busy)} onClick={() => void refreshOfflineSummary()}>{t("data.offline.refresh")}</M3eButton>

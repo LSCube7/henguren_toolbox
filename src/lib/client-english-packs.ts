@@ -72,9 +72,13 @@ async function download(entry: PackMeta, progress: (n: number) => void) {
   return pack;
 }
 
-export async function loadRound(round: Round, notify: (progress: Progress) => void) {
+export function loadRound(round: Round, notify: (progress: Progress) => void) {
+  return loadQuestions(round.refs.map(ref => ({ref,mode:round.mode})),notify);
+}
+
+export async function loadQuestions(items: {mode: Round["mode"]; ref: QuestionRef}[], notify: (progress: Progress) => void) {
   const required = new Map<string, PackMeta>();
-  const keys = round.refs.map(ref => {
+  const keys = items.map(({ref}) => {
     const key = ref.id.split("-")[0] + "@" + ref.version;
     if (!required.has(key)) {
       const meta = packVersions.find(e => e.id + "@" + e.version === key);
@@ -99,9 +103,9 @@ export async function loadRound(round: Round, notify: (progress: Progress) => vo
       notify({ received, total });
     }));
   }
-  return round.refs.map((ref, i) => {
+  return items.map(({ref,mode}, i) => {
     const q = packs.get(keys[i])?.get(ref.id);
-    if (!q || q.revision !== ref.revision || !q.modes.includes(round.mode)) throw new Error("ENGLISH_VERSION");
+    if (!q || q.revision !== ref.revision || !q.modes.includes(mode)) throw new Error("ENGLISH_VERSION");
     return q;
   });
 }

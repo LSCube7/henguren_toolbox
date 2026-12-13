@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import { M3eButton } from "@m3e/react/button";
 import { useI18n } from "@/app/i18n/AppI18nProvider";
-import type { Grade, Round } from "@/lib/english-quiz";
+import { mastery, type Grade, type Round } from "@/lib/english-quiz";
 
 const ratings: Grade[] = ["no", "maybe", "yes"];
 
@@ -23,7 +23,7 @@ export function EnglishRating({ round, busy, rate, next, guidance }: {
 
   return record ? (
     <div className="notes-progress-line english-assessed notes-content-enter" ref={actions}>
-      <span className="notes-label" role="status">{t(`english.${record.grade}`)}</span>
+      <span className="notes-label" role="status">{t(`english.${mastery(record)}`)}</span>
       <M3eButton variant="filled" disabled={busy} onClick={next}>
         {t(round.cursor + 1 === round.refs.length ? "notes.results" : "notes.next")}
       </M3eButton>

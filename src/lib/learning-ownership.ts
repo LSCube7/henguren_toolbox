@@ -1,4 +1,4 @@
-import { englishCount } from "./english-sync.ts";
+import { englishHistory } from "./english-sync.ts";
 import { mergeStoredNotes, notesCount, type StoredNotes } from "./notes-sync.ts";
 import type { MasteryRecord } from "./mastery.ts";
 import type { WrongBookSnapshot } from "./types.ts";
@@ -34,7 +34,9 @@ export function trackNotesChange(before: StoredNotes | undefined, next: Learning
 // Both histories travel together on a full sync. Keep the existing watermark
 // so a vocabulary-only upload never acknowledges either pending history.
 export function trackEnglishChange(before: LearningPartition["english"], next: LearningPartition) {
-  if (!next.sync || next.owner === guestLearningOwner || englishCount(before) === englishCount(next.english)) return;
+  if (!next.sync || next.owner === guestLearningOwner || before === next.english) return;
+  // Edits, early completion and deletion markers can change without changing the count.
+  if (JSON.stringify(englishHistory(before)) === JSON.stringify(englishHistory(next.english))) return;
   next.sync = { ...next.sync, notesVersion: (next.sync.notesVersion ?? 0) + 1 };
 }
 

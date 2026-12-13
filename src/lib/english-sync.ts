@@ -1,12 +1,13 @@
-import { modes, selfAssessed, type Mode, type Grade, type Round, type LocalEnglish } from "./english-quiz.ts";
+import { attemptKey, pruneRounds } from "./english-records.ts";
+import { modes, selfAssessed, unfinished, type Adjustment, type Mode, type Grade, type Round, type LocalEnglish } from "./english-quiz.ts";
 import catalog from "../assets/js/english/manifest.json" with { type: "json" };
 
-// No free text, drafts or cursor can cross the device boundary. Position in the
-// immutable event prefix plus round ID is the cross-device identity of an attempt.
+// Only the optional mastery adjustment is editable. Keep the original result
+// verifiable, and never serialize typed answers, drafts or the resume cursor.
 type Attempt = [id: string, version: number, revision: number, time: number,
-  grade: Grade, order: string, choice: number, blanks: string, hint: boolean];
-type HistoryRound = { id: string; mode: Mode; events: Attempt[] };
-export type EnglishHistory = { version: 1; rounds: HistoryRound[] };
+  grade: Grade, order: string, choice: number, blanks: string, hint: boolean, adjustment?: Adjustment];
+type HistoryRound = { id: string; mode: Mode; events: Attempt[]; partial?: true };
+export type EnglishHistory = { version: 1; rounds: HistoryRound[]; deleted?: string[] };
 
 export function englishCount(data?: EnglishHistory | LocalEnglish) {
   return data?.rounds.reduce((n, r) => n + ("events" in r ? r.events.length : r.responses.length), 0) ?? 0;
@@ -15,15 +16,17 @@ export function englishCount(data?: EnglishHistory | LocalEnglish) {
 function packRound(round: Round): HistoryRound {
   const events = round.responses.map((r, i): Attempt => {
     const ref = round.refs[i];
-    return [ref.id, ref.version, ref.revision, r.time, r.grade, ref.order?.join("") ?? "",
+    const event: Attempt = [ref.id, ref.version, ref.revision, r.time, r.grade, ref.order?.join("") ?? "",
       r.choice ?? -1, r.correct?.map(Number).join("") ?? "", !!r.usedHint];
+    if (r.adjustment) event[9] = r.adjustment;
+    return event;
   });
-  return { id: round.id, mode: round.mode, events };
+  return { id: round.id, mode: round.mode, events, ...(unfinished(round) ? { partial:true } : {}) };
 }
 
 export function englishHistory(local?: LocalEnglish): EnglishHistory {
   const rounds = local?.rounds.filter(r => r.responses.length).map(packRound) ?? [];
-  return { version: 1, rounds: rounds.sort(compareId) };
+  return { version: 1, rounds: rounds.sort(compareId), ...(local?.deleted?.length ? { deleted:local.deleted } : {}) };
 }
 
 function compareId(a: HistoryRound, b: HistoryRound) {
@@ -36,12 +39,14 @@ function valid(condition: unknown): asserts condition {
 function positive(value: unknown): value is number {
   return typeof value === "number" && Number.isSafeInteger(value) && value > 0;
 }
+const uuid = /^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/;
+const questionId = /^[a-z][a-z0-9-]{1,88}-[0-9]+$/;
 const index: Record<string, number[]> = catalog.index;
 
 function parseAttempt(raw: unknown, mode: Mode, strict: boolean): Attempt {
-  valid(Array.isArray(raw) && raw.length === 9);
-  const [id, version, revision, time, grade, order, choice, blanks, hint]: unknown[] = raw;
-  valid(typeof id === "string" && /^[a-z][a-z0-9-]{1,88}-[0-9]+$/.test(id));
+  valid(Array.isArray(raw) && (raw.length === 9 || raw.length === 10));
+  const [id, version, revision, time, grade, order, choice, blanks, hint, adjustment]: unknown[] = raw;
+  valid(typeof id === "string" && questionId.test(id));
   valid(positive(version) && positive(revision) && positive(time) && time <= 8640000000000000);
   valid(grade === "yes" || grade === "maybe" || grade === "no");
   valid(typeof order === "string" && typeof choice === "number" && Number.isInteger(choice));
@@ -66,17 +71,35 @@ function parseAttempt(raw: unknown, mode: Mode, strict: boolean): Attempt {
       if (mode === "form" || mode === "spell") valid(blanks.length === 1);
     }
   }
-  return [id, version, revision, time, grade, order, choice, blanks, hint];
+  const event: Attempt = [id, version, revision, time, grade, order, choice, blanks, hint];
+  if (raw.length === 10) {
+    valid(Array.isArray(adjustment) && adjustment.length === 2);
+    const [at, level]: unknown[] = adjustment;
+    valid(positive(at) && at <= 8640000000000000 && (level === "yes" || level === "no" || level === "maybe"));
+    event[9] = [at,level];
+  }
+  return event;
 }
 
 export function parseEnglishHistory(value: unknown, strict = false): EnglishHistory {
   valid(value && typeof value === "object" && "version" in value && value.version === 1 &&
     "rounds" in value && Array.isArray(value.rounds));
+  const deleted = new Set<string>();
+  if ("deleted" in value) {
+    valid(Array.isArray(value.deleted));
+    for (const key of value.deleted) {
+      valid(typeof key === "string" && key.length <= 150);
+      const parts = key.split("/");
+      valid(uuid.test(parts[0]) && (parts.length === 1 || (parts.length === 2 && questionId.test(parts[1]))));
+      deleted.add(key);
+    }
+  }
   const seen = new Set<string>();
-  let count = 0;
+  let count = deleted.size;
+  if (count > 50000) throw new Error("ENGLISH_TOO_LARGE");
   const rounds = value.rounds.map((row: unknown): HistoryRound => {
     valid(row && typeof row === "object" && "id" in row && typeof row.id === "string" &&
-      /^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(row.id) && !seen.has(row.id));
+      uuid.test(row.id) && !seen.has(row.id));
     seen.add(row.id);
     valid("mode" in row && "events" in row && Array.isArray(row.events) && row.events.length);
     const mode = modes.find(m => m === row.mode);
@@ -85,81 +108,95 @@ export function parseEnglishHistory(value: unknown, strict = false): EnglishHist
     if (count > 50000) throw new Error("ENGLISH_TOO_LARGE");
     const events = row.events.map((v: unknown) => parseAttempt(v, mode, strict));
     valid(new Set(events.map(e => e[0])).size === events.length);
-    return { id: row.id, mode, events };
+    valid(!("partial" in row) || row.partial === true);
+    return { id: row.id, mode, events, ...("partial" in row ? { partial:true } : {}) };
   });
-  return { version: 1, rounds: rounds.sort(compareId) };
+  return mergeEnglishHistory([{ version:1, rounds, deleted:[...deleted] }]);
 }
 
-function longer(a: HistoryRound, b: HistoryRound) {
-  const [short, long] = a.events.length < b.events.length ? [a,b] : [b,a];
-  if (a.mode !== b.mode || short.events.some((e,i) => JSON.stringify(e) !== JSON.stringify(long.events[i]))) {
-    throw new Error("ENGLISH_CONFLICT");
-  }
-  return long;
+function mergeRound(a: HistoryRound, b: HistoryRound): HistoryRound {
+  const [short,long] = a.events.length < b.events.length ? [a,b] : [b,a];
+  if (a.mode !== b.mode) throw new Error("ENGLISH_CONFLICT");
+  const events = long.events.map((event,i) => {
+    const other = short.events[i];
+    if (!other) return event;
+    if (event.slice(0,9).some((field,j) => field !== other[j])) throw new Error("ENGLISH_CONFLICT");
+    // Concurrent edits converge even if two devices report the same millisecond.
+    const left = event[9], right = other[9];
+    return right && (!left || right[0] > left[0] || (right[0] === left[0] && right[1] > left[1])) ? other : event;
+  });
+  const partial = long.partial && (short.events.length < events.length || short.partial);
+  return { id:a.id, mode:a.mode, events, ...(partial ? { partial:true } : {}) };
 }
 
 export function mergeEnglishHistory(histories: EnglishHistory[]): EnglishHistory {
+  const deleted = new Set(histories.flatMap(h => h.deleted ?? []));
   const byId = new Map<string, HistoryRound>();
   for (const history of histories) for (const row of history.rounds) {
+    if (deleted.has(row.id)) continue;
+    const events = row.events.filter(e => !deleted.has(attemptKey(row.id,e[0])));
+    if (!events.length) continue;
     const prior = byId.get(row.id);
-    byId.set(row.id, prior ? longer(prior, row) : row);
+    const active = { ...row, events };
+    byId.set(row.id, prior ? mergeRound(prior,active) : active);
   }
-  const result: EnglishHistory = { version: 1, rounds: [...byId.values()].sort(compareId) };
-  if (englishCount(result) > 50000) throw new Error("ENGLISH_TOO_LARGE");
+  const result: EnglishHistory = { version:1, rounds:[...byId.values()].sort(compareId) };
+  if (deleted.size) result.deleted = [...deleted].sort();
+  if (englishCount(result) + deleted.size > 50000) throw new Error("ENGLISH_TOO_LARGE");
   return result;
 }
 
 function restore(row: HistoryRound, prior?: Round): Round {
-  // A remote round is a completed history fragment, never a new resumable session.
+  const responses = row.events.map((e,i) => {
+    const local = prior?.responses[i];
+    if (local) return e[9] ? { ...local, adjustment:e[9] } : local;
+    return {
+      time:e[3], grade:e[4], choice:e[6] < 0 ? undefined : e[6], adjustment:e[9],
+      correct:e[7] ? [...e[7]].map(c => c === "1") : undefined, usedHint:e[8]
+    };
+  });
+  if (prior && prior.responses.length === row.events.length) {
+    if (unfinished(prior) && !row.partial && !prior.remotePartial) throw new Error("ENGLISH_CONFLICT");
+    return { ...prior, responses, ...(prior.remotePartial && !row.partial ? { remotePartial:false } : {}) };
+  }
+  if (prior && prior.cursor < prior.refs.length) throw new Error("ENGLISH_CONFLICT");
   const refs = row.events.map(([id,version,revision,,,order]) =>
-    ({ id, version, revision, order: order ? [...order].map(Number) : undefined }));
-  const responses = row.events.map((e,i) => prior?.responses[i] ?? ({
-    time:e[3], grade:e[4], choice:e[6] < 0 ? undefined : e[6],
-    correct:e[7] ? [...e[7]].map(c => c === "1") : undefined, usedHint:e[8]
-  }));
-  return { id:row.id, mode:row.mode, hints:false, cursor:refs.length, refs, responses };
+    ({ id, version, revision, order:order ? [...order].map(Number) : undefined }));
+  return { id:row.id, mode:row.mode, hints:false, cursor:refs.length, refs, responses, remotePartial:row.partial };
 }
 
 export function mergeLocalEnglish(local: LocalEnglish | undefined, history: EnglishHistory): LocalEnglish {
-  const byId = new Map(local?.rounds.map(r => [r.id,r]));
-  let changedExisting = false;
-  for (const row of history.rounds) {
-    const prior = byId.get(row.id);
-    if (prior) {
-      longer(packRound(prior), row);
-      if (prior.responses.length >= row.events.length) continue;
-      if (prior.cursor < prior.refs.length) throw new Error("ENGLISH_CONFLICT");
-      changedExisting = true;
-    }
-    byId.set(row.id, restore(row,prior));
-  }
-  return { serial:(local?.serial ?? 0) + Number(changedExisting), rounds:[...byId.values()] };
+  const before = englishHistory(local);
+  const merged = mergeEnglishHistory([before,history]);
+  const changed = JSON.stringify(before) !== JSON.stringify(merged);
+  const byId = new Map(pruneRounds(local?.rounds ?? [],new Set(merged.deleted)).map(r => [r.id,r]));
+  for (const row of merged.rounds) byId.set(row.id,restore(row,byId.get(row.id)));
+  return { serial:(local?.serial ?? 0) + Number(changed), rounds:[...byId.values()], deleted:merged.deleted };
 }
 
-// Explicit guest transfer stays on this device. Retain private answers and cursors.
+// Guest transfer stays on this device. Preserve both private answers and
+// unfinished sessions, unless two incompatible drafts need user intervention.
 export function adoptEnglish(account?: LocalEnglish, guest?: LocalEnglish) {
-  if (!guest?.rounds.length) return account;
-  const byId = new Map(account?.rounds.map(r => [r.id,r]));
-  for (const round of guest.rounds) {
+  if (!guest?.rounds.length && !guest?.deleted?.length) return account;
+  const merged = mergeLocalEnglish(account,englishHistory(guest));
+  const byId = new Map(merged.rounds.map(r => [r.id,r]));
+  for (const round of pruneRounds(guest.rounds,new Set(merged.deleted))) {
     const prior = byId.get(round.id);
-    if (prior) {
-      longer(packRound(prior),packRound(round));
-      const keepAccount = prior.responses.length > round.responses.length || prior.cursor < prior.refs.length;
-      const base = keepAccount ? prior : round;
-      const other = keepAccount ? round : prior;
-      if (other.cursor < other.refs.length) throw new Error("ENGLISH_CONFLICT");
-      const responses = base.responses.map((response,i) => {
-        const input = other.responses[i]?.input;
-        if (!input) return response;
-        if (response.input && JSON.stringify(response.input) !== JSON.stringify(input)) {
-          throw new Error("ENGLISH_CONFLICT");
-        }
-        return { ...response, input };
-      });
-      byId.set(round.id,{ ...base, responses });
-    } else {
+    if (!prior) {
       byId.set(round.id,round);
+      continue;
     }
+    const active = round.cursor < round.refs.length;
+    if (active && (prior.cursor < prior.refs.length || prior.responses.length > round.responses.length)) {
+      throw new Error("ENGLISH_CONFLICT");
+    }
+    const responses = prior.responses.map((response,i) => {
+      const input = round.responses[i]?.input;
+      if (!input) return response;
+      if (response.input && JSON.stringify(response.input) !== JSON.stringify(input)) throw new Error("ENGLISH_CONFLICT");
+      return { ...response, input };
+    });
+    byId.set(round.id,{ ...(active ? round : prior), responses });
   }
-  return { serial:(account?.serial ?? 0)+1, rounds:[...byId.values()] };
+  return { ...merged, serial:(account?.serial ?? 0)+1, rounds:[...byId.values()] };
 }

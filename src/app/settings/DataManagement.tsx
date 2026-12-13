@@ -188,6 +188,9 @@ export function DataManagement({ fallbackSettings }: { fallbackSettings: Toolbox
                     <span className="info-chip">{t(pendingBackup.edition === "senior" ? "edition.senior" : "edition.junior")}</span>
                   </div>
                   <p className="helper-text">{t("data.backup.mergeDescription")}</p>
+                  {pendingBackup.schemaVersion === 3 && pendingBackup.english.deleted?.length ? (
+                    <p role="alert">{t("data.backup.englishDeletes",{count:pendingBackup.english.deleted.length})}</p>
+                  ) : null}
                   <div className="cluster">
                     <M3eButton variant="filled" disabled={Boolean(busy)} onClick={() => void confirmImport()}>{t(busy === "import" ? "data.backup.importing" : "data.backup.confirm")}</M3eButton>
                     <M3eButton variant="text" disabled={Boolean(busy)} onClick={() => setPendingBackup(null)}>{t("common.cancel")}</M3eButton>

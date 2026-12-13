@@ -7,8 +7,10 @@ import { M3eExpansionPanel } from "@m3e/react/expansion-panel";
 import { PageHeader } from "@/app/components/PageHeader";
 import { PageLoading } from "@/app/components/PageLoading";
 import { useI18n } from "@/app/i18n/AppI18nProvider";
-import { advance, respond, relatedRound, originalRound, packVersions, type Round, type Question } from "@/lib/english-quiz";
-import { readEnglish, saveEnglish, type EnglishSession } from "@/lib/client-english";
+import { advance, respond, relatedRound, originalRound, resumable, type Round, type Question } from "@/lib/english-quiz";
+import type { ReviewView } from "./EnglishRecords";
+import type { RecordChange } from "@/lib/english-records";
+import { readEnglish, saveEnglish, updateEnglishRecord, type EnglishSession } from "@/lib/client-english";
 import { loadRound, type Progress } from "@/lib/client-english-packs";
 import { NotesProgressIndicator } from "../notes/NotesProgressIndicator";
 import { transitionNotes } from "../notes/notes-motion";
@@ -44,6 +46,7 @@ export function EnglishClient() {
   const [progress,setProgress] = useState<Progress | null>(null);
   const locked = useRef(false);
   const [pending,setPending] = useState<Round>();
+  const [view,changeView] = useState<ReviewView>("questions");
   const [review,setReview] = useState(false);
   const [filters,setFilters] = useState(initialFilters);
   const [queue,setQueue] = useState<Active[]>([]);
@@ -63,6 +66,7 @@ export function EnglishClient() {
   function leaveReview() {
     window.history.replaceState(window.history.state,"",window.location.pathname + window.location.search);
     setReview(false);
+    changeView("questions");
     setFilters(initialFilters);
     setError(undefined);
     window.scrollTo({top:0,behavior:"instant"});
@@ -109,6 +113,25 @@ export function EnglishClient() {
       return true;
     } catch (e) {
       setError(e instanceof Error && ["ENGLISH_STALE","LOCAL_OWNER_CHANGED"].includes(e.message) ? "stale" : loaded ? "saveError" : "downloadError");
+    } finally {
+      locked.current = false;
+      setBusy(false);
+    }
+  }
+
+  async function maintain(change: RecordChange) {
+    if (!data || locked.current) return false;
+    locked.current = true;
+    setBusy(true);
+    setError(undefined);
+    setPending(undefined);
+    setProgress(null);
+    try {
+      setData(await updateEnglishRecord(data,change));
+      return true;
+    } catch (e) {
+      setError(e instanceof Error && ["ENGLISH_STALE","LOCAL_OWNER_CHANGED"].includes(e.message) ? "stale" : "saveError");
+      return false;
     } finally {
       locked.current = false;
       setBusy(false);
@@ -176,7 +199,7 @@ export function EnglishClient() {
                 const [group,...rest] = queue;
                 void open(group.round,group.questions).then(success => { if (success) setQueue(rest); });
               } : undefined} nextMode={queue[0]?.round.mode} retry={wrong => {
-              const retry = { ...round, id:crypto.randomUUID(), refs:wrong.map(i => round.refs[i]), cursor:0, responses:[] };
+              const retry = { ...round, id:crypto.randomUUID(), startedAt:Date.now(), refs:wrong.map(i => round.refs[i]), cursor:0, responses:[] };
               void open(retry,wrong.map(i => questions[i]));
             }} />}
           {graded && current && !round.parent && (current.related?.length || current.frame) ? (
@@ -192,16 +215,16 @@ export function EnglishClient() {
     </div>;
   }
 
-  if (review) return <EnglishReview rounds={data.rounds} filters={filters} setFilters={setFilters}
-    busy={busy} back={leaveReview} message={message} start={([first,...rest]) => {
+  if (review) return <EnglishReview key={data.owner} rounds={data.rounds} filters={filters} setFilters={setFilters}
+    view={view} changeView={changeView} resume={r => void open(r,undefined,true)} maintain={maintain}
+    busy={busy} back={leaveReview} message={busy && progress ? <Download progress={progress} /> : message} start={([first,...rest]) => {
       if (first) {
         setQueue(rest);
         void open(first.round,first.questions);
       }
     }} />;
 
-  const paused = data.rounds.filter(r => r.cursor < r.refs.length && r.refs.every(ref =>
-    packVersions.some(p => ref.id.startsWith(p.id + "-") && ref.version === p.version))).reverse();
+  const paused = data.rounds.filter(r => r.responses.length < r.refs.length && resumable(r)).reverse();
   const resuming = paused.some(r => pending === r);
   const status = busy ? <Download progress={progress} /> : message;
   function resume(r: Round) {
@@ -214,6 +237,8 @@ export function EnglishClient() {
     <PageHeader current="nav.english" title="nav.english" description="english.none" action={
       <M3eButton variant="outlined" disabled={busy} onClick={() => {
         setError(undefined);
+        changeView("questions");
+        setFilters(initialFilters);
         window.location.hash = "review";
       }}>{t("english.history")}</M3eButton>
     } />

@@ -1,4 +1,4 @@
-import { chapters, type Grade, type Mode, type Question, type QuestionRef, type ResponseRecord, type Round } from "./english-quiz.ts";
+import { chapters, mastery, type Grade, type Mode, type Question, type QuestionRef, type ResponseRecord, type Round } from "./english-quiz.ts";
 import { referenceKey } from "./client-english-packs.ts";
 
 export type ReviewEntry = {
@@ -13,7 +13,7 @@ export type ReviewEntry = {
   search: string;
 };
 export const all = "*";
-export const initialFilters = { topic:all, chapter:all, mode:all, grade:all, concept:all, search:"" };
+export const initialFilters = { roundId:"", topic:all, chapter:all, mode:all, grade:all, concept:all, search:"" };
 export type ReviewFilters = typeof initialFilters;
 
 const memberships = new Map<string, typeof chapters>();
@@ -65,7 +65,7 @@ export function reviewEntries(rounds: Round[], questions: Map<string, Question>)
   const rows = [...grouped.values()];
   for (const row of rows) {
     row.attempts.sort((a,b) => b.response.time - a.response.time || b.roundId.localeCompare(a.roundId));
-    row.grade = row.attempts[0].response.grade;
+    row.grade = mastery(row.attempts[0].response);
     row.search += " " + normalize(row.attempts.flatMap(a => a.response.input ?? []).join(" "));
   }
   return rows.sort((a,b) => b.attempts[0].response.time - a.attempts[0].response.time || a.key.localeCompare(b.key));
@@ -106,7 +106,7 @@ export function groupByMode(entries: ReviewEntry[]) {
 export function replayGroups(entries: ReviewEntry[]) {
   return groupByMode(entries).map(rows => {
     const round: Round = {
-      id:crypto.randomUUID(), mode:rows[0].mode, hints:false, cursor:0,
+      id:crypto.randomUUID(), startedAt:Date.now(), mode:rows[0].mode, hints:false, cursor:0,
       responses:[], refs:rows.map(row => row.ref)
     };
     return { round, questions:rows.flatMap(row => row.question ?? []) };

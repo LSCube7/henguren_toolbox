@@ -6,7 +6,7 @@ import { M3eRadio, M3eRadioGroup, type M3eRadioGroupElement } from "@m3e/react/r
 import { M3eExpansionPanel } from "@m3e/react/expansion-panel";
 import { useI18n } from "@/app/i18n/AppI18nProvider";
 import { TextField } from "@/app/components/TextField";
-import { markSlots, selfAssessed, type Question, type Round, type ResponseRecord } from "@/lib/english-quiz";
+import { markSlots, mastery, selfAssessed, type Question, type Round, type ResponseRecord } from "@/lib/english-quiz";
 import { EnglishRating } from "./EnglishRating";
 import { useQuestionFocus } from "./useQuestionFocus";
 
@@ -142,9 +142,9 @@ export function EnglishResults({ round, questions, exit, retry, busy, linked, re
 }) {
   const { t } = useI18n();
   const responses = round.responses;
-  const wrong = responses.flatMap((r,i) => r.grade==="yes" ? [] : [i]);
-  const yes = responses.length - wrong.length;
-  const maybe = responses.filter(r => r.grade==="maybe").length;
+  const wrong = responses.flatMap((r,i) => mastery(r)==="yes" ? [] : [i]);
+  const yes = selfAssessed(round.mode) ? responses.length - wrong.length : responses.filter(r => r.grade==="yes").length;
+  const maybe = responses.filter(r => mastery(r)==="maybe").length;
   const title = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
     window.scrollTo({ top:0, behavior:"instant" });
@@ -167,7 +167,7 @@ export function EnglishResults({ round, questions, exit, retry, busy, linked, re
       <span slot="header">{t("english.details")}</span>
       <ol className="english-results stack">
         {questions.map((q,i) => <li key={q.id}>
-          <span lang="zh-CN">{q.prompt}</span> · {selfAssessed(round.mode) ? t(`english.${responses[i].grade}`)
+          <span lang="zh-CN">{q.prompt}</span> · {selfAssessed(round.mode) ? t(`english.${mastery(responses[i])}`)
             : t(responses[i].grade==="yes" ? "notes.correct" : "notes.incorrect")}
           {round.mode === "translate" && responses[i].input && <p lang="en">{responses[i].input?.[0]}</p>}
           <p className="helper-text">{round.mode === "structure" ? q.sample : q.answer}</p>

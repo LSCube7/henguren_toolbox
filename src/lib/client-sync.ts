@@ -67,7 +67,7 @@ async function readUser(): Promise<UserSession | null> {
 function localSnapshot(partition: LearningPartition, includeHistory = false) {
   return parseVocabSnapshot({
     ...partition.wrongbook, clientId: getClientId(), masteryRecords: partition.masteryRecords,
-    english: includeHistory && englishCount(partition.english) ? englishHistory(partition.english) : undefined,
+    english: includeHistory && (englishCount(partition.english) || partition.english?.deleted?.length) ? englishHistory(partition.english) : undefined,
     notes: includeHistory && partition.noteRounds?.rounds.length ? notesHistory(partition.noteRounds) : undefined
   }, "local");
 }
@@ -185,7 +185,7 @@ async function runSync(mode: "pull" | "merge" | "overwrite", expectedTarget?: st
         cloudVersion = response.headers.get("X-Sync-Version") ?? undefined;
         snapshot = parseVocabSnapshot(await response.json(), user.id);
         if (outgoing.english && (!snapshot.english ||
-            englishCount(mergeEnglishHistory([snapshot.english, outgoing.english])) !== englishCount(snapshot.english))) {
+            JSON.stringify(mergeEnglishHistory([snapshot.english, outgoing.english])) !== JSON.stringify(snapshot.english))) {
           throw new SyncOperationError("INVALID_ENGLISH", 409);
         }
         if (outgoing.notes && (!snapshot.notes || notesCount(mergeNotesHistory([snapshot.notes, outgoing.notes])) !== notesCount(snapshot.notes))) {

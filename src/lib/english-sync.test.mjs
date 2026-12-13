@@ -1,7 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import { createRound, respond, advance, packVersions, chapterItems } from "./english-quiz.ts";
+import { maintainEnglish } from "./english-records.ts";
+import { filterItems, mastery, unfinished, createRound, respond, advance, packVersions, chapterItems } from "./english-quiz.ts";
 import { adoptEnglish, englishHistory, englishCount, parseEnglishHistory, mergeEnglishHistory, mergeLocalEnglish } from "./english-sync.ts";
 import { reviewEntries, filteredEntries, initialFilters, replayGroups } from "./english-review.ts";
 import { loadEnglishHistory } from "./client-english-packs.ts";
@@ -132,4 +133,84 @@ test("review keeps available packs, separates modes, groups repeated attempts an
   assert.equal(query({grade:"yes"}).length,1);
   assert.equal(query({concept:query({mode:"choice"})[0].concepts[0]}).length,1);
   assert.equal(replayGroups(query({search:"private answer"})).length,0);
+});
+
+test("remove one attempt while preserving other answers, active draft and stale-tab checks", () => {
+  const active = { ...advance(typed()), revealed:{ text:"second draft",usedHint:true } };
+  const first = active.refs[0].id;
+  const next = maintainEnglish(local(active),1,{kind:"deleteAttempt",id:active.id,question:first});
+  assert.equal(next.rounds[0].cursor,0);
+  assert.equal(next.rounds[0].refs[0].id,active.refs[1].id);
+  assert.equal(next.rounds[0].revealed.text,"second draft");
+  assert.equal(englishCount(next),0);
+  assert.throws(() => maintainEnglish(next,1,{kind:"deleteRound",id:active.id}),/ENGLISH_STALE/);
+  assert.equal(englishCount(mergeLocalEnglish(next,englishHistory(local(active)))),0);
+  const cleared = maintainEnglish(next,2,{kind:"deleteRound",id:active.id});
+  assert.equal(cleared.rounds.length,0);
+  const empty = createRound([first],"translate",1,false,false);
+  const removed = maintainEnglish(local(empty),1,{kind:"deleteRound",id:empty.id});
+  assert.equal(removed.rounds.length,0);
+  assert.deepEqual(englishHistory(removed),{version:1,rounds:[]});
+});
+
+test("early finish preserves only graded work and merges with a partial replica", () => {
+  const round = typed();
+  const initial = englishHistory(local(round));
+  const elsewhere = mergeLocalEnglish(undefined,initial);
+  assert.ok(unfinished(elsewhere.rounds[0]));
+  const ended = maintainEnglish(local(round),1,{kind:"finishRound",id:round.id});
+  assert.ok(!unfinished(ended.rounds[0]));
+  assert.equal(ended.rounds[0].cursor,1);
+  assert.deepEqual(ended.rounds[0].responses,round.responses);
+  const incoming = mergeEnglishHistory([englishHistory(ended),initial]);
+  assert.deepEqual(incoming,mergeEnglishHistory([initial,englishHistory(ended)]));
+  assert.equal(unfinished(mergeLocalEnglish(elsewhere,incoming).rounds[0]),false);
+  const change = {owner:"account:test",sync:{},english:ended};
+  trackEnglishChange(local(round),change);
+  assert.equal(change.sync.notesVersion,1);
+});
+
+test("manual mastery converges without changing the original grade or syncing typed text", () => {
+  const round = typed(), question = round.refs[0].id;
+  const adjust = grade => ({kind:"adjust",id:round.id,question,grade});
+  const amended = maintainEnglish(local(round),1,adjust("yes"),120);
+  assert.equal(amended.rounds[0].responses[0].grade,"maybe");
+  assert.deepEqual(filterItems([question],"translate","review",amended.rounds),[]);
+  const prior = englishHistory(maintainEnglish(local(round),1,adjust("no"),110));
+  const edited = parseEnglishHistory(JSON.parse(JSON.stringify(englishHistory(amended))),true);
+  assert.doesNotMatch(JSON.stringify(edited),/private/);
+  assert.deepEqual(mergeEnglishHistory([prior,edited]),edited);
+  assert.deepEqual(mergeEnglishHistory([edited,prior]),edited);
+  const remote = mergeLocalEnglish(local(round),edited);
+  assert.equal(mastery(remote.rounds[0].responses[0]),"yes");
+  assert.equal(remote.rounds[0].responses[0].input[0],"private answer");
+  assert.equal(reviewEntries(remote.rounds,new Map())[0].grade,"yes");
+  const change = {owner:"account:test",sync:{},english:amended};
+  trackEnglishChange(local(round),change);
+  assert.equal(change.sync.notesVersion,1);
+  const fake = structuredClone(edited);
+  fake.rounds[0].events[0][9] = [120,"free text"];
+  assert.throws(() => parseEnglishHistory(fake),/INVALID/);
+  assert.throws(() => parseEnglishHistory({...edited,deleted:["anything"]}),/INVALID/);
+});
+
+test("round and attempt deletions survive repeated uploads, guest transfer and old backups", async () => {
+  const store = memoryStore(), round = typed();
+  const both = advance(respond(advance(round),{ grade:"yes",time:300 }));
+  const full = englishHistory(local(both));
+  const merge = history => saveVocabSnapshot(store,"u",payload(history),"merge");
+  await merge(full);
+  const part = maintainEnglish(local(both),1,{kind:"deleteAttempt",id:both.id,question:both.refs[0].id});
+  const retained = await merge(englishHistory(part));
+  assert.deepEqual(retained.english.rounds[0].events,[full.rounds[0].events[1]]);
+  assert.equal(englishCount((await merge(full)).english),1);
+  const deleted = maintainEnglish(part,2,{kind:"deleteRound",id:both.id});
+  const empty = (await merge(englishHistory(deleted))).english;
+  assert.equal(englishCount(empty),0);
+  assert.ok(empty.deleted.includes(both.id));
+  assert.deepEqual((await merge(full)).english,empty);
+  assert.equal(mergeLocalEnglish(deleted,full).rounds.length,0);
+  assert.equal(mergeLocalEnglish(local(both),empty).rounds.length,0);
+  assert.equal(adoptEnglish(deleted,local(both)).rounds.length,0);
+  assert.equal(adoptEnglish(local(both),deleted).rounds.length,0);
 });

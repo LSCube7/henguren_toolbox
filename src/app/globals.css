@@ -3355,6 +3355,17 @@ button.rail-action { border: 0; cursor: pointer; }
 .english-page :is(.notes-feedback,.english-results,.notes-option) { overflow-wrap: anywhere; }
 .english-page .english-download { inline-size: 100%; }
 .english-results { padding-inline-start: 1.75rem; }
+.english-page .english-views .notes-mode-group { max-inline-size: 100%; }
+.english-round-info {
+  flex: 1 1 18rem;
+  min-inline-size: 0;
+  display: grid;
+  gap: 0.25rem;
+}
+.english-round .notes-actions { margin-inline-start: auto; }
+.english-record-dialog { overflow-wrap: anywhere; }
+.english-record-dialog p { margin: 0; }
+.english-record-dialog .notes-mode-group { max-inline-size: 100%; }
 .english-page .english-review-item {
   --m3e-expansion-header-collapsed-height: 4.5rem;
   --m3e-expansion-header-expanded-height: 4.5rem;

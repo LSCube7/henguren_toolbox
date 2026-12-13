@@ -4,6 +4,7 @@ import { useState } from "react";
 import { M3eButton } from "@m3e/react/button";
 import { M3eExpansionPanel } from "@m3e/react/expansion-panel";
 import { TextAreaField } from "@/app/components/TextField";
+import { useAnswerSubmission } from "@/app/components/useAnswerSubmission";
 import { useI18n } from "@/app/i18n/AppI18nProvider";
 import { revealTranslation, respond, type Question, type Round } from "@/lib/english-quiz";
 import { EnglishRating } from "./EnglishRating";
@@ -19,9 +20,9 @@ export function EnglishTranslation({ round, question: q, save, next, busy }: {
   const record = round.responses[round.cursor];
   const shown = Boolean(record || round.revealed);
   const original = record?.input?.[0] ?? round.revealed?.text;
-  const reveal = () => {
-    if (!busy && !shown && (round.paper || text.trim())) save(revealTranslation(round, text, usedHint));
-  };
+  const submission = useAnswerSubmission(!round.paper && !text.trim(), busy || shown, confirmedBlank => {
+    save(revealTranslation(round, text, usedHint, { confirmedBlank }));
+  });
 
   const { promptId, heading, feedback, input } = useQuestionFocus<HTMLTextAreaElement>(shown, busy || !!record);
 
@@ -32,13 +33,10 @@ export function EnglishTranslation({ round, question: q, save, next, busy }: {
         <TextAreaField ref={input} aria-describedby={promptId} label={t("english.mine")} lang="en" rows={4} maxLength={2000}
           aria-keyshortcuts="Control+Enter Meta+Enter"
           autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false}
-          value={text} onChange={event => setText(event.target.value)} disabled={busy}
-          onKeyDown={event => {
-            if (event.key === "Enter" && (event.ctrlKey || event.metaKey) && !event.nativeEvent.isComposing) {
-              event.preventDefault();
-              reveal();
-            }
-          }} />}
+          value={text} onChange={event => {
+            submission.reset();
+            setText(event.target.value);
+          }} disabled={busy} onKeyDown={submission.onKeyDown} />}
       <div className="notes-progress-line english-compare-actions">
         <M3eButton variant="text" size="small" disabled={busy} aria-expanded={hint} onClick={() => {
           if (!hint) setUsedHint(true);
@@ -46,9 +44,9 @@ export function EnglishTranslation({ round, question: q, save, next, busy }: {
         }}>{t(hint ? "english.hideHint" : "english.showHint")}</M3eButton>
         {hint ? <span lang="en" role="status" className="english-keyword notes-content-enter">{q.hint}</span>
           : !round.paper && <span className="notes-label english-shortcut">{t("english.compareShortcut")}</span>}
-        <M3eButton variant="filled" disabled={busy || (!round.paper && !text.trim())}
-          onClick={reveal}>{t("english.compare")}</M3eButton>
+        <M3eButton variant="filled" disabled={busy} {...submission.buttonProps}>{t("english.compare")}</M3eButton>
       </div>
+      {submission.confirming && <p className="notes-label" role="status">{t("english.blankCompare")}</p>}
     </> : <div className="english-feedback notes-content-enter english-comparison">
       <div className={original ? "english-parallel" : undefined}>
         {original && <section>

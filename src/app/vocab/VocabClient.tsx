@@ -1,6 +1,7 @@
 "use client";
 
 import { TextField } from "@/app/components/TextField";
+import { useAnswerSubmission } from "@/app/components/useAnswerSubmission";
 import { SelectField } from "@/app/components/SelectField";
 import { PageHeader } from "../components/PageHeader";
 import { NotesModeGroup } from "../notes/NotesModeGroup";
@@ -207,7 +208,6 @@ export function VocabClient() {
   const screenHeading = useRef<HTMLHeadingElement>(null);
   const previousScreen = useRef(screen);
   const answerSubmissionRef = useRef(false);
-  const blankAnswerSpaceArmedRef = useRef(false);
   const clientId = useMemo(() => (typeof window === "undefined" ? "server" : getClientId()), []);
   const currentWord = testWords[currentIndex];
   const definitionLanguageMode = getDefinitionLanguageMode(definitionLanguages);
@@ -471,9 +471,8 @@ export function VocabClient() {
     return () => window.cancelAnimationFrame(frame);
   }, [answerOutcome, currentIndex, pendingSlip, screen]);
 
-  useEffect(() => {
-    blankAnswerSpaceArmedRef.current = false;
-  }, [currentIndex, screen]);
+  const submission = useAnswerSubmission(!answer.trim(), pendingSlip || submittingAnswer || Boolean(answerOutcome),
+    () => void submitAnswer());
 
   async function finalizeAnswer(outcome: AnswerOutcome, resultMessage: string) {
     if (!currentWord || answerSubmissionRef.current) return;
@@ -560,6 +559,7 @@ export function VocabClient() {
   }
 
   function finishTestEarly() {
+    submission.reset();
     if (correctWords.length + incorrectWords.length === 0) {
       resetTest();
       return;
@@ -661,6 +661,7 @@ export function VocabClient() {
   }
 
   function resetTest() {
+    submission.reset();
     if (resultActionRef.current) return;
     setScreen("select");
     setTestWords([]);
@@ -765,44 +766,25 @@ export function VocabClient() {
               readOnly={Boolean(answerOutcome) || pendingSlip || submittingAnswer}
               aria-readonly={Boolean(answerOutcome) || pendingSlip || submittingAnswer}
               onInput={(event) => {
-                blankAnswerSpaceArmedRef.current = false;
+                submission.reset();
                 setAnswerFeedback("");
                 setAnswer(valueFrom(event));
               }}
               onKeyDown={(event) => {
-                if (event.nativeEvent.isComposing || pendingSlip || submittingAnswer) return;
                 if (answerOutcome) {
-                  if (event.key === "Enter") goNextQuestion();
+                  if (event.key === "Enter" && !event.repeat && !event.nativeEvent.isComposing) goNextQuestion();
                   return;
                 }
-                if (!answer.trim()) {
-                  if (event.key === " ") {
-                    event.preventDefault();
-                    if (event.repeat) return;
-                    if (blankAnswerSpaceArmedRef.current) {
-                      blankAnswerSpaceArmedRef.current = false;
-                      void submitAnswer();
-                    } else {
-                      blankAnswerSpaceArmedRef.current = true;
-                      setAnswerFeedback(t("vocab.answer.emptyConfirm"));
-                    }
-                    return;
-                  }
-                  blankAnswerSpaceArmedRef.current = false;
-                  setAnswerFeedback("");
-                  if (event.key === "Enter") event.preventDefault();
-                  return;
-                }
-                blankAnswerSpaceArmedRef.current = false;
-                if (event.key === "Enter") void submitAnswer();
+                submission.onKeyDown(event);
               }}
             />
             {pendingSlip ? null : answerOutcome ? (
               <M3eButton variant="filled" onClick={goNextQuestion}>{t(currentIndex + 1 >= testWords.length ? "vocab.viewResults" : "vocab.nextQuestion")}</M3eButton>
             ) : (
-              <M3eButton variant="filled" disabled={!answer.trim() || submittingAnswer || pendingSlip} onClick={() => void submitAnswer()}>{t("vocab.submit")}</M3eButton>
+              <M3eButton variant="filled" disabled={submittingAnswer || pendingSlip} {...submission.buttonProps}>{t("vocab.submit")}</M3eButton>
             )}
           </div>
+          {submission.confirming && <p className="notes-label" role="status">{t("common.blankConfirm")}</p>}
           {answerFeedback ? (
             <div
               className="notes-feedback notes-content-enter" data-needs-review={answerOutcome === "wrong" || pendingSlip ? "true" : undefined}

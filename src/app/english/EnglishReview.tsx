@@ -42,7 +42,7 @@ function ReviewItem({ entry, edit }: { entry: ReviewEntry; edit: RequestEdit }) 
           <strong>{t(`english.${mastery(r)}`)}</strong>
           {r.adjustment && <span className="notes-label"> · {t("english.originalGrade",{grade:t(`english.${r.grade}`)})}</span>}
           {" · "}<time>{new Date(r.time).toLocaleString(locale)}</time>
-          {r.input && <p lang="en">{r.input.join(" · ")}</p>}
+          {r.input && <p>{r.input.map(value => value.trim() || t("common.unanswered")).join(" · ")}</p>}
           {r.choice != null && <p>{t("notes.chosen",{text:q?.options?.[r.choice] ?? "—"})}</p>}
           {r.correct && r.correct.length > 1 && <p>{r.correct.map((ok,i) =>
             t("english.slot",{n:i+1})+" "+t(ok?"notes.correct":"notes.incorrect")).join(" · ")}</p>}

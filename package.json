@@ -1,6 +1,6 @@
 {
   "name": "henguren-toolbox-v3",
-  "version": "3.2.2",
+  "version": "3.3.0",
   "private": true,
   "packageManager": "pnpm@12.18.0",
   "engines": {

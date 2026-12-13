@@ -1,5 +1,6 @@
 "use client";
 
+import { englishCount, englishHistory, mergeEnglishHistory, mergeLocalEnglish } from "./english-sync";
 import { notesSyncEvent } from "./client-notes-progress";
 import { mergeNotesHistory, mergeStoredNotes, notesCount, notesHistory } from "./notes-sync";
 import { accountLearningOwner, confirmLearningUpload, hasPendingLearning, type LearningPartition } from "./learning-ownership";
@@ -23,6 +24,8 @@ export type WrongBookSyncSummary = {
   unavailableReason?: SyncUnavailableReason;
   user: UserSession | null;
   localCount: number;
+  localEnglishCount?: number;
+  cloudEnglishCount?: number;
   localNotesCount?: number;
   cloudNotesCount?: number;
   cloudCount?: number;
@@ -45,7 +48,7 @@ async function syncFetch(url: string, init?: RequestInit) {
     let code = codes[response.status] ?? "SERVER_ERROR";
     try {
       const data: unknown = await response.json();
-      const allowed = ["BACKUP_FAILED", "INVALID_JSON", "INVALID_MASTERY", "INVALID_DELETIONS", "INVALID_WRONGBOOK", "INVALID_NOTES", "NOTES_CONFLICT", "UNSUPPORTED_VERSION", "TARGET_CHANGED"];
+      const allowed = ["BACKUP_FAILED", "INVALID_JSON", "INVALID_MASTERY", "INVALID_DELETIONS", "INVALID_WRONGBOOK", "INVALID_NOTES", "NOTES_CONFLICT", "INVALID_ENGLISH", "ENGLISH_CONFLICT", "UNSUPPORTED_VERSION", "TARGET_CHANGED"];
       if (data && typeof data === "object" && "error" in data && typeof data.error === "string" && allowed.includes(data.error)) code = data.error;
     } catch { /* HTTP status is sufficient when the server has no JSON error. */ }
     throw new SyncOperationError(code, response.status);
@@ -61,18 +64,20 @@ async function readUser(): Promise<UserSession | null> {
   return data.user as UserSession;
 }
 
-function localSnapshot(partition: LearningPartition, includeNotes = false) {
+function localSnapshot(partition: LearningPartition, includeHistory = false) {
   return parseVocabSnapshot({
     ...partition.wrongbook, clientId: getClientId(), masteryRecords: partition.masteryRecords,
-    notes: includeNotes && partition.noteRounds?.rounds.length ? notesHistory(partition.noteRounds) : undefined
+    english: includeHistory && englishCount(partition.english) ? englishHistory(partition.english) : undefined,
+    notes: includeHistory && partition.noteRounds?.rounds.length ? notesHistory(partition.noteRounds) : undefined
   }, "local");
 }
 
-async function applySyncedLearning(snapshot: VocabSyncSnapshot, owner: string, mode: "pull" | "merge" | "overwrite", accountSync: boolean, includeNotes: boolean, sentVersion: number, sentNotesVersion?: number, cloudVersion?: string) {
+async function applySyncedLearning(snapshot: VocabSyncSnapshot, owner: string, mode: "pull" | "merge" | "overwrite", accountSync: boolean, includeHistory: boolean, sentVersion: number, sentNotesVersion?: number, cloudVersion?: string) {
   const accountUpload = accountSync && mode !== "pull";
-  const history = includeNotes && snapshot.notes ? snapshot.notes : null;
+  const history = includeHistory && snapshot.notes ? snapshot.notes : null;
   const vocab = { ...snapshot };
   delete vocab.notes;
+  delete vocab.english;
   try {
     await updateLearningPartition(owner, (partition) => {
       const sync = accountUpload && partition.sync
@@ -82,12 +87,17 @@ async function applySyncedLearning(snapshot: VocabSyncSnapshot, owner: string, m
       const local = parseVocabSnapshot({ ...partition.wrongbook, masteryRecords: partition.masteryRecords }, "local");
       const merged = mergeVocabSnapshots("local", local, vocab);
       const noteRounds = history ? mergeStoredNotes(partition.noteRounds, history) : partition.noteRounds;
-      return { partition: { ...partition, noteRounds, wrongbook: merged,
+      const english = includeHistory && snapshot.english
+        ? mergeLocalEnglish(partition.english, snapshot.english) : partition.english;
+      return { partition: { ...partition, english, noteRounds, wrongbook: merged,
         masteryRecords: [...merged.masteryRecords, ...partition.masteryRecords.filter((record) => !local.masteryRecords.some((entry) => entry.id === record.id) && !merged.records.some((entry) => entry.id === record.id))],
         sync, uploaded: accountUpload ? vocab : partition.uploaded }, result: undefined };
     }, accountSync);
     if (history) window.dispatchEvent(new Event(notesSyncEvent));
-  } catch { throw new SyncOperationError("LOCAL_APPLY_FAILED"); }
+  } catch (e) {
+    if (e instanceof Error && e.message === "ENGLISH_CONFLICT") throw new SyncOperationError("ENGLISH_CONFLICT", 409);
+    throw new SyncOperationError("LOCAL_APPLY_FAILED");
+  }
 }
 
 async function loadWrongBookSyncSummary(): Promise<WrongBookSyncSummary> {
@@ -101,14 +111,14 @@ async function loadWrongBookSyncSummary(): Promise<WrongBookSyncSummary> {
   const partition = await readLearningPartition();
   const local = localSnapshot(partition);
   const developerSource = readDeveloperSyncSource();
-  const base = { localNotesCount: notesCount(partition.noteRounds), localCount: local.records.length, localMasteryCount: local.masteryRecords.length, user: authenticatedUser ?? (!isOnline() ? cachedSyncSummary()?.user ?? null : null) };
+  const base = { localEnglishCount: englishCount(partition.english), localNotesCount: notesCount(partition.noteRounds), localCount: local.records.length, localMasteryCount: local.masteryRecords.length, user: authenticatedUser ?? (!isOnline() ? cachedSyncSummary()?.user ?? null : null) };
   if (!isOnline()) return { ...base, status: "offline", source: developerSource ? "custom" : "local", unavailableReason: "browser-offline" };
   if (developerSource) {
     try {
       const { developerVocabStore } = await loadDeveloperSyncSource();
       const stored = await developerVocabStore(developerSource).read();
       const cloud = parseVocabSnapshot(stored.value ?? emptyWrongBook(developerSource.profileId), developerSource.profileId);
-      return { ...base, status: "ready", source: "custom", cloudNotesCount: notesCount(cloud.notes), cloudCount: cloud.records.length, cloudMasteryCount: cloud.masteryRecords.length, cloudVersion: stored.etag ?? "missing" };
+      return { ...base, status: "ready", source: "custom", cloudEnglishCount: englishCount(cloud.english), cloudNotesCount: notesCount(cloud.notes), cloudCount: cloud.records.length, cloudMasteryCount: cloud.masteryRecords.length, cloudVersion: stored.etag ?? "missing" };
     } catch { return { ...base, status: "error", source: "custom", unavailableReason: "source-unavailable" }; }
   }
   let user: UserSession | null;
@@ -120,14 +130,14 @@ async function loadWrongBookSyncSummary(): Promise<WrongBookSyncSummary> {
     const cloudVersion = response.headers.get("X-Sync-Version");
     if (!cloudVersion) throw new SyncOperationError("INVALID_RESPONSE");
     const cloud = parseVocabSnapshot(await response.json(), user.id);
-    return { ...base, user, status: "ready", source: "account", cloudNotesCount: notesCount(cloud.notes), cloudCount: cloud.records.length, cloudMasteryCount: cloud.masteryRecords.length, cloudVersion };
+    return { ...base, user, status: "ready", source: "account", cloudEnglishCount: englishCount(cloud.english), cloudNotesCount: notesCount(cloud.notes), cloudCount: cloud.records.length, cloudMasteryCount: cloud.masteryRecords.length, cloudVersion };
   } catch (error) {
     if (error instanceof SyncOperationError && error.code === "UNAUTHORIZED") return { ...base, user: null, status: "signed-out", source: "local", unavailableReason: "session-expired" };
     return { ...base, user, status: "error", source: "account", unavailableReason: "source-unavailable" };
   }
 }
 
-async function runSync(mode: "pull" | "merge" | "overwrite", expectedTarget?: string, expectedVersion?: string, includeNotes = false) {
+async function runSync(mode: "pull" | "merge" | "overwrite", expectedTarget?: string, expectedVersion?: string, includeHistory = false) {
   if (!isOnline()) throw new SyncOperationError("OFFLINE");
   const source = readDeveloperSyncSource();
   const owner = currentLearningOwner();
@@ -146,7 +156,7 @@ async function runSync(mode: "pull" | "merge" | "overwrite", expectedTarget?: st
         snapshot = parseVocabSnapshot(stored.value ?? emptyWrongBook(source.profileId), source.profileId);
       } else {
         const expected = mode === "overwrite" ? expectedVersion === "missing" ? null : expectedVersion ?? (await developerVocabStore(source).read()).etag : undefined;
-        snapshot = await saveVocabSnapshot(store, source.profileId, localSnapshot(await readLearningPartition(owner), includeNotes), mode, expected);
+        snapshot = await saveVocabSnapshot(store, source.profileId, localSnapshot(await readLearningPartition(owner), includeHistory), mode, expected);
         cloudVersion = store.getVersion?.() ?? "missing";
       }
     } else {
@@ -165,8 +175,8 @@ async function runSync(mode: "pull" | "merge" | "overwrite", expectedTarget?: st
         if (mode === "overwrite" && !version) throw new SyncOperationError("INVALID_RESPONSE");
         const partition = await readLearningPartition(owner);
         sentVersion = partition.sync?.localVersion ?? 0;
-        if (includeNotes) sentNotesVersion = partition.sync?.notesVersion ?? 0;
-        const outgoing = localSnapshot(partition, includeNotes);
+        if (includeHistory) sentNotesVersion = partition.sync?.notesVersion ?? 0;
+        const outgoing = localSnapshot(partition, includeHistory);
         const response = await syncFetch(mode === "merge" ? "/api/wrongbook/merge" : "/api/wrongbook", {
           method: mode === "merge" ? "POST" : "PUT",
           headers: { "Content-Type": "application/json", "X-Sync-User": user.id, ...(version ? { "X-Sync-Version": version } : {}) },
@@ -174,6 +184,10 @@ async function runSync(mode: "pull" | "merge" | "overwrite", expectedTarget?: st
         });
         cloudVersion = response.headers.get("X-Sync-Version") ?? undefined;
         snapshot = parseVocabSnapshot(await response.json(), user.id);
+        if (outgoing.english && (!snapshot.english ||
+            englishCount(mergeEnglishHistory([snapshot.english, outgoing.english])) !== englishCount(snapshot.english))) {
+          throw new SyncOperationError("INVALID_ENGLISH", 409);
+        }
         if (outgoing.notes && (!snapshot.notes || notesCount(mergeNotesHistory([snapshot.notes, outgoing.notes])) !== notesCount(snapshot.notes))) {
           throw new SyncOperationError("INVALID_NOTES", 409);
         }
@@ -187,21 +201,21 @@ async function runSync(mode: "pull" | "merge" | "overwrite", expectedTarget?: st
   if (source ? !activeSource || developerSyncSourceIdentity(source) !== developerSyncSourceIdentity(activeSource) : activeSource) {
     throw new SyncOperationError("TARGET_CHANGED", 409);
   }
-  await applySyncedLearning(snapshot, owner, mode, !source, includeNotes, sentVersion, sentNotesVersion, cloudVersion);
+  await applySyncedLearning(snapshot, owner, mode, !source, includeHistory, sentVersion, sentNotesVersion, cloudVersion);
   const prior = summaryCache;
   const local = await readLearningPartition(owner);
   if (prior) {
-    summaryCache = { ...prior, at: Date.now(), value: { ...prior.value, status: "ready", localNotesCount: notesCount(local.noteRounds), cloudNotesCount: notesCount(snapshot.notes), localCount: local.wrongbook.records.length, localMasteryCount: local.masteryRecords.length, cloudCount: snapshot.records.length, cloudMasteryCount: snapshot.masteryRecords.length, cloudVersion } };
+    summaryCache = { ...prior, at: Date.now(), value: { ...prior.value, status: "ready", localEnglishCount: englishCount(local.english), cloudEnglishCount: englishCount(snapshot.english), localNotesCount: notesCount(local.noteRounds), cloudNotesCount: notesCount(snapshot.notes), localCount: local.wrongbook.records.length, localMasteryCount: local.masteryRecords.length, cloudCount: snapshot.records.length, cloudMasteryCount: snapshot.masteryRecords.length, cloudVersion } };
     summaryListeners.forEach((listener) => listener());
   }
   return snapshot;
 }
 
 let manualSyncCount = 0;
-async function manualSync(mode: "pull" | "merge" | "overwrite", target?: string, version?: string, includeNotes = false) {
+async function manualSync(mode: "pull" | "merge" | "overwrite", target?: string, version?: string, includeHistory = false) {
   manualSyncCount++;
   window.dispatchEvent(new CustomEvent("henguren-v3-sync-activity", { detail: true }));
-  try { return await withLearningSyncLock(() => runSync(mode, target, version, includeNotes)); }
+  try { return await withLearningSyncLock(() => runSync(mode, target, version, includeHistory)); }
   finally { manualSyncCount--; window.dispatchEvent(new CustomEvent("henguren-v3-sync-activity", { detail: manualSyncCount > 0 })); }
 }
 export function syncLearningHistory(mode: "pull" | "merge", target: string) {
@@ -219,7 +233,7 @@ const summaryListeners = new Set<() => void>();
 export function subscribeSyncSummary(listener: () => void) { summaryListeners.add(listener); return () => { summaryListeners.delete(listener); }; }
 function expireSyncSession() {
   if (!summaryCache) return;
-  summaryCache = { ...summaryCache, at: Date.now(), value: { ...summaryCache.value, user: null, status: "signed-out", source: "local", unavailableReason: "session-expired", cloudNotesCount: undefined, cloudCount: undefined, cloudMasteryCount: undefined, cloudVersion: undefined } };
+  summaryCache = { ...summaryCache, at: Date.now(), value: { ...summaryCache.value, user: null, status: "signed-out", source: "local", unavailableReason: "session-expired", cloudEnglishCount: undefined, cloudNotesCount: undefined, cloudCount: undefined, cloudMasteryCount: undefined, cloudVersion: undefined } };
   summaryListeners.forEach((listener) => listener());
 }
 export function cachedSyncSummary() { return summaryCache?.value ?? null; }

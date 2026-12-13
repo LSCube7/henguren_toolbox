@@ -2,6 +2,9 @@
 
 import { getClientId, importWrongBookSnapshot, readLocalWrongBook } from "./client-wrongbook";
 import { mergeMasteryRecords, readMasteryRecords, reconcileMasteryRecords } from "./client-mastery";
+import { englishHistory, mergeLocalEnglish, parseEnglishHistory, type EnglishHistory } from "./english-sync";
+import { readEnglish } from "./client-english";
+import { updateLearningPartition } from "./client-learning-storage";
 import { exportNotesHistory, importNotesHistory } from "./client-notes-progress";
 import { parseNotesHistory, type NotesSyncSnapshot } from "./notes-sync";
 import { readClientSettings, writeClientSettings } from "./client-settings";
@@ -33,15 +36,22 @@ export type ToolboxBackupV2 = ToolboxBackupBase & {
   notes: NotesSyncSnapshot;
 };
 
-export type ToolboxBackup = ToolboxBackupV1 | ToolboxBackupV2;
+export type ToolboxBackupV3 = ToolboxBackupBase & {
+  schemaVersion: 3;
+  notes: NotesSyncSnapshot;
+  english: EnglishHistory;
+};
 
-export async function createToolboxBackup(fallbackSettings = defaultSettings): Promise<ToolboxBackupV2> {
+export type ToolboxBackup = ToolboxBackupV1 | ToolboxBackupV2 | ToolboxBackupV3;
+
+export async function createToolboxBackup(fallbackSettings = defaultSettings): Promise<ToolboxBackupV3> {
   const edition = localStorage.getItem(editionStorageKey) === "senior" ? "senior" : "junior";
-  const [wrongbook, masteryRecords, notes] = await Promise.all([readLocalWrongBook(getClientId()), readMasteryRecords(), exportNotesHistory()]);
+  const [wrongbook, masteryRecords, notes, english] = await Promise.all([readLocalWrongBook(getClientId()), readMasteryRecords(), exportNotesHistory(), readEnglish()]);
   const settings = readClientSettings(fallbackSettings);
   return {
     app: "henguren-toolbox-v3",
-    schemaVersion: 2,
+    schemaVersion: 3,
+    english: englishHistory(english),
     exportedAt: new Date().toISOString(),
     settings: { ...settings, developerMode: false },
     edition,
@@ -58,7 +68,7 @@ export function parseToolboxBackup(raw: string, fallbackSettings = defaultSettin
     throw new Error("这不是受支持的恨古人工具箱备份文件。");
   }
   const source = parsed as Record<string, unknown>;
-  if (source.app !== "henguren-toolbox-v3" || (source.schemaVersion !== 1 && source.schemaVersion !== 2)) {
+  if (source.app !== "henguren-toolbox-v3" || (source.schemaVersion !== 1 && source.schemaVersion !== 2 && source.schemaVersion !== 3)) {
     throw new Error("这不是受支持的恨古人工具箱备份文件。");
   }
   if (!source.settings || typeof source.settings !== "object" || !source.wrongbook || typeof source.wrongbook !== "object" || !Array.isArray((source.wrongbook as { records?: unknown }).records)) {
@@ -92,16 +102,26 @@ export function parseToolboxBackup(raw: string, fallbackSettings = defaultSettin
   };
   if (source.schemaVersion === 1) return { ...base, schemaVersion: 1 };
   if (!("notes" in source)) throw new Error("备份文件缺少课下注释进度数据。");
-  return { ...base, schemaVersion: 2, notes: parseNotesHistory(source.notes, "backup") };
+  const notes = parseNotesHistory(source.notes, "backup");
+  if (source.schemaVersion === 3) return { ...base, schemaVersion: 3, notes, english: parseEnglishHistory(source.english) };
+  return { ...base, schemaVersion: 2, notes };
 }
 
 export async function importToolboxBackup(backup: ToolboxBackup, fallbackSettings = defaultSettings) {
   // Check for known conflicts before changing any of the other local stores.
   // The notes transaction also checks for writes from other tabs.
-  if (backup.schemaVersion === 2) await importNotesHistory(backup.notes, true);
+  const local = await readEnglish();
+  if (backup.schemaVersion === 3) mergeLocalEnglish(local, backup.english);
+  if (backup.schemaVersion !== 1) await importNotesHistory(backup.notes, true);
   const [wrongbook] = await Promise.all([importWrongBookSnapshot(backup.wrongbook), mergeMasteryRecords(backup.masteryRecords)]);
   await reconcileMasteryRecords(wrongbook.records, wrongbook.deletedRecords);
-  if (backup.schemaVersion === 2) await importNotesHistory(backup.notes);
+  if (backup.schemaVersion !== 1) await importNotesHistory(backup.notes);
+  if (backup.schemaVersion === 3) {
+    await updateLearningPartition(local.owner, partition => ({
+      partition: { ...partition, english: mergeLocalEnglish(partition.english, backup.english) },
+      result: undefined
+    }));
+  }
   const currentSettings = readClientSettings(fallbackSettings);
   const restoredSettings = normalizeToolboxSettings({
     ...backup.settings,

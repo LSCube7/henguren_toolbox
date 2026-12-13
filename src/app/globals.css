@@ -3351,6 +3351,8 @@ button.rail-action { border: 0; cursor: pointer; }
 }
 .paper-layout { border-top: 1px solid var(--md-sys-color-outline-variant); padding-top: 0.75rem; }
 .paper-tools .notes-actions { gap: 0.5rem; }
+/* Outlined labels extend above the field inside the clipped expansion panel. */
+.paper-options-panel { padding-block-start: 1rem; row-gap: 1rem; }
 .paper-options-panel m3e-form-field { min-width: 0; width: 10rem; }
 .paper-sheet { overflow-wrap: anywhere; --paper-gap: 1.8mm; --paper-line: 9mm; }
 .paper-sheet .print-sheet__header { break-after: avoid; margin-bottom: 2mm; padding-block: 2mm; }
